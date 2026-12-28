@@ -1,0 +1,15 @@
+{
+  "id": "abel",
+  "name": "Abel",
+  "sex": "male",
+  "description": "Brother of Cain; kept sheep and was killed by Cain.",
+  "scriptureReferences": [
+    "Genesis 4:2",
+    "Genesis 4:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

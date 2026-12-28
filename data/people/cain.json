@@ -1,0 +1,15 @@
+{
+  "id": "cain",
+  "name": "Cain",
+  "sex": "male",
+  "description": "Brother of Abel; worked the ground and killed Abel.",
+  "scriptureReferences": [
+    "Genesis 4:1-2",
+    "Genesis 4:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

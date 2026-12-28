@@ -1,0 +1,16 @@
+{
+  "id": "adam",
+  "name": "Adam",
+  "sex": "male",
+  "description": "Husband of Eve and father of Seth. Adam lived 930 years.",
+  "scriptureReferences": [
+    "Genesis 3:20-21",
+    "Genesis 4:25",
+    "Genesis 5:3-5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "eve-biological-parent-cain",
+  "fromPersonId": "eve",
+  "toPersonId": "cain",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 3:20-21",
+    "Genesis 4:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

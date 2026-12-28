@@ -1,0 +1,15 @@
+{
+  "id": "cain-sibling-abel",
+  "fromPersonId": "cain",
+  "toPersonId": "abel",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 4:2",
+    "Genesis 4:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}
