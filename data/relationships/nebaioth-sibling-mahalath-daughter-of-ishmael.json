@@ -1,0 +1,14 @@
+{
+  "id": "nebaioth-sibling-mahalath-daughter-of-ishmael",
+  "fromPersonId": "nebaioth",
+  "toPersonId": "mahalath-daughter-of-ishmael",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 28:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

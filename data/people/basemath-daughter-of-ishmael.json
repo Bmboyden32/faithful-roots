@@ -1,0 +1,15 @@
+{
+  "id": "basemath-daughter-of-ishmael",
+  "name": "Basemath",
+  "sex": "female",
+  "description": "Child of Ishmael.",
+  "scriptureReferences": [
+    "Genesis 36:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Possible identity overlap with Mahalath in Genesis 28:9; no equivalence asserted."
+}

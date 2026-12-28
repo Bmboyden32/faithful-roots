@@ -1,0 +1,14 @@
+{
+  "id": "asher",
+  "name": "Asher",
+  "sex": "male",
+  "description": "Child of Jacob and Zilpah.",
+  "scriptureReferences": [
+    "Genesis 30:12-13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

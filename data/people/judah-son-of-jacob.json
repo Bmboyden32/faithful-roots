@@ -1,0 +1,14 @@
+{
+  "id": "judah-son-of-jacob",
+  "name": "Judah",
+  "sex": "male",
+  "description": "Child of Jacob and Leah.",
+  "scriptureReferences": [
+    "Genesis 29:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

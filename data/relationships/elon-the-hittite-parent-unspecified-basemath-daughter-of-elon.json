@@ -1,0 +1,14 @@
+{
+  "id": "elon-the-hittite-parent-unspecified-basemath-daughter-of-elon",
+  "fromPersonId": "elon-the-hittite",
+  "toPersonId": "basemath-daughter-of-elon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 26:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

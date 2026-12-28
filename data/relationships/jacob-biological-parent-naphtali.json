@@ -1,0 +1,15 @@
+{
+  "id": "jacob-biological-parent-naphtali",
+  "fromPersonId": "jacob",
+  "toPersonId": "naphtali",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 30:7-8",
+    "Genesis 35:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

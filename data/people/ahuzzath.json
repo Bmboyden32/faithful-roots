@@ -1,0 +1,14 @@
+{
+  "id": "ahuzzath",
+  "name": "Ahuzzath",
+  "sex": "male",
+  "description": "Friend of Abimelech who accompanied him to Isaac.",
+  "scriptureReferences": [
+    "Genesis 26:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

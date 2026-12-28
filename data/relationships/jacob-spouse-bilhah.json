@@ -1,0 +1,14 @@
+{
+  "id": "jacob-spouse-bilhah",
+  "fromPersonId": "jacob",
+  "toPersonId": "bilhah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 30:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

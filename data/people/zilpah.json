@@ -1,0 +1,15 @@
+{
+  "id": "zilpah",
+  "name": "Zilpah",
+  "sex": "female",
+  "description": "Servant given to Leah by Laban; given to Jacob as a wife.",
+  "scriptureReferences": [
+    "Genesis 29:24",
+    "Genesis 30:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

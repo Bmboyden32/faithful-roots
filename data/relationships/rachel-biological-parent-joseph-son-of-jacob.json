@@ -1,0 +1,14 @@
+{
+  "id": "rachel-biological-parent-joseph-son-of-jacob",
+  "fromPersonId": "rachel",
+  "toPersonId": "joseph-son-of-jacob",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 30:22-24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

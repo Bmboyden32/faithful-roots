@@ -1,0 +1,14 @@
+{
+  "id": "esau-spouse-basemath-daughter-of-ishmael",
+  "fromPersonId": "esau",
+  "toPersonId": "basemath-daughter-of-ishmael",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 36:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

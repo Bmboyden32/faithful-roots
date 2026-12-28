@@ -1,0 +1,14 @@
+{
+  "id": "esau-spouse-adah-daughter-of-elon",
+  "fromPersonId": "esau",
+  "toPersonId": "adah-daughter-of-elon",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 36:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

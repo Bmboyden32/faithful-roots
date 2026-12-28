@@ -1,0 +1,14 @@
+{
+  "id": "deborah-nurse-of-rebekah",
+  "name": "Deborah",
+  "sex": "female",
+  "description": "Nurse of Rebekah; buried below Bethel.",
+  "scriptureReferences": [
+    "Genesis 35:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "leah-biological-parent-zebulun",
+  "fromPersonId": "leah",
+  "toPersonId": "zebulun",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 30:19-20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

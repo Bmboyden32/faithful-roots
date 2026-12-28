@@ -1,0 +1,14 @@
+{
+  "id": "reuben",
+  "name": "Reuben",
+  "sex": "male",
+  "description": "Child of Jacob and Leah.",
+  "scriptureReferences": [
+    "Genesis 29:32"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

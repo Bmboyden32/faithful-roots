@@ -1,0 +1,14 @@
+{
+  "id": "leah-biological-parent-issachar-son-of-jacob",
+  "fromPersonId": "leah",
+  "toPersonId": "issachar-son-of-jacob",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 30:17-18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

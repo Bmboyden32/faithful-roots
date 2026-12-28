@@ -1,0 +1,14 @@
+{
+  "id": "simeon-son-of-jacob-sibling-dinah",
+  "fromPersonId": "simeon-son-of-jacob",
+  "toPersonId": "dinah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 34:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

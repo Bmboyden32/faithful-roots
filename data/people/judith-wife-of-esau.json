@@ -1,0 +1,14 @@
+{
+  "id": "judith-wife-of-esau",
+  "name": "Judith",
+  "sex": "female",
+  "description": "Child of Beeri.",
+  "scriptureReferences": [
+    "Genesis 26:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

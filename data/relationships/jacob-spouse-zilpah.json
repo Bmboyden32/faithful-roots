@@ -1,0 +1,14 @@
+{
+  "id": "jacob-spouse-zilpah",
+  "fromPersonId": "jacob",
+  "toPersonId": "zilpah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 30:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

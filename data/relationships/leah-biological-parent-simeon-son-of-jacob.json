@@ -1,0 +1,14 @@
+{
+  "id": "leah-biological-parent-simeon-son-of-jacob",
+  "fromPersonId": "leah",
+  "toPersonId": "simeon-son-of-jacob",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 29:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

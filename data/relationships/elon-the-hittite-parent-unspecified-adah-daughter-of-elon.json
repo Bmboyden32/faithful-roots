@@ -1,0 +1,14 @@
+{
+  "id": "elon-the-hittite-parent-unspecified-adah-daughter-of-elon",
+  "fromPersonId": "elon-the-hittite",
+  "toPersonId": "adah-daughter-of-elon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "shobal-son-of-seir",
+  "name": "Shobal",
+  "sex": "male",
+  "description": "Child of Seir.",
+  "scriptureReferences": [
+    "Genesis 36:20-21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "dan-son-of-jacob",
+  "name": "Dan",
+  "sex": "male",
+  "description": "Child of Jacob and Bilhah.",
+  "scriptureReferences": [
+    "Genesis 30:5-6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

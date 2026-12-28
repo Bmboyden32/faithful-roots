@@ -1,0 +1,18 @@
+{
+  "id": "benjamin-son-of-jacob",
+  "name": "Benjamin",
+  "sex": "male",
+  "description": "Child of Jacob and Rachel.",
+  "scriptureReferences": [
+    "Genesis 35:16-18",
+    "Genesis 35:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Benoni"
+  ]
+}

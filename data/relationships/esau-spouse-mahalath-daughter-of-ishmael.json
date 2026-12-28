@@ -1,0 +1,14 @@
+{
+  "id": "esau-spouse-mahalath-daughter-of-ishmael",
+  "fromPersonId": "esau",
+  "toPersonId": "mahalath-daughter-of-ishmael",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 28:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

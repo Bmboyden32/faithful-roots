@@ -1,0 +1,15 @@
+{
+  "id": "mahalath-daughter-of-ishmael",
+  "name": "Mahalath",
+  "sex": "female",
+  "description": "Child of Ishmael.",
+  "scriptureReferences": [
+    "Genesis 28:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Genesis 36:3 names Basemath with the same family descriptors. Identity equivalence is not established here."
+}

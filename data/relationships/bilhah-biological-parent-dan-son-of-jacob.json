@@ -1,0 +1,14 @@
+{
+  "id": "bilhah-biological-parent-dan-son-of-jacob",
+  "fromPersonId": "bilhah",
+  "toPersonId": "dan-son-of-jacob",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 30:5-6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

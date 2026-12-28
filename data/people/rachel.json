@@ -1,0 +1,14 @@
+{
+  "id": "rachel",
+  "name": "Rachel",
+  "sex": "female",
+  "description": "Child of Laban.",
+  "scriptureReferences": [
+    "Genesis 29:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

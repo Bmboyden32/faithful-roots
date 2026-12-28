@@ -1,0 +1,14 @@
+{
+  "id": "seir-the-horite",
+  "name": "Seir",
+  "sex": "male",
+  "description": "Named as father of the listed Horite sons.",
+  "scriptureReferences": [
+    "Genesis 36:20-21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

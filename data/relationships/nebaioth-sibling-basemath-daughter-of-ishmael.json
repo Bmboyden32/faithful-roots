@@ -1,0 +1,14 @@
+{
+  "id": "nebaioth-sibling-basemath-daughter-of-ishmael",
+  "fromPersonId": "nebaioth",
+  "toPersonId": "basemath-daughter-of-ishmael",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 36:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

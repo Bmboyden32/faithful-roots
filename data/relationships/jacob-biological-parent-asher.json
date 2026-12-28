@@ -1,0 +1,15 @@
+{
+  "id": "jacob-biological-parent-asher",
+  "fromPersonId": "jacob",
+  "toPersonId": "asher",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 30:12-13",
+    "Genesis 35:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

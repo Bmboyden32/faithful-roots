@@ -1,0 +1,14 @@
+{
+  "id": "hamor",
+  "name": "Hamor",
+  "sex": "male",
+  "description": "Hivite and father of Shechem.",
+  "scriptureReferences": [
+    "Genesis 34:2-4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

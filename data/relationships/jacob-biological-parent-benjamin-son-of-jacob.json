@@ -1,0 +1,14 @@
+{
+  "id": "jacob-biological-parent-benjamin-son-of-jacob",
+  "fromPersonId": "jacob",
+  "toPersonId": "benjamin-son-of-jacob",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 35:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

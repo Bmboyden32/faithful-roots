@@ -1,0 +1,14 @@
+{
+  "id": "elon-the-hittite",
+  "name": "Elon",
+  "sex": "male",
+  "description": "Hittite named as the father of a wife of Esau.",
+  "scriptureReferences": [
+    "Genesis 26:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

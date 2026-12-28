@@ -1,0 +1,15 @@
+{
+  "id": "jacob-biological-parent-zebulun",
+  "fromPersonId": "jacob",
+  "toPersonId": "zebulun",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 30:19-20",
+    "Genesis 35:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

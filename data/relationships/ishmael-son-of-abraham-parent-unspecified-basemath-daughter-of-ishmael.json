@@ -1,0 +1,14 @@
+{
+  "id": "ishmael-son-of-abraham-parent-unspecified-basemath-daughter-of-ishmael",
+  "fromPersonId": "ishmael-son-of-abraham",
+  "toPersonId": "basemath-daughter-of-ishmael",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

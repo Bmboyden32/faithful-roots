@@ -1,0 +1,15 @@
+{
+  "id": "jacob-biological-parent-levi-son-of-jacob",
+  "fromPersonId": "jacob",
+  "toPersonId": "levi-son-of-jacob",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 29:34",
+    "Genesis 35:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

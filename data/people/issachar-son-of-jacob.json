@@ -1,0 +1,14 @@
+{
+  "id": "issachar-son-of-jacob",
+  "name": "Issachar",
+  "sex": "male",
+  "description": "Child of Jacob and Leah.",
+  "scriptureReferences": [
+    "Genesis 30:17-18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

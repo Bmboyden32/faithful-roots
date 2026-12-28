@@ -1,0 +1,15 @@
+{
+  "id": "adah-daughter-of-elon",
+  "name": "Adah",
+  "sex": "female",
+  "description": "Child of Elon.",
+  "scriptureReferences": [
+    "Genesis 36:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Possible identity overlap with Basemath in Genesis 26:34; no equivalence asserted."
+}

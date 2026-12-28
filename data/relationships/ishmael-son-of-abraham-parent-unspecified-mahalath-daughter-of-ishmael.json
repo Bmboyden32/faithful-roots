@@ -1,0 +1,14 @@
+{
+  "id": "ishmael-son-of-abraham-parent-unspecified-mahalath-daughter-of-ishmael",
+  "fromPersonId": "ishmael-son-of-abraham",
+  "toPersonId": "mahalath-daughter-of-ishmael",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 28:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

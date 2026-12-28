@@ -1,0 +1,15 @@
+{
+  "id": "jacob-biological-parent-gad-son-of-jacob",
+  "fromPersonId": "jacob",
+  "toPersonId": "gad-son-of-jacob",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 30:10-11",
+    "Genesis 35:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

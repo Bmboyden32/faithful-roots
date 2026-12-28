@@ -1,0 +1,14 @@
+{
+  "id": "leah-biological-parent-judah-son-of-jacob",
+  "fromPersonId": "leah",
+  "toPersonId": "judah-son-of-jacob",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 29:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

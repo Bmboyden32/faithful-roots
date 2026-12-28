@@ -1,0 +1,14 @@
+{
+  "id": "leah-sibling-rachel",
+  "fromPersonId": "leah",
+  "toPersonId": "rachel",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 30:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

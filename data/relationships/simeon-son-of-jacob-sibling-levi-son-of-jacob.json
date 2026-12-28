@@ -1,0 +1,14 @@
+{
+  "id": "simeon-son-of-jacob-sibling-levi-son-of-jacob",
+  "fromPersonId": "simeon-son-of-jacob",
+  "toPersonId": "levi-son-of-jacob",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 49:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "jacob-biological-parent-dinah",
+  "fromPersonId": "jacob",
+  "toPersonId": "dinah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 34:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

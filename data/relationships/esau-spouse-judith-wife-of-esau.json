@@ -1,0 +1,14 @@
+{
+  "id": "esau-spouse-judith-wife-of-esau",
+  "fromPersonId": "esau",
+  "toPersonId": "judith-wife-of-esau",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 26:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

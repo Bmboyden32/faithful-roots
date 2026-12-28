@@ -1,0 +1,14 @@
+{
+  "id": "laban-brother-of-rebekah-parent-unspecified-rachel",
+  "fromPersonId": "laban-brother-of-rebekah",
+  "toPersonId": "rachel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 29:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "levi-son-of-jacob",
+  "name": "Levi",
+  "sex": "male",
+  "description": "Child of Jacob and Leah.",
+  "scriptureReferences": [
+    "Genesis 29:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

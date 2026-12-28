@@ -1,0 +1,14 @@
+{
+  "id": "seir-the-horite-parent-unspecified-zibeon-son-of-seir",
+  "fromPersonId": "seir-the-horite",
+  "toPersonId": "zibeon-son-of-seir",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:20-21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "leah-biological-parent-reuben",
+  "fromPersonId": "leah",
+  "toPersonId": "reuben",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 29:32"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

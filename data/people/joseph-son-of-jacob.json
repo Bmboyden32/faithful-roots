@@ -1,0 +1,18 @@
+{
+  "id": "joseph-son-of-jacob",
+  "name": "Joseph",
+  "sex": "male",
+  "description": "Child of Jacob and Rachel.",
+  "scriptureReferences": [
+    "Genesis 30:22-24",
+    "Genesis 41:45"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Zaphenath-Paneah"
+  ]
+}

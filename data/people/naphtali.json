@@ -1,0 +1,14 @@
+{
+  "id": "naphtali",
+  "name": "Naphtali",
+  "sex": "male",
+  "description": "Child of Jacob and Bilhah.",
+  "scriptureReferences": [
+    "Genesis 30:7-8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

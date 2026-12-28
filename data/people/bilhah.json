@@ -1,0 +1,16 @@
+{
+  "id": "bilhah",
+  "name": "Bilhah",
+  "sex": "female",
+  "description": "Servant given to Rachel by Laban; given to Jacob as a wife and called his concubine.",
+  "scriptureReferences": [
+    "Genesis 29:29",
+    "Genesis 30:4",
+    "Genesis 35:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

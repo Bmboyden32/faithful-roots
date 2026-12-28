@@ -1,0 +1,15 @@
+{
+  "id": "jacob-biological-parent-reuben",
+  "fromPersonId": "jacob",
+  "toPersonId": "reuben",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 29:32",
+    "Genesis 35:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

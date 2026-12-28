@@ -1,0 +1,15 @@
+{
+  "id": "jacob-spouse-leah",
+  "fromPersonId": "jacob",
+  "toPersonId": "leah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 29:21-30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Genesis 29 describes Jacob receiving Leah and Rachel in marriage."
+}

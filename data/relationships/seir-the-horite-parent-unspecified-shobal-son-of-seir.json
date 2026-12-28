@@ -1,0 +1,14 @@
+{
+  "id": "seir-the-horite-parent-unspecified-shobal-son-of-seir",
+  "fromPersonId": "seir-the-horite",
+  "toPersonId": "shobal-son-of-seir",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:20-21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

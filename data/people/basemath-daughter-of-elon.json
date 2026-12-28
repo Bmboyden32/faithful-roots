@@ -1,0 +1,15 @@
+{
+  "id": "basemath-daughter-of-elon",
+  "name": "Basemath",
+  "sex": "female",
+  "description": "Child of Elon.",
+  "scriptureReferences": [
+    "Genesis 26:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Genesis 36:2 names Adah as a daughter of Elon and wife of Esau. Whether these are the same woman is not explicit; no merge is asserted."
+}

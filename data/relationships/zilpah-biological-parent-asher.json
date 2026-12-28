@@ -1,0 +1,14 @@
+{
+  "id": "zilpah-biological-parent-asher",
+  "fromPersonId": "zilpah",
+  "toPersonId": "asher",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 30:12-13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

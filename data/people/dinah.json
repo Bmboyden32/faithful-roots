@@ -1,0 +1,15 @@
+{
+  "id": "dinah",
+  "name": "Dinah",
+  "sex": "female",
+  "description": "Child of Jacob and Leah.",
+  "scriptureReferences": [
+    "Genesis 30:21",
+    "Genesis 34:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

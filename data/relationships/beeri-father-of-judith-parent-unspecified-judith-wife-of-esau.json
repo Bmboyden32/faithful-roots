@@ -1,0 +1,14 @@
+{
+  "id": "beeri-father-of-judith-parent-unspecified-judith-wife-of-esau",
+  "fromPersonId": "beeri-father-of-judith",
+  "toPersonId": "judith-wife-of-esau",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 26:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

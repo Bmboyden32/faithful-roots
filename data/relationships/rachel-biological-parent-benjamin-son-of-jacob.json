@@ -1,0 +1,14 @@
+{
+  "id": "rachel-biological-parent-benjamin-son-of-jacob",
+  "fromPersonId": "rachel",
+  "toPersonId": "benjamin-son-of-jacob",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 35:16-18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

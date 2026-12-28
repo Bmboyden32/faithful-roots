@@ -1,0 +1,14 @@
+{
+  "id": "leah-biological-parent-dinah",
+  "fromPersonId": "leah",
+  "toPersonId": "dinah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 30:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

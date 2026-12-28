@@ -1,0 +1,14 @@
+{
+  "id": "zebulun",
+  "name": "Zebulun",
+  "sex": "male",
+  "description": "Child of Jacob and Leah.",
+  "scriptureReferences": [
+    "Genesis 30:19-20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

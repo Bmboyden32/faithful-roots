@@ -1,0 +1,14 @@
+{
+  "id": "esau-spouse-basemath-daughter-of-elon",
+  "fromPersonId": "esau",
+  "toPersonId": "basemath-daughter-of-elon",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 26:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "bilhah-biological-parent-naphtali",
+  "fromPersonId": "bilhah",
+  "toPersonId": "naphtali",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 30:7-8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}
