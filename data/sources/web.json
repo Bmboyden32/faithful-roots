@@ -1,0 +1,15 @@
+
+{
+  "id": "web",
+  "title": "World English Bible Classic",
+  "type": "scripture",
+  "publisher": "eBible.org",
+  "translation": "WEB",
+  "version": "2020 stable text edition",
+  "url": "https://ebible.org/web/",
+  "license": "Public Domain",
+  "licenseStatus": "public-domain",
+  "reviewStatus": "in-review",
+  "usageRestrictions": "Preserve the translation text and respect the World English Bible trademark.",
+  "notes": "Source archive: eng-web_usfm.zip. Package dated 2026-12-24. All 66 Protestant books present. Additional books excluded from initial project scope."
+}
