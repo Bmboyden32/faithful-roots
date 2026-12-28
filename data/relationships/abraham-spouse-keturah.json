@@ -1,0 +1,14 @@
+{
+  "id": "abraham-spouse-keturah",
+  "fromPersonId": "abraham",
+  "toPersonId": "keturah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 25:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

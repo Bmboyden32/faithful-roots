@@ -1,0 +1,14 @@
+{
+  "id": "jacob",
+  "name": "Jacob",
+  "sex": "male",
+  "description": "Son of Isaac and Rebekah; twin brother of Esau.",
+  "scriptureReferences": [
+    "Genesis 25:19-26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

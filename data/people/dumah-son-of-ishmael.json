@@ -1,0 +1,15 @@
+{
+  "id": "dumah-son-of-ishmael",
+  "name": "Dumah",
+  "sex": "male",
+  "description": "Son of Ishmael.",
+  "scriptureReferences": [
+    "Genesis 25:14",
+    "Genesis 25:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

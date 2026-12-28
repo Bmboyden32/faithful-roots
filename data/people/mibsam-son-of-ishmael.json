@@ -1,0 +1,15 @@
+{
+  "id": "mibsam-son-of-ishmael",
+  "name": "Mibsam",
+  "sex": "male",
+  "description": "Son of Ishmael.",
+  "scriptureReferences": [
+    "Genesis 25:13",
+    "Genesis 25:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

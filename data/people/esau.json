@@ -1,0 +1,18 @@
+{
+  "id": "esau",
+  "name": "Esau",
+  "sex": "male",
+  "description": "Son of Isaac and Rebekah; twin brother of Jacob.",
+  "scriptureReferences": [
+    "Genesis 25:19-26",
+    "Genesis 25:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Edom"
+  ]
+}

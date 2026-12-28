@@ -1,0 +1,15 @@
+{
+  "id": "ishmael-son-of-abraham-parent-unspecified-kedar",
+  "fromPersonId": "ishmael-son-of-abraham",
+  "toPersonId": "kedar",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 25:13",
+    "Genesis 25:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ephah-son-of-midian",
+  "name": "Ephah",
+  "sex": "male",
+  "description": "Son of Midian.",
+  "scriptureReferences": [
+    "Genesis 25:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

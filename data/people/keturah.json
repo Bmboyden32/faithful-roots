@@ -1,0 +1,14 @@
+{
+  "id": "keturah",
+  "name": "Keturah",
+  "sex": "female",
+  "description": "Wife of Abraham; bore six named children to him.",
+  "scriptureReferences": [
+    "Genesis 25:1-2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

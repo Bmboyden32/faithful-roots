@@ -1,0 +1,14 @@
+{
+  "id": "dedan-son-of-jokshan",
+  "name": "Dedan",
+  "sex": "male",
+  "description": "Child of Jokshan.",
+  "scriptureReferences": [
+    "Genesis 25:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

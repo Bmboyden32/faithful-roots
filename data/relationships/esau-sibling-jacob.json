@@ -1,0 +1,14 @@
+{
+  "id": "esau-sibling-jacob",
+  "fromPersonId": "esau",
+  "toPersonId": "jacob",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 25:24-26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

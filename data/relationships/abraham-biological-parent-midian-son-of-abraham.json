@@ -1,0 +1,14 @@
+{
+  "id": "abraham-biological-parent-midian-son-of-abraham",
+  "fromPersonId": "abraham",
+  "toPersonId": "midian-son-of-abraham",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 25:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

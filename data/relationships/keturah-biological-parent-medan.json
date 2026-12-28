@@ -1,0 +1,14 @@
+{
+  "id": "keturah-biological-parent-medan",
+  "fromPersonId": "keturah",
+  "toPersonId": "medan",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 25:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

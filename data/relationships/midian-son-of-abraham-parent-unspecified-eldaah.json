@@ -1,0 +1,14 @@
+{
+  "id": "midian-son-of-abraham-parent-unspecified-eldaah",
+  "fromPersonId": "midian-son-of-abraham",
+  "toPersonId": "eldaah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 25:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

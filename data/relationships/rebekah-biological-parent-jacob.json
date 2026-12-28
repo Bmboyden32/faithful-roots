@@ -1,0 +1,14 @@
+{
+  "id": "rebekah-biological-parent-jacob",
+  "fromPersonId": "rebekah",
+  "toPersonId": "jacob",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 25:21-26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

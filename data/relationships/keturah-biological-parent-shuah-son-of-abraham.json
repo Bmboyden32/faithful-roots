@@ -1,0 +1,14 @@
+{
+  "id": "keturah-biological-parent-shuah-son-of-abraham",
+  "fromPersonId": "keturah",
+  "toPersonId": "shuah-son-of-abraham",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 25:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

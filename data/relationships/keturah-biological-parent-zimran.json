@@ -1,0 +1,14 @@
+{
+  "id": "keturah-biological-parent-zimran",
+  "fromPersonId": "keturah",
+  "toPersonId": "zimran",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 25:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

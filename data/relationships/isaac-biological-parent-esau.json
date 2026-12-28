@@ -1,0 +1,14 @@
+{
+  "id": "isaac-biological-parent-esau",
+  "fromPersonId": "isaac",
+  "toPersonId": "esau",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 25:19-26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

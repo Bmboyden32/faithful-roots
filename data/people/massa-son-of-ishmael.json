@@ -1,0 +1,15 @@
+{
+  "id": "massa-son-of-ishmael",
+  "name": "Massa",
+  "sex": "male",
+  "description": "Son of Ishmael.",
+  "scriptureReferences": [
+    "Genesis 25:14",
+    "Genesis 25:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "hanoch-son-of-midian",
+  "name": "Hanoch",
+  "sex": "male",
+  "description": "Son of Midian.",
+  "scriptureReferences": [
+    "Genesis 25:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

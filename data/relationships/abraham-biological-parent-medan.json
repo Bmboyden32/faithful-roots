@@ -1,0 +1,14 @@
+{
+  "id": "abraham-biological-parent-medan",
+  "fromPersonId": "abraham",
+  "toPersonId": "medan",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 25:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

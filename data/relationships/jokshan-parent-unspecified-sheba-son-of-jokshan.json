@@ -1,0 +1,14 @@
+{
+  "id": "jokshan-parent-unspecified-sheba-son-of-jokshan",
+  "fromPersonId": "jokshan",
+  "toPersonId": "sheba-son-of-jokshan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 25:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}
