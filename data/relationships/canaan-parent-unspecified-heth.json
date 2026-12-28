@@ -1,0 +1,15 @@
+{
+  "id": "canaan-parent-unspecified-heth",
+  "fromPersonId": "canaan",
+  "toPersonId": "heth",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 10:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+}

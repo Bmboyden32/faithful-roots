@@ -1,0 +1,15 @@
+{
+  "id": "raamah-parent-unspecified-dedan-son-of-raamah",
+  "fromPersonId": "raamah",
+  "toPersonId": "dedan-son-of-raamah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 10:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+}

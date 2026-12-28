@@ -1,0 +1,15 @@
+{
+  "id": "japheth-parent-unspecified-magog-son-of-japheth",
+  "fromPersonId": "japheth",
+  "toPersonId": "magog-son-of-japheth",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 10:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+}

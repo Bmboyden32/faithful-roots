@@ -1,0 +1,15 @@
+{
+  "id": "gomer-son-of-japheth-parent-unspecified-ashkenaz",
+  "fromPersonId": "gomer-son-of-japheth",
+  "toPersonId": "ashkenaz",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 10:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+}

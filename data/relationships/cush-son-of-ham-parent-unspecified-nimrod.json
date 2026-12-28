@@ -1,0 +1,15 @@
+{
+  "id": "cush-son-of-ham-parent-unspecified-nimrod",
+  "fromPersonId": "cush-son-of-ham",
+  "toPersonId": "nimrod",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 10:8-10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+}

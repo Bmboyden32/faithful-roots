@@ -1,0 +1,15 @@
+{
+  "id": "ham-parent-unspecified-put",
+  "fromPersonId": "ham",
+  "toPersonId": "put",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 10:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+}

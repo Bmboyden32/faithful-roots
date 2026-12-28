@@ -1,0 +1,16 @@
+{
+  "id": "sidon-firstborn-of-canaan",
+  "name": "Sidon",
+  "sex": "male",
+  "description": "Son of Canaan.",
+  "scriptureReferences": [
+    "Genesis 10:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Son of Canaan.",
+  "notes": "Recorded as a named genealogical entry in Genesis 10; the passage also describes peoples and nations. The record does not identify the entry with a place or collective of the same name."
+}

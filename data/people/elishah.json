@@ -1,0 +1,16 @@
+{
+  "id": "elishah",
+  "name": "Elishah",
+  "sex": "male",
+  "description": "Son of Javan.",
+  "scriptureReferences": [
+    "Genesis 10:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Son of Javan.",
+  "notes": "Recorded as a named genealogical entry in Genesis 10; the passage also describes peoples and nations. The record does not identify the entry with a place or collective of the same name."
+}

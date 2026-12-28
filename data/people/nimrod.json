@@ -1,0 +1,16 @@
+{
+  "id": "nimrod",
+  "name": "Nimrod",
+  "sex": "male",
+  "description": "Son of Cush. Described as a mighty hunter; his kingdom began in Babel, Erech, Accad and Calneh.",
+  "scriptureReferences": [
+    "Genesis 10:8-10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Son of Cush.",
+  "notes": "Recorded as a named genealogical entry in Genesis 10; the passage also describes peoples and nations. The record does not identify the entry with a place or collective of the same name."
+}

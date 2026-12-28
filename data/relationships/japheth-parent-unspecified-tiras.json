@@ -1,0 +1,15 @@
+{
+  "id": "japheth-parent-unspecified-tiras",
+  "fromPersonId": "japheth",
+  "toPersonId": "tiras",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 10:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+}
