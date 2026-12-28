@@ -1,0 +1,31 @@
+
+name: Validate WEB Scripture
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/scripture/**'
+      - 'tools/validate_scripture.py'
+      - '.github/workflows/validate-scripture.yml'
+  pull_request:
+    paths:
+      - 'data/scripture/**'
+      - 'tools/validate_scripture.py'
+      - '.github/workflows/validate-scripture.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Validate Scripture index
+        run: python tools/validate_scripture.py
