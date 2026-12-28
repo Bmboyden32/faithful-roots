@@ -1,0 +1,17 @@
+{
+  "id": "rebekah",
+  "name": "Rebekah",
+  "sex": "female",
+  "description": "Daughter of Bethuel, sister of Laban, wife of Isaac.",
+  "scriptureReferences": [
+    "Genesis 24:15",
+    "Genesis 24:29",
+    "Genesis 24:67",
+    "Genesis 25:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ephron-son-of-zohar",
+  "name": "Ephron",
+  "sex": "male",
+  "description": "Hittite son of Zohar; sold the field and cave at Machpelah to Abraham.",
+  "scriptureReferences": [
+    "Genesis 23:8-20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

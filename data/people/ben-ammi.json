@@ -1,0 +1,14 @@
+{
+  "id": "ben-ammi",
+  "name": "Ben Ammi",
+  "sex": "male",
+  "description": "Son of Lot and his younger daughter.",
+  "scriptureReferences": [
+    "Genesis 19:36-38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

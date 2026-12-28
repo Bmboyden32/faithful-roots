@@ -1,0 +1,14 @@
+{
+  "id": "lot-biological-parent-moab-son-of-lot",
+  "fromPersonId": "lot",
+  "toPersonId": "moab-son-of-lot",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 19:36-37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

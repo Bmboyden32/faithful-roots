@@ -1,0 +1,14 @@
+{
+  "id": "chedorlaomer",
+  "name": "Chedorlaomer",
+  "sex": "male",
+  "description": "King of Elam.",
+  "scriptureReferences": [
+    "Genesis 14:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

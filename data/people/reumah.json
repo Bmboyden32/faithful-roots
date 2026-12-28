@@ -1,0 +1,14 @@
+{
+  "id": "reumah",
+  "name": "Reumah",
+  "sex": "female",
+  "description": "Concubine of Nahor.",
+  "scriptureReferences": [
+    "Genesis 22:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

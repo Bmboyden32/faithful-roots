@@ -1,0 +1,14 @@
+{
+  "id": "bera",
+  "name": "Bera",
+  "sex": "male",
+  "description": "King of Sodom.",
+  "scriptureReferences": [
+    "Genesis 14:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

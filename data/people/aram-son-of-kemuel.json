@@ -1,0 +1,14 @@
+{
+  "id": "aram-son-of-kemuel",
+  "name": "Aram",
+  "sex": "unknown",
+  "description": "Child of Kemuel.",
+  "scriptureReferences": [
+    "Genesis 22:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

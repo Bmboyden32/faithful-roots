@@ -1,0 +1,14 @@
+{
+  "id": "amraphel",
+  "name": "Amraphel",
+  "sex": "male",
+  "description": "King of Shinar.",
+  "scriptureReferences": [
+    "Genesis 14:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

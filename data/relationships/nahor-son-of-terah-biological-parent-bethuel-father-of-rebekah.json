@@ -1,0 +1,14 @@
+{
+  "id": "nahor-son-of-terah-biological-parent-bethuel-father-of-rebekah",
+  "fromPersonId": "nahor-son-of-terah",
+  "toPersonId": "bethuel-father-of-rebekah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 22:20-23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

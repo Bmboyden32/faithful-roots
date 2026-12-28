@@ -1,0 +1,14 @@
+{
+  "id": "arioch-king-of-ellasar",
+  "name": "Arioch",
+  "sex": "male",
+  "description": "King of Ellasar.",
+  "scriptureReferences": [
+    "Genesis 14:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

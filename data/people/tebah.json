@@ -1,0 +1,14 @@
+{
+  "id": "tebah",
+  "name": "Tebah",
+  "sex": "unknown",
+  "description": "Child of Reumah and Nahor.",
+  "scriptureReferences": [
+    "Genesis 22:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

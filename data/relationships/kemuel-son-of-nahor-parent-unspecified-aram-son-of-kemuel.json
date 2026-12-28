@@ -1,0 +1,14 @@
+{
+  "id": "kemuel-son-of-nahor-parent-unspecified-aram-son-of-kemuel",
+  "fromPersonId": "kemuel-son-of-nahor",
+  "toPersonId": "aram-son-of-kemuel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 22:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

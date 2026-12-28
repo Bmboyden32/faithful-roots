@@ -1,0 +1,14 @@
+{
+  "id": "tidal",
+  "name": "Tidal",
+  "sex": "male",
+  "description": "King of Goiim.",
+  "scriptureReferences": [
+    "Genesis 14:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

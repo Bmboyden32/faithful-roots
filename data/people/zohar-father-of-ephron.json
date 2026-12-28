@@ -1,0 +1,15 @@
+{
+  "id": "zohar-father-of-ephron",
+  "name": "Zohar",
+  "sex": "male",
+  "description": "Father of Ephron the Hittite.",
+  "scriptureReferences": [
+    "Genesis 23:8",
+    "Genesis 25:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

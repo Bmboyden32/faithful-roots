@@ -1,0 +1,15 @@
+{
+  "id": "aner-brother-of-mamre",
+  "name": "Aner",
+  "sex": "male",
+  "description": "Brother of Mamre; ally of Abram.",
+  "scriptureReferences": [
+    "Genesis 14:13",
+    "Genesis 14:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

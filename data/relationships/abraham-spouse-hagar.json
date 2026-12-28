@@ -1,0 +1,14 @@
+{
+  "id": "abraham-spouse-hagar",
+  "fromPersonId": "abraham",
+  "toPersonId": "hagar",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 16:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

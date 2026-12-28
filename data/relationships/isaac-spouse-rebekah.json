@@ -1,0 +1,14 @@
+{
+  "id": "isaac-spouse-rebekah",
+  "fromPersonId": "isaac",
+  "toPersonId": "rebekah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 24:67"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

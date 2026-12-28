@@ -1,0 +1,15 @@
+{
+  "id": "hagar",
+  "name": "Hagar",
+  "sex": "female",
+  "description": "Egyptian servant of Sarah, given to Abram as a wife; mother of Ishmael.",
+  "scriptureReferences": [
+    "Genesis 16:1-4",
+    "Genesis 16:15-16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

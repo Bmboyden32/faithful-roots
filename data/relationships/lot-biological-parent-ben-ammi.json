@@ -1,0 +1,14 @@
+{
+  "id": "lot-biological-parent-ben-ammi",
+  "fromPersonId": "lot",
+  "toPersonId": "ben-ammi",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 19:36-38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

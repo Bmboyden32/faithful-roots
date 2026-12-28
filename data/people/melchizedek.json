@@ -1,0 +1,14 @@
+{
+  "id": "melchizedek",
+  "name": "Melchizedek",
+  "sex": "male",
+  "description": "King of Salem and priest of God Most High.",
+  "scriptureReferences": [
+    "Genesis 14:18-20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

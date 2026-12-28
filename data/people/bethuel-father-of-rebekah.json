@@ -1,0 +1,14 @@
+{
+  "id": "bethuel-father-of-rebekah",
+  "name": "Bethuel",
+  "sex": "male",
+  "description": "Child of Nahor and Milcah. Father of Rebekah.",
+  "scriptureReferences": [
+    "Genesis 22:20-23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

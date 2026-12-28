@@ -1,0 +1,14 @@
+{
+  "id": "sarah-biological-parent-isaac",
+  "fromPersonId": "sarah",
+  "toPersonId": "isaac",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 21:2-3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

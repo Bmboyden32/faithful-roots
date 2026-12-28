@@ -1,0 +1,14 @@
+{
+  "id": "hagar-biological-parent-ishmael-son-of-abraham",
+  "fromPersonId": "hagar",
+  "toPersonId": "ishmael-son-of-abraham",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 16:15-16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

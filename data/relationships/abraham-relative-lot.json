@@ -1,0 +1,17 @@
+{
+  "id": "abraham-relative-lot",
+  "fromPersonId": "abraham",
+  "toPersonId": "lot",
+  "type": "relative",
+  "scriptureReferences": [
+    "Genesis 12:5",
+    "Genesis 13:8",
+    "Genesis 14:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Lot is identified as Abram’s brother’s son."
+}

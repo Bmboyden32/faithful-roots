@@ -1,0 +1,15 @@
+{
+  "id": "laban-brother-of-rebekah",
+  "name": "Laban",
+  "sex": "male",
+  "description": "Brother of Rebekah.",
+  "scriptureReferences": [
+    "Genesis 24:29-30",
+    "Genesis 25:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

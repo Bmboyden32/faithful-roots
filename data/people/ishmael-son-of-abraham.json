@@ -1,0 +1,15 @@
+{
+  "id": "ishmael-son-of-abraham",
+  "name": "Ishmael",
+  "sex": "male",
+  "description": "Son of Abraham and Hagar. Lived 137 years.",
+  "scriptureReferences": [
+    "Genesis 16:15-16",
+    "Genesis 25:12-17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

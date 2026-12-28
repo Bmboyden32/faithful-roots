@@ -1,0 +1,15 @@
+{
+  "id": "abraham-sibling-nahor-son-of-terah",
+  "fromPersonId": "abraham",
+  "toPersonId": "nahor-son-of-terah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 22:20",
+    "Genesis 22:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

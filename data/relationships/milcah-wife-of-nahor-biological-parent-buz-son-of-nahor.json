@@ -1,0 +1,14 @@
+{
+  "id": "milcah-wife-of-nahor-biological-parent-buz-son-of-nahor",
+  "fromPersonId": "milcah-wife-of-nahor",
+  "toPersonId": "buz-son-of-nahor",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 22:20-23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

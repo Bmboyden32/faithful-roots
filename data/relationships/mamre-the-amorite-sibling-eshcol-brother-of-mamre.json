@@ -1,0 +1,14 @@
+{
+  "id": "mamre-the-amorite-sibling-eshcol-brother-of-mamre",
+  "fromPersonId": "mamre-the-amorite",
+  "toPersonId": "eshcol-brother-of-mamre",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 14:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

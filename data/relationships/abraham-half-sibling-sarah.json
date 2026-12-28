@@ -1,0 +1,15 @@
+{
+  "id": "abraham-half-sibling-sarah",
+  "fromPersonId": "abraham",
+  "toPersonId": "sarah",
+  "type": "half-sibling",
+  "scriptureReferences": [
+    "Genesis 20:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Abraham states that Sarah is his sister through his father, not his mother."
+}

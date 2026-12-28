@@ -1,0 +1,15 @@
+{
+  "id": "nahor-son-of-terah-other-reumah",
+  "fromPersonId": "nahor-son-of-terah",
+  "toPersonId": "reumah",
+  "type": "other",
+  "scriptureReferences": [
+    "Genesis 22:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Concubine, as explicitly identified in Scripture; not classified as spouse."
+}

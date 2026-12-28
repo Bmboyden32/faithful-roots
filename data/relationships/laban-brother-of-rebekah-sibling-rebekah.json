@@ -1,0 +1,15 @@
+{
+  "id": "laban-brother-of-rebekah-sibling-rebekah",
+  "fromPersonId": "laban-brother-of-rebekah",
+  "toPersonId": "rebekah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 24:29",
+    "Genesis 25:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

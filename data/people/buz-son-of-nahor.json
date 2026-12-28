@@ -1,0 +1,14 @@
+{
+  "id": "buz-son-of-nahor",
+  "name": "Buz",
+  "sex": "male",
+  "description": "Child of Nahor and Milcah.",
+  "scriptureReferences": [
+    "Genesis 22:20-23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

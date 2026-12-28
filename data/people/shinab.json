@@ -1,0 +1,14 @@
+{
+  "id": "shinab",
+  "name": "Shinab",
+  "sex": "male",
+  "description": "King of Admah.",
+  "scriptureReferences": [
+    "Genesis 14:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

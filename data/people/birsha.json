@@ -1,0 +1,14 @@
+{
+  "id": "birsha",
+  "name": "Birsha",
+  "sex": "male",
+  "description": "King of Gomorrah.",
+  "scriptureReferences": [
+    "Genesis 14:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

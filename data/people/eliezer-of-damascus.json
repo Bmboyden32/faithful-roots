@@ -1,0 +1,14 @@
+{
+  "id": "eliezer-of-damascus",
+  "name": "Eliezer",
+  "sex": "male",
+  "description": "Identified by Abram as the prospective heir of his estate.",
+  "scriptureReferences": [
+    "Genesis 15:2-4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

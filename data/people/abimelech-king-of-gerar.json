@@ -1,0 +1,14 @@
+{
+  "id": "abimelech-king-of-gerar",
+  "name": "Abimelech",
+  "sex": "male",
+  "description": "King of Gerar in the account of Abraham and Sarah.",
+  "scriptureReferences": [
+    "Genesis 20:2-7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

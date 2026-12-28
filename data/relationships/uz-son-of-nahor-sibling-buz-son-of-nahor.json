@@ -1,0 +1,14 @@
+{
+  "id": "uz-son-of-nahor-sibling-buz-son-of-nahor",
+  "fromPersonId": "uz-son-of-nahor",
+  "toPersonId": "buz-son-of-nahor",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 22:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

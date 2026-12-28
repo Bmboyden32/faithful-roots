@@ -1,0 +1,14 @@
+{
+  "id": "reumah-biological-parent-tebah",
+  "fromPersonId": "reumah",
+  "toPersonId": "tebah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 22:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

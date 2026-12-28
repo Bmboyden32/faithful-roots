@@ -1,0 +1,14 @@
+{
+  "id": "nahor-son-of-terah-biological-parent-tahash",
+  "fromPersonId": "nahor-son-of-terah",
+  "toPersonId": "tahash",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 22:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

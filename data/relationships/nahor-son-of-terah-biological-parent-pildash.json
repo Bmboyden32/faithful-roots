@@ -1,0 +1,14 @@
+{
+  "id": "nahor-son-of-terah-biological-parent-pildash",
+  "fromPersonId": "nahor-son-of-terah",
+  "toPersonId": "pildash",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 22:20-23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

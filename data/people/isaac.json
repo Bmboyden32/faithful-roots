@@ -1,0 +1,15 @@
+{
+  "id": "isaac",
+  "name": "Isaac",
+  "sex": "male",
+  "description": "Son of Abraham and Sarah; husband of Rebekah.",
+  "scriptureReferences": [
+    "Genesis 21:2-3",
+    "Genesis 24:67"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

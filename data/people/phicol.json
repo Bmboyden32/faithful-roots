@@ -1,0 +1,15 @@
+{
+  "id": "phicol",
+  "name": "Phicol",
+  "sex": "male",
+  "description": "Captain of Abimelech’s army in the account of Abraham.",
+  "scriptureReferences": [
+    "Genesis 21:22",
+    "Genesis 21:32"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

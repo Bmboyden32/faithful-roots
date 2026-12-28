@@ -1,0 +1,14 @@
+{
+  "id": "moab-son-of-lot",
+  "name": "Moab",
+  "sex": "male",
+  "description": "Son of Lot and his older daughter.",
+  "scriptureReferences": [
+    "Genesis 19:36-37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

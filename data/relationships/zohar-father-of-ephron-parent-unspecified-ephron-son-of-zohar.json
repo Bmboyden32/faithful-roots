@@ -1,0 +1,15 @@
+{
+  "id": "zohar-father-of-ephron-parent-unspecified-ephron-son-of-zohar",
+  "fromPersonId": "zohar-father-of-ephron",
+  "toPersonId": "ephron-son-of-zohar",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 23:8",
+    "Genesis 25:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}
