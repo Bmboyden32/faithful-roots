@@ -1,0 +1,79 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Faithful Roots Person",
+  "description": "An individual Biblical person record.",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "scriptureReferences",
+    "reviewStatus"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "disambiguation": {
+      "type": "string"
+    },
+    "sex": {
+      "enum": [
+        "male",
+        "female",
+        "unknown"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "scriptureReferences": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "sourceIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "identityCertainty": {
+      "enum": [
+        "explicit",
+        "inferred",
+        "disputed",
+        "unknown"
+      ]
+    },
+    "reviewStatus": {
+      "enum": [
+        "unreviewed",
+        "in-review",
+        "verified",
+        "needs-revision"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
