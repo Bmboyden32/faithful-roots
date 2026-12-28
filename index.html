@@ -21,15 +21,35 @@
 
     <title>Faithful Roots: From Dust to Glory</title>
 
+    <!-- Official application icons -->
+
+    <link rel="icon"
+          href="./assets/branding/icons/favicon.ico"
+          sizes="any">
+
+    <link rel="icon"
+          type="image/png"
+          sizes="32x32"
+          href="./assets/branding/icons/faithful-roots-icon-32.png">
+
+    <link rel="apple-touch-icon"
+          sizes="180x180"
+          href="./assets/branding/icons/apple-touch-icon.png">
+
     <!-- Early appearance initialization -->
+
     <script src="./src/theme.js"></script>
 
     <!-- Centralized design system -->
+
     <link rel="stylesheet" href="./styles/themes.css">
     <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/branding.css">
 
     <!-- Application initialization -->
+
     <script type="module" src="./src/app.js"></script>
+
 </head>
 
 <body id="top">
@@ -50,6 +70,10 @@
                href="#top"
                aria-label="Faithful Roots home">
 
+                <span class="brand-logo"
+                      aria-hidden="true">
+                </span>
+
                 <div class="brand-wordmark">
 
                     <span class="brand-name">
@@ -69,25 +93,15 @@
 
                 <a href="#home">Home</a>
 
-                <a href="#family-tree">
-                    Family Tree
-                </a>
+                <a href="#family-tree">Family Tree</a>
 
-                <a href="#people">
-                    People
-                </a>
+                <a href="#people">People</a>
 
-                <a href="#timeline">
-                    Timeline
-                </a>
+                <a href="#timeline">Timeline</a>
 
-                <a href="#relationship-explorer">
-                    Explore
-                </a>
+                <a href="#relationship-explorer">Explore</a>
 
-                <a href="#appearance">
-                    Appearance
-                </a>
+                <a href="#appearance">Appearance</a>
 
             </nav>
 
@@ -106,6 +120,11 @@
                  aria-labelledby="welcome-heading">
 
             <div class="welcome-content">
+
+                <div class="welcome-logo"
+                     role="img"
+                     aria-label="An engraved oak tree with deep interconnected roots and a Christian cross formed within the trunk, enclosed by a rounded arch.">
+                </div>
 
                 <p class="eyebrow">
                     Biblical Family Tree &amp; Encyclopedia
@@ -208,31 +227,24 @@
                          stroke-linejoin="round">
 
                         <rect x="9" y="2"
-                              width="6" height="5"
-                              rx="1"/>
+                              width="6" height="5" rx="1"/>
 
                         <rect x="2" y="17"
-                              width="6" height="5"
-                              rx="1"/>
+                              width="6" height="5" rx="1"/>
 
                         <rect x="9" y="17"
-                              width="6" height="5"
-                              rx="1"/>
+                              width="6" height="5" rx="1"/>
 
                         <rect x="16" y="17"
-                              width="6" height="5"
-                              rx="1"/>
+                              width="6" height="5" rx="1"/>
 
-                        <path d="M12 7v10
-                                 M5 17v-5h14v5"/>
+                        <path d="M12 7v10 M5 17v-5h14v5"/>
 
                     </svg>
 
                 </div>
 
-                <h2 id="tree-heading">
-                    Family Tree
-                </h2>
+                <h2 id="tree-heading">Family Tree</h2>
 
                 <p>
                     Explore Biblical families, ancestors,
@@ -271,9 +283,7 @@
 
                 </div>
 
-                <h2 id="people-heading">
-                    Biblical People
-                </h2>
+                <h2 id="people-heading">Biblical People</h2>
 
                 <p>
                     Discover individually named Biblical
@@ -312,9 +322,7 @@
 
                 </div>
 
-                <h2 id="timeline-heading">
-                    Biblical Timeline
-                </h2>
+                <h2 id="timeline-heading">Biblical Timeline</h2>
 
                 <p>
                     Journey through Biblical history,
@@ -383,9 +391,7 @@
 
             <div class="section-heading">
 
-                <h2 id="appearance-heading">
-                    Appearance
-                </h2>
+                <h2 id="appearance-heading">Appearance</h2>
 
                 <p>
                     Personalize your Faithful Roots
@@ -396,8 +402,7 @@
 
             <form id="appearance-form">
 
-                <fieldset id="appearance-controls"
-                          disabled>
+                <fieldset id="appearance-controls" disabled>
 
                     <legend>Appearance preferences</legend>
 
@@ -483,17 +488,16 @@
                              aria-hidden="true">
 
                             <span class="swatch swatch-accent"></span>
-
                             <span class="swatch swatch-background"></span>
-
                             <span class="swatch swatch-surface"></span>
-
                             <span class="swatch swatch-panel"></span>
-
                             <span class="swatch swatch-text"></span>
-
                             <span class="swatch swatch-on-accent"></span>
 
+                        </div>
+
+                        <div class="theme-preview-logo"
+                             aria-hidden="true">
                         </div>
 
                         <h3>Faithful Roots</h3>
@@ -725,6 +729,10 @@
     <footer class="app-footer">
 
         <div class="footer-inner">
+
+            <div class="footer-logo"
+                 aria-hidden="true">
+            </div>
 
             <div class="footer-brand">
 
