@@ -1,0 +1,15 @@
+
+{
+  "id": "stepbible-tipnr",
+  "title": "Translators Individualised Proper Names",
+  "type": "dataset",
+  "publisher": "STEP Bible",
+  "url": "https://github.com/STEPBible/STEPBible-Data",
+  "license": "CC BY 4.0",
+  "licenseStatus": "open-license",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "STEP Bible — https://www.stepbible.org/",
+  "reviewStatus": "in-review",
+  "usageRestrictions": "Provide attribution, preserve license notices and document modifications.",
+  "notes": "Candidate source for Biblical identities, alternative names and Scripture references. Dataset version and individual records require auditing before import."
+}
