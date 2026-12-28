@@ -1,0 +1,541 @@
+{
+  "sourceId": "web",
+  "title": "World English Bible Classic",
+  "license": "Public Domain",
+  "sourceArchive": "eng-web_usfm.zip",
+  "archiveSha256": "a12508411d99565f17597fc7bc48758db0a28e9370c08bbe24cd7c888939487f",
+  "canonId": "protestant-66",
+  "formatVersion": 1,
+  "books": [
+    {
+      "bookId": "GEN",
+      "name": "Genesis",
+      "file": "GEN.json",
+      "sourceFile": "02-GENeng-web.usfm",
+      "chapterCount": 50,
+      "verseRecordCount": 1533
+    },
+    {
+      "bookId": "EXO",
+      "name": "Exodus",
+      "file": "EXO.json",
+      "sourceFile": "03-EXOeng-web.usfm",
+      "chapterCount": 40,
+      "verseRecordCount": 1213
+    },
+    {
+      "bookId": "LEV",
+      "name": "Leviticus",
+      "file": "LEV.json",
+      "sourceFile": "04-LEVeng-web.usfm",
+      "chapterCount": 27,
+      "verseRecordCount": 859
+    },
+    {
+      "bookId": "NUM",
+      "name": "Numbers",
+      "file": "NUM.json",
+      "sourceFile": "05-NUMeng-web.usfm",
+      "chapterCount": 36,
+      "verseRecordCount": 1288
+    },
+    {
+      "bookId": "DEU",
+      "name": "Deuteronomy",
+      "file": "DEU.json",
+      "sourceFile": "06-DEUeng-web.usfm",
+      "chapterCount": 34,
+      "verseRecordCount": 959
+    },
+    {
+      "bookId": "JOS",
+      "name": "Joshua",
+      "file": "JOS.json",
+      "sourceFile": "07-JOSeng-web.usfm",
+      "chapterCount": 24,
+      "verseRecordCount": 658
+    },
+    {
+      "bookId": "JDG",
+      "name": "Judges",
+      "file": "JDG.json",
+      "sourceFile": "08-JDGeng-web.usfm",
+      "chapterCount": 21,
+      "verseRecordCount": 618
+    },
+    {
+      "bookId": "RUT",
+      "name": "Ruth",
+      "file": "RUT.json",
+      "sourceFile": "09-RUTeng-web.usfm",
+      "chapterCount": 4,
+      "verseRecordCount": 85
+    },
+    {
+      "bookId": "1SA",
+      "name": "1 Samuel",
+      "file": "1SA.json",
+      "sourceFile": "10-1SAeng-web.usfm",
+      "chapterCount": 31,
+      "verseRecordCount": 810
+    },
+    {
+      "bookId": "2SA",
+      "name": "2 Samuel",
+      "file": "2SA.json",
+      "sourceFile": "11-2SAeng-web.usfm",
+      "chapterCount": 24,
+      "verseRecordCount": 695
+    },
+    {
+      "bookId": "1KI",
+      "name": "1 Kings",
+      "file": "1KI.json",
+      "sourceFile": "12-1KIeng-web.usfm",
+      "chapterCount": 22,
+      "verseRecordCount": 816
+    },
+    {
+      "bookId": "2KI",
+      "name": "2 Kings",
+      "file": "2KI.json",
+      "sourceFile": "13-2KIeng-web.usfm",
+      "chapterCount": 25,
+      "verseRecordCount": 719
+    },
+    {
+      "bookId": "1CH",
+      "name": "1 Chronicles",
+      "file": "1CH.json",
+      "sourceFile": "14-1CHeng-web.usfm",
+      "chapterCount": 29,
+      "verseRecordCount": 942
+    },
+    {
+      "bookId": "2CH",
+      "name": "2 Chronicles",
+      "file": "2CH.json",
+      "sourceFile": "15-2CHeng-web.usfm",
+      "chapterCount": 36,
+      "verseRecordCount": 822
+    },
+    {
+      "bookId": "EZR",
+      "name": "Ezra",
+      "file": "EZR.json",
+      "sourceFile": "16-EZReng-web.usfm",
+      "chapterCount": 10,
+      "verseRecordCount": 280
+    },
+    {
+      "bookId": "NEH",
+      "name": "Nehemiah",
+      "file": "NEH.json",
+      "sourceFile": "17-NEHeng-web.usfm",
+      "chapterCount": 13,
+      "verseRecordCount": 406
+    },
+    {
+      "bookId": "EST",
+      "name": "Esther",
+      "file": "EST.json",
+      "sourceFile": "18-ESTeng-web.usfm",
+      "chapterCount": 10,
+      "verseRecordCount": 167
+    },
+    {
+      "bookId": "JOB",
+      "name": "Job",
+      "file": "JOB.json",
+      "sourceFile": "19-JOBeng-web.usfm",
+      "chapterCount": 42,
+      "verseRecordCount": 1070
+    },
+    {
+      "bookId": "PSA",
+      "name": "Psalms",
+      "file": "PSA.json",
+      "sourceFile": "20-PSAeng-web.usfm",
+      "chapterCount": 150,
+      "verseRecordCount": 2461
+    },
+    {
+      "bookId": "PRO",
+      "name": "Proverbs",
+      "file": "PRO.json",
+      "sourceFile": "21-PROeng-web.usfm",
+      "chapterCount": 31,
+      "verseRecordCount": 915
+    },
+    {
+      "bookId": "ECC",
+      "name": "Ecclesiastes",
+      "file": "ECC.json",
+      "sourceFile": "22-ECCeng-web.usfm",
+      "chapterCount": 12,
+      "verseRecordCount": 222
+    },
+    {
+      "bookId": "SNG",
+      "name": "Song of Solomon",
+      "file": "SNG.json",
+      "sourceFile": "23-SNGeng-web.usfm",
+      "chapterCount": 8,
+      "verseRecordCount": 117
+    },
+    {
+      "bookId": "ISA",
+      "name": "Isaiah",
+      "file": "ISA.json",
+      "sourceFile": "24-ISAeng-web.usfm",
+      "chapterCount": 66,
+      "verseRecordCount": 1292
+    },
+    {
+      "bookId": "JER",
+      "name": "Jeremiah",
+      "file": "JER.json",
+      "sourceFile": "25-JEReng-web.usfm",
+      "chapterCount": 52,
+      "verseRecordCount": 1364
+    },
+    {
+      "bookId": "LAM",
+      "name": "Lamentations",
+      "file": "LAM.json",
+      "sourceFile": "26-LAMeng-web.usfm",
+      "chapterCount": 5,
+      "verseRecordCount": 154
+    },
+    {
+      "bookId": "EZK",
+      "name": "Ezekiel",
+      "file": "EZK.json",
+      "sourceFile": "27-EZKeng-web.usfm",
+      "chapterCount": 48,
+      "verseRecordCount": 1273
+    },
+    {
+      "bookId": "DAN",
+      "name": "Daniel",
+      "file": "DAN.json",
+      "sourceFile": "28-DANeng-web.usfm",
+      "chapterCount": 12,
+      "verseRecordCount": 357
+    },
+    {
+      "bookId": "HOS",
+      "name": "Hosea",
+      "file": "HOS.json",
+      "sourceFile": "29-HOSeng-web.usfm",
+      "chapterCount": 14,
+      "verseRecordCount": 197
+    },
+    {
+      "bookId": "JOL",
+      "name": "Joel",
+      "file": "JOL.json",
+      "sourceFile": "30-JOLeng-web.usfm",
+      "chapterCount": 3,
+      "verseRecordCount": 73
+    },
+    {
+      "bookId": "AMO",
+      "name": "Amos",
+      "file": "AMO.json",
+      "sourceFile": "31-AMOeng-web.usfm",
+      "chapterCount": 9,
+      "verseRecordCount": 146
+    },
+    {
+      "bookId": "OBA",
+      "name": "Obadiah",
+      "file": "OBA.json",
+      "sourceFile": "32-OBAeng-web.usfm",
+      "chapterCount": 1,
+      "verseRecordCount": 21
+    },
+    {
+      "bookId": "JON",
+      "name": "Jonah",
+      "file": "JON.json",
+      "sourceFile": "33-JONeng-web.usfm",
+      "chapterCount": 4,
+      "verseRecordCount": 48
+    },
+    {
+      "bookId": "MIC",
+      "name": "Micah",
+      "file": "MIC.json",
+      "sourceFile": "34-MICeng-web.usfm",
+      "chapterCount": 7,
+      "verseRecordCount": 105
+    },
+    {
+      "bookId": "NAM",
+      "name": "Nahum",
+      "file": "NAM.json",
+      "sourceFile": "35-NAMeng-web.usfm",
+      "chapterCount": 3,
+      "verseRecordCount": 47
+    },
+    {
+      "bookId": "HAB",
+      "name": "Habakkuk",
+      "file": "HAB.json",
+      "sourceFile": "36-HABeng-web.usfm",
+      "chapterCount": 3,
+      "verseRecordCount": 56
+    },
+    {
+      "bookId": "ZEP",
+      "name": "Zephaniah",
+      "file": "ZEP.json",
+      "sourceFile": "37-ZEPeng-web.usfm",
+      "chapterCount": 3,
+      "verseRecordCount": 53
+    },
+    {
+      "bookId": "HAG",
+      "name": "Haggai",
+      "file": "HAG.json",
+      "sourceFile": "38-HAGeng-web.usfm",
+      "chapterCount": 2,
+      "verseRecordCount": 38
+    },
+    {
+      "bookId": "ZEC",
+      "name": "Zechariah",
+      "file": "ZEC.json",
+      "sourceFile": "39-ZECeng-web.usfm",
+      "chapterCount": 14,
+      "verseRecordCount": 211
+    },
+    {
+      "bookId": "MAL",
+      "name": "Malachi",
+      "file": "MAL.json",
+      "sourceFile": "40-MALeng-web.usfm",
+      "chapterCount": 4,
+      "verseRecordCount": 55
+    },
+    {
+      "bookId": "MAT",
+      "name": "Matthew",
+      "file": "MAT.json",
+      "sourceFile": "70-MATeng-web.usfm",
+      "chapterCount": 28,
+      "verseRecordCount": 1071
+    },
+    {
+      "bookId": "MRK",
+      "name": "Mark",
+      "file": "MRK.json",
+      "sourceFile": "71-MRKeng-web.usfm",
+      "chapterCount": 16,
+      "verseRecordCount": 678
+    },
+    {
+      "bookId": "LUK",
+      "name": "Luke",
+      "file": "LUK.json",
+      "sourceFile": "72-LUKeng-web.usfm",
+      "chapterCount": 24,
+      "verseRecordCount": 1151
+    },
+    {
+      "bookId": "JHN",
+      "name": "John",
+      "file": "JHN.json",
+      "sourceFile": "73-JHNeng-web.usfm",
+      "chapterCount": 21,
+      "verseRecordCount": 879
+    },
+    {
+      "bookId": "ACT",
+      "name": "Acts",
+      "file": "ACT.json",
+      "sourceFile": "74-ACTeng-web.usfm",
+      "chapterCount": 28,
+      "verseRecordCount": 1007
+    },
+    {
+      "bookId": "ROM",
+      "name": "Romans",
+      "file": "ROM.json",
+      "sourceFile": "75-ROMeng-web.usfm",
+      "chapterCount": 16,
+      "verseRecordCount": 434
+    },
+    {
+      "bookId": "1CO",
+      "name": "1 Corinthians",
+      "file": "1CO.json",
+      "sourceFile": "76-1COeng-web.usfm",
+      "chapterCount": 16,
+      "verseRecordCount": 437
+    },
+    {
+      "bookId": "2CO",
+      "name": "2 Corinthians",
+      "file": "2CO.json",
+      "sourceFile": "77-2COeng-web.usfm",
+      "chapterCount": 13,
+      "verseRecordCount": 257
+    },
+    {
+      "bookId": "GAL",
+      "name": "Galatians",
+      "file": "GAL.json",
+      "sourceFile": "78-GALeng-web.usfm",
+      "chapterCount": 6,
+      "verseRecordCount": 149
+    },
+    {
+      "bookId": "EPH",
+      "name": "Ephesians",
+      "file": "EPH.json",
+      "sourceFile": "79-EPHeng-web.usfm",
+      "chapterCount": 6,
+      "verseRecordCount": 155
+    },
+    {
+      "bookId": "PHP",
+      "name": "Philippians",
+      "file": "PHP.json",
+      "sourceFile": "80-PHPeng-web.usfm",
+      "chapterCount": 4,
+      "verseRecordCount": 104
+    },
+    {
+      "bookId": "COL",
+      "name": "Colossians",
+      "file": "COL.json",
+      "sourceFile": "81-COLeng-web.usfm",
+      "chapterCount": 4,
+      "verseRecordCount": 95
+    },
+    {
+      "bookId": "1TH",
+      "name": "1 Thessalonians",
+      "file": "1TH.json",
+      "sourceFile": "82-1THeng-web.usfm",
+      "chapterCount": 5,
+      "verseRecordCount": 89
+    },
+    {
+      "bookId": "2TH",
+      "name": "2 Thessalonians",
+      "file": "2TH.json",
+      "sourceFile": "83-2THeng-web.usfm",
+      "chapterCount": 3,
+      "verseRecordCount": 47
+    },
+    {
+      "bookId": "1TI",
+      "name": "1 Timothy",
+      "file": "1TI.json",
+      "sourceFile": "84-1TIeng-web.usfm",
+      "chapterCount": 6,
+      "verseRecordCount": 113
+    },
+    {
+      "bookId": "2TI",
+      "name": "2 Timothy",
+      "file": "2TI.json",
+      "sourceFile": "85-2TIeng-web.usfm",
+      "chapterCount": 4,
+      "verseRecordCount": 83
+    },
+    {
+      "bookId": "TIT",
+      "name": "Titus",
+      "file": "TIT.json",
+      "sourceFile": "86-TITeng-web.usfm",
+      "chapterCount": 3,
+      "verseRecordCount": 46
+    },
+    {
+      "bookId": "PHM",
+      "name": "Philemon",
+      "file": "PHM.json",
+      "sourceFile": "87-PHMeng-web.usfm",
+      "chapterCount": 1,
+      "verseRecordCount": 25
+    },
+    {
+      "bookId": "HEB",
+      "name": "Hebrews",
+      "file": "HEB.json",
+      "sourceFile": "88-HEBeng-web.usfm",
+      "chapterCount": 13,
+      "verseRecordCount": 303
+    },
+    {
+      "bookId": "JAS",
+      "name": "James",
+      "file": "JAS.json",
+      "sourceFile": "89-JASeng-web.usfm",
+      "chapterCount": 5,
+      "verseRecordCount": 108
+    },
+    {
+      "bookId": "1PE",
+      "name": "1 Peter",
+      "file": "1PE.json",
+      "sourceFile": "90-1PEeng-web.usfm",
+      "chapterCount": 5,
+      "verseRecordCount": 105
+    },
+    {
+      "bookId": "2PE",
+      "name": "2 Peter",
+      "file": "2PE.json",
+      "sourceFile": "91-2PEeng-web.usfm",
+      "chapterCount": 3,
+      "verseRecordCount": 61
+    },
+    {
+      "bookId": "1JN",
+      "name": "1 John",
+      "file": "1JN.json",
+      "sourceFile": "92-1JNeng-web.usfm",
+      "chapterCount": 5,
+      "verseRecordCount": 105
+    },
+    {
+      "bookId": "2JN",
+      "name": "2 John",
+      "file": "2JN.json",
+      "sourceFile": "93-2JNeng-web.usfm",
+      "chapterCount": 1,
+      "verseRecordCount": 13
+    },
+    {
+      "bookId": "3JN",
+      "name": "3 John",
+      "file": "3JN.json",
+      "sourceFile": "94-3JNeng-web.usfm",
+      "chapterCount": 1,
+      "verseRecordCount": 14
+    },
+    {
+      "bookId": "JUD",
+      "name": "Jude",
+      "file": "JUD.json",
+      "sourceFile": "95-JUDeng-web.usfm",
+      "chapterCount": 1,
+      "verseRecordCount": 25
+    },
+    {
+      "bookId": "REV",
+      "name": "Revelation",
+      "file": "REV.json",
+      "sourceFile": "96-REVeng-web.usfm",
+      "chapterCount": 22,
+      "verseRecordCount": 404
+    }
+  ],
+  "chapterCount": 1189,
+  "verseRecordCount": 31103
+}
