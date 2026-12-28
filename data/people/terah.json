@@ -1,0 +1,15 @@
+{
+  "id": "terah",
+  "name": "Terah",
+  "sex": "male",
+  "description": "Son of Nahor.",
+  "scriptureReferences": [
+    "Genesis 11:24-25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Son of Nahor."
+}

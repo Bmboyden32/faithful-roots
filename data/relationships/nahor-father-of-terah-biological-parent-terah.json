@@ -1,0 +1,14 @@
+{
+  "id": "nahor-father-of-terah-biological-parent-terah",
+  "fromPersonId": "nahor-father-of-terah",
+  "toPersonId": "terah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 11:24-25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

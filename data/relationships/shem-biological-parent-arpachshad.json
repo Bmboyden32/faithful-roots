@@ -1,0 +1,15 @@
+{
+  "id": "shem-biological-parent-arpachshad",
+  "fromPersonId": "shem",
+  "toPersonId": "arpachshad",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 10:22",
+    "Genesis 11:10-11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

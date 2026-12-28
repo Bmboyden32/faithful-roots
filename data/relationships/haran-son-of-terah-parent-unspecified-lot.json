@@ -1,0 +1,16 @@
+{
+  "id": "haran-son-of-terah-parent-unspecified-lot",
+  "fromPersonId": "haran-son-of-terah",
+  "toPersonId": "lot",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 11:27",
+    "Genesis 11:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+}

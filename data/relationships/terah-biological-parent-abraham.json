@@ -1,0 +1,14 @@
+{
+  "id": "terah-biological-parent-abraham",
+  "fromPersonId": "terah",
+  "toPersonId": "abraham",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 11:26-27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

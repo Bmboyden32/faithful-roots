@@ -1,0 +1,19 @@
+{
+  "id": "abraham",
+  "name": "Abraham",
+  "sex": "male",
+  "description": "Son of Terah. Originally named Abram; God changed his name to Abraham. Husband of Sarah.",
+  "scriptureReferences": [
+    "Genesis 11:26-29",
+    "Genesis 17:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Son of Terah.",
+  "aliases": [
+    "Abram"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "eber-son-of-shelah-biological-parent-peleg",
+  "fromPersonId": "eber-son-of-shelah",
+  "toPersonId": "peleg",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 10:25",
+    "Genesis 11:16-17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

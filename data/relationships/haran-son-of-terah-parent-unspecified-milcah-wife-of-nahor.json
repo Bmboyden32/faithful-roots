@@ -1,0 +1,15 @@
+{
+  "id": "haran-son-of-terah-parent-unspecified-milcah-wife-of-nahor",
+  "fromPersonId": "haran-son-of-terah",
+  "toPersonId": "milcah-wife-of-nahor",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 11:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+}

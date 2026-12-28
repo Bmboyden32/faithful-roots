@@ -1,0 +1,15 @@
+{
+  "id": "shelah-son-of-arpachshad-biological-parent-eber-son-of-shelah",
+  "fromPersonId": "shelah-son-of-arpachshad",
+  "toPersonId": "eber-son-of-shelah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 10:24",
+    "Genesis 11:14-15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

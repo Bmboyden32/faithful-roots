@@ -1,0 +1,15 @@
+{
+  "id": "joktan",
+  "name": "Joktan",
+  "sex": "male",
+  "description": "Son of Eber.",
+  "scriptureReferences": [
+    "Genesis 10:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Son of Eber."
+}

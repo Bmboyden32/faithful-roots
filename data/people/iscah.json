@@ -1,0 +1,15 @@
+{
+  "id": "iscah",
+  "name": "Iscah",
+  "sex": "unknown",
+  "description": "Child of Haran.",
+  "scriptureReferences": [
+    "Genesis 11:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Child of Haran."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "haran-son-of-terah",
+  "name": "Haran",
+  "sex": "male",
+  "description": "Son of Terah. Died in Ur of the Chaldees while his father was still alive.",
+  "scriptureReferences": [
+    "Genesis 11:26-28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Son of Terah."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "shem-sibling-japheth",
+  "fromPersonId": "shem",
+  "toPersonId": "japheth",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 10:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "The relationship is recorded without asserting which brother was older."
+}

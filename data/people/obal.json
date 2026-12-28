@@ -1,0 +1,16 @@
+{
+  "id": "obal",
+  "name": "Obal",
+  "sex": "male",
+  "description": "Son of Joktan.",
+  "scriptureReferences": [
+    "Genesis 10:26-29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Son of Joktan.",
+  "notes": "Recorded as a named genealogical entry in Genesis 10; the passage also describes peoples and nations. The record does not identify the entry with a place or collective of the same name."
+}

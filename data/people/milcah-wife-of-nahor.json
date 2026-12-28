@@ -1,0 +1,15 @@
+{
+  "id": "milcah-wife-of-nahor",
+  "name": "Milcah",
+  "sex": "female",
+  "description": "Daughter of Haran.",
+  "scriptureReferences": [
+    "Genesis 11:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Daughter of Haran."
+}

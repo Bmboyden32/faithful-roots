@@ -1,0 +1,15 @@
+{
+  "id": "joktan-parent-unspecified-uzal",
+  "fromPersonId": "joktan",
+  "toPersonId": "uzal",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 10:26-29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+}

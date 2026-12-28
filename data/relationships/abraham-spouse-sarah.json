@@ -1,0 +1,14 @@
+{
+  "id": "abraham-spouse-sarah",
+  "fromPersonId": "abraham",
+  "toPersonId": "sarah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 11:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

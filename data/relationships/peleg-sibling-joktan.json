@@ -1,0 +1,14 @@
+{
+  "id": "peleg-sibling-joktan",
+  "fromPersonId": "peleg",
+  "toPersonId": "joktan",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 10:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

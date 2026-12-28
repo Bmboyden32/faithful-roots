@@ -1,0 +1,14 @@
+{
+  "id": "nahor-son-of-terah-spouse-milcah-wife-of-nahor",
+  "fromPersonId": "nahor-son-of-terah",
+  "toPersonId": "milcah-wife-of-nahor",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 11:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

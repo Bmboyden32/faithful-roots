@@ -1,0 +1,14 @@
+{
+  "id": "peleg-biological-parent-reu",
+  "fromPersonId": "peleg",
+  "toPersonId": "reu",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 11:18-19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "peleg",
+  "name": "Peleg",
+  "sex": "male",
+  "description": "Son of Eber.",
+  "scriptureReferences": [
+    "Genesis 10:25",
+    "Genesis 11:16-17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Son of Eber."
+}

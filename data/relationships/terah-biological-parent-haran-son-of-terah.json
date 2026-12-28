@@ -1,0 +1,14 @@
+{
+  "id": "terah-biological-parent-haran-son-of-terah",
+  "fromPersonId": "terah",
+  "toPersonId": "haran-son-of-terah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 11:26-28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

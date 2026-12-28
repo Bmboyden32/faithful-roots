@@ -1,0 +1,14 @@
+{
+  "id": "reu-biological-parent-serug",
+  "fromPersonId": "reu",
+  "toPersonId": "serug",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 11:20-21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

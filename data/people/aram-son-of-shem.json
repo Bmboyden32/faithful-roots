@@ -1,0 +1,16 @@
+{
+  "id": "aram-son-of-shem",
+  "name": "Aram",
+  "sex": "male",
+  "description": "Son of Shem.",
+  "scriptureReferences": [
+    "Genesis 10:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Son of Shem.",
+  "notes": "Recorded as a named genealogical entry in Genesis 10; the passage also describes peoples and nations. The record does not identify the entry with a place or collective of the same name."
+}

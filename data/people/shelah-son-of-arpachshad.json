@@ -1,0 +1,16 @@
+{
+  "id": "shelah-son-of-arpachshad",
+  "name": "Shelah",
+  "sex": "male",
+  "description": "Son of Arpachshad.",
+  "scriptureReferences": [
+    "Genesis 10:24",
+    "Genesis 11:12-13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Son of Arpachshad."
+}

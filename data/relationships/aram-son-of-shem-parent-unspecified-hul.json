@@ -1,0 +1,15 @@
+{
+  "id": "aram-son-of-shem-parent-unspecified-hul",
+  "fromPersonId": "aram-son-of-shem",
+  "toPersonId": "hul",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 10:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+}

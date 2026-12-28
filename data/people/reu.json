@@ -1,0 +1,15 @@
+{
+  "id": "reu",
+  "name": "Reu",
+  "sex": "male",
+  "description": "Son of Peleg.",
+  "scriptureReferences": [
+    "Genesis 11:18-19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Son of Peleg."
+}

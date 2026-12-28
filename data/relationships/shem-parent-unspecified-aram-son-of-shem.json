@@ -1,0 +1,15 @@
+{
+  "id": "shem-parent-unspecified-aram-son-of-shem",
+  "fromPersonId": "shem",
+  "toPersonId": "aram-son-of-shem",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 10:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+}
