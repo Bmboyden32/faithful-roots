@@ -1,0 +1,90 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Faithful Roots Scripture Coverage",
+  "description": "Tracks Biblical research and verification coverage.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "canonId",
+    "bookId",
+    "bookName",
+    "chapterCount",
+    "reviewStatus"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "canonId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "bookId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "bookName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "testament": {
+      "enum": [
+        "old",
+        "new",
+        "other"
+      ]
+    },
+    "chapterCount": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "chaptersReviewed": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "personIds": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "relationshipIds": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "sourceIds": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "reviewStatus": {
+      "enum": [
+        "not-started",
+        "in-progress",
+        "reviewed",
+        "verified",
+        "needs-revision"
+      ]
+    },
+    "lastReviewed": {
+      "type": "string",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
