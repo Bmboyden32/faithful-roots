@@ -1,0 +1,15 @@
+{
+  "id": "enosh",
+  "name": "Enosh",
+  "sex": "male",
+  "description": "Son of Seth and father of Kenan. Lived 905 years.",
+  "scriptureReferences": [
+    "Genesis 4:26",
+    "Genesis 5:6-11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

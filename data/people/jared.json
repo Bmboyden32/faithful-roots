@@ -1,0 +1,14 @@
+{
+  "id": "jared",
+  "name": "Jared",
+  "sex": "male",
+  "description": "Son of Mahalalel and father of Enoch. Lived 962 years.",
+  "scriptureReferences": [
+    "Genesis 5:15-20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

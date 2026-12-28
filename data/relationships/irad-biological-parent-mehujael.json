@@ -1,0 +1,14 @@
+{
+  "id": "irad-biological-parent-mehujael",
+  "fromPersonId": "irad",
+  "toPersonId": "mehujael",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 4:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

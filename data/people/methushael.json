@@ -1,0 +1,14 @@
+{
+  "id": "methushael",
+  "name": "Methushael",
+  "sex": "male",
+  "description": "Son of Mehujael and father of Lamech.",
+  "scriptureReferences": [
+    "Genesis 4:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

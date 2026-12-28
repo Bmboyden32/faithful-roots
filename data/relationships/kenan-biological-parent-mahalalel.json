@@ -1,0 +1,14 @@
+{
+  "id": "kenan-biological-parent-mahalalel",
+  "fromPersonId": "kenan",
+  "toPersonId": "mahalalel",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 5:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

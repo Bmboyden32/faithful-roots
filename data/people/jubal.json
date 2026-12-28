@@ -1,0 +1,14 @@
+{
+  "id": "jubal",
+  "name": "Jubal",
+  "sex": "male",
+  "description": "Brother of Jabal. Associated in Scripture with playing the harp and pipe.",
+  "scriptureReferences": [
+    "Genesis 4:20-21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

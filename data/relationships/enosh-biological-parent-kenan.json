@@ -1,0 +1,14 @@
+{
+  "id": "enosh-biological-parent-kenan",
+  "fromPersonId": "enosh",
+  "toPersonId": "kenan",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 5:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

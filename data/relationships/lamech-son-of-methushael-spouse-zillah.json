@@ -1,0 +1,15 @@
+{
+  "id": "lamech-son-of-methushael-spouse-zillah",
+  "fromPersonId": "lamech-son-of-methushael",
+  "toPersonId": "zillah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 4:19",
+    "Genesis 4:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

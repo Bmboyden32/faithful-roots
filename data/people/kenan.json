@@ -1,0 +1,14 @@
+{
+  "id": "kenan",
+  "name": "Kenan",
+  "sex": "male",
+  "description": "Son of Enosh and father of Mahalalel. Lived 910 years.",
+  "scriptureReferences": [
+    "Genesis 5:9-14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

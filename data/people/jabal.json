@@ -1,0 +1,14 @@
+{
+  "id": "jabal",
+  "name": "Jabal",
+  "sex": "male",
+  "description": "Son of Adah and brother of Jubal. Associated in Scripture with tent dwelling and livestock.",
+  "scriptureReferences": [
+    "Genesis 4:20-21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

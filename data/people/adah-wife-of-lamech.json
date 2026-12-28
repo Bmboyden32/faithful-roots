@@ -1,0 +1,15 @@
+{
+  "id": "adah-wife-of-lamech",
+  "name": "Adah",
+  "sex": "female",
+  "description": "Wife of Lamech and mother of Jabal.",
+  "scriptureReferences": [
+    "Genesis 4:19-20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Wife of Lamech in Genesis 4."
+}

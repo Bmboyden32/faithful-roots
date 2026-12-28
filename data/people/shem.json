@@ -1,0 +1,17 @@
+{
+  "id": "shem",
+  "name": "Shem",
+  "sex": "male",
+  "description": "Son of Noah. Entered the ark with his family.",
+  "scriptureReferences": [
+    "Genesis 5:32",
+    "Genesis 6:10",
+    "Genesis 7:13",
+    "Genesis 9:18-23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "zillah",
+  "name": "Zillah",
+  "sex": "female",
+  "description": "Wife of Lamech and mother of Tubal Cain.",
+  "scriptureReferences": [
+    "Genesis 4:19",
+    "Genesis 4:22-23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

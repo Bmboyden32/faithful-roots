@@ -1,0 +1,15 @@
+{
+  "id": "enoch-son-of-jared",
+  "name": "Enoch",
+  "sex": "male",
+  "description": "Son of Jared and father of Methuselah. His recorded lifespan was 365 years; Scripture records that God took him.",
+  "scriptureReferences": [
+    "Genesis 5:18-24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Son of Jared, distinct from the son of Cain."
+}

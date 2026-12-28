@@ -1,0 +1,14 @@
+{
+  "id": "cain-biological-parent-enoch-son-of-cain",
+  "fromPersonId": "cain",
+  "toPersonId": "enoch-son-of-cain",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 4:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

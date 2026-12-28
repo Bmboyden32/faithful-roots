@@ -1,0 +1,16 @@
+{
+  "id": "canaan",
+  "name": "Canaan",
+  "sex": "male",
+  "description": "Son of Ham. Named in Noah’s speech after the flood.",
+  "scriptureReferences": [
+    "Genesis 9:18",
+    "Genesis 9:22-27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Individual son of Ham, not the land or people called Canaan."
+}

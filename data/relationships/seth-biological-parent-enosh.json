@@ -1,0 +1,14 @@
+{
+  "id": "seth-biological-parent-enosh",
+  "fromPersonId": "seth",
+  "toPersonId": "enosh",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 4:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

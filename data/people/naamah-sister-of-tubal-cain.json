@@ -1,0 +1,15 @@
+{
+  "id": "naamah-sister-of-tubal-cain",
+  "name": "Naamah",
+  "sex": "female",
+  "description": "Sister of Tubal Cain.",
+  "scriptureReferences": [
+    "Genesis 4:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Sister of Tubal Cain in Genesis 4."
+}

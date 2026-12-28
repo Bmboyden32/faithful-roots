@@ -1,0 +1,14 @@
+{
+  "id": "methushael-biological-parent-lamech-son-of-methushael",
+  "fromPersonId": "methushael",
+  "toPersonId": "lamech-son-of-methushael",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 4:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

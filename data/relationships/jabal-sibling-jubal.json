@@ -1,0 +1,14 @@
+{
+  "id": "jabal-sibling-jubal",
+  "fromPersonId": "jabal",
+  "toPersonId": "jubal",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 4:20-21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

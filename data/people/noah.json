@@ -1,0 +1,16 @@
+{
+  "id": "noah",
+  "name": "Noah",
+  "sex": "male",
+  "description": "Son of Lamech and father of Shem, Ham and Japheth. God instructed him to build the ark. Lived 950 years.",
+  "scriptureReferences": [
+    "Genesis 5:28-32",
+    "Genesis 6:9-14",
+    "Genesis 9:28-29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

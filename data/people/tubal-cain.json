@@ -1,0 +1,17 @@
+{
+  "id": "tubal-cain",
+  "name": "Tubal Cain",
+  "sex": "male",
+  "description": "Son of Zillah and brother of Naamah. Worked with bronze and iron.",
+  "scriptureReferences": [
+    "Genesis 4:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Tubal-Cain"
+  ]
+}

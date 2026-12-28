@@ -1,0 +1,14 @@
+{
+  "id": "irad",
+  "name": "Irad",
+  "sex": "male",
+  "description": "Son of Enoch and father of Mehujael.",
+  "scriptureReferences": [
+    "Genesis 4:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

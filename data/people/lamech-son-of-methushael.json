@@ -1,0 +1,16 @@
+{
+  "id": "lamech-son-of-methushael",
+  "name": "Lamech",
+  "sex": "male",
+  "description": "Son of Methushael and husband of Adah and Zillah.",
+  "scriptureReferences": [
+    "Genesis 4:18-19",
+    "Genesis 4:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Son of Methushael, distinct from the father of Noah."
+}

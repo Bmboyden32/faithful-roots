@@ -1,0 +1,14 @@
+{
+  "id": "adah-wife-of-lamech-biological-parent-jabal",
+  "fromPersonId": "adah-wife-of-lamech",
+  "toPersonId": "jabal",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 4:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

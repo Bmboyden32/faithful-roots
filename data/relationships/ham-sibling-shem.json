@@ -1,0 +1,14 @@
+{
+  "id": "ham-sibling-shem",
+  "fromPersonId": "ham",
+  "toPersonId": "shem",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 9:22-23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

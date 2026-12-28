@@ -1,0 +1,14 @@
+{
+  "id": "methuselah",
+  "name": "Methuselah",
+  "sex": "male",
+  "description": "Son of Enoch and father of Lamech. Lived 969 years.",
+  "scriptureReferences": [
+    "Genesis 5:21-27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

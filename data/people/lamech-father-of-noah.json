@@ -1,0 +1,15 @@
+{
+  "id": "lamech-father-of-noah",
+  "name": "Lamech",
+  "sex": "male",
+  "description": "Son of Methuselah and father of Noah. Lived 777 years.",
+  "scriptureReferences": [
+    "Genesis 5:25-31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "disambiguation": "Son of Methuselah, distinct from the descendant of Cain."
+}

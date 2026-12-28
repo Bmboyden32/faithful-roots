@@ -1,0 +1,14 @@
+{
+  "id": "enoch-son-of-jared-biological-parent-methuselah",
+  "fromPersonId": "enoch-son-of-jared",
+  "toPersonId": "methuselah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 5:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

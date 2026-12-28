@@ -1,0 +1,14 @@
+{
+  "id": "methuselah-biological-parent-lamech-father-of-noah",
+  "fromPersonId": "methuselah",
+  "toPersonId": "lamech-father-of-noah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 5:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

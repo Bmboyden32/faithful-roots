@@ -1,0 +1,14 @@
+{
+  "id": "tubal-cain-sibling-naamah-sister-of-tubal-cain",
+  "fromPersonId": "tubal-cain",
+  "toPersonId": "naamah-sister-of-tubal-cain",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 4:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

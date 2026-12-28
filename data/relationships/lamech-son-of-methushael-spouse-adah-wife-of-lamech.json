@@ -1,0 +1,15 @@
+{
+  "id": "lamech-son-of-methushael-spouse-adah-wife-of-lamech",
+  "fromPersonId": "lamech-son-of-methushael",
+  "toPersonId": "adah-wife-of-lamech",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 4:19",
+    "Genesis 4:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

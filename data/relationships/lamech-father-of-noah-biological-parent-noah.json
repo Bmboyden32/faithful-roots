@@ -1,0 +1,14 @@
+{
+  "id": "lamech-father-of-noah-biological-parent-noah",
+  "fromPersonId": "lamech-father-of-noah",
+  "toPersonId": "noah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 5:28-29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

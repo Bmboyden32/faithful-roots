@@ -1,0 +1,14 @@
+{
+  "id": "mehujael",
+  "name": "Mehujael",
+  "sex": "male",
+  "description": "Son of Irad and father of Methushael.",
+  "scriptureReferences": [
+    "Genesis 4:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

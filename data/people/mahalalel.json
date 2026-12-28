@@ -1,0 +1,14 @@
+{
+  "id": "mahalalel",
+  "name": "Mahalalel",
+  "sex": "male",
+  "description": "Son of Kenan and father of Jared. Lived 895 years.",
+  "scriptureReferences": [
+    "Genesis 5:12-17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

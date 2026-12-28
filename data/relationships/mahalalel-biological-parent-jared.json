@@ -1,0 +1,14 @@
+{
+  "id": "mahalalel-biological-parent-jared",
+  "fromPersonId": "mahalalel",
+  "toPersonId": "jared",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 5:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

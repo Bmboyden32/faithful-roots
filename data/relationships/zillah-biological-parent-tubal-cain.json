@@ -1,0 +1,14 @@
+{
+  "id": "zillah-biological-parent-tubal-cain",
+  "fromPersonId": "zillah",
+  "toPersonId": "tubal-cain",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 4:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

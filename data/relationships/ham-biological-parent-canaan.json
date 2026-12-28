@@ -1,0 +1,15 @@
+{
+  "id": "ham-biological-parent-canaan",
+  "fromPersonId": "ham",
+  "toPersonId": "canaan",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 9:18",
+    "Genesis 9:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

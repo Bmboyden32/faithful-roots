@@ -1,0 +1,14 @@
+{
+  "id": "jared-biological-parent-enoch-son-of-jared",
+  "fromPersonId": "jared",
+  "toPersonId": "enoch-son-of-jared",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 5:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}
