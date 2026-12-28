@@ -7,12 +7,18 @@ on:
     paths:
       - 'data/scripture/**'
       - 'tools/validate_scripture.py'
+      - 'tools/validate_preservation.py'
+      - 'tools/convert_web.py'
       - '.github/workflows/validate-scripture.yml'
+
   pull_request:
     paths:
       - 'data/scripture/**'
       - 'tools/validate_scripture.py'
+      - 'tools/validate_preservation.py'
+      - 'tools/convert_web.py'
       - '.github/workflows/validate-scripture.yml'
+
   workflow_dispatch:
 
 permissions:
@@ -22,10 +28,16 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+
     steps:
       - uses: actions/checkout@v6
+
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+
       - name: Validate Scripture index
         run: python tools/validate_scripture.py
+
+      - name: Validate Scripture preservation
+        run: python tools/validate_preservation.py
