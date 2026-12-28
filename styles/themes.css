@@ -1,0 +1,849 @@
+
+/* =========================================================
+   FAITHFUL ROOTS
+   From Dust to Glory
+
+   Every name. Every generation. One story.
+
+   File: styles/themes.css
+   Version: 0.1.0
+
+   Centralized application design system.
+   ========================================================= */
+
+
+/* =========================================================
+   1. ANCIENT SCRIPTURE
+   Light theme
+   Proposed default light appearance
+   ========================================================= */
+
+:root,
+[data-theme="ancient-scripture"] {
+
+    color-scheme: light;
+
+    --color-accent: #78623E;
+    --color-background: #E9DFC8;
+    --color-surface: #F7EFDE;
+    --color-panel: #D5C5A5;
+    --color-text: #40382C;
+    --color-on-accent: #FFFFFF;
+
+    --color-accent-text: #615033;
+    --color-button-background: var(--color-accent);
+    --color-button-text: var(--color-on-accent);
+
+    --scripture-jesus: #A32121;
+
+}
+
+
+/* =========================================================
+   2. GARDEN OF EDEN
+   Light theme
+   ========================================================= */
+
+[data-theme="garden-of-eden"] {
+
+    color-scheme: light;
+
+    --color-accent: #42684A;
+    --color-background: #E4EBDD;
+    --color-surface: #F3F5ED;
+    --color-panel: #CBD9C2;
+    --color-text: #293E2C;
+    --color-on-accent: #FFFFFF;
+
+    --color-accent-text: #3C6043;
+    --color-button-background: var(--color-accent);
+    --color-button-text: var(--color-on-accent);
+
+    --scripture-jesus: #A32121;
+
+}
+
+
+/* =========================================================
+   3. JERUSALEM
+   Light theme
+   ========================================================= */
+
+[data-theme="jerusalem"] {
+
+    color-scheme: light;
+
+    --color-accent: #A06446;
+    --color-background: #E8DDCF;
+    --color-surface: #F8F1E6;
+    --color-panel: #D9C5AD;
+    --color-text: #48382E;
+    --color-on-accent: #FFFFFF;
+
+    --color-accent-text: #75462F;
+    --color-button-background: var(--color-accent);
+    --color-button-text: var(--color-on-accent);
+
+    --scripture-jesus: #A32121;
+
+}
+
+
+/* =========================================================
+   4. KINGDOM OF JUDAH
+   Dark theme
+   ========================================================= */
+
+[data-theme="kingdom-of-judah"] {
+
+    color-scheme: dark;
+
+    --color-accent: #C7A568;
+    --color-background: #25202F;
+    --color-surface: #352C40;
+    --color-panel: #493A50;
+    --color-text: #F0E5CE;
+    --color-on-accent: #25202F;
+
+    --color-accent-text: #D0AF77;
+    --color-button-background: var(--color-accent);
+    --color-button-text: var(--color-on-accent);
+
+    --scripture-jesus: #FF9990;
+
+}
+
+
+/* =========================================================
+   5. DEAD SEA SCROLLS
+   Light theme
+   ========================================================= */
+
+[data-theme="dead-sea-scrolls"] {
+
+    color-scheme: light;
+
+    --color-accent: #5E7C7F;
+    --color-background: #E4D8C7;
+    --color-surface: #F5EEE3;
+    --color-panel: #CDBBA0;
+    --color-text: #372E27;
+    --color-on-accent: #FFFDF8;
+
+    /*
+       Accessibility adjustment approved by project owner.
+
+       Original accent: #5E7C7F
+       Original button text contrast: 4.43:1
+
+       Functional button background: #587578
+       Improved button text contrast: 4.88:1
+
+       The approved foundational palette remains unchanged.
+    */
+
+    --color-accent-text: #354F52;
+    --color-button-background: #587578;
+    --color-button-text: var(--color-on-accent);
+
+    --scripture-jesus: #A32121;
+
+}
+
+
+/* =========================================================
+   6. OLIVE & CEDAR
+   Dark theme
+   ========================================================= */
+
+[data-theme="olive-and-cedar"] {
+
+    color-scheme: dark;
+
+    --color-accent: #B6A078;
+    --color-background: #192820;
+    --color-surface: #27392D;
+    --color-panel: #384B3D;
+    --color-text: #E9E4D5;
+    --color-on-accent: #192820;
+
+    --color-accent-text: #D0B991;
+    --color-button-background: var(--color-accent);
+    --color-button-text: var(--color-on-accent);
+
+    --scripture-jesus: #FF9990;
+
+}
+
+
+/* =========================================================
+   7. DUST TO GLORY
+   Dark theme
+   Proposed default dark appearance
+   ========================================================= */
+
+[data-theme="dust-to-glory"] {
+
+    color-scheme: dark;
+
+    --color-accent: #D4B47C;
+    --color-background: #211C16;
+    --color-surface: #342B21;
+    --color-panel: #493B2C;
+    --color-text: #F5E9D2;
+    --color-on-accent: #211C16;
+
+    --color-accent-text: var(--color-accent);
+    --color-button-background: var(--color-accent);
+    --color-button-text: var(--color-on-accent);
+
+    --scripture-jesus: #FF9990;
+
+}
+
+
+/* =========================================================
+   8. THE TABERNACLE
+   Dark theme
+   ========================================================= */
+
+[data-theme="tabernacle"] {
+
+    color-scheme: dark;
+
+    --color-accent: #D4B36A;
+    --color-background: #17253F;
+    --color-surface: #292B46;
+    --color-panel: #493451;
+    --color-text: #F4ECD9;
+    --color-on-accent: #17253F;
+
+    --color-accent-text: var(--color-accent);
+    --color-button-background: var(--color-accent);
+    --color-button-text: var(--color-on-accent);
+
+    --scripture-jesus: #FF9990;
+
+}
+
+
+/* =========================================================
+   9. HIGH CONTRAST
+   Accessibility theme
+
+   Pure black and white.
+   No decorative colours or gradients.
+   ========================================================= */
+
+[data-theme="high-contrast"] {
+
+    color-scheme: light;
+
+    --color-accent: #000000;
+    --color-background: #FFFFFF;
+    --color-surface: #FFFFFF;
+    --color-panel: #FFFFFF;
+    --color-text: #000000;
+    --color-on-accent: #FFFFFF;
+
+    --color-accent-text: #000000;
+    --color-button-background: #000000;
+    --color-button-text: #FFFFFF;
+
+    --scripture-jesus: #000000;
+
+}
+
+
+/* =========================================================
+   10. SHARED TYPOGRAPHY
+
+   Font selections remain provisional.
+   No external font service is required.
+   ========================================================= */
+
+:root {
+
+    --font-serif:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    --font-sans:
+        Roboto,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-md: 1.125rem;
+    --font-size-lg: 1.25rem;
+    --font-size-xl: 1.5rem;
+    --font-size-2xl: 2rem;
+    --font-size-3xl: 2.5rem;
+    --font-size-4xl: 3rem;
+
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    --line-height-tight: 1.2;
+    --line-height-heading: 1.35;
+    --line-height-normal: 1.6;
+    --line-height-relaxed: 1.8;
+
+    --text-scale: 100%;
+
+}
+
+
+/* =========================================================
+   11. ADJUSTABLE TEXT SIZES
+   ========================================================= */
+
+:root[data-text-size="90"] {
+    --text-scale: 90%;
+}
+
+:root[data-text-size="100"] {
+    --text-scale: 100%;
+}
+
+:root[data-text-size="112.5"] {
+    --text-scale: 112.5%;
+}
+
+:root[data-text-size="125"] {
+    --text-scale: 125%;
+}
+
+:root[data-text-size="150"] {
+    --text-scale: 150%;
+}
+
+html {
+    font-size: var(--text-scale);
+}
+
+
+/* =========================================================
+   12. SPACING AND COMPONENT DIMENSIONS
+   ========================================================= */
+
+:root {
+
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.25rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-10: 2.5rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+    --space-20: 5rem;
+
+    --radius-sm: 0.375rem;
+    --radius-md: 0.625rem;
+    --radius-lg: 1rem;
+    --radius-xl: 1.5rem;
+    --radius-pill: 9999px;
+
+    --content-width: 1280px;
+    --reading-width: 760px;
+
+    --touch-target-min: 44px;
+
+    --transition-fast: 120ms;
+    --transition-normal: 200ms;
+    --transition-slow: 300ms;
+
+}
+
+
+/* =========================================================
+   13. SHARED FUNCTIONAL COLOUR TOKENS
+
+   These tokens are resolved separately for the
+   application and any nested theme preview.
+   ========================================================= */
+
+:root,
+[data-theme] {
+
+    /* Text */
+
+    --color-primary-text: var(--color-text);
+
+    --color-secondary-text: var(--color-text);
+
+    --color-muted-text: var(--color-text);
+
+    --color-link: var(--color-accent-text);
+
+    --color-heading: var(--color-text);
+
+
+    /* Borders and dividers */
+
+    --color-border: var(--color-accent-text);
+
+    --color-control-border: var(--color-text);
+
+    --color-divider: var(--color-panel);
+
+
+    /* Component backgrounds */
+
+    --color-card: var(--color-surface);
+
+    --color-card-text: var(--color-text);
+
+    --color-input-background: var(--color-surface);
+
+    --color-input-text: var(--color-text);
+
+    --color-header-background: var(--color-surface);
+
+    --color-footer-background: var(--color-panel);
+
+    --color-navigation-background: var(--color-surface);
+
+    --color-tooltip-background: var(--color-panel);
+
+    --color-tooltip-text: var(--color-text);
+
+    --color-dialog-background: var(--color-surface);
+
+    --color-dialog-text: var(--color-text);
+
+
+    /* Interactive states */
+
+    --color-hover: var(--color-panel);
+
+    --color-active: var(--color-accent);
+
+    --color-selected-background: var(--color-button-background);
+
+    --color-selected-text: var(--color-button-text);
+
+    --color-focus: var(--color-text);
+
+    --color-focus-offset: var(--color-background);
+
+    --color-disabled-background: var(--color-panel);
+
+    --color-disabled-text: var(--color-text);
+
+
+    /* Functional buttons */
+
+    --color-primary-button: var(--color-button-background);
+
+    --color-primary-button-text: var(--color-button-text);
+
+    --color-secondary-button: var(--color-surface);
+
+    --color-secondary-button-text: var(--color-accent-text);
+
+    --color-button-border: var(--color-text);
+
+
+    /* Status messages */
+
+    --color-success-text: var(--color-text);
+
+    --color-warning-text: var(--color-text);
+
+    --color-error-text: var(--color-text);
+
+    --color-info-text: var(--color-text);
+
+    --color-status-background: var(--color-panel);
+
+
+    /* Shadows and overlays */
+
+    --shadow-sm:
+        0 2px 6px rgba(0, 0, 0, 0.08);
+
+    --shadow-md:
+        0 4px 16px rgba(0, 0, 0, 0.12);
+
+    --shadow-lg:
+        0 8px 28px rgba(0, 0, 0, 0.16);
+
+    --color-overlay: rgba(0, 0, 0, 0.5);
+
+
+    /* Search */
+
+    --color-search-background: var(--color-surface);
+
+    --color-search-text: var(--color-text);
+
+    --color-search-result-background: var(--color-surface);
+
+    --color-search-result-hover: var(--color-panel);
+
+    --color-search-highlight: var(--color-accent-text);
+
+
+    /* Progress indicators */
+
+    --color-progress-track: var(--color-panel);
+
+    --color-progress-fill: var(--color-accent-text);
+
+}
+
+
+/* =========================================================
+   14. FAMILY TREE DESIGN TOKENS
+
+   These tokens prepare the application for future
+   graph rendering.
+
+   Relationship meaning must not depend on colour.
+   ========================================================= */
+
+:root,
+[data-theme] {
+
+    --graph-background: var(--color-background);
+
+    --graph-grid: var(--color-panel);
+
+    --graph-node-background: var(--color-surface);
+
+    --graph-node-text: var(--color-text);
+
+    --graph-node-border: var(--color-border);
+
+    --graph-node-selected-background:
+        var(--color-button-background);
+
+    --graph-node-selected-text:
+        var(--color-button-text);
+
+    --graph-node-selected-border:
+        var(--color-text);
+
+    --graph-node-ancestor-background:
+        var(--color-panel);
+
+    --graph-node-descendant-background:
+        var(--color-surface);
+
+    --graph-edge: var(--color-text);
+
+    --graph-edge-parent: var(--color-text);
+
+    --graph-edge-marriage: var(--color-accent-text);
+
+    --graph-edge-sibling: var(--color-text);
+
+    --graph-edge-ancestry: var(--color-accent-text);
+
+    --graph-edge-legal: var(--color-text);
+
+    --graph-edge-inferred: var(--color-text);
+
+    --graph-edge-disputed: var(--color-text);
+
+    --graph-edge-highlight: var(--color-accent-text);
+
+    --graph-control-background: var(--color-surface);
+
+    --graph-control-text: var(--color-text);
+
+    --graph-legend-background: var(--color-panel);
+
+    --graph-minimap-background: var(--color-surface);
+
+    --graph-minimap-border: var(--color-text);
+
+}
+
+
+/* =========================================================
+   15. PROVISIONAL GRAPH LINE CONVENTIONS
+
+   SVG-compatible stroke patterns.
+
+   Final conventions will be evaluated when the
+   genealogy engine is implemented.
+   ========================================================= */
+
+:root {
+
+    --graph-line-parent: none;
+
+    --graph-line-marriage: 8 3 2 3;
+
+    --graph-line-sibling: 2 4;
+
+    --graph-line-ancestry: 10 5;
+
+    --graph-line-legal: 6 3;
+
+    --graph-line-inferred: 4 4;
+
+    --graph-line-disputed: 1 4;
+
+    --graph-line-width: 2;
+
+    --graph-line-highlight-width: 4;
+
+}
+
+
+/* =========================================================
+   16. TIMELINE DESIGN TOKENS
+   ========================================================= */
+
+:root,
+[data-theme] {
+
+    --timeline-background: var(--color-background);
+
+    --timeline-surface: var(--color-surface);
+
+    --timeline-text: var(--color-text);
+
+    --timeline-line: var(--color-accent-text);
+
+    --timeline-marker: var(--color-accent);
+
+    --timeline-marker-border: var(--color-text);
+
+    --timeline-period-background: var(--color-panel);
+
+    --timeline-event-background: var(--color-surface);
+
+    --timeline-selected-background:
+        var(--color-button-background);
+
+    --timeline-selected-text:
+        var(--color-button-text);
+
+}
+
+
+/* =========================================================
+   17. SCRIPTURE COLOUR DEFINITIONS
+
+   Shared Faithful Scripture colour system.
+   All highlights use 28 percent opacity.
+   ========================================================= */
+
+:root,
+[data-theme] {
+
+    --scripture-highlight-yellow: #FFD54F;
+
+    --scripture-highlight-green: #81C784;
+
+    --scripture-highlight-blue: #64B5F6;
+
+    --scripture-highlight-pink: #F06292;
+
+    --scripture-highlight-opacity: 0.28;
+
+    --scripture-highlight-yellow-background:
+        rgba(255, 213, 79, 0.28);
+
+    --scripture-highlight-green-background:
+        rgba(129, 199, 132, 0.28);
+
+    --scripture-highlight-blue-background:
+        rgba(100, 181, 246, 0.28);
+
+    --scripture-highlight-pink-background:
+        rgba(240, 98, 146, 0.28);
+
+    --scripture-background: var(--color-surface);
+
+    --scripture-text: var(--color-text);
+
+    --scripture-reference: var(--color-accent-text);
+
+    --scripture-border: var(--color-accent-text);
+
+}
+
+
+/* =========================================================
+   18. SUPPLEMENTARY TABERNACLE COLOURS
+
+   These colours are scoped to The Tabernacle.
+   They do not replace the foundational palette.
+   ========================================================= */
+
+[data-theme="tabernacle"] {
+
+    --tabernacle-royal-blue: #31588C;
+
+    --tabernacle-purple: #694375;
+
+    --tabernacle-scarlet: #A6323D;
+
+    --tabernacle-gold: #D4B36A;
+
+    --tabernacle-fine-linen: #F4ECD9;
+
+    --tabernacle-silver: #C0C0C0;
+
+    --tabernacle-bronze: #AD8050;
+
+}
+
+
+/* =========================================================
+   19. HIGH CONTRAST FUNCTIONAL OVERRIDES
+
+   Preserve a strictly black-and-white interface.
+
+   Important distinctions must use text, borders,
+   line patterns, symbols and accessible labels.
+   ========================================================= */
+
+[data-theme="high-contrast"] {
+
+    /* Text */
+
+    --color-primary-text: #000000;
+    --color-secondary-text: #000000;
+    --color-muted-text: #000000;
+    --color-link: #000000;
+    --color-heading: #000000;
+
+
+    /* Borders */
+
+    --color-border: #000000;
+    --color-control-border: #000000;
+    --color-divider: #000000;
+
+
+    /* Interactive states */
+
+    --color-hover: #FFFFFF;
+    --color-active: #000000;
+
+    --color-selected-background: #000000;
+    --color-selected-text: #FFFFFF;
+
+    --color-focus: #000000;
+    --color-focus-offset: #FFFFFF;
+
+    --color-disabled-background: #FFFFFF;
+    --color-disabled-text: #000000;
+
+
+    /* Status messages */
+
+    --color-success-text: #000000;
+    --color-warning-text: #000000;
+    --color-error-text: #000000;
+    --color-info-text: #000000;
+    --color-status-background: #FFFFFF;
+
+
+    /* No decorative shadows */
+
+    --shadow-sm: none;
+    --shadow-md: none;
+    --shadow-lg: none;
+
+    --color-overlay: #FFFFFF;
+
+
+    /* Search */
+
+    --color-search-highlight: #000000;
+    --color-search-result-hover: #FFFFFF;
+
+
+    /* Graph */
+
+    --graph-background: #FFFFFF;
+    --graph-grid: transparent;
+
+    --graph-node-background: #FFFFFF;
+    --graph-node-text: #000000;
+    --graph-node-border: #000000;
+
+    --graph-node-selected-background: #000000;
+    --graph-node-selected-text: #FFFFFF;
+    --graph-node-selected-border: #000000;
+
+    --graph-node-ancestor-background: #FFFFFF;
+    --graph-node-descendant-background: #FFFFFF;
+
+    --graph-edge: #000000;
+    --graph-edge-parent: #000000;
+    --graph-edge-marriage: #000000;
+    --graph-edge-sibling: #000000;
+    --graph-edge-ancestry: #000000;
+    --graph-edge-legal: #000000;
+    --graph-edge-inferred: #000000;
+    --graph-edge-disputed: #000000;
+    --graph-edge-highlight: #000000;
+
+
+    /* Scripture */
+
+    --scripture-jesus: #000000;
+
+    --scripture-highlight-yellow: #000000;
+    --scripture-highlight-green: #000000;
+    --scripture-highlight-blue: #000000;
+    --scripture-highlight-pink: #000000;
+
+    --scripture-highlight-yellow-background: transparent;
+    --scripture-highlight-green-background: transparent;
+    --scripture-highlight-blue-background: transparent;
+    --scripture-highlight-pink-background: transparent;
+
+    --scripture-highlight-opacity: 0;
+
+
+    /* Motion */
+
+    --transition-fast: 0ms;
+    --transition-normal: 0ms;
+    --transition-slow: 0ms;
+
+}
+
+
+/* =========================================================
+   20. REDUCED MOTION PREFERENCES
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    :root,
+    [data-theme] {
+
+        --transition-fast: 0ms;
+        --transition-normal: 0ms;
+        --transition-slow: 0ms;
+
+    }
+
+}
+
+
+/* =========================================================
+   END OF FAITHFUL ROOTS DESIGN TOKENS
+   ========================================================= */
