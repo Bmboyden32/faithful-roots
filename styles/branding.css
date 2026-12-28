@@ -1,0 +1,398 @@
+
+/* =========================================================
+   FAITHFUL ROOTS
+   From Dust to Glory
+
+   Every name. Every generation. One story.
+
+   File: styles/branding.css
+   Version: 0.1.0
+
+   Official branding integration and theme compatibility.
+   ========================================================= */
+
+
+/* =========================================================
+   1. LIGHT THEME LOGO
+
+   The default logo uses dark engraving on
+   lighter application backgrounds.
+   ========================================================= */
+
+:root,
+[data-theme="ancient-scripture"],
+[data-theme="garden-of-eden"],
+[data-theme="jerusalem"],
+[data-theme="dead-sea-scrolls"] {
+
+    --branding-logo-image:
+        url("../assets/branding/logos/faithful-roots-light.svg");
+
+}
+
+
+/* =========================================================
+   2. DARK THEME LOGO
+
+   Light engraving provides visibility against
+   darker application backgrounds.
+   ========================================================= */
+
+[data-theme="kingdom-of-judah"],
+[data-theme="olive-and-cedar"],
+[data-theme="dust-to-glory"],
+[data-theme="tabernacle"] {
+
+    --branding-logo-image:
+        url("../assets/branding/logos/faithful-roots-dark.svg");
+
+}
+
+
+/* =========================================================
+   3. HIGH CONTRAST LOGO
+
+   Preserve the approved black-and-white
+   accessibility appearance.
+   ========================================================= */
+
+[data-theme="high-contrast"] {
+
+    --branding-logo-image:
+        url("../assets/branding/logos/faithful-roots-high-contrast.svg");
+
+}
+
+
+/* =========================================================
+   4. SHARED LOGO PRESENTATION
+
+   Preserve the original artwork proportions.
+
+   No stretching, distortion, decorative filters,
+   cropping or artificial recolouring.
+   ========================================================= */
+
+.brand-logo,
+.welcome-logo,
+.theme-preview-logo,
+.footer-logo {
+
+    display: block;
+
+    background-image: var(--branding-logo-image);
+
+    background-repeat: no-repeat;
+
+    background-position: center;
+
+    background-size: contain;
+
+    background-color: transparent;
+
+    flex-shrink: 0;
+
+}
+
+
+/* =========================================================
+   5. HEADER BRANDING
+   ========================================================= */
+
+.brand {
+
+    max-width: 100%;
+
+    min-width: 0;
+
+    gap: var(--space-3);
+
+}
+
+.brand-logo {
+
+    width: 3.5rem;
+
+    height: 4.25rem;
+
+}
+
+.brand-wordmark {
+
+    min-width: 0;
+
+}
+
+.brand-name {
+
+    letter-spacing: -0.025em;
+
+}
+
+.brand-subtitle {
+
+    letter-spacing: 0.04em;
+
+}
+
+
+/* =========================================================
+   6. WELCOME SECTION LOGO
+
+   The full-detail engraving acts as the
+   central visual identity of the welcome page.
+   ========================================================= */
+
+.welcome-logo {
+
+    width: min(100%, 15rem);
+
+    height: 17rem;
+
+    margin-inline: auto;
+
+    margin-bottom: var(--space-6);
+
+}
+
+.welcome-section .eyebrow {
+
+    margin-top: 0;
+
+}
+
+
+/* =========================================================
+   7. APPEARANCE PREVIEW LOGO
+
+   Inherits the selected preview theme rather
+   than the currently applied application theme.
+   ========================================================= */
+
+.theme-preview-logo {
+
+    width: 4rem;
+
+    height: 5rem;
+
+    margin-top: var(--space-5);
+
+}
+
+.theme-preview h3 {
+
+    margin-top: var(--space-3);
+
+}
+
+
+/* =========================================================
+   8. FOOTER BRANDING
+   ========================================================= */
+
+.footer-logo {
+
+    width: 4.5rem;
+
+    height: 5.5rem;
+
+    margin-inline: auto;
+
+    margin-bottom: var(--space-4);
+
+}
+
+
+/* =========================================================
+   9. HIGH CONTRAST BRANDING
+
+   No decorative shadows or image effects.
+   ========================================================= */
+
+[data-theme="high-contrast"] .brand-logo,
+[data-theme="high-contrast"] .welcome-logo,
+[data-theme="high-contrast"] .footer-logo {
+
+    filter: none;
+
+    box-shadow: none;
+
+    opacity: 1;
+
+}
+
+.theme-preview[data-theme="high-contrast"]
+.theme-preview-logo {
+
+    filter: none;
+
+    box-shadow: none;
+
+    opacity: 1;
+
+}
+
+
+/* =========================================================
+   10. TABLET BRANDING
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .brand-logo {
+
+        width: 3rem;
+
+        height: 3.75rem;
+
+    }
+
+    .welcome-logo {
+
+        width: min(100%, 13rem);
+
+        height: 15rem;
+
+    }
+
+}
+
+
+/* =========================================================
+   11. SMARTPHONE BRANDING
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .brand {
+
+        gap: var(--space-2);
+
+    }
+
+    .brand-logo {
+
+        width: 2.75rem;
+
+        height: 3.5rem;
+
+    }
+
+    .welcome-logo {
+
+        width: min(100%, 10rem);
+
+        height: 12rem;
+
+        margin-bottom: var(--space-5);
+
+    }
+
+    .theme-preview-logo {
+
+        width: 3.5rem;
+
+        height: 4.5rem;
+
+    }
+
+    .footer-logo {
+
+        width: 3.5rem;
+
+        height: 4.5rem;
+
+    }
+
+}
+
+
+/* =========================================================
+   12. SMALL SCREEN BRANDING
+   ========================================================= */
+
+@media (max-width: 360px) {
+
+    .brand-logo {
+
+        width: 2.25rem;
+
+        height: 2.75rem;
+
+    }
+
+    .welcome-logo {
+
+        width: min(100%, 8rem);
+
+        height: 10rem;
+
+    }
+
+    .brand-subtitle {
+
+        letter-spacing: 0;
+
+    }
+
+}
+
+
+/* =========================================================
+   13. SYSTEM FORCED-COLOUR SUPPORT
+
+   Keep the logo visible for users of operating
+   system accessibility contrast modes.
+   ========================================================= */
+
+@media (forced-colors: active) {
+
+    .brand-logo,
+    .welcome-logo,
+    .theme-preview-logo,
+    .footer-logo {
+
+        forced-color-adjust: none;
+
+        background-image:
+            url("../assets/branding/logos/faithful-roots-high-contrast.svg");
+
+        background-color: #FFFFFF;
+
+    }
+
+}
+
+
+/* =========================================================
+   14. PRINT BRANDING
+
+   Use monochrome artwork suitable for printing.
+   Actual logo printing depends on browser settings.
+   ========================================================= */
+
+@media print {
+
+    .welcome-logo {
+
+        background-image:
+            url("../assets/branding/logos/faithful-roots-high-contrast.svg");
+
+        background-color: #FFFFFF;
+
+        width: 6rem;
+
+        height: 7.5rem;
+
+        print-color-adjust: exact;
+
+        -webkit-print-color-adjust: exact;
+
+    }
+
+}
+
+
+/* =========================================================
+   END OF FAITHFUL ROOTS BRANDING STYLES
+   ========================================================= */
