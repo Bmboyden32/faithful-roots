@@ -1,0 +1,90 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Faithful Roots Research Source",
+  "description": "A documented source of Biblical research information.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "type",
+    "licenseStatus",
+    "reviewStatus"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "type": {
+      "enum": [
+        "scripture",
+        "dataset",
+        "scholarly-publication",
+        "historical-record",
+        "commentary",
+        "dictionary",
+        "traditional-source",
+        "other"
+      ]
+    },
+    "author": {
+      "type": "string"
+    },
+    "publisher": {
+      "type": "string"
+    },
+    "translation": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "license": {
+      "type": "string"
+    },
+    "licenseStatus": {
+      "enum": [
+        "public-domain",
+        "open-license",
+        "copyrighted",
+        "restricted",
+        "unknown"
+      ]
+    },
+    "licenseUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "attribution": {
+      "type": "string"
+    },
+    "accessDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "reviewStatus": {
+      "enum": [
+        "unreviewed",
+        "in-review",
+        "verified",
+        "needs-revision"
+      ]
+    },
+    "usageRestrictions": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
