@@ -9,6 +9,7 @@ on:
       - 'tools/validate_scripture.py'
       - 'tools/validate_preservation.py'
       - 'tools/convert_web.py'
+      - 'tools/preserve_web_formatting.py'
       - '.github/workflows/validate-scripture.yml'
 
   pull_request:
@@ -17,6 +18,7 @@ on:
       - 'tools/validate_scripture.py'
       - 'tools/validate_preservation.py'
       - 'tools/convert_web.py'
+      - 'tools/preserve_web_formatting.py'
       - '.github/workflows/validate-scripture.yml'
 
   workflow_dispatch:
@@ -41,3 +43,6 @@ jobs:
 
       - name: Validate Scripture preservation
         run: python tools/validate_preservation.py
+
+      - name: Validate Scripture formatting
+        run: python tools/preserve_web_formatting.py
