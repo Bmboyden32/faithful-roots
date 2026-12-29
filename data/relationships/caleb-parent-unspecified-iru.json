@@ -1,0 +1,14 @@
+{
+  "id": "caleb-parent-unspecified-iru",
+  "fromPersonId": "caleb",
+  "toPersonId": "iru",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

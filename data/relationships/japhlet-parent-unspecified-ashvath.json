@@ -1,0 +1,14 @@
+{
+  "id": "japhlet-parent-unspecified-ashvath",
+  "fromPersonId": "japhlet",
+  "toPersonId": "ashvath",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 7:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

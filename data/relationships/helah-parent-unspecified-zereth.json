@@ -1,0 +1,14 @@
+{
+  "id": "helah-parent-unspecified-zereth",
+  "fromPersonId": "helah",
+  "toPersonId": "zereth",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

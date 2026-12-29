@@ -1,0 +1,14 @@
+{
+  "id": "azel-parent-unspecified-sheariah",
+  "fromPersonId": "azel",
+  "toPersonId": "sheariah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 8:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

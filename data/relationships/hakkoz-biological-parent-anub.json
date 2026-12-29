@@ -1,0 +1,14 @@
+{
+  "id": "hakkoz-biological-parent-anub",
+  "fromPersonId": "hakkoz",
+  "toPersonId": "anub",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "1 Chronicles 4:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

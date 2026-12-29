@@ -1,0 +1,14 @@
+{
+  "id": "elpaal-parent-unspecified-izliah",
+  "fromPersonId": "elpaal",
+  "toPersonId": "izliah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 8:17-18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "zerah-son-of-judah-parent-unspecified-calcol",
+  "fromPersonId": "zerah-son-of-judah",
+  "toPersonId": "calcol",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

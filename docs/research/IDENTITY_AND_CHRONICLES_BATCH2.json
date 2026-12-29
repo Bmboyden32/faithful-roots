@@ -1,0 +1,1059 @@
+{
+  "scope": "Partial 1 Chronicles 2–9 gap discovery and shared-name review pass 2",
+  "baseline": {
+    "people": 1451,
+    "relationships": 975,
+    "references": 3269
+  },
+  "newPeople": 177,
+  "newRelationships": 83,
+  "identityGroupsReviewedThisPass": 52,
+  "identityGroupsStillEvidenceOnly": 55,
+  "identityMerges": 0,
+  "personIds": [
+    "abdiel",
+    "abihud",
+    "abitub",
+    "aharhel",
+    "ahimoth",
+    "ahishahar",
+    "ahoah",
+    "alemeth",
+    "allon",
+    "amal",
+    "amzi",
+    "aniam",
+    "anthothijah",
+    "anub",
+    "asarel",
+    "ashvath",
+    "asiel",
+    "attai",
+    "azel",
+    "baara",
+    "baaseiah",
+    "bakbakkar",
+    "bedan",
+    "beera",
+    "beerah",
+    "ben-hanan",
+    "ben-zoheth",
+    "beraiah",
+    "bered",
+    "beri",
+    "bimhal",
+    "binea",
+    "bithiah",
+    "bocheru",
+    "calcol",
+    "chelub",
+    "elead",
+    "eleadah",
+    "eleasah",
+    "elienai",
+    "elpaal",
+    "eshek",
+    "eshton",
+    "ethnan",
+    "ethni",
+    "ezrah",
+    "haggiah",
+    "hakkoz",
+    "hammolecheth",
+    "hammuel",
+    "harnepher",
+    "harum",
+    "hassenuah",
+    "hathath",
+    "heresh",
+    "hizki",
+    "hodesh",
+    "hotham",
+    "huram",
+    "huri",
+    "ibneiah",
+    "ibnijah",
+    "ibsam",
+    "imna",
+    "imrah",
+    "imri",
+    "iphdeiah",
+    "iri",
+    "iru",
+    "ishbah",
+    "ishhod",
+    "ishmerai",
+    "ishpah",
+    "ishpan",
+    "isshiah",
+    "izliah",
+    "izrahiah",
+    "jaakobah",
+    "jaareshiah",
+    "jabez",
+    "jacan",
+    "jahdo",
+    "jahmai",
+    "jahzerah",
+    "jakim",
+    "jalon",
+    "jamlech",
+    "janai",
+    "japhlet",
+    "jaroah",
+    "jeatherai",
+    "jehallelel",
+    "jehoaddah",
+    "jehubbah",
+    "jekuthiel",
+    "jered",
+    "jeriel",
+    "jeshishai",
+    "jeshohaiah",
+    "jesimiel",
+    "jeuz",
+    "joha",
+    "jokim",
+    "jorai",
+    "joshah",
+    "joshibiah",
+    "jothan",
+    "kore",
+    "laadah",
+    "ladan",
+    "likhi",
+    "maasai",
+    "mahath",
+    "malcam",
+    "mattithiah",
+    "mehir",
+    "melech",
+    "meonothai",
+    "mered",
+    "meshillemith",
+    "meshobab",
+    "michri",
+    "mirmah",
+    "misham",
+    "naam",
+    "pasach",
+    "pelet",
+    "peresh",
+    "pispa",
+    "pithon",
+    "rakem",
+    "rephah",
+    "resheph",
+    "rinnah",
+    "rizia",
+    "rohgah",
+    "saraph",
+    "shaaph",
+    "shachia",
+    "shaharaim",
+    "shamma",
+    "shamsherai",
+    "shapham",
+    "shashak",
+    "sheariah",
+    "sheerah",
+    "shehariah",
+    "shelesh",
+    "shemed",
+    "shephuphan",
+    "sheresh",
+    "shilshah",
+    "shimon",
+    "shimrath",
+    "shimri",
+    "shiphi",
+    "shuhah",
+    "suah",
+    "tarea",
+    "telah",
+    "tilon",
+    "tiria",
+    "toah",
+    "ulla",
+    "uthai",
+    "zemirah",
+    "zereth",
+    "zethan",
+    "zia",
+    "zibia",
+    "zillethai",
+    "ziphah",
+    "ziza",
+    "zobebah",
+    "zoheth",
+    "zophah",
+    "zophai"
+  ],
+  "relationshipIds": [
+    "allon-parent-unspecified-shiphi",
+    "azel-parent-unspecified-bocheru",
+    "azel-parent-unspecified-sheariah",
+    "azel-sibling-eshek",
+    "becher-son-of-benjamin-parent-unspecified-alemeth",
+    "becher-son-of-benjamin-parent-unspecified-zemirah",
+    "bela-son-of-benjamin-parent-unspecified-abihud",
+    "bela-son-of-benjamin-parent-unspecified-ahoah",
+    "bela-son-of-benjamin-parent-unspecified-huram",
+    "bela-son-of-benjamin-parent-unspecified-iri",
+    "bela-son-of-benjamin-parent-unspecified-shephuphan",
+    "caleb-parent-unspecified-iru",
+    "caleb-parent-unspecified-naam",
+    "chelub-biological-parent-mehir",
+    "chelub-sibling-shuhah",
+    "eleasah-biological-parent-sismai",
+    "elpaal-parent-unspecified-hizki",
+    "elpaal-parent-unspecified-ishmerai",
+    "elpaal-parent-unspecified-izliah",
+    "elpaal-parent-unspecified-misham",
+    "elpaal-parent-unspecified-shemed",
+    "ezrah-parent-unspecified-jalon",
+    "ezrah-parent-unspecified-mered",
+    "hakkoz-biological-parent-anub",
+    "hakkoz-biological-parent-zobebah",
+    "hammolecheth-biological-parent-ishhod",
+    "harum-parent-unspecified-aharhel",
+    "heber-son-of-beriah-biological-parent-hotham",
+    "heber-son-of-beriah-biological-parent-japhlet",
+    "helah-parent-unspecified-ethnan",
+    "helah-parent-unspecified-zereth",
+    "hodesh-biological-parent-jeuz",
+    "hodesh-biological-parent-malcam",
+    "hodesh-biological-parent-mirmah",
+    "hodesh-biological-parent-shachia",
+    "hodesh-biological-parent-zibia",
+    "izrahiah-parent-unspecified-isshiah",
+    "jahdai-parent-unspecified-jothan",
+    "jahdai-parent-unspecified-pelet",
+    "jahdai-parent-unspecified-shaaph",
+    "japhlet-parent-unspecified-ashvath",
+    "japhlet-parent-unspecified-bimhal",
+    "japhlet-parent-unspecified-pasach",
+    "jarha-biological-parent-attai",
+    "jaroah-parent-unspecified-huri",
+    "jehallelel-parent-unspecified-asarel",
+    "jehallelel-parent-unspecified-tiria",
+    "jehallelel-parent-unspecified-ziphah",
+    "mehir-parent-unspecified-eshton",
+    "mered-spouse-bithiah",
+    "othniel-parent-unspecified-hathath",
+    "peresh-sibling-sheresh",
+    "shaharaim-biological-parent-abitub",
+    "shaharaim-biological-parent-elpaal",
+    "shaharaim-biological-parent-jeuz",
+    "shaharaim-biological-parent-malcam",
+    "shaharaim-biological-parent-mirmah",
+    "shaharaim-biological-parent-shachia",
+    "shaharaim-biological-parent-zibia",
+    "shaharaim-spouse-baara",
+    "shaharaim-spouse-hodesh",
+    "shashak-parent-unspecified-anthothijah",
+    "shashak-parent-unspecified-iphdeiah",
+    "shashak-parent-unspecified-ishpan",
+    "shelah-son-of-judah-parent-unspecified-laadah",
+    "shemida-son-of-gilead-parent-unspecified-aniam",
+    "shemida-son-of-gilead-parent-unspecified-likhi",
+    "shimon-parent-unspecified-ben-hanan",
+    "shimon-parent-unspecified-rinnah",
+    "shimon-parent-unspecified-tilon",
+    "shiphi-parent-unspecified-ziza",
+    "tola-son-of-issachar-parent-unspecified-ibsam",
+    "tola-son-of-issachar-parent-unspecified-jahmai",
+    "tola-son-of-issachar-parent-unspecified-jeriel",
+    "ulla-parent-unspecified-rizia",
+    "zerah-son-of-judah-parent-unspecified-calcol",
+    "zophah-parent-unspecified-beera",
+    "zophah-parent-unspecified-beri",
+    "zophah-parent-unspecified-harnepher",
+    "zophah-parent-unspecified-imrah",
+    "zophah-parent-unspecified-shamma",
+    "zophah-parent-unspecified-shilshah",
+    "zophah-parent-unspecified-suah"
+  ],
+  "identityReview": [
+    {
+      "sharedName": "abihail",
+      "recordIds": [
+        "abihail-father-of-zuriel",
+        "abihail-wife-of-abishur"
+      ],
+      "references": [
+        "Numbers 3:35",
+        "1 Chronicles 2:29"
+      ],
+      "reviewNote": "Numbers 3:35 identifies Abihail through Zuriel; 1 Chronicles 2:29 identifies Abishur’s wife and names her children Ahban and Molid. Keep separate; no explicit identity link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "abimelech",
+      "recordIds": [
+        "abimelech-king-of-gerar",
+        "abimelech-son-of-gideon"
+      ],
+      "references": [
+        "Genesis 20:2-7",
+        "Judges 8:31"
+      ],
+      "reviewNote": "Genesis 20:2 identifies the king of Gerar; Judges 8:31 names Gideon’s son by his concubine in Shechem. Keep the distinct narrative contexts.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "abiram",
+      "recordIds": [
+        "abiram",
+        "abiram-son-of-hiel"
+      ],
+      "references": [
+        "Numbers 26:9",
+        "1 Kings 16:34"
+      ],
+      "reviewNote": "Numbers 26:9 places Abiram with Dathan among the sons of Eliab; 1 Kings 16:34 names Hiel’s firstborn. Different stated parents; do not merge.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "achbor",
+      "recordIds": [
+        "achbor-father-of-baal-hanan",
+        "achbor-father-of-elnathan"
+      ],
+      "references": [
+        "Genesis 36:38",
+        "Jeremiah 26:22"
+      ],
+      "reviewNote": "Genesis 36:38 names the father of Baal Hanan; Jeremiah 26:22 names the father of Elnathan. No explicit cross-passage identity link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "adah",
+      "recordIds": [
+        "adah-daughter-of-elon",
+        "adah-wife-of-lamech"
+      ],
+      "references": [
+        "Genesis 36:2",
+        "Genesis 4:19-20"
+      ],
+      "reviewNote": "Genesis 36:2 names Elon’s daughter as Esau’s wife; Genesis 4:19-20 names Lamech’s wife and Jabal’s mother. Keep separate contexts.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "ahab",
+      "recordIds": [
+        "ahab-king-of-israel",
+        "ahab-son-of-kolaiah"
+      ],
+      "references": [
+        "1 Kings 16:29",
+        "1 Kings 16:31",
+        "Jeremiah 29:21"
+      ],
+      "reviewNote": "1 Kings 16:29 names Ahab son of Omri; Jeremiah 29:21 names Ahab son of Kolaiah. Different stated fathers.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "ahinoam",
+      "recordIds": [
+        "ahinoam-jezreelitess",
+        "ahinoam-wife-of-saul"
+      ],
+      "references": [
+        "2 Samuel 3:2",
+        "1 Samuel 14:50"
+      ],
+      "reviewNote": "2 Samuel 3:2 names Ahinoam the Jezreelitess as Amnon’s mother; 1 Samuel 14:50 names Saul’s wife as Ahimaaz’s daughter. No explicit identity link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "ahitub",
+      "recordIds": [
+        "ahitub-ancestor-of-abiathar",
+        "ahitub-ancestor-of-ezra"
+      ],
+      "references": [
+        "1 Samuel 22:20",
+        "Ezra 7:2"
+      ],
+      "reviewNote": "1 Samuel 22:20 names Ahitub in Abiathar’s family; Ezra 7:2 names Ahitub in Ezra’s genealogy. The two lines do not explicitly identify these occurrences as one person.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "aiah",
+      "recordIds": [
+        "aiah-father-of-rizpah",
+        "aiah-son-of-zibeon"
+      ],
+      "references": [
+        "2 Samuel 3:7",
+        "Genesis 36:24"
+      ],
+      "reviewNote": "2 Samuel 3:7 names Rizpah’s father; Genesis 36:24 lists Aiah among Zibeon’s children. Keep separate pending evidence.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "amariah",
+      "recordIds": [
+        "amariah-ancestor-of-ezra",
+        "amariah-ancestor-of-zephaniah"
+      ],
+      "references": [
+        "Ezra 7:3",
+        "Zephaniah 1:1"
+      ],
+      "reviewNote": "Ezra 7:3 places Amariah between Azariah and Meraioth; Zephaniah 1:1 places Amariah between Gedaliah and Hezekiah. No explicit link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "amaziah",
+      "recordIds": [
+        "amaziah-king-of-judah",
+        "amaziah-priest-of-bethel"
+      ],
+      "references": [
+        "1 Chronicles 3:12",
+        "Amos 7:10"
+      ],
+      "reviewNote": "1 Chronicles 3:12 names Amaziah in the royal succession; Amos 7:10 names Amaziah priest of Bethel. Different contexts; no explicit identity link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "ammihud",
+      "recordIds": [
+        "ammihud-father-of-elishama",
+        "ammihud-father-of-pedahel",
+        "ammihud-father-of-shemuel"
+      ],
+      "references": [
+        "Numbers 1:10",
+        "Numbers 34:28",
+        "Numbers 34:20"
+      ],
+      "reviewNote": "Numbers 1:10 and 34:28,20 name Ammihud as father of Elishama, Pedahel and Shemuel respectively. Different tribal contexts; keep records separate, not a proof of distinct persons by itself.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "amos",
+      "recordIds": [
+        "amos-luke-3-25",
+        "amos-prophet"
+      ],
+      "references": [
+        "Luke 3:25",
+        "Amos 1:1"
+      ],
+      "reviewNote": "Luke 3:25 lists Amos in the genealogy; Amos 1:1 identifies the prophet among the herdsmen of Tekoa. No explicit link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "aram",
+      "recordIds": [
+        "aram-in-luke",
+        "aram-son-of-kemuel",
+        "aram-son-of-shem"
+      ],
+      "references": [
+        "Luke 3:33",
+        "Genesis 22:21",
+        "Genesis 10:22"
+      ],
+      "reviewNote": "Luke 3:33 lists Aram in the genealogy; Genesis 22:21 names Aram through Kemuel; Genesis 10:22 names Aram among Shem’s sons. Do not resolve genealogy variants by name alone.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "arioch",
+      "recordIds": [
+        "arioch-captain-of-babylon",
+        "arioch-king-of-ellasar"
+      ],
+      "references": [
+        "Daniel 2:14",
+        "Genesis 14:1"
+      ],
+      "reviewNote": "Daniel 2:14 names the captain of the king’s guard; Genesis 14:1 names the king of Ellasar. Keep distinct narrative contexts.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "azubah",
+      "recordIds": [
+        "azubah-mother-of-jehoshaphat",
+        "azubah-wife-of-caleb"
+      ],
+      "references": [
+        "1 Kings 22:42",
+        "1 Chronicles 2:18"
+      ],
+      "reviewNote": "1 Kings 22:42 names Jehoshaphat’s mother, daughter of Shilhi; 1 Chronicles 2:18 names Caleb’s wife. No explicit link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "azzur",
+      "recordIds": [
+        "azzur-father-of-hananiah",
+        "azzur-father-of-jaazaniah"
+      ],
+      "references": [
+        "Jeremiah 28:1",
+        "Ezekiel 11:1"
+      ],
+      "reviewNote": "Jeremiah 28:1 names Hananiah’s father; Ezekiel 11:1 names Jaazaniah’s father. Different children are not proof of different parents; unresolved.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "beeri",
+      "recordIds": [
+        "beeri-father-of-hosea",
+        "beeri-father-of-judith"
+      ],
+      "references": [
+        "Hosea 1:1",
+        "Genesis 26:34"
+      ],
+      "reviewNote": "Hosea 1:1 names Hosea’s father; Genesis 26:34 names Judith’s father. No explicit link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "bela",
+      "recordIds": [
+        "bela-king-of-edom",
+        "bela-son-of-benjamin"
+      ],
+      "references": [
+        "Genesis 36:32",
+        "Genesis 46:21"
+      ],
+      "reviewNote": "Genesis 36:32 names Bela son of Beor, king of Edom; Genesis 46:21 lists Bela among Benjamin’s sons. Different paternal contexts.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "beor",
+      "recordIds": [
+        "beor-father-of-balaam",
+        "beor-father-of-bela"
+      ],
+      "references": [
+        "Numbers 22:5",
+        "Deuteronomy 23:4",
+        "Genesis 36:32"
+      ],
+      "reviewNote": "Numbers 22:5 names Balaam’s father; Genesis 36:32 names Bela’s father. No explicit identity link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "bukki",
+      "recordIds": [
+        "bukki",
+        "bukki-ancestor-of-ezra"
+      ],
+      "references": [
+        "Numbers 34:22",
+        "Ezra 7:4"
+      ],
+      "reviewNote": "Numbers 34:22 names Bukki son of Jogli; Ezra 7:4 names Bukki in Ezra’s line, named as son of Abishua in the reverse genealogy. Keep separate.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "carmi",
+      "recordIds": [
+        "carmi-father-of-achan",
+        "carmi-son-of-reuben"
+      ],
+      "references": [
+        "Joshua 7:1",
+        "Genesis 46:9"
+      ],
+      "reviewNote": "Joshua 7:1 names Carmi in Achan’s Judahite line; Genesis 46:9 lists Carmi among Reuben’s sons. Keep separate textual lines.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "cush",
+      "recordIds": [
+        "cush-son-of-ham",
+        "cush-the-benjamite"
+      ],
+      "references": [
+        "Genesis 10:6",
+        "Psalms 7 (superscription)"
+      ],
+      "reviewNote": "Genesis 10:6 names Cush among Ham’s sons; Psalm 7 superscription identifies Cush as a Benjamite. Distinguish the superscription from numbered verse text; keep separate.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "cushi",
+      "recordIds": [
+        "cushi-ancestor-of-jehudi",
+        "cushi-father-of-zephaniah"
+      ],
+      "references": [
+        "Jeremiah 36:14",
+        "Zephaniah 1:1"
+      ],
+      "reviewNote": "Jeremiah 36:14 names Cushi in Jehudi’s ancestry; Zephaniah 1:1 names Cushi in Zephaniah’s ancestry. No explicit link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "darius",
+      "recordIds": [
+        "darius-king-in-haggai",
+        "darius-the-mede"
+      ],
+      "references": [
+        "Haggai 1:1",
+        "Daniel 5:31",
+        "Daniel 9:1"
+      ],
+      "reviewNote": "Haggai 1:1 names King Darius; Daniel 5:31 and 9:1 identify Darius the Mede. Do not identify historical rulers using external tradition.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "deborah",
+      "recordIds": [
+        "deborah-nurse-of-rebekah",
+        "deborah-prophetess"
+      ],
+      "references": [
+        "Genesis 35:8",
+        "Judges 4:4"
+      ],
+      "reviewNote": "Genesis 35:8 names Rebekah’s nurse; Judges 4:4 names the prophetess and wife of Lappidoth. Keep separate narrative contexts.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "dedan",
+      "recordIds": [
+        "dedan-son-of-jokshan",
+        "dedan-son-of-raamah"
+      ],
+      "references": [
+        "Genesis 25:3",
+        "Genesis 10:7"
+      ],
+      "reviewNote": "Genesis 25:3 names Dedan through Jokshan; Genesis 10:7 names Dedan through Raamah. Keep separate genealogical entries.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "demetrius",
+      "recordIds": [
+        "demetrius-in-3-john",
+        "demetrius-silversmith"
+      ],
+      "references": [
+        "3 John 1:12",
+        "Acts 19:24"
+      ],
+      "reviewNote": "3 John 1:12 commends Demetrius; Acts 19:24 names a silversmith. No explicit identity link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "eleazar",
+      "recordIds": [
+        "eleazar-in-matthew",
+        "eleazar-son-of-aaron"
+      ],
+      "references": [
+        "Matthew 1:15",
+        "Exodus 6:23",
+        "Exodus 6:25",
+        "Exodus 28:1",
+        "Ezra 7:5"
+      ],
+      "reviewNote": "Matthew 1:15 names Eleazar in its genealogy; Exodus 6:23 names Aaron’s son. Keep separate.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "eliab",
+      "recordIds": [
+        "eliab-son-of-helon",
+        "eliab-son-of-jesse",
+        "eliab-son-of-pallu"
+      ],
+      "references": [
+        "Numbers 1:9",
+        "1 Chronicles 2:13",
+        "Numbers 26:8",
+        "Numbers 26:9"
+      ],
+      "reviewNote": "Numbers 1:9 names Helon’s son; 1 Chronicles 2:13 names Jesse’s firstborn; Numbers 26:8-9 names Pallu’s son. Keep three paternal contexts separate.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "eliasaph",
+      "recordIds": [
+        "eliasaph-son-of-deuel",
+        "eliasaph-son-of-lael"
+      ],
+      "references": [
+        "Numbers 1:14",
+        "Numbers 3:24"
+      ],
+      "reviewNote": "Numbers 1:14 names Deuel’s son; Numbers 3:24 names Lael’s son. Different fathers and contexts.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "eliezer",
+      "recordIds": [
+        "eliezer-in-luke",
+        "eliezer-of-damascus",
+        "eliezer-son-of-moses"
+      ],
+      "references": [
+        "Luke 3:29",
+        "Genesis 15:2-4",
+        "Exodus 18:2",
+        "Exodus 18:3",
+        "Exodus 18:4",
+        "Exodus 18:5"
+      ],
+      "reviewNote": "Luke 3:29 lists Eliezer in the genealogy; Genesis 15:2-4 names Eliezer of Damascus; Exodus 18:2-4 names Moses’ son. No explicit identity link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "elihu",
+      "recordIds": [
+        "elihu-ancestor-of-samuel",
+        "elihu-son-of-barachel"
+      ],
+      "references": [
+        "1 Samuel 1:1",
+        "Job 32:2"
+      ],
+      "reviewNote": "1 Samuel 1:1 names Elihu in Elkanah’s ancestry; Job 32:2 names Elihu son of Barachel. Keep separate.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "eliphaz",
+      "recordIds": [
+        "eliphaz-son-of-esau",
+        "eliphaz-the-temanite"
+      ],
+      "references": [
+        "Genesis 36:4",
+        "Job 2:11"
+      ],
+      "reviewNote": "Genesis 36:4 names Esau’s son by Adah; Job 2:11 names Eliphaz the Temanite. A shared name or association with Teman does not establish identity.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "elishama",
+      "recordIds": [
+        "elishama",
+        "elishama-ancestor-of-ishmael",
+        "elishama-scribe-jeremiah"
+      ],
+      "references": [
+        "Numbers 1:10",
+        "Jeremiah 41:1",
+        "Jeremiah 36:12"
+      ],
+      "reviewNote": "Numbers 1:10 names Ammihud’s son; Jeremiah 41:1 names Elishama in Ishmael’s ancestry; Jeremiah 36:12 names a scribe. Do not equate the Jeremiah mentions without explicit evidence.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "elizaphan",
+      "recordIds": [
+        "elizaphan-son-of-parnach",
+        "elizaphan-son-of-uzziel"
+      ],
+      "references": [
+        "Numbers 34:25",
+        "Numbers 3:30"
+      ],
+      "reviewNote": "Numbers 34:25 names Parnach’s son; Numbers 3:30 names Uzziel’s son. Different paternal contexts.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "elkanah",
+      "recordIds": [
+        "elkanah-father-of-samuel",
+        "elkanah-son-of-korah"
+      ],
+      "references": [
+        "1 Samuel 1:1",
+        "1 Samuel 1:19",
+        "1 Samuel 1:20",
+        "Exodus 6:24"
+      ],
+      "reviewNote": "1 Samuel 1:1,19-20 names Samuel’s father; Exodus 6:24 lists Elkanah among Korah’s sons. Keep distinct entries; no automatic merging of genealogy sequences.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "elon",
+      "recordIds": [
+        "elon-son-of-zebulun",
+        "elon-the-hittite"
+      ],
+      "references": [
+        "Genesis 46:14",
+        "Genesis 26:34"
+      ],
+      "reviewNote": "Genesis 46:14 lists Elon among Zebulun’s sons; Genesis 26:34 names Elon the Hittite, father of Basemath. Keep separate contexts.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "er",
+      "recordIds": [
+        "er-in-luke",
+        "er-son-of-judah"
+      ],
+      "references": [
+        "Luke 3:28",
+        "Genesis 38:3"
+      ],
+      "reviewNote": "Luke 3:28 lists Er in the genealogy; Genesis 38:3 names Judah’s firstborn. No explicit identity link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "gamaliel",
+      "recordIds": [
+        "gamaliel",
+        "gamaliel-in-acts"
+      ],
+      "references": [
+        "Numbers 1:10",
+        "Acts 5:34",
+        "Acts 22:3"
+      ],
+      "reviewNote": "Numbers 1:10 names Pedahzur’s son; Acts 5:34 names a Pharisee and teacher, with Acts 22:3 linking him to Paul’s instruction. No explicit link to Numbers.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "gedaliah",
+      "recordIds": [
+        "gedaliah-ancestor-of-zephaniah",
+        "gedaliah-son-of-ahikam",
+        "gedaliah-son-of-pashhur"
+      ],
+      "references": [
+        "Zephaniah 1:1",
+        "Jeremiah 40:9",
+        "Jeremiah 40:14",
+        "Jeremiah 38:1"
+      ],
+      "reviewNote": "Zephaniah 1:1 names Gedaliah in the prophet’s ancestry; Jeremiah 40:9,14 names Ahikam’s son; Jeremiah 38:1 names Pashhur’s son. Keep three contexts; no automatic merge.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "gemariah",
+      "recordIds": [
+        "gemariah-son-of-hilkiah",
+        "gemariah-son-of-shaphan"
+      ],
+      "references": [
+        "Jeremiah 29:3",
+        "Jeremiah 36:10",
+        "Jeremiah 36:11"
+      ],
+      "reviewNote": "Jeremiah 29:3 names Hilkiah’s son; Jeremiah 36:10-11 names Shaphan’s son. Different stated fathers.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "gomer",
+      "recordIds": [
+        "gomer-son-of-japheth",
+        "gomer-wife-of-hosea"
+      ],
+      "references": [
+        "Genesis 10:2",
+        "Hosea 1:3"
+      ],
+      "reviewNote": "Genesis 10:2 lists Gomer among Japheth’s sons; Hosea 1:3 names Gomer daughter of Diblaim. Different stated family contexts.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "hadad",
+      "recordIds": [
+        "hadad-king-of-edom",
+        "hadad-son-of-ishmael"
+      ],
+      "references": [
+        "Genesis 36:35",
+        "Genesis 25:15",
+        "Genesis 25:16"
+      ],
+      "reviewNote": "Genesis 36:35 names Hadad son of Bedad; Genesis 25:15 lists Hadad among Ishmael’s sons. Keep separate entries.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "hanoch",
+      "recordIds": [
+        "hanoch-son-of-midian",
+        "hanoch-son-of-reuben"
+      ],
+      "references": [
+        "Genesis 25:4",
+        "Genesis 46:9"
+      ],
+      "reviewNote": "Genesis 25:4 lists Hanoch among Midian’s sons; Genesis 46:9 lists Hanoch among Reuben’s sons. Different paternal contexts.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "heber",
+      "recordIds": [
+        "heber-kenite",
+        "heber-son-of-beriah"
+      ],
+      "references": [
+        "Judges 4:17",
+        "Genesis 46:17"
+      ],
+      "reviewNote": "Judges 4:17 names Heber the Kenite; Genesis 46:17 lists Heber among Beriah’s sons. No explicit identity link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "heman",
+      "recordIds": [
+        "heman-musician",
+        "heman-son-of-lotan"
+      ],
+      "references": [
+        "1 Chronicles 25:4",
+        "Genesis 36:22"
+      ],
+      "reviewNote": "1 Chronicles 25:4 names Heman through his sons in the musical service; Genesis 36:22 names Heman among Lotan’s sons. No explicit identity link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "hepher",
+      "recordIds": [
+        "hepher-son-of-ashhur",
+        "hepher-son-of-gilead"
+      ],
+      "references": [
+        "1 Chronicles 4:6",
+        "Numbers 26:32"
+      ],
+      "reviewNote": "1 Chronicles 4:6 names Hepher among Naarah’s children by Ashhur; Numbers 26:32 names Hepher among Gilead’s sons. Keep separate.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "hori",
+      "recordIds": [
+        "hori-father-of-shaphat",
+        "hori-son-of-lotan"
+      ],
+      "references": [
+        "Numbers 13:5",
+        "Genesis 36:22"
+      ],
+      "reviewNote": "Numbers 13:5 names Shaphat’s father; Genesis 36:22 lists Hori among Lotan’s sons. No explicit link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "iddo",
+      "recordIds": [
+        "iddo-ancestor-of-zechariah",
+        "iddo-father-of-ahinadab"
+      ],
+      "references": [
+        "Zechariah 1:1",
+        "1 Kings 4:14"
+      ],
+      "reviewNote": "Zechariah 1:1 names Iddo in Zechariah’s ancestry; 1 Kings 4:14 names Ahinadab son of Iddo. No explicit link.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "ishmael",
+      "recordIds": [
+        "ishmael-son-of-abraham",
+        "ishmael-son-of-nethaniah"
+      ],
+      "references": [
+        "Genesis 16:15-16",
+        "Genesis 25:12-17",
+        "Jeremiah 40:8",
+        "Jeremiah 41:1"
+      ],
+      "reviewNote": "Genesis 16:15-16 names Abraham’s son by Hagar; Jeremiah 40:8 and 41:1 name Ishmael son of Nethaniah. Different fathers.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    },
+    {
+      "sharedName": "ishvi",
+      "recordIds": [
+        "ishvi-son-of-asher",
+        "ishvi-son-of-saul"
+      ],
+      "references": [
+        "Genesis 46:17",
+        "1 Samuel 14:49"
+      ],
+      "reviewNote": "Genesis 46:17 lists Ishvi among Asher’s sons; 1 Samuel 14:49 lists Ishvi among Saul’s sons. Different paternal contexts.",
+      "decision": "retain-separate-records-no-merge",
+      "reviewStatus": "in-review"
+    }
+  ],
+  "localAudit": {
+    "scope": {
+      "people": 1628,
+      "relationships": 1058,
+      "books": 66,
+      "referenceOccurrencesChecked": 3529,
+      "unconnectedPeople": 531,
+      "personReviewStatuses": {
+        "in-review": 1628
+      }
+    },
+    "findingCounts": {
+      "shared_name_or_alias": 175
+    }
+  },
+  "limitations": [
+    "Reconstructed prior import archives; not a fresh checkout.",
+    "Primary-name and alias absence does not prove unique identity across spelling variants. New records are named occurrences, not confirmed distinct people.",
+    "WEB research index used; NKJV and full-fidelity textual cross-check pending.",
+    "Not an exhaustive scan of Chronicles or all 66 books. No STEP descriptions or biographies used.",
+    "Shared-name notes distinguish cited contexts, not final identity decisions. No records merged or edited."
+  ]
+}

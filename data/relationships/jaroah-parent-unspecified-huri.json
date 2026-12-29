@@ -1,0 +1,14 @@
+{
+  "id": "jaroah-parent-unspecified-huri",
+  "fromPersonId": "jaroah",
+  "toPersonId": "huri",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 5:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

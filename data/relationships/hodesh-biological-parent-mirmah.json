@@ -1,0 +1,14 @@
+{
+  "id": "hodesh-biological-parent-mirmah",
+  "fromPersonId": "hodesh",
+  "toPersonId": "mirmah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "1 Chronicles 8:9-10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

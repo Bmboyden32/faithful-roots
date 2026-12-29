@@ -1,0 +1,14 @@
+{
+  "id": "izliah",
+  "name": "Izliah",
+  "sex": "male",
+  "scriptureReferences": [
+    "1 Chronicles 8:17-18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity reconciliation and NKJV verification remain pending."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "elpaal-parent-unspecified-misham",
+  "fromPersonId": "elpaal",
+  "toPersonId": "misham",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 8:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

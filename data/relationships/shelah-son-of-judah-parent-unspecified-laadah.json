@@ -1,0 +1,14 @@
+{
+  "id": "shelah-son-of-judah-parent-unspecified-laadah",
+  "fromPersonId": "shelah-son-of-judah",
+  "toPersonId": "laadah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

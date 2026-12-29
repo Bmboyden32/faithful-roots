@@ -1,0 +1,14 @@
+{
+  "id": "jaakobah",
+  "name": "Jaakobah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 4:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity reconciliation and NKJV verification remain pending."
+}

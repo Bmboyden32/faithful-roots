@@ -1,0 +1,14 @@
+{
+  "id": "ezrah-parent-unspecified-jalon",
+  "fromPersonId": "ezrah",
+  "toPersonId": "jalon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

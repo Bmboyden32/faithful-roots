@@ -1,0 +1,14 @@
+{
+  "id": "ulla-parent-unspecified-rizia",
+  "fromPersonId": "ulla",
+  "toPersonId": "rizia",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 7:39"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

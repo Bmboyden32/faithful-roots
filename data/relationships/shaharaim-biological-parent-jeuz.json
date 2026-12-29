@@ -1,0 +1,14 @@
+{
+  "id": "shaharaim-biological-parent-jeuz",
+  "fromPersonId": "shaharaim",
+  "toPersonId": "jeuz",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "1 Chronicles 8:8-10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

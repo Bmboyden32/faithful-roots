@@ -1,0 +1,14 @@
+{
+  "id": "bela-son-of-benjamin-parent-unspecified-huram",
+  "fromPersonId": "bela-son-of-benjamin",
+  "toPersonId": "huram",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 8:3-5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

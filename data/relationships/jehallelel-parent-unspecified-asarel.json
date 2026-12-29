@@ -1,0 +1,14 @@
+{
+  "id": "jehallelel-parent-unspecified-asarel",
+  "fromPersonId": "jehallelel",
+  "toPersonId": "asarel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

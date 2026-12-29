@@ -1,0 +1,14 @@
+{
+  "id": "eleasah-biological-parent-sismai",
+  "fromPersonId": "eleasah",
+  "toPersonId": "sismai",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "1 Chronicles 2:40"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

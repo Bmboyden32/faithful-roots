@@ -1,0 +1,14 @@
+{
+  "id": "shashak-parent-unspecified-ishpan",
+  "fromPersonId": "shashak",
+  "toPersonId": "ishpan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 8:22-25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

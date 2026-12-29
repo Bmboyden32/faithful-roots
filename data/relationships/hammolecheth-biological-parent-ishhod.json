@@ -1,0 +1,14 @@
+{
+  "id": "hammolecheth-biological-parent-ishhod",
+  "fromPersonId": "hammolecheth",
+  "toPersonId": "ishhod",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "1 Chronicles 7:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

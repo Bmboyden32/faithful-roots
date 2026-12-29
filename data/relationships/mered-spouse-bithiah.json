@@ -1,0 +1,14 @@
+{
+  "id": "mered-spouse-bithiah",
+  "fromPersonId": "mered",
+  "toPersonId": "bithiah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "1 Chronicles 4:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

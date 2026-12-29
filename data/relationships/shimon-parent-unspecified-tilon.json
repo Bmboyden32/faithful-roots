@@ -1,0 +1,14 @@
+{
+  "id": "shimon-parent-unspecified-tilon",
+  "fromPersonId": "shimon",
+  "toPersonId": "tilon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "izrahiah-parent-unspecified-isshiah",
+  "fromPersonId": "izrahiah",
+  "toPersonId": "isshiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 7:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

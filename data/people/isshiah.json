@@ -1,0 +1,14 @@
+{
+  "id": "isshiah",
+  "name": "Isshiah",
+  "sex": "male",
+  "scriptureReferences": [
+    "1 Chronicles 7:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity reconciliation and NKJV verification remain pending."
+}

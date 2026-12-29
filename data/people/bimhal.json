@@ -1,0 +1,14 @@
+{
+  "id": "bimhal",
+  "name": "Bimhal",
+  "sex": "male",
+  "scriptureReferences": [
+    "1 Chronicles 7:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity reconciliation and NKJV verification remain pending."
+}

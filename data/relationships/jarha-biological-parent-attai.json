@@ -1,0 +1,14 @@
+{
+  "id": "jarha-biological-parent-attai",
+  "fromPersonId": "jarha",
+  "toPersonId": "attai",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "1 Chronicles 2:34-35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "tola-son-of-issachar-parent-unspecified-ibsam",
+  "fromPersonId": "tola-son-of-issachar",
+  "toPersonId": "ibsam",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 7:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

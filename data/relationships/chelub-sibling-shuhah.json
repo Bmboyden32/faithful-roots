@@ -1,0 +1,14 @@
+{
+  "id": "chelub-sibling-shuhah",
+  "fromPersonId": "chelub",
+  "toPersonId": "shuhah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 4:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

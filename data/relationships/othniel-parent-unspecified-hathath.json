@@ -1,0 +1,14 @@
+{
+  "id": "othniel-parent-unspecified-hathath",
+  "fromPersonId": "othniel",
+  "toPersonId": "hathath",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

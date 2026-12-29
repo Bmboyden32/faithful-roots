@@ -1,0 +1,14 @@
+{
+  "id": "allon-parent-unspecified-shiphi",
+  "fromPersonId": "allon",
+  "toPersonId": "shiphi",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

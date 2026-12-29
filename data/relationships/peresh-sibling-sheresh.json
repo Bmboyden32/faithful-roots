@@ -1,0 +1,14 @@
+{
+  "id": "peresh-sibling-sheresh",
+  "fromPersonId": "peresh",
+  "toPersonId": "sheresh",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 7:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

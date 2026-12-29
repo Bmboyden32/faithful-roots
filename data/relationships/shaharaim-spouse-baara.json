@@ -1,0 +1,14 @@
+{
+  "id": "shaharaim-spouse-baara",
+  "fromPersonId": "shaharaim",
+  "toPersonId": "baara",
+  "type": "spouse",
+  "scriptureReferences": [
+    "1 Chronicles 8:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

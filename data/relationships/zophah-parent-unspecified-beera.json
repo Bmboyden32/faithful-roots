@@ -1,0 +1,14 @@
+{
+  "id": "zophah-parent-unspecified-beera",
+  "fromPersonId": "zophah",
+  "toPersonId": "beera",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 7:36-37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

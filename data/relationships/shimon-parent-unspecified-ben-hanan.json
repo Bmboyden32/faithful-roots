@@ -1,0 +1,14 @@
+{
+  "id": "shimon-parent-unspecified-ben-hanan",
+  "fromPersonId": "shimon",
+  "toPersonId": "ben-hanan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

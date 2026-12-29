@@ -1,0 +1,14 @@
+{
+  "id": "azel-sibling-eshek",
+  "fromPersonId": "azel",
+  "toPersonId": "eshek",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 8:38-39"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

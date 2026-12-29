@@ -1,0 +1,14 @@
+{
+  "id": "bela-son-of-benjamin-parent-unspecified-iri",
+  "fromPersonId": "bela-son-of-benjamin",
+  "toPersonId": "iri",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 7:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

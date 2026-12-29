@@ -1,0 +1,14 @@
+{
+  "id": "jehallelel-parent-unspecified-ziphah",
+  "fromPersonId": "jehallelel",
+  "toPersonId": "ziphah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

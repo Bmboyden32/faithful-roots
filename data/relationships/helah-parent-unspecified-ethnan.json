@@ -1,0 +1,14 @@
+{
+  "id": "helah-parent-unspecified-ethnan",
+  "fromPersonId": "helah",
+  "toPersonId": "ethnan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

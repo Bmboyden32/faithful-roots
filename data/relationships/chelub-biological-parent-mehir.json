@@ -1,0 +1,14 @@
+{
+  "id": "chelub-biological-parent-mehir",
+  "fromPersonId": "chelub",
+  "toPersonId": "mehir",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "1 Chronicles 4:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

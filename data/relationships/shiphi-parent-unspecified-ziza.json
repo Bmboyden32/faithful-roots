@@ -1,0 +1,14 @@
+{
+  "id": "shiphi-parent-unspecified-ziza",
+  "fromPersonId": "shiphi",
+  "toPersonId": "ziza",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

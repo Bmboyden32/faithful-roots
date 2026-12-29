@@ -1,0 +1,14 @@
+{
+  "id": "heber-son-of-beriah-biological-parent-hotham",
+  "fromPersonId": "heber-son-of-beriah",
+  "toPersonId": "hotham",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "1 Chronicles 7:31-32"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}
