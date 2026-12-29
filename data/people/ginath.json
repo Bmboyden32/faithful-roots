@@ -1,0 +1,13 @@
+{
+  "id": "ginath",
+  "name": "Ginath",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 16:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

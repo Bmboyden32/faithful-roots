@@ -1,0 +1,16 @@
+{
+  "id": "amaziah-king-of-judah-genealogical-predecessor-azariah-king-of-judah",
+  "fromPersonId": "amaziah-king-of-judah",
+  "toPersonId": "azariah-king-of-judah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 3:11",
+    "1 Chronicles 3:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Sequence explicitly recorded in 1 Chronicles 3; no generation reconstruction."
+}

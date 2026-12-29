@@ -1,0 +1,14 @@
+{
+  "id": "zebidah-biological-parent-jehoiakim",
+  "fromPersonId": "zebidah",
+  "toPersonId": "jehoiakim",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Kings 23:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

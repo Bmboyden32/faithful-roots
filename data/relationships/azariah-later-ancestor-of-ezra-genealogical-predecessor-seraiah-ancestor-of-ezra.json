@@ -1,0 +1,15 @@
+{
+  "id": "azariah-later-ancestor-of-ezra-genealogical-predecessor-seraiah-ancestor-of-ezra",
+  "fromPersonId": "azariah-later-ancestor-of-ezra",
+  "toPersonId": "seraiah-ancestor-of-ezra",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Ezra 7:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Explicit sequence in Ezra 7:1–5; no assumption about omitted generations."
+}

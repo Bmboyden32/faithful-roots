@@ -1,0 +1,14 @@
+{
+  "id": "zuph-genealogical-predecessor-tohu",
+  "fromPersonId": "zuph",
+  "toPersonId": "tohu",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Samuel 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "rahab",
+  "name": "Rahab",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Joshua 2:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

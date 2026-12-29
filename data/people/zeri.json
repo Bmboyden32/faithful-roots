@@ -1,0 +1,13 @@
+{
+  "id": "zeri",
+  "name": "Zeri",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 25:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

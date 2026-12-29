@@ -1,0 +1,13 @@
+{
+  "id": "jarha",
+  "name": "Jarha",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

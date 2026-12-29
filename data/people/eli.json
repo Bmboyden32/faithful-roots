@@ -1,0 +1,13 @@
+{
+  "id": "eli",
+  "name": "Eli",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Samuel 1:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

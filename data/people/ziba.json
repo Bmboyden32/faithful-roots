@@ -1,0 +1,13 @@
+{
+  "id": "ziba",
+  "name": "Ziba",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 9:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

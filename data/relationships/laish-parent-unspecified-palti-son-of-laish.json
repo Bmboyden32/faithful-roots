@@ -1,0 +1,14 @@
+{
+  "id": "laish-parent-unspecified-palti-son-of-laish",
+  "fromPersonId": "laish",
+  "toPersonId": "palti-son-of-laish",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Samuel 25:44"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

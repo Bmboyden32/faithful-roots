@@ -1,0 +1,13 @@
+{
+  "id": "jephthah",
+  "name": "Jephthah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 11:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

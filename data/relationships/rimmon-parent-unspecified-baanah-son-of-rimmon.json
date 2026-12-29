@@ -1,0 +1,14 @@
+{
+  "id": "rimmon-parent-unspecified-baanah-son-of-rimmon",
+  "fromPersonId": "rimmon",
+  "toPersonId": "baanah-son-of-rimmon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 4:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

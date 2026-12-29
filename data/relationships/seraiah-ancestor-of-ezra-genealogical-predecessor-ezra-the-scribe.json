@@ -1,0 +1,15 @@
+{
+  "id": "seraiah-ancestor-of-ezra-genealogical-predecessor-ezra-the-scribe",
+  "fromPersonId": "seraiah-ancestor-of-ezra",
+  "toPersonId": "ezra-the-scribe",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Ezra 7:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Explicit sequence in Ezra 7:1–5; no assumption about omitted generations."
+}

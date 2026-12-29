@@ -1,0 +1,14 @@
+{
+  "id": "naarah-parent-unspecified-haahashtari",
+  "fromPersonId": "naarah",
+  "toPersonId": "haahashtari",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

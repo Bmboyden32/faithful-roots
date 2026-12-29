@@ -1,0 +1,15 @@
+{
+  "id": "kish-father-of-saul-parent-unspecified-saul",
+  "fromPersonId": "kish-father-of-saul",
+  "toPersonId": "saul",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Samuel 9:1",
+    "1 Samuel 9:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

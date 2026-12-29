@@ -1,0 +1,14 @@
+{
+  "id": "nebat-parent-unspecified-jeroboam-son-of-nebat",
+  "fromPersonId": "nebat",
+  "toPersonId": "jeroboam-son-of-nebat",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 11:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

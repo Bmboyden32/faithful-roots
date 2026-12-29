@@ -1,0 +1,14 @@
+{
+  "id": "shammai-son-of-onam-parent-unspecified-abishur",
+  "fromPersonId": "shammai-son-of-onam",
+  "toPersonId": "abishur",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

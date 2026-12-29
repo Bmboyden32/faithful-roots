@@ -1,0 +1,15 @@
+{
+  "id": "abijah-son-of-rehoboam-genealogical-predecessor-asa-king-of-judah",
+  "fromPersonId": "abijah-son-of-rehoboam",
+  "toPersonId": "asa-king-of-judah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 3:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Sequence explicitly recorded in 1 Chronicles 3; no generation reconstruction."
+}

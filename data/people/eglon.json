@@ -1,0 +1,13 @@
+{
+  "id": "eglon",
+  "name": "Eglon",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 3:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

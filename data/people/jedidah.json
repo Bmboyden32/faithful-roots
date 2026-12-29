@@ -1,0 +1,13 @@
+{
+  "id": "jedidah",
+  "name": "Jedidah",
+  "sex": "female",
+  "scriptureReferences": [
+    "2 Kings 22:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

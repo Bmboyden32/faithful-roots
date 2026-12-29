@@ -1,0 +1,14 @@
+{
+  "id": "mordecai-of-esther-adoptive-parent-esther",
+  "fromPersonId": "mordecai-of-esther",
+  "toPersonId": "esther",
+  "type": "adoptive-parent",
+  "scriptureReferences": [
+    "Esther 2:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

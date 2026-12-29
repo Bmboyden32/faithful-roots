@@ -1,0 +1,16 @@
+{
+  "id": "amariah-ancestor-of-ezra-genealogical-predecessor-ahitub-ancestor-of-ezra",
+  "fromPersonId": "amariah-ancestor-of-ezra",
+  "toPersonId": "ahitub-ancestor-of-ezra",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Ezra 7:2",
+    "Ezra 7:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Explicit sequence in Ezra 7:1–5; no assumption about omitted generations."
+}

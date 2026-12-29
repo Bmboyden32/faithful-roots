@@ -1,0 +1,13 @@
+{
+  "id": "othniel",
+  "name": "Othniel",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Joshua 15:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

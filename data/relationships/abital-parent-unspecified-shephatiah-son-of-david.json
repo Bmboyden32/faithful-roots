@@ -1,0 +1,14 @@
+{
+  "id": "abital-parent-unspecified-shephatiah-son-of-david",
+  "fromPersonId": "abital",
+  "toPersonId": "shephatiah-son-of-david",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 3:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

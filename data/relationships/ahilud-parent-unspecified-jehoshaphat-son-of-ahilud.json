@@ -1,0 +1,14 @@
+{
+  "id": "ahilud-parent-unspecified-jehoshaphat-son-of-ahilud",
+  "fromPersonId": "ahilud",
+  "toPersonId": "jehoshaphat-son-of-ahilud",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 8:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

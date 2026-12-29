@@ -1,0 +1,14 @@
+{
+  "id": "baladan-parent-unspecified-berodach-baladan",
+  "fromPersonId": "baladan",
+  "toPersonId": "berodach-baladan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 20:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

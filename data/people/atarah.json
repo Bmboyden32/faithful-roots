@@ -1,0 +1,13 @@
+{
+  "id": "atarah",
+  "name": "Atarah",
+  "sex": "female",
+  "scriptureReferences": [
+    "1 Chronicles 2:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

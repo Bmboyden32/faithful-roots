@@ -1,0 +1,14 @@
+{
+  "id": "hammedatha-parent-unspecified-haman",
+  "fromPersonId": "hammedatha",
+  "toPersonId": "haman",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Esther 3:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

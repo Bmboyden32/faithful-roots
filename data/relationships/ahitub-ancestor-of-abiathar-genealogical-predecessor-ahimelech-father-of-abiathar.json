@@ -1,0 +1,14 @@
+{
+  "id": "ahitub-ancestor-of-abiathar-genealogical-predecessor-ahimelech-father-of-abiathar",
+  "fromPersonId": "ahitub-ancestor-of-abiathar",
+  "toPersonId": "ahimelech-father-of-abiathar",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Samuel 22:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

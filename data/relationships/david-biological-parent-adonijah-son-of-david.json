@@ -1,0 +1,15 @@
+{
+  "id": "david-biological-parent-adonijah-son-of-david",
+  "fromPersonId": "david",
+  "toPersonId": "adonijah-son-of-david",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Samuel 3:2",
+    "2 Samuel 3:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

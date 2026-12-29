@@ -1,0 +1,14 @@
+{
+  "id": "meshelemiah-parent-unspecified-zebadiah-son-of-meshelemiah",
+  "fromPersonId": "meshelemiah",
+  "toPersonId": "zebadiah-son-of-meshelemiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 26:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

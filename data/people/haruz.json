@@ -1,0 +1,13 @@
+{
+  "id": "haruz",
+  "name": "Haruz",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 21:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

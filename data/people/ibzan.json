@@ -1,0 +1,13 @@
+{
+  "id": "ibzan",
+  "name": "Ibzan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 12:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

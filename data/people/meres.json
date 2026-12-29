@@ -1,0 +1,13 @@
+{
+  "id": "meres",
+  "name": "Meres",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Esther 1:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

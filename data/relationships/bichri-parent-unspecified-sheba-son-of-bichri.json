@@ -1,0 +1,14 @@
+{
+  "id": "bichri-parent-unspecified-sheba-son-of-bichri",
+  "fromPersonId": "bichri",
+  "toPersonId": "sheba-son-of-bichri",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 20:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

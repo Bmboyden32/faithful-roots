@@ -1,0 +1,14 @@
+{
+  "id": "tabrimmon-genealogical-predecessor-ben-hadad-son-of-tabrimmon",
+  "fromPersonId": "tabrimmon",
+  "toPersonId": "ben-hadad-son-of-tabrimmon",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Kings 15:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

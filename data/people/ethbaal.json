@@ -1,0 +1,13 @@
+{
+  "id": "ethbaal",
+  "name": "Ethbaal",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 16:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

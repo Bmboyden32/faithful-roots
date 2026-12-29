@@ -1,0 +1,14 @@
+{
+  "id": "shaphat-father-of-elisha-parent-unspecified-elisha",
+  "fromPersonId": "shaphat-father-of-elisha",
+  "toPersonId": "elisha",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 19:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

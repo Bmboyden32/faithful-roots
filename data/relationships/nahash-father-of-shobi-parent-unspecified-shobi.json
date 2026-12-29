@@ -1,0 +1,14 @@
+{
+  "id": "nahash-father-of-shobi-parent-unspecified-shobi",
+  "fromPersonId": "nahash-father-of-shobi",
+  "toPersonId": "shobi",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 17:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

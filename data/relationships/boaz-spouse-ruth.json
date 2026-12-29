@@ -1,0 +1,14 @@
+{
+  "id": "boaz-spouse-ruth",
+  "fromPersonId": "boaz",
+  "toPersonId": "ruth",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Ruth 4:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

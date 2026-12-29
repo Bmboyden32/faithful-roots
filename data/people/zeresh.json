@@ -1,0 +1,13 @@
+{
+  "id": "zeresh",
+  "name": "Zeresh",
+  "sex": "female",
+  "scriptureReferences": [
+    "Esther 5:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

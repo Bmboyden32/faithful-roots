@@ -1,0 +1,13 @@
+{
+  "id": "haggai",
+  "name": "Haggai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 5:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

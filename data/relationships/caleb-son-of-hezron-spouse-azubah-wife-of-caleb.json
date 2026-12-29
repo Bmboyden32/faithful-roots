@@ -1,0 +1,14 @@
+{
+  "id": "caleb-son-of-hezron-spouse-azubah-wife-of-caleb",
+  "fromPersonId": "caleb-son-of-hezron",
+  "toPersonId": "azubah-wife-of-caleb",
+  "type": "spouse",
+  "scriptureReferences": [
+    "1 Chronicles 2:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

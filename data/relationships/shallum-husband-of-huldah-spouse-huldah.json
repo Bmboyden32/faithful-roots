@@ -1,0 +1,14 @@
+{
+  "id": "shallum-husband-of-huldah-spouse-huldah",
+  "fromPersonId": "shallum-husband-of-huldah",
+  "toPersonId": "huldah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "2 Kings 22:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

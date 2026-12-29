@@ -1,0 +1,13 @@
+{
+  "id": "conaniah",
+  "name": "Conaniah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Chronicles 31:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

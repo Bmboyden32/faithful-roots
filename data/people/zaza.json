@@ -1,0 +1,13 @@
+{
+  "id": "zaza",
+  "name": "Zaza",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

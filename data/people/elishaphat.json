@@ -1,0 +1,13 @@
+{
+  "id": "elishaphat",
+  "name": "Elishaphat",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Chronicles 23:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

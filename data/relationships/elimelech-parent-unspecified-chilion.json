@@ -1,0 +1,14 @@
+{
+  "id": "elimelech-parent-unspecified-chilion",
+  "fromPersonId": "elimelech",
+  "toPersonId": "chilion",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Ruth 1:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "abihail-wife-of-abishur-parent-unspecified-ahban",
+  "fromPersonId": "abihail-wife-of-abishur",
+  "toPersonId": "ahban",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

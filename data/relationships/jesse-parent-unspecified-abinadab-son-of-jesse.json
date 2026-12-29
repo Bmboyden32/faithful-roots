@@ -1,0 +1,16 @@
+{
+  "id": "jesse-parent-unspecified-abinadab-son-of-jesse",
+  "fromPersonId": "jesse",
+  "toPersonId": "abinadab-son-of-jesse",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:13",
+    "1 Chronicles 2:14",
+    "1 Chronicles 2:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

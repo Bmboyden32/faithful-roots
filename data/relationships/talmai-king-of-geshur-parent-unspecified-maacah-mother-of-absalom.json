@@ -1,0 +1,14 @@
+{
+  "id": "talmai-king-of-geshur-parent-unspecified-maacah-mother-of-absalom",
+  "fromPersonId": "talmai-king-of-geshur",
+  "toPersonId": "maacah-mother-of-absalom",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 3:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

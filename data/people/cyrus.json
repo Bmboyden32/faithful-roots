@@ -1,0 +1,13 @@
+{
+  "id": "cyrus",
+  "name": "Cyrus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Chronicles 36:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

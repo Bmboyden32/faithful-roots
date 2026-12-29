@@ -1,0 +1,13 @@
+{
+  "id": "ahijah-son-of-shisha",
+  "name": "Ahijah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 4:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

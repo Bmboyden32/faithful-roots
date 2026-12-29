@@ -1,0 +1,13 @@
+{
+  "id": "ibri",
+  "name": "Ibri",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 24:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

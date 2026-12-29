@@ -1,0 +1,13 @@
+{
+  "id": "shetharbozenai",
+  "name": "Shetharbozenai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 5:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "abinoam-parent-unspecified-barak",
+  "fromPersonId": "abinoam",
+  "toPersonId": "barak",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Judges 4:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "jeremiah-father-of-hamutal",
+  "name": "Jeremiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 23:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "gilalai",
+  "name": "Gilalai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 12:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

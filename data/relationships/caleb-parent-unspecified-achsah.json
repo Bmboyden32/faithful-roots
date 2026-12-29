@@ -1,0 +1,15 @@
+{
+  "id": "caleb-parent-unspecified-achsah",
+  "fromPersonId": "caleb",
+  "toPersonId": "achsah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Joshua 15:16",
+    "Joshua 15:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

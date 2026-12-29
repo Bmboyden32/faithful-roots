@@ -1,0 +1,14 @@
+{
+  "id": "shilhi-parent-unspecified-azubah-mother-of-jehoshaphat",
+  "fromPersonId": "shilhi",
+  "toPersonId": "azubah-mother-of-jehoshaphat",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 22:42"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

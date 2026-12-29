@@ -1,0 +1,13 @@
+{
+  "id": "meraiah",
+  "name": "Meraiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 12:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

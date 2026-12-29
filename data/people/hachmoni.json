@@ -1,0 +1,13 @@
+{
+  "id": "hachmoni",
+  "name": "Hachmoni",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 27:32"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

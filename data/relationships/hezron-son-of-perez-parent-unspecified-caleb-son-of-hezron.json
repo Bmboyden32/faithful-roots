@@ -1,0 +1,14 @@
+{
+  "id": "hezron-son-of-perez-parent-unspecified-caleb-son-of-hezron",
+  "fromPersonId": "hezron-son-of-perez",
+  "toPersonId": "caleb-son-of-hezron",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

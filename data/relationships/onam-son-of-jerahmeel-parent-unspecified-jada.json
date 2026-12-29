@@ -1,0 +1,14 @@
+{
+  "id": "onam-son-of-jerahmeel-parent-unspecified-jada",
+  "fromPersonId": "onam-son-of-jerahmeel",
+  "toPersonId": "jada",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

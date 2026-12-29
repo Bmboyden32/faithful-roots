@@ -1,0 +1,14 @@
+{
+  "id": "shisha-parent-unspecified-ahijah-son-of-shisha",
+  "fromPersonId": "shisha",
+  "toPersonId": "ahijah-son-of-shisha",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 4:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

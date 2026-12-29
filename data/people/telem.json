@@ -1,0 +1,13 @@
+{
+  "id": "telem",
+  "name": "Telem",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 10:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

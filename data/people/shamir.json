@@ -1,0 +1,13 @@
+{
+  "id": "shamir",
+  "name": "Shamir",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 24:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

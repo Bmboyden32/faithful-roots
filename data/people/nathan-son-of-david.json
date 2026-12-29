@@ -1,0 +1,13 @@
+{
+  "id": "nathan-son-of-david",
+  "name": "Nathan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 5:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "joiakim-parent-unspecified-eliashib-son-of-joiakim",
+  "fromPersonId": "joiakim",
+  "toPersonId": "eliashib-son-of-joiakim",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 12:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

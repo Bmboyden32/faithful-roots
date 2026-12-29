@@ -1,0 +1,14 @@
+{
+  "id": "saul-parent-unspecified-merab",
+  "fromPersonId": "saul",
+  "toPersonId": "merab",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Samuel 14:49"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

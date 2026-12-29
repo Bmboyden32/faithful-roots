@@ -1,0 +1,16 @@
+{
+  "id": "jesse-parent-unspecified-shimea-son-of-jesse",
+  "fromPersonId": "jesse",
+  "toPersonId": "shimea-son-of-jesse",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:13",
+    "1 Chronicles 2:14",
+    "1 Chronicles 2:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

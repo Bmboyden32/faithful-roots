@@ -1,0 +1,15 @@
+{
+  "id": "abigail-sister-of-zeruiah",
+  "name": "Abigail",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:16",
+    "1 Chronicles 2:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence is explicit; identity linkage to other records is not resolved. Do not count this as an independently established distinct person."
+}

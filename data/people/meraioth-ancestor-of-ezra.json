@@ -1,0 +1,13 @@
+{
+  "id": "meraioth-ancestor-of-ezra",
+  "name": "Meraioth",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 7:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

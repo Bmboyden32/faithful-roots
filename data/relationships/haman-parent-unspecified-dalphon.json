@@ -1,0 +1,17 @@
+{
+  "id": "haman-parent-unspecified-dalphon",
+  "fromPersonId": "haman",
+  "toPersonId": "dalphon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Esther 9:7",
+    "Esther 9:8",
+    "Esther 9:9",
+    "Esther 9:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "saul-biological-parent-mephibosheth-son-of-saul",
+  "fromPersonId": "saul",
+  "toPersonId": "mephibosheth-son-of-saul",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Samuel 21:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "sheshan-parent-unspecified-ahlai-child-of-sheshan",
+  "fromPersonId": "sheshan",
+  "toPersonId": "ahlai-child-of-sheshan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "kenaz-father-of-othniel-parent-unspecified-othniel",
+  "fromPersonId": "kenaz-father-of-othniel",
+  "toPersonId": "othniel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Joshua 15:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

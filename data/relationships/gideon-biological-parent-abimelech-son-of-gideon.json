@@ -1,0 +1,15 @@
+{
+  "id": "gideon-biological-parent-abimelech-son-of-gideon",
+  "fromPersonId": "gideon",
+  "toPersonId": "abimelech-son-of-gideon",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Judges 8:30",
+    "Judges 8:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

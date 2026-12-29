@@ -1,0 +1,13 @@
+{
+  "id": "adlai",
+  "name": "Adlai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 27:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "zerah-ancestor-of-achan-genealogical-predecessor-zabdi-ancestor-of-achan",
+  "fromPersonId": "zerah-ancestor-of-achan",
+  "toPersonId": "zabdi-ancestor-of-achan",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Joshua 7:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

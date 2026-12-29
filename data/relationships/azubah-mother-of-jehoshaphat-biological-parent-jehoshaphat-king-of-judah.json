@@ -1,0 +1,14 @@
+{
+  "id": "azubah-mother-of-jehoshaphat-biological-parent-jehoshaphat-king-of-judah",
+  "fromPersonId": "azubah-mother-of-jehoshaphat",
+  "toPersonId": "jehoshaphat-king-of-judah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "1 Kings 22:42"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

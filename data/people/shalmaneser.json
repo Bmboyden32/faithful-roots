@@ -1,0 +1,13 @@
+{
+  "id": "shalmaneser",
+  "name": "Shalmaneser",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 17:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

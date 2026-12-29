@@ -1,0 +1,18 @@
+{
+  "id": "gideon",
+  "name": "Gideon",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 6:11",
+    "Judges 6:32",
+    "Judges 8:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Jerub-Baal"
+  ]
+}

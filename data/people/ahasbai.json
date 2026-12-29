@@ -1,0 +1,13 @@
+{
+  "id": "ahasbai",
+  "name": "Ahasbai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 23:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

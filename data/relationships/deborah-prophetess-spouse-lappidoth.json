@@ -1,0 +1,14 @@
+{
+  "id": "deborah-prophetess-spouse-lappidoth",
+  "fromPersonId": "deborah-prophetess",
+  "toPersonId": "lappidoth",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Judges 4:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mordecai-of-esther",
+  "name": "Mordecai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Esther 2:5",
+    "Esther 2:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

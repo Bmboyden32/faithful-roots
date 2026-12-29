@@ -1,0 +1,13 @@
+{
+  "id": "jeroham-ancestor-of-samuel",
+  "name": "Jeroham",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Samuel 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

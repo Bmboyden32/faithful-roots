@@ -1,0 +1,13 @@
+{
+  "id": "asa-king-of-judah",
+  "name": "Asa",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 3:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

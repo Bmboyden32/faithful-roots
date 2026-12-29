@@ -1,0 +1,14 @@
+{
+  "id": "abishur-parent-unspecified-molid",
+  "fromPersonId": "abishur",
+  "toPersonId": "molid",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

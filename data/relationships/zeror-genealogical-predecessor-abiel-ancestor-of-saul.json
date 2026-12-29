@@ -1,0 +1,14 @@
+{
+  "id": "zeror-genealogical-predecessor-abiel-ancestor-of-saul",
+  "fromPersonId": "zeror",
+  "toPersonId": "abiel-ancestor-of-saul",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Samuel 9:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

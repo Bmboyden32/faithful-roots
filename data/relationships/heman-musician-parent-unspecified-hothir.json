@@ -1,0 +1,14 @@
+{
+  "id": "heman-musician-parent-unspecified-hothir",
+  "fromPersonId": "heman-musician",
+  "toPersonId": "hothir",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 25:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

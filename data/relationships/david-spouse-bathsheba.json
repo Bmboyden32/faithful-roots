@@ -1,0 +1,14 @@
+{
+  "id": "david-spouse-bathsheba",
+  "fromPersonId": "david",
+  "toPersonId": "bathsheba",
+  "type": "spouse",
+  "scriptureReferences": [
+    "2 Samuel 12:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

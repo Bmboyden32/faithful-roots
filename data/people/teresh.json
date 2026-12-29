@@ -1,0 +1,13 @@
+{
+  "id": "teresh",
+  "name": "Teresh",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Esther 2:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

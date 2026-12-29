@@ -1,0 +1,14 @@
+{
+  "id": "shisha-parent-unspecified-elihoreph",
+  "fromPersonId": "shisha",
+  "toPersonId": "elihoreph",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 4:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

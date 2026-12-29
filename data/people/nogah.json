@@ -1,0 +1,13 @@
+{
+  "id": "nogah",
+  "name": "Nogah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 3:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

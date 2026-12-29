@@ -1,0 +1,13 @@
+{
+  "id": "amittai",
+  "name": "Amittai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 14:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

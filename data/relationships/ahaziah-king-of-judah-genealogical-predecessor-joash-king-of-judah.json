@@ -1,0 +1,16 @@
+{
+  "id": "ahaziah-king-of-judah-genealogical-predecessor-joash-king-of-judah",
+  "fromPersonId": "ahaziah-king-of-judah",
+  "toPersonId": "joash-king-of-judah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 3:10",
+    "1 Chronicles 3:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Sequence explicitly recorded in 1 Chronicles 3; no generation reconstruction."
+}

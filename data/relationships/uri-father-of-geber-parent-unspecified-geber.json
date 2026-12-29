@@ -1,0 +1,14 @@
+{
+  "id": "uri-father-of-geber-parent-unspecified-geber",
+  "fromPersonId": "uri-father-of-geber",
+  "toPersonId": "geber",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 4:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

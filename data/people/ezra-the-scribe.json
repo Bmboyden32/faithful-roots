@@ -1,0 +1,13 @@
+{
+  "id": "ezra-the-scribe",
+  "name": "Ezra",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 7:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

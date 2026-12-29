@@ -1,0 +1,13 @@
+{
+  "id": "zeruah",
+  "name": "Zeruah",
+  "sex": "female",
+  "scriptureReferences": [
+    "1 Kings 11:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "solomon-parent-unspecified-taphath",
+  "fromPersonId": "solomon",
+  "toPersonId": "taphath",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 4:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

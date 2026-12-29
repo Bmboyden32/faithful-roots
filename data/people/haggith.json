@@ -1,0 +1,13 @@
+{
+  "id": "haggith",
+  "name": "Haggith",
+  "sex": "female",
+  "scriptureReferences": [
+    "2 Samuel 3:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

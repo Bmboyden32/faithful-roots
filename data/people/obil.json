@@ -1,0 +1,13 @@
+{
+  "id": "obil",
+  "name": "Obil",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 27:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

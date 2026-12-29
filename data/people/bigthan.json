@@ -1,0 +1,13 @@
+{
+  "id": "bigthan",
+  "name": "Bigthan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Esther 2:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

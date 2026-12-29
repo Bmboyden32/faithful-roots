@@ -1,0 +1,13 @@
+{
+  "id": "shamgar",
+  "name": "Shamgar",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 3:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

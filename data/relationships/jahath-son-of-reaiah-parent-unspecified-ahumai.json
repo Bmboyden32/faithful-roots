@@ -1,0 +1,14 @@
+{
+  "id": "jahath-son-of-reaiah-parent-unspecified-ahumai",
+  "fromPersonId": "jahath-son-of-reaiah",
+  "toPersonId": "ahumai",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

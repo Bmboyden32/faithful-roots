@@ -1,0 +1,13 @@
+{
+  "id": "sanballat",
+  "name": "Sanballat",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 2:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

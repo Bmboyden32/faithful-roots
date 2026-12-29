@@ -1,0 +1,14 @@
+{
+  "id": "mahlon",
+  "name": "Mahlon",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ruth 1:2",
+    "Ruth 4:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

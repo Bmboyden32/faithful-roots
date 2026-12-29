@@ -1,0 +1,13 @@
+{
+  "id": "hadadezer",
+  "name": "Hadadezer",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 8:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

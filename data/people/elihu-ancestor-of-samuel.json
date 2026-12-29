@@ -1,0 +1,13 @@
+{
+  "id": "elihu-ancestor-of-samuel",
+  "name": "Elihu",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Samuel 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

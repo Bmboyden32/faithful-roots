@@ -1,0 +1,14 @@
+{
+  "id": "david-spouse-abigail-wife-of-nabal",
+  "fromPersonId": "david",
+  "toPersonId": "abigail-wife-of-nabal",
+  "type": "spouse",
+  "scriptureReferences": [
+    "1 Samuel 25:42"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

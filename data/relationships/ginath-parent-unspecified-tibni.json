@@ -1,0 +1,14 @@
+{
+  "id": "ginath-parent-unspecified-tibni",
+  "fromPersonId": "ginath",
+  "toPersonId": "tibni",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 16:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

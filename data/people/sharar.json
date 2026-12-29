@@ -1,0 +1,13 @@
+{
+  "id": "sharar",
+  "name": "Sharar",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 23:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

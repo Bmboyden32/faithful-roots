@@ -1,0 +1,13 @@
+{
+  "id": "helah",
+  "name": "Helah",
+  "sex": "female",
+  "scriptureReferences": [
+    "1 Chronicles 4:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

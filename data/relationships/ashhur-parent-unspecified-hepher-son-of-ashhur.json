@@ -1,0 +1,15 @@
+{
+  "id": "ashhur-parent-unspecified-hepher-son-of-ashhur",
+  "fromPersonId": "ashhur",
+  "toPersonId": "hepher-son-of-ashhur",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:5",
+    "1 Chronicles 4:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

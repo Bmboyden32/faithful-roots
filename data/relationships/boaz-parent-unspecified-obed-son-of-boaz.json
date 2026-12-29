@@ -1,0 +1,14 @@
+{
+  "id": "boaz-parent-unspecified-obed-son-of-boaz",
+  "fromPersonId": "boaz",
+  "toPersonId": "obed-son-of-boaz",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Ruth 4:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

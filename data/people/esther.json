@@ -1,0 +1,16 @@
+{
+  "id": "esther",
+  "name": "Esther",
+  "sex": "female",
+  "scriptureReferences": [
+    "Esther 2:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Hadassah"
+  ]
+}

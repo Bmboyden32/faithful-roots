@@ -1,0 +1,13 @@
+{
+  "id": "ozem-son-of-jesse",
+  "name": "Ozem",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

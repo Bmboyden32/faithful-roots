@@ -1,0 +1,13 @@
+{
+  "id": "hegai",
+  "name": "Hegai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Esther 2:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

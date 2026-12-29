@@ -1,0 +1,13 @@
+{
+  "id": "sismai",
+  "name": "Sismai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:40"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

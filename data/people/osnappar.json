@@ -1,0 +1,13 @@
+{
+  "id": "osnappar",
+  "name": "Osnappar",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 4:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

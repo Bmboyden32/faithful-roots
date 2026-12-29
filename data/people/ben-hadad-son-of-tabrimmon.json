@@ -1,0 +1,13 @@
+{
+  "id": "ben-hadad-son-of-tabrimmon",
+  "name": "Ben Hadad",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 15:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

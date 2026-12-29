@@ -1,0 +1,13 @@
+{
+  "id": "nebuchadnezzar",
+  "name": "Nebuchadnezzar",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 24:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

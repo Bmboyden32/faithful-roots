@@ -1,0 +1,13 @@
+{
+  "id": "hiel",
+  "name": "Hiel",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 16:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

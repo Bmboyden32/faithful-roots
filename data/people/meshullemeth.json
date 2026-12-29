@@ -1,0 +1,13 @@
+{
+  "id": "meshullemeth",
+  "name": "Meshullemeth",
+  "sex": "female",
+  "scriptureReferences": [
+    "2 Kings 21:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

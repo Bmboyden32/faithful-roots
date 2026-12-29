@@ -1,0 +1,14 @@
+{
+  "id": "bathsheba-biological-parent-solomon",
+  "fromPersonId": "bathsheba",
+  "toPersonId": "solomon",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Samuel 12:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

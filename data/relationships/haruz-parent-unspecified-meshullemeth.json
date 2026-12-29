@@ -1,0 +1,14 @@
+{
+  "id": "haruz-parent-unspecified-meshullemeth",
+  "fromPersonId": "haruz",
+  "toPersonId": "meshullemeth",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 21:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

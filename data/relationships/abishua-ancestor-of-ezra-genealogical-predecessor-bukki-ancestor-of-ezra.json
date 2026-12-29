@@ -1,0 +1,16 @@
+{
+  "id": "abishua-ancestor-of-ezra-genealogical-predecessor-bukki-ancestor-of-ezra",
+  "fromPersonId": "abishua-ancestor-of-ezra",
+  "toPersonId": "bukki-ancestor-of-ezra",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Ezra 7:4",
+    "Ezra 7:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Explicit sequence in Ezra 7:1–5; no assumption about omitted generations."
+}

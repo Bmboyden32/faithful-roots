@@ -1,0 +1,14 @@
+{
+  "id": "ahimaaz-father-of-ahinoam-parent-unspecified-ahinoam-wife-of-saul",
+  "fromPersonId": "ahimaaz-father-of-ahinoam",
+  "toPersonId": "ahinoam-wife-of-saul",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Samuel 14:50"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

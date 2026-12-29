@@ -1,0 +1,15 @@
+{
+  "id": "ahitub-ancestor-of-ezra-genealogical-predecessor-zadok-ancestor-of-ezra",
+  "fromPersonId": "ahitub-ancestor-of-ezra",
+  "toPersonId": "zadok-ancestor-of-ezra",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Ezra 7:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Explicit sequence in Ezra 7:1–5; no assumption about omitted generations."
+}

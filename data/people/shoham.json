@@ -1,0 +1,13 @@
+{
+  "id": "shoham",
+  "name": "Shoham",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 24:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

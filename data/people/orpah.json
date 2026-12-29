@@ -1,0 +1,13 @@
+{
+  "id": "orpah",
+  "name": "Orpah",
+  "sex": "female",
+  "scriptureReferences": [
+    "Ruth 1:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

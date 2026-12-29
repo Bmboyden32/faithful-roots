@@ -1,0 +1,13 @@
+{
+  "id": "peninnah",
+  "name": "Peninnah",
+  "sex": "female",
+  "scriptureReferences": [
+    "1 Samuel 1:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

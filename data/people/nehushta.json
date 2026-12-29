@@ -1,0 +1,13 @@
+{
+  "id": "nehushta",
+  "name": "Nehushta",
+  "sex": "female",
+  "scriptureReferences": [
+    "2 Kings 24:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

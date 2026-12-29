@@ -1,0 +1,13 @@
+{
+  "id": "jecoliah",
+  "name": "Jecoliah",
+  "sex": "female",
+  "scriptureReferences": [
+    "2 Kings 15:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

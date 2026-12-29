@@ -1,0 +1,14 @@
+{
+  "id": "jeshua-father-of-joiakim-parent-unspecified-joiakim",
+  "fromPersonId": "jeshua-father-of-joiakim",
+  "toPersonId": "joiakim",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 12:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ishi-son-of-appaim-parent-unspecified-sheshan",
+  "fromPersonId": "ishi-son-of-appaim",
+  "toPersonId": "sheshan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

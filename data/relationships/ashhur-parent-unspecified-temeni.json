@@ -1,0 +1,15 @@
+{
+  "id": "ashhur-parent-unspecified-temeni",
+  "fromPersonId": "ashhur",
+  "toPersonId": "temeni",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:5",
+    "1 Chronicles 4:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

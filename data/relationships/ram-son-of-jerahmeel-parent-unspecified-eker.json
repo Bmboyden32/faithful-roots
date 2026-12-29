@@ -1,0 +1,14 @@
+{
+  "id": "ram-son-of-jerahmeel-parent-unspecified-eker",
+  "fromPersonId": "ram-son-of-jerahmeel",
+  "toPersonId": "eker",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

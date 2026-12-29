@@ -1,0 +1,14 @@
+{
+  "id": "shomer-parent-of-jehozabad-parent-unspecified-jehozabad-son-of-shomer",
+  "fromPersonId": "shomer-parent-of-jehozabad",
+  "toPersonId": "jehozabad-son-of-shomer",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 12:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

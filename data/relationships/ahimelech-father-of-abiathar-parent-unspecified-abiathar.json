@@ -1,0 +1,14 @@
+{
+  "id": "ahimelech-father-of-abiathar-parent-unspecified-abiathar",
+  "fromPersonId": "ahimelech-father-of-abiathar",
+  "toPersonId": "abiathar",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Samuel 22:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "meraioth-ancestor-of-ezra-genealogical-predecessor-azariah-earlier-ancestor-of-ezra",
+  "fromPersonId": "meraioth-ancestor-of-ezra",
+  "toPersonId": "azariah-earlier-ancestor-of-ezra",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Ezra 7:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Explicit sequence in Ezra 7:1–5; no assumption about omitted generations."
+}

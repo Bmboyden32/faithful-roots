@@ -1,0 +1,15 @@
+{
+  "id": "amminadab-father-of-elisheba-genealogical-predecessor-nahshon",
+  "fromPersonId": "amminadab-father-of-elisheba",
+  "toPersonId": "nahshon",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Ruth 4:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Explicitly recorded in the genealogy in Ruth 4:18–22."
+}

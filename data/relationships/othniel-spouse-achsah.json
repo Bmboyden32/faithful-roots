@@ -1,0 +1,14 @@
+{
+  "id": "othniel-spouse-achsah",
+  "fromPersonId": "othniel",
+  "toPersonId": "achsah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Joshua 15:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

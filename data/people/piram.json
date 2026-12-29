@@ -1,0 +1,13 @@
+{
+  "id": "piram",
+  "name": "Piram",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Joshua 10:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

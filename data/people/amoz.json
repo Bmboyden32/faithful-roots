@@ -1,0 +1,13 @@
+{
+  "id": "amoz",
+  "name": "Amoz",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 19:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "jesher",
+  "name": "Jesher",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

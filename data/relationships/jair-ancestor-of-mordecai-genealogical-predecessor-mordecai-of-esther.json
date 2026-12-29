@@ -1,0 +1,14 @@
+{
+  "id": "jair-ancestor-of-mordecai-genealogical-predecessor-mordecai-of-esther",
+  "fromPersonId": "jair-ancestor-of-mordecai",
+  "toPersonId": "mordecai-of-esther",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Esther 2:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

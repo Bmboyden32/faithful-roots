@@ -1,0 +1,13 @@
+{
+  "id": "bidkar",
+  "name": "Bidkar",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 9:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

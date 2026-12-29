@@ -1,0 +1,15 @@
+{
+  "id": "josiah-king-of-judah",
+  "name": "Josiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 3:14",
+    "1 Chronicles 3:15",
+    "2 Kings 22:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

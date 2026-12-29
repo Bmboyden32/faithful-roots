@@ -1,0 +1,13 @@
+{
+  "id": "oren",
+  "name": "Oren",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

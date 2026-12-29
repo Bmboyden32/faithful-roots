@@ -1,0 +1,13 @@
+{
+  "id": "geshem-the-arabian",
+  "name": "Geshem",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 2:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

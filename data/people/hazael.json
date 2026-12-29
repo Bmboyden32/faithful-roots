@@ -1,0 +1,13 @@
+{
+  "id": "hazael",
+  "name": "Hazael",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 19:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "jozacar",
+  "name": "Jozacar",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 12:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

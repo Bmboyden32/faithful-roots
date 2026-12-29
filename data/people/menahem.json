@@ -1,0 +1,14 @@
+{
+  "id": "menahem",
+  "name": "Menahem",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 15:14",
+    "2 Kings 15:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

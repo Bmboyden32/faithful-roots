@@ -1,0 +1,14 @@
+{
+  "id": "amon-king-of-judah",
+  "name": "Amon",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 3:14",
+    "2 Kings 21:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

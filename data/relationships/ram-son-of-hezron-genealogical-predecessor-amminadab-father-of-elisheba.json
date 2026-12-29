@@ -1,0 +1,15 @@
+{
+  "id": "ram-son-of-hezron-genealogical-predecessor-amminadab-father-of-elisheba",
+  "fromPersonId": "ram-son-of-hezron",
+  "toPersonId": "amminadab-father-of-elisheba",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Ruth 4:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Explicitly recorded in the genealogy in Ruth 4:18–22."
+}

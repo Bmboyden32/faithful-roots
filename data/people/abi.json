@@ -1,0 +1,13 @@
+{
+  "id": "abi",
+  "name": "Abi",
+  "sex": "female",
+  "scriptureReferences": [
+    "2 Kings 18:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

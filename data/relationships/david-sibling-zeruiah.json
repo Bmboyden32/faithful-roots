@@ -1,0 +1,15 @@
+{
+  "id": "david-sibling-zeruiah",
+  "fromPersonId": "david",
+  "toPersonId": "zeruiah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 2:15",
+    "1 Chronicles 2:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

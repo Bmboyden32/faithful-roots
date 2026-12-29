@@ -1,0 +1,13 @@
+{
+  "id": "genubath",
+  "name": "Genubath",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 11:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "eliada-father-of-rezon",
+  "name": "Eliada",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 11:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

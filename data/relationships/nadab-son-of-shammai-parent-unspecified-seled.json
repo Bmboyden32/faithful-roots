@@ -1,0 +1,14 @@
+{
+  "id": "nadab-son-of-shammai-parent-unspecified-seled",
+  "fromPersonId": "nadab-son-of-shammai",
+  "toPersonId": "seled",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

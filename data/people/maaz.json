@@ -1,0 +1,13 @@
+{
+  "id": "maaz",
+  "name": "Maaz",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

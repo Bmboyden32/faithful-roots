@@ -1,0 +1,14 @@
+{
+  "id": "maacah-mother-of-absalom-parent-unspecified-absalom",
+  "fromPersonId": "maacah-mother-of-absalom",
+  "toPersonId": "absalom",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 3:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

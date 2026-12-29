@@ -1,0 +1,13 @@
+{
+  "id": "seled",
+  "name": "Seled",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

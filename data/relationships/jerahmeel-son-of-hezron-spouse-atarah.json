@@ -1,0 +1,14 @@
+{
+  "id": "jerahmeel-son-of-hezron-spouse-atarah",
+  "fromPersonId": "jerahmeel-son-of-hezron",
+  "toPersonId": "atarah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "1 Chronicles 2:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

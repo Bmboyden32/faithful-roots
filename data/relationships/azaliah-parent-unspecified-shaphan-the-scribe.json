@@ -1,0 +1,14 @@
+{
+  "id": "azaliah-parent-unspecified-shaphan-the-scribe",
+  "fromPersonId": "azaliah",
+  "toPersonId": "shaphan-the-scribe",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 22:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

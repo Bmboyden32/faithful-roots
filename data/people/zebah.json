@@ -1,0 +1,13 @@
+{
+  "id": "zebah",
+  "name": "Zebah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 8:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

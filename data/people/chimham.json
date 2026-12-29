@@ -1,0 +1,13 @@
+{
+  "id": "chimham",
+  "name": "Chimham",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 19:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

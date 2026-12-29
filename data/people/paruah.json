@@ -1,0 +1,13 @@
+{
+  "id": "paruah",
+  "name": "Paruah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 4:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

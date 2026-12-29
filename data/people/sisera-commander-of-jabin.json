@@ -1,0 +1,13 @@
+{
+  "id": "sisera-commander-of-jabin",
+  "name": "Sisera",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 4:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "jabin-king-of-hazor-judges",
+  "name": "Jabin",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 4:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

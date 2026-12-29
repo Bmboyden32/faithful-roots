@@ -1,0 +1,13 @@
+{
+  "id": "maoch",
+  "name": "Maoch",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Samuel 27:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

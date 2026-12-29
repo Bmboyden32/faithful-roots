@@ -1,0 +1,13 @@
+{
+  "id": "elijah",
+  "name": "Elijah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 17:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

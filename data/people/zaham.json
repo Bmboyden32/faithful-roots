@@ -1,0 +1,13 @@
+{
+  "id": "zaham",
+  "name": "Zaham",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Chronicles 11:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

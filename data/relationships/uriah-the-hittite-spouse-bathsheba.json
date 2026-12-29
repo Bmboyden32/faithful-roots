@@ -1,0 +1,14 @@
+{
+  "id": "uriah-the-hittite-spouse-bathsheba",
+  "fromPersonId": "uriah-the-hittite",
+  "toPersonId": "bathsheba",
+  "type": "spouse",
+  "scriptureReferences": [
+    "2 Samuel 11:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

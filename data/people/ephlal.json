@@ -1,0 +1,13 @@
+{
+  "id": "ephlal",
+  "name": "Ephlal",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

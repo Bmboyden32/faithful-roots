@@ -1,0 +1,13 @@
+{
+  "id": "temeni",
+  "name": "Temeni",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 4:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

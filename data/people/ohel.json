@@ -1,0 +1,13 @@
+{
+  "id": "ohel",
+  "name": "Ohel",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 3:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

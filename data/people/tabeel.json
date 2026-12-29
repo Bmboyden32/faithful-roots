@@ -1,0 +1,13 @@
+{
+  "id": "tabeel",
+  "name": "Tabeel",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 4:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

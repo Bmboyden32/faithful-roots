@@ -1,0 +1,13 @@
+{
+  "id": "mispar",
+  "name": "Mispar",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 2:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

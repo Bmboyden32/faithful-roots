@@ -1,0 +1,13 @@
+{
+  "id": "othni",
+  "name": "Othni",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 26:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

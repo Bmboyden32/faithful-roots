@@ -1,0 +1,13 @@
+{
+  "id": "barzillai-father-of-adriel",
+  "name": "Barzillai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 21:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

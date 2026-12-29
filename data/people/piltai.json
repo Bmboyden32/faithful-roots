@@ -1,0 +1,13 @@
+{
+  "id": "piltai",
+  "name": "Piltai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 12:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

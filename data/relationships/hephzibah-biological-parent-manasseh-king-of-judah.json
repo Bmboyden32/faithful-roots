@@ -1,0 +1,14 @@
+{
+  "id": "hephzibah-biological-parent-manasseh-king-of-judah",
+  "fromPersonId": "hephzibah",
+  "toPersonId": "manasseh-king-of-judah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Kings 21:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

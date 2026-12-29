@@ -1,0 +1,13 @@
+{
+  "id": "bakbukiah",
+  "name": "Bakbukiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 11:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "hathach",
+  "name": "Hathach",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Esther 4:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

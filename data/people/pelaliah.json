@@ -1,0 +1,13 @@
+{
+  "id": "pelaliah",
+  "name": "Pelaliah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 11:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

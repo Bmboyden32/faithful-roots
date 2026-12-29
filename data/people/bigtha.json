@@ -1,0 +1,13 @@
+{
+  "id": "bigtha",
+  "name": "Bigtha",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Esther 1:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

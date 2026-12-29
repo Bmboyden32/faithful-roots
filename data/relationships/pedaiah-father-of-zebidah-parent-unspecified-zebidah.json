@@ -1,0 +1,14 @@
+{
+  "id": "pedaiah-father-of-zebidah-parent-unspecified-zebidah",
+  "fromPersonId": "pedaiah-father-of-zebidah",
+  "toPersonId": "zebidah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 23:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

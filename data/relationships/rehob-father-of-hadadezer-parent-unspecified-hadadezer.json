@@ -1,0 +1,14 @@
+{
+  "id": "rehob-father-of-hadadezer-parent-unspecified-hadadezer",
+  "fromPersonId": "rehob-father-of-hadadezer",
+  "toPersonId": "hadadezer",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 8:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "david-biological-parent-ithream",
+  "fromPersonId": "david",
+  "toPersonId": "ithream",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Samuel 3:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

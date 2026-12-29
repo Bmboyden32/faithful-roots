@@ -1,0 +1,14 @@
+{
+  "id": "naarah-parent-unspecified-hepher-son-of-ashhur",
+  "fromPersonId": "naarah",
+  "toPersonId": "hepher-son-of-ashhur",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

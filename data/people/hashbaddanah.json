@@ -1,0 +1,13 @@
+{
+  "id": "hashbaddanah",
+  "name": "Hashbaddanah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 8:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

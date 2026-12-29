@@ -1,0 +1,14 @@
+{
+  "id": "saul-parent-unspecified-malchishua",
+  "fromPersonId": "saul",
+  "toPersonId": "malchishua",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Samuel 14:49"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

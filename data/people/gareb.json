@@ -1,0 +1,13 @@
+{
+  "id": "gareb",
+  "name": "Gareb",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 23:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

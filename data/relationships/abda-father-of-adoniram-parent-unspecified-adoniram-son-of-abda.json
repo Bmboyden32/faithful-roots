@@ -1,0 +1,14 @@
+{
+  "id": "abda-father-of-adoniram-parent-unspecified-adoniram-son-of-abda",
+  "fromPersonId": "abda-father-of-adoniram",
+  "toPersonId": "adoniram-son-of-abda",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 4:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

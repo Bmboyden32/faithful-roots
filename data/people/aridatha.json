@@ -1,0 +1,13 @@
+{
+  "id": "aridatha",
+  "name": "Aridatha",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Esther 9:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

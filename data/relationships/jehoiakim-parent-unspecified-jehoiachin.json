@@ -1,0 +1,14 @@
+{
+  "id": "jehoiakim-parent-unspecified-jehoiachin",
+  "fromPersonId": "jehoiakim",
+  "toPersonId": "jehoiachin",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 24:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "geshan",
+  "name": "Geshan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:47"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

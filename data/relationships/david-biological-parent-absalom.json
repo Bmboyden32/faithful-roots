@@ -1,0 +1,15 @@
+{
+  "id": "david-biological-parent-absalom",
+  "fromPersonId": "david",
+  "toPersonId": "absalom",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Samuel 3:2",
+    "2 Samuel 3:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

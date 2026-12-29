@@ -1,0 +1,14 @@
+{
+  "id": "ebed-father-of-gaal-parent-unspecified-gaal",
+  "fromPersonId": "ebed-father-of-gaal",
+  "toPersonId": "gaal",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Judges 9:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

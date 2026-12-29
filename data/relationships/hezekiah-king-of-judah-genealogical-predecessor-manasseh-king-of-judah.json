@@ -1,0 +1,16 @@
+{
+  "id": "hezekiah-king-of-judah-genealogical-predecessor-manasseh-king-of-judah",
+  "fromPersonId": "hezekiah-king-of-judah",
+  "toPersonId": "manasseh-king-of-judah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 3:12",
+    "1 Chronicles 3:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Sequence explicitly recorded in 1 Chronicles 3; no generation reconstruction."
+}

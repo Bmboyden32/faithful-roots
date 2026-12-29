@@ -1,0 +1,13 @@
+{
+  "id": "ammizabad",
+  "name": "Ammizabad",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 27:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

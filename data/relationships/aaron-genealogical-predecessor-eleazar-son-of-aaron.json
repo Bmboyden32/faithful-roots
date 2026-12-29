@@ -1,0 +1,15 @@
+{
+  "id": "aaron-genealogical-predecessor-eleazar-son-of-aaron",
+  "fromPersonId": "aaron",
+  "toPersonId": "eleazar-son-of-aaron",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Ezra 7:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Explicit sequence in Ezra 7:1–5; no assumption about omitted generations."
+}

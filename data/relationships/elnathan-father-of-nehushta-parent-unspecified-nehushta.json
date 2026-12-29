@@ -1,0 +1,14 @@
+{
+  "id": "elnathan-father-of-nehushta-parent-unspecified-nehushta",
+  "fromPersonId": "elnathan-father-of-nehushta",
+  "toPersonId": "nehushta",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 24:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

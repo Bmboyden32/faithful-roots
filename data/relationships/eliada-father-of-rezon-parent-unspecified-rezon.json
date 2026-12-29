@@ -1,0 +1,14 @@
+{
+  "id": "eliada-father-of-rezon-parent-unspecified-rezon",
+  "fromPersonId": "eliada-father-of-rezon",
+  "toPersonId": "rezon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 11:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

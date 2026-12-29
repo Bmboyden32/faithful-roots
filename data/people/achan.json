@@ -1,0 +1,13 @@
+{
+  "id": "achan",
+  "name": "Achan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Joshua 7:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

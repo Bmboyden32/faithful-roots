@@ -1,0 +1,14 @@
+{
+  "id": "nehushta-biological-parent-jehoiachin",
+  "fromPersonId": "nehushta",
+  "toPersonId": "jehoiachin",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Kings 24:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

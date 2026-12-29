@@ -1,0 +1,15 @@
+{
+  "id": "hezron-son-of-perez-parent-unspecified-jerahmeel-son-of-hezron",
+  "fromPersonId": "hezron-son-of-perez",
+  "toPersonId": "jerahmeel-son-of-hezron",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:5",
+    "1 Chronicles 2:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

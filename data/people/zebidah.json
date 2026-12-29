@@ -1,0 +1,13 @@
+{
+  "id": "zebidah",
+  "name": "Zebidah",
+  "sex": "female",
+  "scriptureReferences": [
+    "2 Kings 23:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

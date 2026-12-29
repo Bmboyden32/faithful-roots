@@ -1,0 +1,13 @@
+{
+  "id": "gehazi",
+  "name": "Gehazi",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 4:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

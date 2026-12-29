@@ -1,0 +1,16 @@
+{
+  "id": "ruth-biological-parent-obed-son-of-boaz",
+  "fromPersonId": "ruth",
+  "toPersonId": "obed-son-of-boaz",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Ruth 4:13",
+    "Ruth 4:15",
+    "Ruth 4:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

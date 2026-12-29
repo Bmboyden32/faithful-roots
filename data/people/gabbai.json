@@ -1,0 +1,13 @@
+{
+  "id": "gabbai",
+  "name": "Gabbai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 11:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

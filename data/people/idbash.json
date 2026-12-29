@@ -1,0 +1,13 @@
+{
+  "id": "idbash",
+  "name": "Idbash",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 4:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

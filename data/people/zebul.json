@@ -1,0 +1,13 @@
+{
+  "id": "zebul",
+  "name": "Zebul",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 9:28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

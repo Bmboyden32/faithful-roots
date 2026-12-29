@@ -1,0 +1,13 @@
+{
+  "id": "eliathah",
+  "name": "Eliathah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 25:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

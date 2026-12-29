@@ -1,0 +1,14 @@
+{
+  "id": "adaiah-father-of-jedidah-parent-unspecified-jedidah",
+  "fromPersonId": "adaiah-father-of-jedidah",
+  "toPersonId": "jedidah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 22:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

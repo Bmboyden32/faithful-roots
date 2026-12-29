@@ -1,0 +1,13 @@
+{
+  "id": "asharelah",
+  "name": "Asharelah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 25:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

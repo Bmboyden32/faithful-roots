@@ -1,0 +1,14 @@
+{
+  "id": "david-spouse-michal",
+  "fromPersonId": "david",
+  "toPersonId": "michal",
+  "type": "spouse",
+  "scriptureReferences": [
+    "1 Samuel 25:44"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

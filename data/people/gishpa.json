@@ -1,0 +1,13 @@
+{
+  "id": "gishpa",
+  "name": "Gishpa",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 11:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

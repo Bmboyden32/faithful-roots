@@ -1,0 +1,13 @@
+{
+  "id": "athaiah",
+  "name": "Athaiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 11:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

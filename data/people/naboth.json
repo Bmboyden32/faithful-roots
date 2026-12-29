@@ -1,0 +1,13 @@
+{
+  "id": "naboth",
+  "name": "Naboth",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 21:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

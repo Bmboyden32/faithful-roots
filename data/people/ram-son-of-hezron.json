@@ -1,0 +1,15 @@
+{
+  "id": "ram-son-of-hezron",
+  "name": "Ram",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ruth 4:19",
+    "1 Chronicles 2:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence is explicit; identity linkage to other records is not resolved. Do not count this as an independently established distinct person."
+}

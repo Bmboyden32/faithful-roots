@@ -1,0 +1,13 @@
+{
+  "id": "tobiah-the-ammonite",
+  "name": "Tobiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 2:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

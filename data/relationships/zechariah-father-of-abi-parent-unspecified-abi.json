@@ -1,0 +1,14 @@
+{
+  "id": "zechariah-father-of-abi-parent-unspecified-abi",
+  "fromPersonId": "zechariah-father-of-abi",
+  "toPersonId": "abi",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 18:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

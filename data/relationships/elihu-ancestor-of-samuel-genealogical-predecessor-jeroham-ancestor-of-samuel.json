@@ -1,0 +1,14 @@
+{
+  "id": "elihu-ancestor-of-samuel-genealogical-predecessor-jeroham-ancestor-of-samuel",
+  "fromPersonId": "elihu-ancestor-of-samuel",
+  "toPersonId": "jeroham-ancestor-of-samuel",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Samuel 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

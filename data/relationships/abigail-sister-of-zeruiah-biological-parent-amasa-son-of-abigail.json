@@ -1,0 +1,14 @@
+{
+  "id": "abigail-sister-of-zeruiah-biological-parent-amasa-son-of-abigail",
+  "fromPersonId": "abigail-sister-of-zeruiah",
+  "toPersonId": "amasa-son-of-abigail",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "1 Chronicles 2:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

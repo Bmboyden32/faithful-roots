@@ -1,0 +1,13 @@
+{
+  "id": "hanani-brother-of-nehemiah",
+  "name": "Hanani",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 1:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

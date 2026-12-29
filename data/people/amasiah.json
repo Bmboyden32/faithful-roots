@@ -1,0 +1,13 @@
+{
+  "id": "amasiah",
+  "name": "Amasiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Chronicles 17:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

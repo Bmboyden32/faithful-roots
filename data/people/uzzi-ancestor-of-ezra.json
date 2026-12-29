@@ -1,0 +1,13 @@
+{
+  "id": "uzzi-ancestor-of-ezra",
+  "name": "Uzzi",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 7:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

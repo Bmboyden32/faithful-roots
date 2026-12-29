@@ -1,0 +1,14 @@
+{
+  "id": "heber-kenite-spouse-jael",
+  "fromPersonId": "heber-kenite",
+  "toPersonId": "jael",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Judges 4:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

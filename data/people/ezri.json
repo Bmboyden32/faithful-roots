@@ -1,0 +1,13 @@
+{
+  "id": "ezri",
+  "name": "Ezri",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 27:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

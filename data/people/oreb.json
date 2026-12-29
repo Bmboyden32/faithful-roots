@@ -1,0 +1,13 @@
+{
+  "id": "oreb",
+  "name": "Oreb",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 7:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

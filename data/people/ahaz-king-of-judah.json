@@ -1,0 +1,13 @@
+{
+  "id": "ahaz-king-of-judah",
+  "name": "Ahaz",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 3:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

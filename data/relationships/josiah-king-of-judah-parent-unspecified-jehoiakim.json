@@ -1,0 +1,15 @@
+{
+  "id": "josiah-king-of-judah-parent-unspecified-jehoiakim",
+  "fromPersonId": "josiah-king-of-judah",
+  "toPersonId": "jehoiakim",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 3:14",
+    "1 Chronicles 3:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

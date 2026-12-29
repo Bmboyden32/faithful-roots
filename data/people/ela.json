@@ -1,0 +1,13 @@
+{
+  "id": "ela",
+  "name": "Ela",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 4:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

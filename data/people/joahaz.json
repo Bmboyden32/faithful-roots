@@ -1,0 +1,13 @@
+{
+  "id": "joahaz",
+  "name": "Joahaz",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Chronicles 34:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

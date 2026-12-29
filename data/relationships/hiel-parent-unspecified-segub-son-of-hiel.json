@@ -1,0 +1,14 @@
+{
+  "id": "hiel-parent-unspecified-segub-son-of-hiel",
+  "fromPersonId": "hiel",
+  "toPersonId": "segub-son-of-hiel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 16:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

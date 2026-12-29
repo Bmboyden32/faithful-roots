@@ -1,0 +1,13 @@
+{
+  "id": "jahzeiah",
+  "name": "Jahzeiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 10:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

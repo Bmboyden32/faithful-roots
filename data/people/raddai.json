@@ -1,0 +1,13 @@
+{
+  "id": "raddai",
+  "name": "Raddai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

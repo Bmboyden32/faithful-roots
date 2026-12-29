@@ -1,0 +1,13 @@
+{
+  "id": "amnon-son-of-david",
+  "name": "Amnon",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 3:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

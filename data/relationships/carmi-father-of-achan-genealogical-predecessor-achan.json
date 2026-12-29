@@ -1,0 +1,14 @@
+{
+  "id": "carmi-father-of-achan-genealogical-predecessor-achan",
+  "fromPersonId": "carmi-father-of-achan",
+  "toPersonId": "achan",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Joshua 7:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

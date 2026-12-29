@@ -1,0 +1,14 @@
+{
+  "id": "shimei-ancestor-of-mordecai-genealogical-predecessor-jair-ancestor-of-mordecai",
+  "fromPersonId": "shimei-ancestor-of-mordecai",
+  "toPersonId": "jair-ancestor-of-mordecai",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Esther 2:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

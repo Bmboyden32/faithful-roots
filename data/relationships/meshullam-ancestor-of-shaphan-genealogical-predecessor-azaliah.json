@@ -1,0 +1,14 @@
+{
+  "id": "meshullam-ancestor-of-shaphan-genealogical-predecessor-azaliah",
+  "fromPersonId": "meshullam-ancestor-of-shaphan",
+  "toPersonId": "azaliah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "2 Kings 22:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

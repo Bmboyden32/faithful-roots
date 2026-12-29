@@ -1,0 +1,13 @@
+{
+  "id": "hazaiah",
+  "name": "Hazaiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 11:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

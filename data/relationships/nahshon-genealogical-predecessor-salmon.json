@@ -1,0 +1,15 @@
+{
+  "id": "nahshon-genealogical-predecessor-salmon",
+  "fromPersonId": "nahshon",
+  "toPersonId": "salmon",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Ruth 4:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Explicitly recorded in the genealogy in Ruth 4:18–22."
+}

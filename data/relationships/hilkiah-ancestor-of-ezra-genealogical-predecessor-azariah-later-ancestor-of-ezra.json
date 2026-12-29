@@ -1,0 +1,15 @@
+{
+  "id": "hilkiah-ancestor-of-ezra-genealogical-predecessor-azariah-later-ancestor-of-ezra",
+  "fromPersonId": "hilkiah-ancestor-of-ezra",
+  "toPersonId": "azariah-later-ancestor-of-ezra",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Ezra 7:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Explicit sequence in Ezra 7:1–5; no assumption about omitted generations."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "hushai",
+  "name": "Hushai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 15:32"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

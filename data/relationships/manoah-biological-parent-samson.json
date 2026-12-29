@@ -1,0 +1,16 @@
+{
+  "id": "manoah-biological-parent-samson",
+  "fromPersonId": "manoah",
+  "toPersonId": "samson",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Judges 13:2",
+    "Judges 13:21",
+    "Judges 13:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "doeg",
+  "name": "Doeg",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Samuel 21:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

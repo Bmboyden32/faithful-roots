@@ -1,0 +1,13 @@
+{
+  "id": "rei",
+  "name": "Rei",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 1:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

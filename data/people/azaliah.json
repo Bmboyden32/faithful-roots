@@ -1,0 +1,13 @@
+{
+  "id": "azaliah",
+  "name": "Azaliah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 22:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

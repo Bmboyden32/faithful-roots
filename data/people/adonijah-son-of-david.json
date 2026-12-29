@@ -1,0 +1,13 @@
+{
+  "id": "adonijah-son-of-david",
+  "name": "Adonijah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 3:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

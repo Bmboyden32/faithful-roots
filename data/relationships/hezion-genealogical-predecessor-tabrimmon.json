@@ -1,0 +1,14 @@
+{
+  "id": "hezion-genealogical-predecessor-tabrimmon",
+  "fromPersonId": "hezion",
+  "toPersonId": "tabrimmon",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Kings 15:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

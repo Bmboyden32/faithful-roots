@@ -1,0 +1,13 @@
+{
+  "id": "zabud",
+  "name": "Zabud",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 4:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

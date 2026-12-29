@@ -1,0 +1,13 @@
+{
+  "id": "chileab",
+  "name": "Chileab",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 3:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

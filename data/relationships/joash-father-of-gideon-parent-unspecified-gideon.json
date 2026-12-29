@@ -1,0 +1,14 @@
+{
+  "id": "joash-father-of-gideon-parent-unspecified-gideon",
+  "fromPersonId": "joash-father-of-gideon",
+  "toPersonId": "gideon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Judges 6:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

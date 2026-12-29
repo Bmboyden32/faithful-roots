@@ -1,0 +1,14 @@
+{
+  "id": "abishur",
+  "name": "Abishur",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:28",
+    "1 Chronicles 2:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

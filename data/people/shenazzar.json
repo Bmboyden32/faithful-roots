@@ -1,0 +1,13 @@
+{
+  "id": "shenazzar",
+  "name": "Shenazzar",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 3:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

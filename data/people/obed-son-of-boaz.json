@@ -1,0 +1,15 @@
+{
+  "id": "obed-son-of-boaz",
+  "name": "Obed",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ruth 4:17",
+    "Ruth 4:21",
+    "Ruth 4:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

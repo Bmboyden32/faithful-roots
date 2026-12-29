@@ -1,0 +1,13 @@
+{
+  "id": "tahpenes",
+  "name": "Tahpenes",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 11:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

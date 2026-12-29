@@ -1,0 +1,13 @@
+{
+  "id": "mallothi",
+  "name": "Mallothi",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 25:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

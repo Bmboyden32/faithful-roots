@@ -1,0 +1,14 @@
+{
+  "id": "saul-biological-parent-armoni",
+  "fromPersonId": "saul",
+  "toPersonId": "armoni",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Samuel 21:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

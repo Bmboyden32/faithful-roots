@@ -1,0 +1,14 @@
+{
+  "id": "ahab-king-of-israel",
+  "name": "Ahab",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 16:29",
+    "1 Kings 16:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

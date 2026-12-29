@@ -1,0 +1,13 @@
+{
+  "id": "bichri",
+  "name": "Bichri",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 20:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

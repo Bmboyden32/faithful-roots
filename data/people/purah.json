@@ -1,0 +1,13 @@
+{
+  "id": "purah",
+  "name": "Purah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 7:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

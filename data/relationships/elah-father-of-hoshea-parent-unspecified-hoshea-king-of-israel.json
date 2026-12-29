@@ -1,0 +1,14 @@
+{
+  "id": "elah-father-of-hoshea-parent-unspecified-hoshea-king-of-israel",
+  "fromPersonId": "elah-father-of-hoshea",
+  "toPersonId": "hoshea-king-of-israel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 17:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

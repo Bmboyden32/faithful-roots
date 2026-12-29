@@ -1,0 +1,13 @@
+{
+  "id": "tanhumeth",
+  "name": "Tanhumeth",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 25:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

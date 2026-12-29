@@ -1,0 +1,13 @@
+{
+  "id": "sallu-son-of-meshullam",
+  "name": "Sallu",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 11:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

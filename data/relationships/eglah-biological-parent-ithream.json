@@ -1,0 +1,14 @@
+{
+  "id": "eglah-biological-parent-ithream",
+  "fromPersonId": "eglah",
+  "toPersonId": "ithream",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Samuel 3:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

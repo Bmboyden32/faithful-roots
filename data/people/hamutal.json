@@ -1,0 +1,13 @@
+{
+  "id": "hamutal",
+  "name": "Hamutal",
+  "sex": "female",
+  "scriptureReferences": [
+    "2 Kings 23:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

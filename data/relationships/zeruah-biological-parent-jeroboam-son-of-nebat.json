@@ -1,0 +1,14 @@
+{
+  "id": "zeruah-biological-parent-jeroboam-son-of-nebat",
+  "fromPersonId": "zeruah",
+  "toPersonId": "jeroboam-son-of-nebat",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "1 Kings 11:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "saul-parent-unspecified-ishvi-son-of-saul",
+  "fromPersonId": "saul",
+  "toPersonId": "ishvi-son-of-saul",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Samuel 14:49"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

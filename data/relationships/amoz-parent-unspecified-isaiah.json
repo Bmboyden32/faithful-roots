@@ -1,0 +1,14 @@
+{
+  "id": "amoz-parent-unspecified-isaiah",
+  "fromPersonId": "amoz",
+  "toPersonId": "isaiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 19:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

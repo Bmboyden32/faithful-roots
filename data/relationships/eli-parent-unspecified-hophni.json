@@ -1,0 +1,14 @@
+{
+  "id": "eli-parent-unspecified-hophni",
+  "fromPersonId": "eli",
+  "toPersonId": "hophni",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Samuel 1:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

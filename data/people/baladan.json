@@ -1,0 +1,13 @@
+{
+  "id": "baladan",
+  "name": "Baladan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 20:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

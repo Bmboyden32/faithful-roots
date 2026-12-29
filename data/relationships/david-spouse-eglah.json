@@ -1,0 +1,14 @@
+{
+  "id": "david-spouse-eglah",
+  "fromPersonId": "david",
+  "toPersonId": "eglah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "2 Samuel 3:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

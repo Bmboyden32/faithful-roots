@@ -1,0 +1,14 @@
+{
+  "id": "abishai-sibling-joab-son-of-zeruiah",
+  "fromPersonId": "abishai",
+  "toPersonId": "joab-son-of-zeruiah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Samuel 26:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

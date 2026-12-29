@@ -1,0 +1,13 @@
+{
+  "id": "shishak",
+  "name": "Shishak",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 11:40"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "elimelech-parent-unspecified-mahlon",
+  "fromPersonId": "elimelech",
+  "toPersonId": "mahlon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Ruth 1:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

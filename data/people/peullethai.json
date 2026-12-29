@@ -1,0 +1,13 @@
+{
+  "id": "peullethai",
+  "name": "Peullethai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 26:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

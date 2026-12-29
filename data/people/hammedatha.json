@@ -1,0 +1,13 @@
+{
+  "id": "hammedatha",
+  "name": "Hammedatha",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Esther 3:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

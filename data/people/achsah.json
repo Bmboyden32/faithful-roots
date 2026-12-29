@@ -1,0 +1,14 @@
+{
+  "id": "achsah",
+  "name": "Achsah",
+  "sex": "female",
+  "scriptureReferences": [
+    "Joshua 15:16",
+    "Joshua 15:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

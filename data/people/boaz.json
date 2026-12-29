@@ -1,0 +1,15 @@
+{
+  "id": "boaz",
+  "name": "Boaz",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ruth 2:1",
+    "Ruth 4:13",
+    "Ruth 4:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "tobadonijah",
+  "name": "Tobadonijah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Chronicles 17:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

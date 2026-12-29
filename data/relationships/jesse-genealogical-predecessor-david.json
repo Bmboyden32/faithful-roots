@@ -1,0 +1,15 @@
+{
+  "id": "jesse-genealogical-predecessor-david",
+  "fromPersonId": "jesse",
+  "toPersonId": "david",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Ruth 4:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Explicitly recorded in the genealogy in Ruth 4:18–22."
+}

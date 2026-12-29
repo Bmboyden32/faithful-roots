@@ -1,0 +1,14 @@
+{
+  "id": "meshelemiah-parent-unspecified-jathniel",
+  "fromPersonId": "meshelemiah",
+  "toPersonId": "jathniel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 26:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

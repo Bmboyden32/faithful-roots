@@ -1,0 +1,14 @@
+{
+  "id": "rehoboam",
+  "name": "Rehoboam",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 11:43",
+    "1 Chronicles 3:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

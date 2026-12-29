@@ -1,0 +1,16 @@
+{
+  "id": "jehoshaphat-king-of-judah-genealogical-predecessor-joram-king-of-judah",
+  "fromPersonId": "jehoshaphat-king-of-judah",
+  "toPersonId": "joram-king-of-judah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 3:10",
+    "1 Chronicles 3:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Sequence explicitly recorded in 1 Chronicles 3; no generation reconstruction."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "phinehas-son-of-eleazar-genealogical-predecessor-abishua-ancestor-of-ezra",
+  "fromPersonId": "phinehas-son-of-eleazar",
+  "toPersonId": "abishua-ancestor-of-ezra",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Ezra 7:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Explicit sequence in Ezra 7:1–5; no assumption about omitted generations."
+}

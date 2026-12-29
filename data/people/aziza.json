@@ -1,0 +1,13 @@
+{
+  "id": "aziza",
+  "name": "Aziza",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 10:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

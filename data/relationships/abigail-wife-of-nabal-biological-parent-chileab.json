@@ -1,0 +1,14 @@
+{
+  "id": "abigail-wife-of-nabal-biological-parent-chileab",
+  "fromPersonId": "abigail-wife-of-nabal",
+  "toPersonId": "chileab",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Samuel 3:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

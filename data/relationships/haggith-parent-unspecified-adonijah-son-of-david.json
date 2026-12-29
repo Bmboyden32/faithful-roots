@@ -1,0 +1,14 @@
+{
+  "id": "haggith-parent-unspecified-adonijah-son-of-david",
+  "fromPersonId": "haggith",
+  "toPersonId": "adonijah-son-of-david",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 3:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

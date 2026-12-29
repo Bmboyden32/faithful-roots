@@ -1,0 +1,13 @@
+{
+  "id": "gamul",
+  "name": "Gamul",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 24:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "shobi",
+  "name": "Shobi",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 17:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

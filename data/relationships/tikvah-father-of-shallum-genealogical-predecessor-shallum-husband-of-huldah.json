@@ -1,0 +1,14 @@
+{
+  "id": "tikvah-father-of-shallum-genealogical-predecessor-shallum-husband-of-huldah",
+  "fromPersonId": "tikvah-father-of-shallum",
+  "toPersonId": "shallum-husband-of-huldah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "2 Kings 22:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

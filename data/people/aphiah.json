@@ -1,0 +1,13 @@
+{
+  "id": "aphiah",
+  "name": "Aphiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Samuel 9:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

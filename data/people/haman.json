@@ -1,0 +1,15 @@
+{
+  "id": "haman",
+  "name": "Haman",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Esther 3:1",
+    "Esther 5:10",
+    "Esther 9:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

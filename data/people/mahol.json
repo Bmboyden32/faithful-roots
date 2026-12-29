@@ -1,0 +1,13 @@
+{
+  "id": "mahol",
+  "name": "Mahol",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 4:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

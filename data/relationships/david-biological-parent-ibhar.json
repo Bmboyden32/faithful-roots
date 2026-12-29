@@ -1,0 +1,16 @@
+{
+  "id": "david-biological-parent-ibhar",
+  "fromPersonId": "david",
+  "toPersonId": "ibhar",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Samuel 5:13",
+    "2 Samuel 5:14",
+    "2 Samuel 5:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

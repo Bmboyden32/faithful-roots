@@ -1,0 +1,14 @@
+{
+  "id": "jeremiah-father-of-hamutal-parent-unspecified-hamutal",
+  "fromPersonId": "jeremiah-father-of-hamutal",
+  "toPersonId": "hamutal",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 23:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

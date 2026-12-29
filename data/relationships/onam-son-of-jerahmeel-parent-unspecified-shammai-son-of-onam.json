@@ -1,0 +1,14 @@
+{
+  "id": "onam-son-of-jerahmeel-parent-unspecified-shammai-son-of-onam",
+  "fromPersonId": "onam-son-of-jerahmeel",
+  "toPersonId": "shammai-son-of-onam",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

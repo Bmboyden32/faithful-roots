@@ -1,0 +1,13 @@
+{
+  "id": "abishai",
+  "name": "Abishai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Samuel 26:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

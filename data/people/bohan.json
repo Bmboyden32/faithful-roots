@@ -1,0 +1,13 @@
+{
+  "id": "bohan",
+  "name": "Bohan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Joshua 15:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

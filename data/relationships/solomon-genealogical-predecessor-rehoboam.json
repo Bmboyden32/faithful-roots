@@ -1,0 +1,15 @@
+{
+  "id": "solomon-genealogical-predecessor-rehoboam",
+  "fromPersonId": "solomon",
+  "toPersonId": "rehoboam",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 3:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Sequence explicitly recorded in 1 Chronicles 3; no generation reconstruction."
+}

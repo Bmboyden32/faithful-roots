@@ -1,0 +1,13 @@
+{
+  "id": "pekah",
+  "name": "Pekah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 15:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

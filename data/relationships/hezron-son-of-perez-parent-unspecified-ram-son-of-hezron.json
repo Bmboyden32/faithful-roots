@@ -1,0 +1,14 @@
+{
+  "id": "hezron-son-of-perez-parent-unspecified-ram-son-of-hezron",
+  "fromPersonId": "hezron-son-of-perez",
+  "toPersonId": "ram-son-of-hezron",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

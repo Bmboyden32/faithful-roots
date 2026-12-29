@@ -1,0 +1,15 @@
+{
+  "id": "gideon-parent-unspecified-jotham-son-of-gideon",
+  "fromPersonId": "gideon",
+  "toPersonId": "jotham-son-of-gideon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Judges 9:5",
+    "Judges 6:32"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

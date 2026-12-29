@@ -1,0 +1,13 @@
+{
+  "id": "taphath",
+  "name": "Taphath",
+  "sex": "female",
+  "scriptureReferences": [
+    "1 Kings 4:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

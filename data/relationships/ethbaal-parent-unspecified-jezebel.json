@@ -1,0 +1,14 @@
+{
+  "id": "ethbaal-parent-unspecified-jezebel",
+  "fromPersonId": "ethbaal",
+  "toPersonId": "jezebel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 16:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

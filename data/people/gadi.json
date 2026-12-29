@@ -1,0 +1,13 @@
+{
+  "id": "gadi",
+  "name": "Gadi",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 15:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

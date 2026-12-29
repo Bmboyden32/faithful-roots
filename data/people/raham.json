@@ -1,0 +1,13 @@
+{
+  "id": "raham",
+  "name": "Raham",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:44"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

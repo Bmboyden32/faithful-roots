@@ -1,0 +1,14 @@
+{
+  "id": "ashhur-spouse-helah",
+  "fromPersonId": "ashhur",
+  "toPersonId": "helah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "1 Chronicles 4:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "zeruiah-parent-unspecified-joab-son-of-zeruiah",
+  "fromPersonId": "zeruiah",
+  "toPersonId": "joab-son-of-zeruiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 8:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

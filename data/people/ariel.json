@@ -1,0 +1,13 @@
+{
+  "id": "ariel",
+  "name": "Ariel",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 8:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

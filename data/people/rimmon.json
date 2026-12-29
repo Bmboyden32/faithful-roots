@@ -1,0 +1,13 @@
+{
+  "id": "rimmon",
+  "name": "Rimmon",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 4:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "jehoiakim-parent-unspecified-zedekiah-son-of-jehoiakim",
+  "fromPersonId": "jehoiakim",
+  "toPersonId": "zedekiah-son-of-jehoiakim",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 3:15",
+    "1 Chronicles 3:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "shimeath-parent-unspecified-jozacar",
+  "fromPersonId": "shimeath",
+  "toPersonId": "jozacar",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 12:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

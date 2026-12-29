@@ -1,0 +1,14 @@
+{
+  "id": "harhas-genealogical-predecessor-tikvah-father-of-shallum",
+  "fromPersonId": "harhas",
+  "toPersonId": "tikvah-father-of-shallum",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "2 Kings 22:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

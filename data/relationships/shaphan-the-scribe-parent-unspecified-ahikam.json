@@ -1,0 +1,14 @@
+{
+  "id": "shaphan-the-scribe-parent-unspecified-ahikam",
+  "fromPersonId": "shaphan-the-scribe",
+  "toPersonId": "ahikam",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 22:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

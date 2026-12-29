@@ -1,0 +1,13 @@
+{
+  "id": "jehuel",
+  "name": "Jehuel",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Chronicles 29:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

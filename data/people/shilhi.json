@@ -1,0 +1,13 @@
+{
+  "id": "shilhi",
+  "name": "Shilhi",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 22:42"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

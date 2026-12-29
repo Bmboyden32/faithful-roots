@@ -1,0 +1,16 @@
+{
+  "id": "solomon",
+  "name": "Solomon",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 5:14",
+    "1 Chronicles 3:10",
+    "1 Kings 4:11",
+    "2 Samuel 12:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

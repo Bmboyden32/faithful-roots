@@ -1,0 +1,13 @@
+{
+  "id": "ahithophel",
+  "name": "Ahithophel",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 15:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

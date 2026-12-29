@@ -1,0 +1,13 @@
+{
+  "id": "debir",
+  "name": "Debir",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Joshua 10:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

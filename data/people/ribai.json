@@ -1,0 +1,13 @@
+{
+  "id": "ribai",
+  "name": "Ribai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 23:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

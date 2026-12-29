@@ -1,0 +1,14 @@
+{
+  "id": "iddo-father-of-ahinadab-parent-unspecified-ahinadab",
+  "fromPersonId": "iddo-father-of-ahinadab",
+  "toPersonId": "ahinadab",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 4:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

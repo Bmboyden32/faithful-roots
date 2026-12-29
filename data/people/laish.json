@@ -1,0 +1,13 @@
+{
+  "id": "laish",
+  "name": "Laish",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Samuel 25:44"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

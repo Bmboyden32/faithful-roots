@@ -1,0 +1,14 @@
+{
+  "id": "nabal-spouse-abigail-wife-of-nabal",
+  "fromPersonId": "nabal",
+  "toPersonId": "abigail-wife-of-nabal",
+  "type": "spouse",
+  "scriptureReferences": [
+    "1 Samuel 25:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

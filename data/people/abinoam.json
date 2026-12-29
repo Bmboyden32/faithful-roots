@@ -1,0 +1,13 @@
+{
+  "id": "abinoam",
+  "name": "Abinoam",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 4:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

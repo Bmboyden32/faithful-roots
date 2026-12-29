@@ -1,0 +1,14 @@
+{
+  "id": "manoah",
+  "name": "Manoah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 13:2",
+    "Judges 13:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

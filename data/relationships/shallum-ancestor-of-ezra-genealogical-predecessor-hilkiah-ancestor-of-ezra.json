@@ -1,0 +1,16 @@
+{
+  "id": "shallum-ancestor-of-ezra-genealogical-predecessor-hilkiah-ancestor-of-ezra",
+  "fromPersonId": "shallum-ancestor-of-ezra",
+  "toPersonId": "hilkiah-ancestor-of-ezra",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Ezra 7:1",
+    "Ezra 7:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Explicit sequence in Ezra 7:1–5; no assumption about omitted generations."
+}

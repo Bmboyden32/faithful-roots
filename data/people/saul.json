@@ -1,0 +1,16 @@
+{
+  "id": "saul",
+  "name": "Saul",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Samuel 9:2",
+    "1 Samuel 14:49",
+    "1 Samuel 14:50",
+    "2 Samuel 21:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

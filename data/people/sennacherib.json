@@ -1,0 +1,13 @@
+{
+  "id": "sennacherib",
+  "name": "Sennacherib",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 18:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

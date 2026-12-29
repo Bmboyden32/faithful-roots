@@ -1,0 +1,14 @@
+{
+  "id": "omri-king-of-israel-parent-unspecified-ahab-king-of-israel",
+  "fromPersonId": "omri-king-of-israel",
+  "toPersonId": "ahab-king-of-israel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 16:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

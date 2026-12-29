@@ -1,0 +1,14 @@
+{
+  "id": "jerahmeel-son-of-hezron-parent-unspecified-bunah",
+  "fromPersonId": "jerahmeel-son-of-hezron",
+  "toPersonId": "bunah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

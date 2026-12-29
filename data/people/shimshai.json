@@ -1,0 +1,13 @@
+{
+  "id": "shimshai",
+  "name": "Shimshai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 4:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

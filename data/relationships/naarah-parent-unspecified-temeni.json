@@ -1,0 +1,14 @@
+{
+  "id": "naarah-parent-unspecified-temeni",
+  "fromPersonId": "naarah",
+  "toPersonId": "temeni",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

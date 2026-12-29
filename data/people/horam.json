@@ -1,0 +1,13 @@
+{
+  "id": "horam",
+  "name": "Horam",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Joshua 10:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

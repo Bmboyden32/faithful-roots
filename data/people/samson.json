@@ -1,0 +1,13 @@
+{
+  "id": "samson",
+  "name": "Samson",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 13:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

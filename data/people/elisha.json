@@ -1,0 +1,13 @@
+{
+  "id": "elisha",
+  "name": "Elisha",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 19:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

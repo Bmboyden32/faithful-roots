@@ -1,0 +1,13 @@
+{
+  "id": "ramiah",
+  "name": "Ramiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 10:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

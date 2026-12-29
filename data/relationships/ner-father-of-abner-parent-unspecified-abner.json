@@ -1,0 +1,14 @@
+{
+  "id": "ner-father-of-abner-parent-unspecified-abner",
+  "fromPersonId": "ner-father-of-abner",
+  "toPersonId": "abner",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Samuel 14:50"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

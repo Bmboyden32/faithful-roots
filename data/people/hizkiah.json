@@ -1,0 +1,13 @@
+{
+  "id": "hizkiah",
+  "name": "Hizkiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 3:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "adoni-zedek",
+  "name": "Adoni-Zedek",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Joshua 10:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

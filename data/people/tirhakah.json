@@ -1,0 +1,13 @@
+{
+  "id": "tirhakah",
+  "name": "Tirhakah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 19:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ahab-king-of-israel-spouse-jezebel",
+  "fromPersonId": "ahab-king-of-israel",
+  "toPersonId": "jezebel",
+  "type": "spouse",
+  "scriptureReferences": [
+    "1 Kings 16:29",
+    "1 Kings 16:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

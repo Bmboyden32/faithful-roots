@@ -1,0 +1,13 @@
+{
+  "id": "zalmunna",
+  "name": "Zalmunna",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 8:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

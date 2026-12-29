@@ -1,0 +1,13 @@
+{
+  "id": "sibbecai",
+  "name": "Sibbecai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 21:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

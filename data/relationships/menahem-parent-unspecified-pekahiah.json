@@ -1,0 +1,14 @@
+{
+  "id": "menahem-parent-unspecified-pekahiah",
+  "fromPersonId": "menahem",
+  "toPersonId": "pekahiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 15:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

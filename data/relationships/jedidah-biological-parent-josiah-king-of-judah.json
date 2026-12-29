@@ -1,0 +1,14 @@
+{
+  "id": "jedidah-biological-parent-josiah-king-of-judah",
+  "fromPersonId": "jedidah",
+  "toPersonId": "josiah-king-of-judah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Kings 22:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

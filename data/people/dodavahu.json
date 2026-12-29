@@ -1,0 +1,13 @@
+{
+  "id": "dodavahu",
+  "name": "Dodavahu",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Chronicles 20:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

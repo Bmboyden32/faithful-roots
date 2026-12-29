@@ -1,0 +1,14 @@
+{
+  "id": "gadi-parent-unspecified-menahem",
+  "fromPersonId": "gadi",
+  "toPersonId": "menahem",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 15:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

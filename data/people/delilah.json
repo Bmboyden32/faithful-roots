@@ -1,0 +1,13 @@
+{
+  "id": "delilah",
+  "name": "Delilah",
+  "sex": "female",
+  "scriptureReferences": [
+    "Judges 16:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

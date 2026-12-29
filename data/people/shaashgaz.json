@@ -1,0 +1,13 @@
+{
+  "id": "shaashgaz",
+  "name": "Shaashgaz",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Esther 2:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

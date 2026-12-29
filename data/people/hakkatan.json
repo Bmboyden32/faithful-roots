@@ -1,0 +1,13 @@
+{
+  "id": "hakkatan",
+  "name": "Hakkatan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 8:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

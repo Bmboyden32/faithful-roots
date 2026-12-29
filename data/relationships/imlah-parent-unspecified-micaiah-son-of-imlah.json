@@ -1,0 +1,14 @@
+{
+  "id": "imlah-parent-unspecified-micaiah-son-of-imlah",
+  "fromPersonId": "imlah",
+  "toPersonId": "micaiah-son-of-imlah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 22:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

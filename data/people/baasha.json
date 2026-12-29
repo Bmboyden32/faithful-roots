@@ -1,0 +1,13 @@
+{
+  "id": "baasha",
+  "name": "Baasha",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 15:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

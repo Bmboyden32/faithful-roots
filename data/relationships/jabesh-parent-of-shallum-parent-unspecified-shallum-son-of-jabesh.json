@@ -1,0 +1,14 @@
+{
+  "id": "jabesh-parent-of-shallum-parent-unspecified-shallum-son-of-jabesh",
+  "fromPersonId": "jabesh-parent-of-shallum",
+  "toPersonId": "shallum-son-of-jabesh",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 15:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

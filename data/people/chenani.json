@@ -1,0 +1,13 @@
+{
+  "id": "chenani",
+  "name": "Chenani",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 9:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

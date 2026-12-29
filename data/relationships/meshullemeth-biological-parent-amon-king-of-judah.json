@@ -1,0 +1,14 @@
+{
+  "id": "meshullemeth-biological-parent-amon-king-of-judah",
+  "fromPersonId": "meshullemeth",
+  "toPersonId": "amon-king-of-judah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Kings 21:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

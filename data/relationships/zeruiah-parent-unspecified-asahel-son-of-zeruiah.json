@@ -1,0 +1,14 @@
+{
+  "id": "zeruiah-parent-unspecified-asahel-son-of-zeruiah",
+  "fromPersonId": "zeruiah",
+  "toPersonId": "asahel-son-of-zeruiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

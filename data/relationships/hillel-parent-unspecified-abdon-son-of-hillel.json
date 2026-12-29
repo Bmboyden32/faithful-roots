@@ -1,0 +1,14 @@
+{
+  "id": "hillel-parent-unspecified-abdon-son-of-hillel",
+  "fromPersonId": "hillel",
+  "toPersonId": "abdon-son-of-hillel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Judges 12:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

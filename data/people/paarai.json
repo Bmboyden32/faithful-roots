@@ -1,0 +1,13 @@
+{
+  "id": "paarai",
+  "name": "Paarai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 23:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

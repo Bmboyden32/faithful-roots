@@ -1,0 +1,13 @@
+{
+  "id": "abiathar",
+  "name": "Abiathar",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Samuel 22:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

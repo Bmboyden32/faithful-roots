@@ -1,0 +1,14 @@
+{
+  "id": "hacaliah-parent-unspecified-nehemiah-son-of-hacaliah",
+  "fromPersonId": "hacaliah",
+  "toPersonId": "nehemiah-son-of-hacaliah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "chilion",
+  "name": "Chilion",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ruth 1:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "nehemiah-son-of-hacaliah-sibling-hanani-brother-of-nehemiah",
+  "fromPersonId": "nehemiah-son-of-hacaliah",
+  "toPersonId": "hanani-brother-of-nehemiah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Nehemiah 1:1",
+    "Nehemiah 1:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

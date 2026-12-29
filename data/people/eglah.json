@@ -1,0 +1,13 @@
+{
+  "id": "eglah",
+  "name": "Eglah",
+  "sex": "female",
+  "scriptureReferences": [
+    "2 Samuel 3:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

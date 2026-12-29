@@ -1,0 +1,14 @@
+{
+  "id": "mahlon-spouse-ruth",
+  "fromPersonId": "mahlon",
+  "toPersonId": "ruth",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Ruth 4:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

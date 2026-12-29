@@ -1,0 +1,13 @@
+{
+  "id": "tirhanah",
+  "name": "Tirhanah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:48"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

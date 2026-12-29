@@ -1,0 +1,13 @@
+{
+  "id": "helkai",
+  "name": "Helkai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 12:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sheshan",
+  "name": "Sheshan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 2:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

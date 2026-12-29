@@ -1,0 +1,15 @@
+{
+  "id": "jerahmeel-son-of-hezron-parent-unspecified-ram-son-of-jerahmeel",
+  "fromPersonId": "jerahmeel-son-of-hezron",
+  "toPersonId": "ram-son-of-jerahmeel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:25",
+    "1 Chronicles 2:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

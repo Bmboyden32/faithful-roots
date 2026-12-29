@@ -1,0 +1,14 @@
+{
+  "id": "shaphan-the-scribe",
+  "name": "Shaphan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 22:3",
+    "2 Kings 22:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

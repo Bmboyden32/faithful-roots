@@ -1,0 +1,16 @@
+{
+  "id": "amon-king-of-judah-genealogical-predecessor-josiah-king-of-judah",
+  "fromPersonId": "amon-king-of-judah",
+  "toPersonId": "josiah-king-of-judah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 3:13",
+    "1 Chronicles 3:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Sequence explicitly recorded in 1 Chronicles 3; no generation reconstruction."
+}

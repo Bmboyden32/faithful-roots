@@ -1,0 +1,14 @@
+{
+  "id": "haman-spouse-zeresh",
+  "fromPersonId": "haman",
+  "toPersonId": "zeresh",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Esther 5:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

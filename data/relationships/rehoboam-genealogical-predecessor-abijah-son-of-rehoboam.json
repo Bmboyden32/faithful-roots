@@ -1,0 +1,15 @@
+{
+  "id": "rehoboam-genealogical-predecessor-abijah-son-of-rehoboam",
+  "fromPersonId": "rehoboam",
+  "toPersonId": "abijah-son-of-rehoboam",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 3:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Sequence explicitly recorded in 1 Chronicles 3; no generation reconstruction."
+}

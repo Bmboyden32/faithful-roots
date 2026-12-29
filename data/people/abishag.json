@@ -1,0 +1,13 @@
+{
+  "id": "abishag",
+  "name": "Abishag",
+  "sex": "female",
+  "scriptureReferences": [
+    "1 Kings 1:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "saul-spouse-ahinoam-wife-of-saul",
+  "fromPersonId": "saul",
+  "toPersonId": "ahinoam-wife-of-saul",
+  "type": "spouse",
+  "scriptureReferences": [
+    "1 Samuel 14:50"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

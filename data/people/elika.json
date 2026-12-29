@@ -1,0 +1,13 @@
+{
+  "id": "elika",
+  "name": "Elika",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 23:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

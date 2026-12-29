@@ -1,0 +1,13 @@
+{
+  "id": "lappidoth",
+  "name": "Lappidoth",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 4:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

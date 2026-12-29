@@ -1,0 +1,14 @@
+{
+  "id": "omri-king-of-israel",
+  "name": "Omri",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 16:21",
+    "1 Kings 16:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

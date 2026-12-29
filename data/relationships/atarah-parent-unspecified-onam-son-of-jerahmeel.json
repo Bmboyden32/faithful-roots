@@ -1,0 +1,14 @@
+{
+  "id": "atarah-parent-unspecified-onam-son-of-jerahmeel",
+  "fromPersonId": "atarah",
+  "toPersonId": "onam-son-of-jerahmeel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

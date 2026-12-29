@@ -1,0 +1,13 @@
+{
+  "id": "aspatha",
+  "name": "Aspatha",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Esther 9:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

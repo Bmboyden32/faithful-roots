@@ -1,0 +1,13 @@
+{
+  "id": "bariah",
+  "name": "Bariah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 3:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

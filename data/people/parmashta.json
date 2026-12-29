@@ -1,0 +1,13 @@
+{
+  "id": "parmashta",
+  "name": "Parmashta",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Esther 9:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

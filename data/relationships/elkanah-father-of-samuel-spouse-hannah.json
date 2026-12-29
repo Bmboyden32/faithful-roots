@@ -1,0 +1,15 @@
+{
+  "id": "elkanah-father-of-samuel-spouse-hannah",
+  "fromPersonId": "elkanah-father-of-samuel",
+  "toPersonId": "hannah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "1 Samuel 1:1",
+    "1 Samuel 1:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

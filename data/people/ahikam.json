@@ -1,0 +1,13 @@
+{
+  "id": "ahikam",
+  "name": "Ahikam",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Kings 22:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ishbosheth",
+  "name": "Ishbosheth",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 3:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

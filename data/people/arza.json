@@ -1,0 +1,13 @@
+{
+  "id": "arza",
+  "name": "Arza",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 16:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

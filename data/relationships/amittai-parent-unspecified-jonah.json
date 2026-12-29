@@ -1,0 +1,14 @@
+{
+  "id": "amittai-parent-unspecified-jonah",
+  "fromPersonId": "amittai",
+  "toPersonId": "jonah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 14:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

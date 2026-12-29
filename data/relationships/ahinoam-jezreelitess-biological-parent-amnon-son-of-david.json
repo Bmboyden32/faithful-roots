@@ -1,0 +1,14 @@
+{
+  "id": "ahinoam-jezreelitess-biological-parent-amnon-son-of-david",
+  "fromPersonId": "ahinoam-jezreelitess",
+  "toPersonId": "amnon-son-of-david",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Samuel 3:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

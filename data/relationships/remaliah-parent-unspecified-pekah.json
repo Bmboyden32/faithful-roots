@@ -1,0 +1,14 @@
+{
+  "id": "remaliah-parent-unspecified-pekah",
+  "fromPersonId": "remaliah",
+  "toPersonId": "pekah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 15:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "segub-son-of-hiel",
+  "name": "Segub",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Kings 16:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

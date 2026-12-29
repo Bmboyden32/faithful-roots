@@ -1,0 +1,14 @@
+{
+  "id": "eliam-father-of-bathsheba-parent-unspecified-bathsheba",
+  "fromPersonId": "eliam-father-of-bathsheba",
+  "toPersonId": "bathsheba",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 11:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}
