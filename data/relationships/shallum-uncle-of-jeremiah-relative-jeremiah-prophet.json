@@ -1,0 +1,16 @@
+{
+  "id": "shallum-uncle-of-jeremiah-relative-jeremiah-prophet",
+  "fromPersonId": "shallum-uncle-of-jeremiah",
+  "toPersonId": "jeremiah-prophet",
+  "type": "relative",
+  "scriptureReferences": [
+    "Jeremiah 1:1",
+    "Jeremiah 32:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "The passage identifies Shallum as the prophet’s uncle."
+}

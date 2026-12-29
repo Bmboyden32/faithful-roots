@@ -1,0 +1,14 @@
+{
+  "id": "shelemiah-father-of-jehucal-parent-unspecified-jehucal",
+  "fromPersonId": "shelemiah-father-of-jehucal",
+  "toPersonId": "jehucal",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 37:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

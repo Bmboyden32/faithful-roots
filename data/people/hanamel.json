@@ -1,0 +1,14 @@
+{
+  "id": "hanamel",
+  "name": "Hanamel",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 32:7",
+    "Jeremiah 32:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

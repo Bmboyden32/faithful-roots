@@ -1,0 +1,14 @@
+{
+  "id": "shallum-uncle-of-jeremiah-parent-unspecified-hanamel",
+  "fromPersonId": "shallum-uncle-of-jeremiah",
+  "toPersonId": "hanamel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 32:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

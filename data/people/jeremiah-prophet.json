@@ -1,0 +1,15 @@
+{
+  "id": "jeremiah-prophet",
+  "name": "Jeremiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 1:1",
+    "Jeremiah 36:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

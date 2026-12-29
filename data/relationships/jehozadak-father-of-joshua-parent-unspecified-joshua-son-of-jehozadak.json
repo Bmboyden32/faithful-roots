@@ -1,0 +1,14 @@
+{
+  "id": "jehozadak-father-of-joshua-parent-unspecified-joshua-son-of-jehozadak",
+  "fromPersonId": "jehozadak-father-of-joshua",
+  "toPersonId": "joshua-son-of-jehozadak",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Haggai 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

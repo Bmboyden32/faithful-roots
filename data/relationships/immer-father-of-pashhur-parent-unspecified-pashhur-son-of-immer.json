@@ -1,0 +1,14 @@
+{
+  "id": "immer-father-of-pashhur-parent-unspecified-pashhur-son-of-immer",
+  "fromPersonId": "immer-father-of-pashhur",
+  "toPersonId": "pashhur-son-of-immer",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 20:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

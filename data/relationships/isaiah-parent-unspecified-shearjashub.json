@@ -1,0 +1,14 @@
+{
+  "id": "isaiah-parent-unspecified-shearjashub",
+  "fromPersonId": "isaiah",
+  "toPersonId": "shearjashub",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Isaiah 7:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

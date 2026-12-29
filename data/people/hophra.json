@@ -1,0 +1,13 @@
+{
+  "id": "hophra",
+  "name": "Hophra",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 44:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

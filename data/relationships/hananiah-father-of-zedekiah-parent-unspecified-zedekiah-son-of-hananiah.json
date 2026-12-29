@@ -1,0 +1,14 @@
+{
+  "id": "hananiah-father-of-zedekiah-parent-unspecified-zedekiah-son-of-hananiah",
+  "fromPersonId": "hananiah-father-of-zedekiah",
+  "toPersonId": "zedekiah-son-of-hananiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 36:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

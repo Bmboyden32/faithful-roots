@@ -1,0 +1,16 @@
+{
+  "id": "job",
+  "name": "Job",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Job 1:1",
+    "Job 42:15",
+    "Job 2:11",
+    "Ezekiel 14:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

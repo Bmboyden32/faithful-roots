@@ -1,0 +1,13 @@
+{
+  "id": "lo-ruhamah",
+  "name": "Lo-Ruhamah",
+  "sex": "female",
+  "scriptureReferences": [
+    "Hosea 1:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

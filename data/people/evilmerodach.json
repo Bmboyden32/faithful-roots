@@ -1,0 +1,13 @@
+{
+  "id": "evilmerodach",
+  "name": "Evilmerodach",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 52:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

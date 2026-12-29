@@ -1,0 +1,14 @@
+{
+  "id": "shemaiah-father-of-uriah-parent-unspecified-uriah-son-of-shemaiah",
+  "fromPersonId": "shemaiah-father-of-uriah",
+  "toPersonId": "uriah-son-of-shemaiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 26:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

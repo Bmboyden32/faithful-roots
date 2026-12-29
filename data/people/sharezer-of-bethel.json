@@ -1,0 +1,13 @@
+{
+  "id": "sharezer-of-bethel",
+  "name": "Sharezer",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Zechariah 7:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

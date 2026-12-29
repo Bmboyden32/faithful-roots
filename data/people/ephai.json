@@ -1,0 +1,13 @@
+{
+  "id": "ephai",
+  "name": "Ephai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 40:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

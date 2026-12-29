@@ -1,0 +1,14 @@
+{
+  "id": "daniel-mentioned-by-ezekiel",
+  "name": "Daniel",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezekiel 14:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

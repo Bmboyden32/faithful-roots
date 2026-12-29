@@ -1,0 +1,14 @@
+{
+  "id": "beeri-father-of-hosea-parent-unspecified-hosea",
+  "fromPersonId": "beeri-father-of-hosea",
+  "toPersonId": "hosea",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Hosea 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

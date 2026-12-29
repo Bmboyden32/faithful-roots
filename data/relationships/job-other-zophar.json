@@ -1,0 +1,15 @@
+{
+  "id": "job-other-zophar",
+  "fromPersonId": "job",
+  "toPersonId": "zophar",
+  "type": "other",
+  "scriptureReferences": [
+    "Job 2:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named as one of Job’s three friends."
+}

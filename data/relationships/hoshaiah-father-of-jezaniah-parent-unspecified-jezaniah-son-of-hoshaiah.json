@@ -1,0 +1,14 @@
+{
+  "id": "hoshaiah-father-of-jezaniah-parent-unspecified-jezaniah-son-of-hoshaiah",
+  "fromPersonId": "hoshaiah-father-of-jezaniah",
+  "toPersonId": "jezaniah-son-of-hoshaiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 42:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

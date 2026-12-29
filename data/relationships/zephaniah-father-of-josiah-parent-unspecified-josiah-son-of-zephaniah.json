@@ -1,0 +1,14 @@
+{
+  "id": "zephaniah-father-of-josiah-parent-unspecified-josiah-son-of-zephaniah",
+  "fromPersonId": "zephaniah-father-of-josiah",
+  "toPersonId": "josiah-son-of-zephaniah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Zechariah 6:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

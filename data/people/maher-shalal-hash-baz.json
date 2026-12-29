@@ -1,0 +1,13 @@
+{
+  "id": "maher-shalal-hash-baz",
+  "name": "Maher Shalal Hash Baz",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Isaiah 8:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "belshazzar",
+  "name": "Belshazzar",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Daniel 5:1",
+    "Daniel 5:2",
+    "Daniel 5:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

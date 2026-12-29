@@ -1,0 +1,15 @@
+{
+  "id": "hosea-spouse-gomer-wife-of-hosea",
+  "fromPersonId": "hosea",
+  "toPersonId": "gomer-wife-of-hosea",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Hosea 1:2",
+    "Hosea 1:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

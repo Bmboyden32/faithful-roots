@@ -1,0 +1,14 @@
+{
+  "id": "neriah-parent-unspecified-baruch-son-of-neriah",
+  "fromPersonId": "neriah",
+  "toPersonId": "baruch-son-of-neriah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 32:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

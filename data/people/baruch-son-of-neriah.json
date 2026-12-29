@@ -1,0 +1,14 @@
+{
+  "id": "baruch-son-of-neriah",
+  "name": "Baruch",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 32:12",
+    "Jeremiah 36:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

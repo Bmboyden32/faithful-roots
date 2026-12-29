@@ -1,0 +1,14 @@
+{
+  "id": "achbor-father-of-elnathan-parent-unspecified-elnathan-son-of-achbor",
+  "fromPersonId": "achbor-father-of-elnathan",
+  "toPersonId": "elnathan-son-of-achbor",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 26:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "diblaim",
+  "name": "Diblaim",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Hosea 1:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "berechiah-father-of-zechariah-parent-unspecified-zechariah-prophet",
+  "fromPersonId": "berechiah-father-of-zechariah",
+  "toPersonId": "zechariah-prophet",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Zechariah 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

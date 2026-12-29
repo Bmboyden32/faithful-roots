@@ -1,0 +1,15 @@
+{
+  "id": "joshua-son-of-jehozadak",
+  "name": "Joshua",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Haggai 1:1",
+    "Zechariah 6:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

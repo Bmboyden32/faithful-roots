@@ -1,0 +1,14 @@
+{
+  "id": "nethaniah-father-of-jehudi-parent-unspecified-jehudi",
+  "fromPersonId": "nethaniah-father-of-jehudi",
+  "toPersonId": "jehudi",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 36:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

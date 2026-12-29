@@ -1,0 +1,14 @@
+{
+  "id": "gedaliah-ancestor-of-zephaniah-genealogical-predecessor-cushi-father-of-zephaniah",
+  "fromPersonId": "gedaliah-ancestor-of-zephaniah",
+  "toPersonId": "cushi-father-of-zephaniah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Zephaniah 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

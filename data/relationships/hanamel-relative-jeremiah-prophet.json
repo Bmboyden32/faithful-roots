@@ -1,0 +1,17 @@
+{
+  "id": "hanamel-relative-jeremiah-prophet",
+  "fromPersonId": "hanamel",
+  "toPersonId": "jeremiah-prophet",
+  "type": "relative",
+  "scriptureReferences": [
+    "Jeremiah 1:1",
+    "Jeremiah 32:7",
+    "Jeremiah 32:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "The passage identifies Hanamel as the prophet’s uncle’s son."
+}

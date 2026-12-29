@@ -1,0 +1,14 @@
+{
+  "id": "shaphan-the-scribe-parent-unspecified-gemariah-son-of-shaphan",
+  "fromPersonId": "shaphan-the-scribe",
+  "toPersonId": "gemariah-son-of-shaphan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 36:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

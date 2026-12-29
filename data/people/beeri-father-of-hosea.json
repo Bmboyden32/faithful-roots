@@ -1,0 +1,14 @@
+{
+  "id": "beeri-father-of-hosea",
+  "name": "Beeri",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Hosea 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

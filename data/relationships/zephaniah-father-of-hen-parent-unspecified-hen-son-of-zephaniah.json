@@ -1,0 +1,14 @@
+{
+  "id": "zephaniah-father-of-hen-parent-unspecified-hen-son-of-zephaniah",
+  "fromPersonId": "zephaniah-father-of-hen",
+  "toPersonId": "hen-son-of-zephaniah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Zechariah 6:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

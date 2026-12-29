@@ -1,0 +1,16 @@
+{
+  "id": "hosea-parent-unspecified-jezreel-son-of-gomer",
+  "fromPersonId": "hosea",
+  "toPersonId": "jezreel-son-of-gomer",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Hosea 1:2",
+    "Hosea 1:3",
+    "Hosea 1:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

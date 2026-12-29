@@ -1,0 +1,14 @@
+{
+  "id": "heldai-of-zechariah",
+  "name": "Heldai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Zechariah 6:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

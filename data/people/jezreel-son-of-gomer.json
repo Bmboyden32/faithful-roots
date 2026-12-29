@@ -1,0 +1,14 @@
+{
+  "id": "jezreel-son-of-gomer",
+  "name": "Jezreel",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Hosea 1:3",
+    "Hosea 1:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

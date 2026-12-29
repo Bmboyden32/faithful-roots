@@ -1,0 +1,13 @@
+{
+  "id": "igdaliah",
+  "name": "Igdaliah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 35:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

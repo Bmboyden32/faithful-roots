@@ -1,0 +1,14 @@
+{
+  "id": "shelemiah-father-of-jucal-parent-unspecified-jucal-son-of-shelemiah",
+  "fromPersonId": "shelemiah-father-of-jucal",
+  "toPersonId": "jucal-son-of-shelemiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 38:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "nebuchadnezzar-genealogical-predecessor-belshazzar",
+  "fromPersonId": "nebuchadnezzar",
+  "toPersonId": "belshazzar",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Daniel 5:2",
+    "Daniel 5:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Text calls Nebuchadnezzar his father; this record does not assert immediate biological parentage."
+}

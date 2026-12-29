@@ -1,0 +1,14 @@
+{
+  "id": "cush-the-benjamite",
+  "name": "Cush",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Psalms 7 (superscription)"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

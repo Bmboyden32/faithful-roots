@@ -1,0 +1,14 @@
+{
+  "id": "shelemiah-ancestor-of-jehudi-genealogical-predecessor-nethaniah-father-of-jehudi",
+  "fromPersonId": "shelemiah-ancestor-of-jehudi",
+  "toPersonId": "nethaniah-father-of-jehudi",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Jeremiah 36:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

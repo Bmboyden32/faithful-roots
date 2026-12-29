@@ -1,0 +1,13 @@
+{
+  "id": "malachi",
+  "name": "Malachi",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Malachi 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

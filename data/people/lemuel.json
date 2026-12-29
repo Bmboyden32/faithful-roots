@@ -1,0 +1,13 @@
+{
+  "id": "lemuel",
+  "name": "Lemuel",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Proverbs 31:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

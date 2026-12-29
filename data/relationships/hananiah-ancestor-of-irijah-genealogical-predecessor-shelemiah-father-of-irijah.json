@@ -1,0 +1,14 @@
+{
+  "id": "hananiah-ancestor-of-irijah-genealogical-predecessor-shelemiah-father-of-irijah",
+  "fromPersonId": "hananiah-ancestor-of-irijah",
+  "toPersonId": "shelemiah-father-of-irijah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Jeremiah 37:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

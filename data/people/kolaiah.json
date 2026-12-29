@@ -1,0 +1,13 @@
+{
+  "id": "kolaiah",
+  "name": "Kolaiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 29:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

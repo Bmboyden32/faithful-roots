@@ -1,0 +1,14 @@
+{
+  "id": "gemariah-son-of-shaphan-parent-unspecified-micaiah-son-of-gemariah",
+  "fromPersonId": "gemariah-son-of-shaphan",
+  "toPersonId": "micaiah-son-of-gemariah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 36:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

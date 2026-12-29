@@ -1,0 +1,14 @@
+{
+  "id": "shaphan-father-of-jaazaniah-parent-unspecified-jaazaniah-son-of-shaphan",
+  "fromPersonId": "shaphan-father-of-jaazaniah",
+  "toPersonId": "jaazaniah-son-of-shaphan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Ezekiel 8:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

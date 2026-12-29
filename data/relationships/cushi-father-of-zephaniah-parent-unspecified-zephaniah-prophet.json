@@ -1,0 +1,14 @@
+{
+  "id": "cushi-father-of-zephaniah-parent-unspecified-zephaniah-prophet",
+  "fromPersonId": "cushi-father-of-zephaniah",
+  "toPersonId": "zephaniah-prophet",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Zephaniah 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

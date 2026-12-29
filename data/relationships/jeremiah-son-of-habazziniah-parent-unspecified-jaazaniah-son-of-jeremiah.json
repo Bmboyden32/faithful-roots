@@ -1,0 +1,14 @@
+{
+  "id": "jeremiah-son-of-habazziniah-parent-unspecified-jaazaniah-son-of-jeremiah",
+  "fromPersonId": "jeremiah-son-of-habazziniah",
+  "toPersonId": "jaazaniah-son-of-jeremiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 35:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

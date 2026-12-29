@@ -1,0 +1,15 @@
+{
+  "id": "pashhur-son-of-malchijah",
+  "name": "Pashhur",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 21:1",
+    "Jeremiah 38:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

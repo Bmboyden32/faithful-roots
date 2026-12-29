@@ -1,0 +1,14 @@
+{
+  "id": "maaseiah-father-of-zedekiah-parent-unspecified-zedekiah-son-of-maaseiah",
+  "fromPersonId": "maaseiah-father-of-zedekiah",
+  "toPersonId": "zedekiah-son-of-maaseiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 29:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

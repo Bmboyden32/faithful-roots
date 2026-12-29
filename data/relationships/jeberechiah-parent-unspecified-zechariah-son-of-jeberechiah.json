@@ -1,0 +1,14 @@
+{
+  "id": "jeberechiah-parent-unspecified-zechariah-son-of-jeberechiah",
+  "fromPersonId": "jeberechiah",
+  "toPersonId": "zechariah-son-of-jeberechiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Isaiah 8:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

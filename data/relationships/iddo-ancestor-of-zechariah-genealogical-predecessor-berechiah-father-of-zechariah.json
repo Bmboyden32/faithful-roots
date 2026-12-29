@@ -1,0 +1,14 @@
+{
+  "id": "iddo-ancestor-of-zechariah-genealogical-predecessor-berechiah-father-of-zechariah",
+  "fromPersonId": "iddo-ancestor-of-zechariah",
+  "toPersonId": "berechiah-father-of-zechariah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Zechariah 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

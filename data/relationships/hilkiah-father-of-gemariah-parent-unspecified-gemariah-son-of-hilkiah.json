@@ -1,0 +1,14 @@
+{
+  "id": "hilkiah-father-of-gemariah-parent-unspecified-gemariah-son-of-hilkiah",
+  "fromPersonId": "hilkiah-father-of-gemariah",
+  "toPersonId": "gemariah-son-of-hilkiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 29:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

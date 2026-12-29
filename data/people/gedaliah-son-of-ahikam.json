@@ -1,0 +1,15 @@
+{
+  "id": "gedaliah-son-of-ahikam",
+  "name": "Gedaliah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 40:9",
+    "Jeremiah 40:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

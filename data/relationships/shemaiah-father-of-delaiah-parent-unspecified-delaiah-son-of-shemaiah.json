@@ -1,0 +1,14 @@
+{
+  "id": "shemaiah-father-of-delaiah-parent-unspecified-delaiah-son-of-shemaiah",
+  "fromPersonId": "shemaiah-father-of-delaiah",
+  "toPersonId": "delaiah-son-of-shemaiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 36:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

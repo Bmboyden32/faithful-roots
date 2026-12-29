@@ -1,0 +1,14 @@
+{
+  "id": "azzur-father-of-hananiah-parent-unspecified-hananiah-son-of-azzur",
+  "fromPersonId": "azzur-father-of-hananiah",
+  "toPersonId": "hananiah-son-of-azzur",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 28:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

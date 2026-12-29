@@ -1,0 +1,14 @@
+{
+  "id": "mattan-father-of-shephatiah-parent-unspecified-shephatiah-son-of-mattan",
+  "fromPersonId": "mattan-father-of-shephatiah",
+  "toPersonId": "shephatiah-son-of-mattan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 38:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "hezekiah-ancestor-of-zephaniah-genealogical-predecessor-amariah-ancestor-of-zephaniah",
+  "fromPersonId": "hezekiah-ancestor-of-zephaniah",
+  "toPersonId": "amariah-ancestor-of-zephaniah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Zephaniah 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

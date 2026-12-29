@@ -1,0 +1,13 @@
+{
+  "id": "irijah",
+  "name": "Irijah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 37:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

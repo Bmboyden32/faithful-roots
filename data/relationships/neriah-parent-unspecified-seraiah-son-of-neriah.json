@@ -1,0 +1,14 @@
+{
+  "id": "neriah-parent-unspecified-seraiah-son-of-neriah",
+  "fromPersonId": "neriah",
+  "toPersonId": "seraiah-son-of-neriah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 51:59"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

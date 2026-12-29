@@ -1,0 +1,14 @@
+{
+  "id": "hilkiah-father-of-jeremiah-parent-unspecified-jeremiah-prophet",
+  "fromPersonId": "hilkiah-father-of-jeremiah",
+  "toPersonId": "jeremiah-prophet",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

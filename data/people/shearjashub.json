@@ -1,0 +1,13 @@
+{
+  "id": "shearjashub",
+  "name": "Shearjashub",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Isaiah 7:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

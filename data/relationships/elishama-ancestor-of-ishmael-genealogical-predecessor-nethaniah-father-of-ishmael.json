@@ -1,0 +1,14 @@
+{
+  "id": "elishama-ancestor-of-ishmael-genealogical-predecessor-nethaniah-father-of-ishmael",
+  "fromPersonId": "elishama-ancestor-of-ishmael",
+  "toPersonId": "nethaniah-father-of-ishmael",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Jeremiah 41:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

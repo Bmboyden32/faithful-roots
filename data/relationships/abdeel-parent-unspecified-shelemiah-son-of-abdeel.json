@@ -1,0 +1,14 @@
+{
+  "id": "abdeel-parent-unspecified-shelemiah-son-of-abdeel",
+  "fromPersonId": "abdeel",
+  "toPersonId": "shelemiah-son-of-abdeel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 36:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

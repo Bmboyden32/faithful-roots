@@ -1,0 +1,14 @@
+{
+  "id": "malchijah-father-of-pashhur-parent-unspecified-pashhur-son-of-malchijah",
+  "fromPersonId": "malchijah-father-of-pashhur",
+  "toPersonId": "pashhur-son-of-malchijah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 21:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "amariah-ancestor-of-zephaniah-genealogical-predecessor-gedaliah-ancestor-of-zephaniah",
+  "fromPersonId": "amariah-ancestor-of-zephaniah",
+  "toPersonId": "gedaliah-ancestor-of-zephaniah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Zephaniah 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

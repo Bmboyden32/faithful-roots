@@ -1,0 +1,14 @@
+{
+  "id": "maaseiah-father-of-zephaniah-parent-unspecified-zephaniah-son-of-maaseiah",
+  "fromPersonId": "maaseiah-father-of-zephaniah",
+  "toPersonId": "zephaniah-son-of-maaseiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 21:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

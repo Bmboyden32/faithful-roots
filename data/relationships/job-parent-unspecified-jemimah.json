@@ -1,0 +1,16 @@
+{
+  "id": "job-parent-unspecified-jemimah",
+  "fromPersonId": "job",
+  "toPersonId": "jemimah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Job 42:13",
+    "Job 42:14",
+    "Job 42:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

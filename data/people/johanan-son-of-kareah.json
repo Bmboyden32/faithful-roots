@@ -1,0 +1,15 @@
+{
+  "id": "johanan-son-of-kareah",
+  "name": "Johanan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 40:8",
+    "Jeremiah 42:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

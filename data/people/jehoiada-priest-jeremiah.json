@@ -1,0 +1,13 @@
+{
+  "id": "jehoiada-priest-jeremiah",
+  "name": "Jehoiada",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 29:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ebedmelech",
+  "name": "Ebedmelech",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 38:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

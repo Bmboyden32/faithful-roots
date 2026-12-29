@@ -1,0 +1,14 @@
+{
+  "id": "ahikam-parent-unspecified-gedaliah-son-of-ahikam",
+  "fromPersonId": "ahikam",
+  "toPersonId": "gedaliah-son-of-ahikam",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 40:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

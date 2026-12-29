@@ -1,0 +1,14 @@
+{
+  "id": "barachel-parent-unspecified-elihu-son-of-barachel",
+  "fromPersonId": "barachel",
+  "toPersonId": "elihu-son-of-barachel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Job 32:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

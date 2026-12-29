@@ -1,0 +1,16 @@
+{
+  "id": "job-parent-unspecified-keren-happuch",
+  "fromPersonId": "job",
+  "toPersonId": "keren-happuch",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Job 42:13",
+    "Job 42:14",
+    "Job 42:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "jehudi",
+  "name": "Jehudi",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 36:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

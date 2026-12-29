@@ -1,0 +1,14 @@
+{
+  "id": "elihu-son-of-barachel",
+  "name": "Elihu",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Job 32:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

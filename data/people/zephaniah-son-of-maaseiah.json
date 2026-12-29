@@ -1,0 +1,15 @@
+{
+  "id": "zephaniah-son-of-maaseiah",
+  "name": "Zephaniah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 21:1",
+    "Jeremiah 37:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

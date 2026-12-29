@@ -1,0 +1,14 @@
+{
+  "id": "lo-ammi",
+  "name": "Lo-Ammi",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Hosea 1:8",
+    "Hosea 1:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

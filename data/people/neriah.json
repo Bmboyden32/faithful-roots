@@ -1,0 +1,14 @@
+{
+  "id": "neriah",
+  "name": "Neriah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 32:12",
+    "Jeremiah 51:59"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ishmael-son-of-nethaniah",
+  "name": "Ishmael",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 40:8",
+    "Jeremiah 41:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

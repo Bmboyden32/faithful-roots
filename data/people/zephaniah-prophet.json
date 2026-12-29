@@ -1,0 +1,14 @@
+{
+  "id": "zephaniah-prophet",
+  "name": "Zephaniah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Zephaniah 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

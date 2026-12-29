@@ -1,0 +1,14 @@
+{
+  "id": "eliphaz-the-temanite",
+  "name": "Eliphaz",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Job 2:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

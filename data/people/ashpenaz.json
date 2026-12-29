@@ -1,0 +1,13 @@
+{
+  "id": "ashpenaz",
+  "name": "Ashpenaz",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Daniel 1:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

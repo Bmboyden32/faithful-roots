@@ -1,0 +1,13 @@
+{
+  "id": "ezekiel",
+  "name": "Ezekiel",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezekiel 1:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

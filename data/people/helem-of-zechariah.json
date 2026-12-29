@@ -1,0 +1,14 @@
+{
+  "id": "helem-of-zechariah",
+  "name": "Helem",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Zechariah 6:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "elnathan-son-of-achbor",
+  "name": "Elnathan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 26:22",
+    "Jeremiah 36:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

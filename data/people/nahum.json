@@ -1,0 +1,13 @@
+{
+  "id": "nahum",
+  "name": "Nahum",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nahum 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

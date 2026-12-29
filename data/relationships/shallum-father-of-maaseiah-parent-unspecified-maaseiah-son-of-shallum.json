@@ -1,0 +1,14 @@
+{
+  "id": "shallum-father-of-maaseiah-parent-unspecified-maaseiah-son-of-shallum",
+  "fromPersonId": "shallum-father-of-maaseiah",
+  "toPersonId": "maaseiah-son-of-shallum",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 35:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

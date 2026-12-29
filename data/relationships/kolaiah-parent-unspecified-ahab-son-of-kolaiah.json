@@ -1,0 +1,14 @@
+{
+  "id": "kolaiah-parent-unspecified-ahab-son-of-kolaiah",
+  "fromPersonId": "kolaiah",
+  "toPersonId": "ahab-son-of-kolaiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 29:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

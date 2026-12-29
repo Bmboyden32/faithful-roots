@@ -1,0 +1,13 @@
+{
+  "id": "bildad",
+  "name": "Bildad",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Job 2:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

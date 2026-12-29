@@ -1,0 +1,15 @@
+{
+  "id": "nergal-sharezer-rabmag",
+  "name": "Nergal Sharezer",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 39:3",
+    "Jeremiah 39:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

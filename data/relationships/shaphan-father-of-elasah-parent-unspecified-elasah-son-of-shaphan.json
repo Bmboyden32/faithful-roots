@@ -1,0 +1,14 @@
+{
+  "id": "shaphan-father-of-elasah-parent-unspecified-elasah-son-of-shaphan",
+  "fromPersonId": "shaphan-father-of-elasah",
+  "toPersonId": "elasah-son-of-shaphan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 29:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "shealtiel-father-of-zerubbabel-parent-unspecified-zerubbabel-son-of-shealtiel",
+  "fromPersonId": "shealtiel-father-of-zerubbabel",
+  "toPersonId": "zerubbabel-son-of-shealtiel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Haggai 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

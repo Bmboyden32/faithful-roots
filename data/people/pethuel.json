@@ -1,0 +1,13 @@
+{
+  "id": "pethuel",
+  "name": "Pethuel",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Joel 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

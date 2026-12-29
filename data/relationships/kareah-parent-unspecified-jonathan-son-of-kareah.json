@@ -1,0 +1,14 @@
+{
+  "id": "kareah-parent-unspecified-jonathan-son-of-kareah",
+  "fromPersonId": "kareah",
+  "toPersonId": "jonathan-son-of-kareah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 40:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

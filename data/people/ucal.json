@@ -1,0 +1,13 @@
+{
+  "id": "ucal",
+  "name": "Ucal",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Proverbs 30:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

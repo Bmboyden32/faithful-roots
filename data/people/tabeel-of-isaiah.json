@@ -1,0 +1,14 @@
+{
+  "id": "tabeel-of-isaiah",
+  "name": "Tabeel",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Isaiah 7:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

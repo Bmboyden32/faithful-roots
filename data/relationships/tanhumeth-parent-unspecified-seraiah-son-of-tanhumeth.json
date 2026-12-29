@@ -1,0 +1,14 @@
+{
+  "id": "tanhumeth-parent-unspecified-seraiah-son-of-tanhumeth",
+  "fromPersonId": "tanhumeth",
+  "toPersonId": "seraiah-son-of-tanhumeth",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 40:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

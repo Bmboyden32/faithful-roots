@@ -1,0 +1,14 @@
+{
+  "id": "igdaliah-parent-unspecified-hanan-son-of-igdaliah",
+  "fromPersonId": "igdaliah",
+  "toPersonId": "hanan-son-of-igdaliah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 35:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "regem-melech",
+  "name": "Regem Melech",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Zechariah 7:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

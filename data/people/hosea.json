@@ -1,0 +1,14 @@
+{
+  "id": "hosea",
+  "name": "Hosea",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Hosea 1:1",
+    "Hosea 1:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

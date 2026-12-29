@@ -1,0 +1,14 @@
+{
+  "id": "azzur-father-of-jaazaniah-parent-unspecified-jaazaniah-son-of-azzur",
+  "fromPersonId": "azzur-father-of-jaazaniah",
+  "toPersonId": "jaazaniah-son-of-azzur",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Ezekiel 11:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

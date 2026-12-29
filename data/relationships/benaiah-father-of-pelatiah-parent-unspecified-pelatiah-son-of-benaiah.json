@@ -1,0 +1,14 @@
+{
+  "id": "benaiah-father-of-pelatiah-parent-unspecified-pelatiah-son-of-benaiah",
+  "fromPersonId": "benaiah-father-of-pelatiah",
+  "toPersonId": "pelatiah-son-of-benaiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Ezekiel 11:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

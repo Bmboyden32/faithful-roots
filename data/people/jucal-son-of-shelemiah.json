@@ -1,0 +1,14 @@
+{
+  "id": "jucal-son-of-shelemiah",
+  "name": "Jucal",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 38:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

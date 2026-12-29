@@ -1,0 +1,14 @@
+{
+  "id": "arioch-captain-of-babylon",
+  "name": "Arioch",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Daniel 2:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

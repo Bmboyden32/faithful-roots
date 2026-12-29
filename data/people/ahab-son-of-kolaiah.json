@@ -1,0 +1,14 @@
+{
+  "id": "ahab-son-of-kolaiah",
+  "name": "Ahab",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 29:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

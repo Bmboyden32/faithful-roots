@@ -1,0 +1,14 @@
+{
+  "id": "habazziniah-genealogical-predecessor-jeremiah-son-of-habazziniah",
+  "fromPersonId": "habazziniah",
+  "toPersonId": "jeremiah-son-of-habazziniah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Jeremiah 35:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

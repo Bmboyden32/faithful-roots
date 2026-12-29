@@ -1,0 +1,14 @@
+{
+  "id": "hilkiah-father-of-jeremiah",
+  "name": "Hilkiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "azriel-father-of-seraiah-parent-unspecified-seraiah-son-of-azriel",
+  "fromPersonId": "azriel-father-of-seraiah",
+  "toPersonId": "seraiah-son-of-azriel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 36:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

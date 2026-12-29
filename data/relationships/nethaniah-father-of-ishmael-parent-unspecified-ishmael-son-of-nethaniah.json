@@ -1,0 +1,14 @@
+{
+  "id": "nethaniah-father-of-ishmael-parent-unspecified-ishmael-son-of-nethaniah",
+  "fromPersonId": "nethaniah-father-of-ishmael",
+  "toPersonId": "ishmael-son-of-nethaniah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 41:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

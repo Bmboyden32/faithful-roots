@@ -1,0 +1,14 @@
+{
+  "id": "gomer-wife-of-hosea",
+  "name": "Gomer",
+  "sex": "female",
+  "scriptureReferences": [
+    "Hosea 1:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

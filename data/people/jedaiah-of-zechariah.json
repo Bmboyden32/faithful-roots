@@ -1,0 +1,14 @@
+{
+  "id": "jedaiah-of-zechariah",
+  "name": "Jedaiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Zechariah 6:10",
+    "Zechariah 6:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

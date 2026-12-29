@@ -1,0 +1,14 @@
+{
+  "id": "mahseiah-genealogical-predecessor-neriah",
+  "fromPersonId": "mahseiah",
+  "toPersonId": "neriah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Jeremiah 32:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

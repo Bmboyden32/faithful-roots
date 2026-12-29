@@ -1,0 +1,14 @@
+{
+  "id": "shemaiah-nehelamite",
+  "name": "Shemaiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 29:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ahasuerus-father-of-darius-parent-unspecified-darius-the-mede",
+  "fromPersonId": "ahasuerus-father-of-darius",
+  "toPersonId": "darius-the-mede",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Daniel 9:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

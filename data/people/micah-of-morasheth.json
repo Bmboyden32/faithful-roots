@@ -1,0 +1,14 @@
+{
+  "id": "micah-of-morasheth",
+  "name": "Micah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 26:18",
+    "Micah 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

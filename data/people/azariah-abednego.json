@@ -1,0 +1,18 @@
+{
+  "id": "azariah-abednego",
+  "name": "Azariah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Daniel 1:6",
+    "Daniel 1:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved.",
+  "aliases": [
+    "Abednego"
+  ]
+}

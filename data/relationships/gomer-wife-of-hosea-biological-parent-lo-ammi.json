@@ -1,0 +1,16 @@
+{
+  "id": "gomer-wife-of-hosea-biological-parent-lo-ammi",
+  "fromPersonId": "gomer-wife-of-hosea",
+  "toPersonId": "lo-ammi",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Hosea 1:3",
+    "Hosea 1:8",
+    "Hosea 1:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

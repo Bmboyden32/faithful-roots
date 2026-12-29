@@ -1,0 +1,14 @@
+{
+  "id": "shelemiah-father-of-irijah-parent-unspecified-irijah",
+  "fromPersonId": "shelemiah-father-of-irijah",
+  "toPersonId": "irijah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 37:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

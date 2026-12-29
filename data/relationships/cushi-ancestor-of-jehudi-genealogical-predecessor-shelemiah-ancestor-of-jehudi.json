@@ -1,0 +1,14 @@
+{
+  "id": "cushi-ancestor-of-jehudi-genealogical-predecessor-shelemiah-ancestor-of-jehudi",
+  "fromPersonId": "cushi-ancestor-of-jehudi",
+  "toPersonId": "shelemiah-ancestor-of-jehudi",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Jeremiah 36:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

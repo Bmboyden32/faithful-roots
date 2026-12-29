@@ -1,0 +1,14 @@
+{
+  "id": "pashhur-father-of-gedaliah-parent-unspecified-gedaliah-son-of-pashhur",
+  "fromPersonId": "pashhur-father-of-gedaliah",
+  "toPersonId": "gedaliah-son-of-pashhur",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 38:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

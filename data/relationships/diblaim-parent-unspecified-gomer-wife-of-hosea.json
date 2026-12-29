@@ -1,0 +1,14 @@
+{
+  "id": "diblaim-parent-unspecified-gomer-wife-of-hosea",
+  "fromPersonId": "diblaim",
+  "toPersonId": "gomer-wife-of-hosea",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Hosea 1:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

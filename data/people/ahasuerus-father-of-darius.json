@@ -1,0 +1,14 @@
+{
+  "id": "ahasuerus-father-of-darius",
+  "name": "Ahasuerus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Daniel 9:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

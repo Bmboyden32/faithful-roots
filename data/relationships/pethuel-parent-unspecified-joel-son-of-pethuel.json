@@ -1,0 +1,14 @@
+{
+  "id": "pethuel-parent-unspecified-joel-son-of-pethuel",
+  "fromPersonId": "pethuel",
+  "toPersonId": "joel-son-of-pethuel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Joel 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

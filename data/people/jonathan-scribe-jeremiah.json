@@ -1,0 +1,14 @@
+{
+  "id": "jonathan-scribe-jeremiah",
+  "name": "Jonathan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Jeremiah 37:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+}

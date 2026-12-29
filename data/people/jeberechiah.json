@@ -1,0 +1,13 @@
+{
+  "id": "jeberechiah",
+  "name": "Jeberechiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Isaiah 8:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

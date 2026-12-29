@@ -1,0 +1,13 @@
+{
+  "id": "amos-prophet",
+  "name": "Amos",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Amos 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}
