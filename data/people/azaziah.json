@@ -1,0 +1,14 @@
+{
+  "id": "azaziah",
+  "name": "Azaziah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 27:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+}

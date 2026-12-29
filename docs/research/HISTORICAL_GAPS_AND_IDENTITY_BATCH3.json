@@ -1,0 +1,1290 @@
+{
+  "baseline": {
+    "people": 1628,
+    "relationships": 1058
+  },
+  "newPeople": 144,
+  "newRelationships": 10,
+  "identityGroupsWithNewNotes": 55,
+  "identityMerges": 0,
+  "localAudit": {
+    "scope": {
+      "people": 1772,
+      "relationships": 1068,
+      "books": 66,
+      "referenceOccurrencesChecked": 3683,
+      "unconnectedPeople": 657,
+      "personReviewStatuses": {
+        "in-review": 1772
+      }
+    },
+    "findingCounts": {
+      "shared_name_or_alias": 176
+    }
+  },
+  "identityReview": [
+    {
+      "sharedName": "hananiah",
+      "recordIds": [
+        "hananiah-ancestor-of-irijah",
+        "hananiah-father-of-zedekiah",
+        "hananiah-shadrach",
+        "hananiah-son-of-azzur"
+      ],
+      "priorCitedReferences": [
+        "Jeremiah 37:13",
+        "Jeremiah 36:12",
+        "Daniel 1:6",
+        "Daniel 1:7",
+        "Jeremiah 28:1"
+      ],
+      "reviewNote": "Jeremiah 28:1 identifies Azzur’s son; Daniel 1:6–7 explicitly names Hananiah as Shadrach. Jeremiah 37:13 and 36:12 identify other occurrences through Irijah and Zedekiah. No cross-link established.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "herod",
+      "recordIds": [
+        "herod-in-acts-12",
+        "herod-king-of-judea",
+        "herod-tetrarch-of-galilee"
+      ],
+      "priorCitedReferences": [
+        "Acts 12:1",
+        "Acts 12:20",
+        "Matthew 2:1",
+        "Matthew 2:22",
+        "Luke 1:5",
+        "Luke 3:1",
+        "Matthew 14:1",
+        "Matthew 14:3",
+        "Mark 6:17",
+        "Acts 13:1"
+      ],
+      "reviewNote": "Matthew 2:1 calls Herod king; Luke 3:1 calls Herod tetrarch of Galilee; Acts 12:1 calls Herod king. Distinct contexts, no explicit cross-identification.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "hilkiah",
+      "recordIds": [
+        "hilkiah-ancestor-of-ezra",
+        "hilkiah-father-of-gemariah",
+        "hilkiah-father-of-jeremiah"
+      ],
+      "priorCitedReferences": [
+        "Ezra 7:1",
+        "Jeremiah 29:3",
+        "Jeremiah 1:1"
+      ],
+      "reviewNote": "Ezra 7:1 lists Hilkiah in Ezra’s ancestry; Jeremiah 29:3 identifies Gemariah’s father, and Jeremiah 1:1 Jeremiah’s father. Shared name alone does not establish identity.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "jaazaniah",
+      "recordIds": [
+        "jaazaniah-son-of-azzur",
+        "jaazaniah-son-of-jeremiah",
+        "jaazaniah-son-of-shaphan"
+      ],
+      "priorCitedReferences": [
+        "Ezekiel 11:1",
+        "Jeremiah 35:3",
+        "Ezekiel 8:11"
+      ],
+      "reviewNote": "Ezekiel 11:1, Jeremiah 35:3 and Ezekiel 8:11 name Azzur, Jeremiah and Shaphan respectively as fathers. Retain separately.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "jacob",
+      "recordIds": [
+        "jacob",
+        "jacob-father-of-joseph"
+      ],
+      "priorCitedReferences": [
+        "Genesis 25:19-26",
+        "Genesis 35:10",
+        "Matthew 1:2",
+        "Luke 3:34",
+        "Matthew 1:15",
+        "Matthew 1:16"
+      ],
+      "reviewNote": "Genesis 35:10 names Jacob Israel; Matthew 1:16 names Jacob as Joseph’s father. Keep the separate genealogical contexts.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "japhia",
+      "recordIds": [
+        "japhia-king-of-lachish",
+        "japhia-son-of-david"
+      ],
+      "priorCitedReferences": [
+        "Joshua 10:3",
+        "2 Samuel 5:15"
+      ],
+      "reviewNote": "Joshua 10:3 identifies the king of Lachish; 2 Samuel 5:15 lists a son of David. Distinct contexts.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "jehoshaphat",
+      "recordIds": [
+        "jehoshaphat-king-of-judah",
+        "jehoshaphat-son-of-ahilud"
+      ],
+      "priorCitedReferences": [
+        "1 Chronicles 3:10",
+        "1 Kings 22:42",
+        "Matthew 1:8",
+        "2 Samuel 8:16"
+      ],
+      "reviewNote": "1 Kings 22:42 identifies the king; 2 Samuel 8:16 names Ahilud’s son as recorder. Keep separate.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "jerahmeel",
+      "recordIds": [
+        "jerahmeel-kings-son",
+        "jerahmeel-son-of-hezron"
+      ],
+      "priorCitedReferences": [
+        "Jeremiah 36:26",
+        "1 Chronicles 2:9",
+        "1 Chronicles 2:25",
+        "1 Chronicles 2:27",
+        "1 Chronicles 2:26"
+      ],
+      "reviewNote": "Jeremiah 36:26 identifies a king’s son; 1 Chronicles 2:9 lists Hezron’s son. No explicit link.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "jeremiah",
+      "recordIds": [
+        "jeremiah-father-of-hamutal",
+        "jeremiah-prophet",
+        "jeremiah-son-of-habazziniah"
+      ],
+      "priorCitedReferences": [
+        "2 Kings 23:31",
+        "Jeremiah 1:1",
+        "Jeremiah 36:26",
+        "Jeremiah 35:3"
+      ],
+      "reviewNote": "2 Kings 23:31 names Hamutal’s father; Jeremiah 1:1 names Hilkiah as father of the prophet; Jeremiah 35:3 identifies Habazziniah’s son. Do not merge without further evidence.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "joash",
+      "recordIds": [
+        "joash-father-of-gideon",
+        "joash-king-of-judah"
+      ],
+      "priorCitedReferences": [
+        "Judges 6:11",
+        "1 Chronicles 3:11"
+      ],
+      "reviewNote": "Judges 6:11 identifies Gideon’s father; 1 Chronicles 3:11 lists Joash in the royal line. Keep separate.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "jobab",
+      "recordIds": [
+        "jobab-king-of-edom",
+        "jobab-son-of-joktan"
+      ],
+      "priorCitedReferences": [
+        "Genesis 36:33",
+        "Genesis 10:26-29"
+      ],
+      "reviewNote": "Genesis 36:33 identifies Zerah’s son; Genesis 10:26–29 names Joktan’s son. Distinct stated fathers.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "johanan",
+      "recordIds": [
+        "johanan-son-of-josiah",
+        "johanan-son-of-kareah"
+      ],
+      "priorCitedReferences": [
+        "1 Chronicles 3:15",
+        "Jeremiah 40:8",
+        "Jeremiah 42:1"
+      ],
+      "reviewNote": "1 Chronicles 3:15 lists Josiah’s son; Jeremiah 40:8 names Kareah’s son. Distinct stated fathers.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "jonah",
+      "recordIds": [
+        "jonah",
+        "jonah-father-of-peter"
+      ],
+      "priorCitedReferences": [
+        "2 Kings 14:25",
+        "Jonah 1:1",
+        "John 1:42"
+      ],
+      "reviewNote": "2 Kings 14:25 names Amittai’s son; John 1:42 names Simon’s father. Do not merge.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "jonathan",
+      "recordIds": [
+        "jonathan-scribe-jeremiah",
+        "jonathan-son-of-kareah",
+        "jonathan-son-of-saul"
+      ],
+      "priorCitedReferences": [
+        "Jeremiah 37:15",
+        "Jeremiah 40:8",
+        "1 Samuel 14:49"
+      ],
+      "reviewNote": "Jeremiah 37:15 names a scribe; Jeremiah 40:8 names Kareah’s son; 1 Samuel 14:49 names Saul’s son. No explicit link between those contexts.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "joshua",
+      "recordIds": [
+        "joshua-son-of-jehozadak",
+        "joshua-son-of-nun"
+      ],
+      "priorCitedReferences": [
+        "Haggai 1:1",
+        "Zechariah 6:11",
+        "Exodus 24:13",
+        "Exodus 33:11",
+        "Numbers 13:8",
+        "Numbers 13:16",
+        "Deuteronomy 1:38"
+      ],
+      "reviewNote": "Haggai 1:1 names Jehozadak’s son; Numbers 13:8 names Nun’s son (Hoshea, renamed Joshua in 13:16). Distinct fathers.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "josiah",
+      "recordIds": [
+        "josiah-king-of-judah",
+        "josiah-son-of-zephaniah"
+      ],
+      "priorCitedReferences": [
+        "1 Chronicles 3:14",
+        "1 Chronicles 3:15",
+        "2 Kings 22:1",
+        "Matthew 1:10",
+        "Matthew 1:11",
+        "Zechariah 6:10"
+      ],
+      "reviewNote": "1 Chronicles 3:14–15 gives the royal genealogy; Zechariah 6:10 identifies Zephaniah’s son. Keep separate.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "jotham",
+      "recordIds": [
+        "jotham-king-of-judah",
+        "jotham-son-of-gideon"
+      ],
+      "priorCitedReferences": [
+        "1 Chronicles 3:12",
+        "Matthew 1:9",
+        "Judges 9:5"
+      ],
+      "reviewNote": "1 Chronicles 3:12 lists the royal Jotham; Judges 9:5 names Gideon’s surviving son. Distinct contexts.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "kemuel",
+      "recordIds": [
+        "kemuel-son-of-nahor",
+        "kemuel-son-of-shiphtan"
+      ],
+      "priorCitedReferences": [
+        "Genesis 22:20-23",
+        "Numbers 34:24"
+      ],
+      "reviewNote": "Genesis 22:20–23 names Nahor’s son; Numbers 34:24 names Shiphtan’s son. Distinct fathers.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "kenaz",
+      "recordIds": [
+        "kenaz-father-of-othniel",
+        "kenaz-son-of-eliphaz"
+      ],
+      "priorCitedReferences": [
+        "Joshua 15:17",
+        "Genesis 36:11"
+      ],
+      "reviewNote": "Joshua 15:17 names Othniel in relation to Kenaz; Genesis 36:11 lists Eliphaz’s son. No explicit identification of both occurrences.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "korah",
+      "recordIds": [
+        "korah-son-of-esau",
+        "korah-son-of-izhar"
+      ],
+      "priorCitedReferences": [
+        "Genesis 36:5",
+        "Genesis 36:14",
+        "Exodus 6:21"
+      ],
+      "reviewNote": "Genesis 36:5 names Esau’s son; Exodus 6:21 names Izhar’s son. Distinct fathers.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "maacah",
+      "recordIds": [
+        "maacah-child-of-nahor",
+        "maacah-mother-of-absalom"
+      ],
+      "priorCitedReferences": [
+        "Genesis 22:24",
+        "2 Samuel 3:3"
+      ],
+      "reviewNote": "Genesis 22:24 lists Nahor and Reumah’s child; 2 Samuel 3:3 names Talmai’s daughter and Absalom’s mother. No explicit link.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "maaseiah",
+      "recordIds": [
+        "maaseiah-father-of-zedekiah",
+        "maaseiah-father-of-zephaniah",
+        "maaseiah-son-of-shallum"
+      ],
+      "priorCitedReferences": [
+        "Jeremiah 29:21",
+        "Jeremiah 21:1",
+        "Jeremiah 35:4"
+      ],
+      "reviewNote": "Jeremiah 29:21 identifies Zedekiah’s father; 21:1 identifies Zephaniah’s father; 35:4 names Shallum’s son. These roles alone do not establish identity.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "manasseh",
+      "recordIds": [
+        "manasseh-king-of-judah",
+        "manasseh-son-of-joseph"
+      ],
+      "priorCitedReferences": [
+        "1 Chronicles 3:13",
+        "2 Kings 21:1",
+        "Matthew 1:10",
+        "Genesis 41:50-51"
+      ],
+      "reviewNote": "Genesis 41:50–51 names Joseph’s son; 2 Kings 21:1 identifies the king. Distinct contexts.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "meshullam",
+      "recordIds": [
+        "meshullam-ancestor-of-sallu",
+        "meshullam-ancestor-of-shaphan"
+      ],
+      "priorCitedReferences": [
+        "Nehemiah 11:7",
+        "2 Kings 22:3"
+      ],
+      "reviewNote": "Nehemiah 11:7 names Sallu’s father; 2 Kings 22:3 names Shaphan’s ancestor. No explicit link.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "micaiah",
+      "recordIds": [
+        "micaiah-son-of-gemariah",
+        "micaiah-son-of-imlah"
+      ],
+      "priorCitedReferences": [
+        "Jeremiah 36:11",
+        "1 Kings 22:8"
+      ],
+      "reviewNote": "Jeremiah 36:11 names Gemariah’s son; 1 Kings 22:8 names Imlah’s son. Distinct fathers.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "milcah",
+      "recordIds": [
+        "milcah-daughter-of-zelophehad",
+        "milcah-wife-of-nahor"
+      ],
+      "priorCitedReferences": [
+        "Numbers 26:33",
+        "Numbers 27:1",
+        "Numbers 36:11",
+        "Genesis 11:29"
+      ],
+      "reviewNote": "Numbers 26:33 names Zelophehad’s daughter; Genesis 11:29 names Nahor’s wife and Haran’s daughter. Distinct stated fathers.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "mishael",
+      "recordIds": [
+        "mishael-meshach",
+        "mishael-son-of-uzziel"
+      ],
+      "priorCitedReferences": [
+        "Daniel 1:6",
+        "Daniel 1:7",
+        "Exodus 6:22"
+      ],
+      "reviewNote": "Daniel 1:6–7 names Mishael as Meshach; Exodus 6:22 names Uzziel’s son. No explicit link.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "nadab",
+      "recordIds": [
+        "nadab-son-of-aaron",
+        "nadab-son-of-shammai"
+      ],
+      "priorCitedReferences": [
+        "Exodus 6:23",
+        "Exodus 28:1",
+        "1 Chronicles 2:28",
+        "1 Chronicles 2:30"
+      ],
+      "reviewNote": "Exodus 6:23 names Aaron’s son; 1 Chronicles 2:28 names Shammai’s son. Distinct fathers.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "nahum",
+      "recordIds": [
+        "nahum",
+        "nahum-luke-3-25"
+      ],
+      "priorCitedReferences": [
+        "Nahum 1:1",
+        "Luke 3:25"
+      ],
+      "reviewNote": "Nahum 1:1 identifies the Elkoshite; Luke 3:25 lists Nahum in the genealogy. No explicit identity link.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "nemuel",
+      "recordIds": [
+        "nemuel-son-of-eliab",
+        "nemuel-son-of-simeon"
+      ],
+      "priorCitedReferences": [
+        "Numbers 26:9",
+        "Numbers 26:12"
+      ],
+      "reviewNote": "Numbers 26:9 names Eliab’s son; 26:12 names Simeon’s son. Distinct textual entries.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "nepheg",
+      "recordIds": [
+        "nepheg-son-of-david",
+        "nepheg-son-of-izhar"
+      ],
+      "priorCitedReferences": [
+        "2 Samuel 5:15",
+        "Exodus 6:21"
+      ],
+      "reviewNote": "2 Samuel 5:15 lists David’s son; Exodus 6:21 lists Izhar’s son. Distinct fathers.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "nethanel",
+      "recordIds": [
+        "nethanel",
+        "nethanel-son-of-jesse"
+      ],
+      "priorCitedReferences": [
+        "Numbers 1:8",
+        "1 Chronicles 2:14"
+      ],
+      "reviewNote": "Numbers 1:8 names Zuar’s son; 1 Chronicles 2:14 lists Jesse’s son. Distinct fathers.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "nethaniah",
+      "recordIds": [
+        "nethaniah-father-of-ishmael",
+        "nethaniah-father-of-jehudi"
+      ],
+      "priorCitedReferences": [
+        "Jeremiah 41:1",
+        "Jeremiah 36:14"
+      ],
+      "reviewNote": "Jeremiah 41:1 names Ishmael’s father; Jeremiah 36:14 names Jehudi’s father. Shared name and father roles do not establish identity.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "noah",
+      "recordIds": [
+        "noah",
+        "noah-daughter-of-zelophehad"
+      ],
+      "priorCitedReferences": [
+        "Genesis 5:28-32",
+        "Genesis 6:9-14",
+        "Genesis 9:28-29",
+        "Ezekiel 14:14",
+        "Luke 3:36",
+        "Numbers 26:33",
+        "Numbers 27:1",
+        "Numbers 36:11"
+      ],
+      "reviewNote": "Genesis 5:28–32 names Lamech’s son; Numbers 26:33 names Zelophehad’s daughter. Distinct persons in the text.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "onam",
+      "recordIds": [
+        "onam-son-of-jerahmeel",
+        "onam-son-of-shobal"
+      ],
+      "priorCitedReferences": [
+        "1 Chronicles 2:26",
+        "1 Chronicles 2:28",
+        "Genesis 36:23"
+      ],
+      "reviewNote": "1 Chronicles 2:26 names Jerahmeel and Atarah’s son; Genesis 36:23 lists Shobal’s son. Distinct fathers.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "palti",
+      "recordIds": [
+        "palti",
+        "palti-son-of-laish"
+      ],
+      "priorCitedReferences": [
+        "Numbers 13:9",
+        "1 Samuel 25:44"
+      ],
+      "reviewNote": "Numbers 13:9 names Raphu’s son; 1 Samuel 25:44 names Laish’s son. Distinct fathers.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "phinehas",
+      "recordIds": [
+        "phinehas-son-of-eleazar",
+        "phinehas-son-of-eli"
+      ],
+      "priorCitedReferences": [
+        "Exodus 6:25",
+        "Ezra 7:5",
+        "1 Samuel 1:3",
+        "1 Samuel 4:19"
+      ],
+      "reviewNote": "Exodus 6:25 names Eleazar’s son; 1 Samuel 1:3 names Eli’s son. Distinct fathers.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "seraiah",
+      "recordIds": [
+        "seraiah-ancestor-of-ezra",
+        "seraiah-son-of-azriel",
+        "seraiah-son-of-neriah",
+        "seraiah-son-of-tanhumeth"
+      ],
+      "priorCitedReferences": [
+        "Ezra 7:1",
+        "Jeremiah 36:26",
+        "Jeremiah 51:59",
+        "Jeremiah 40:8"
+      ],
+      "reviewNote": "Ezra 7:1 lists Ezra’s ancestor; Jeremiah 36:26, 51:59 and 40:8 name Azriel’s, Neriah’s and Tanhumeth’s sons respectively. Do not merge on name.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "shammua",
+      "recordIds": [
+        "shammua",
+        "shammua-son-of-david"
+      ],
+      "priorCitedReferences": [
+        "Numbers 13:4",
+        "2 Samuel 5:14"
+      ],
+      "reviewNote": "Numbers 13:4 names Zaccur’s son; 2 Samuel 5:14 lists David’s son. Distinct fathers.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "shaphat",
+      "recordIds": [
+        "shaphat",
+        "shaphat-father-of-elisha"
+      ],
+      "priorCitedReferences": [
+        "Numbers 13:5",
+        "1 Kings 19:16"
+      ],
+      "reviewNote": "Numbers 13:5 names Hori’s son; 1 Kings 19:16 names Elisha’s father. No explicit cross-identification.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "shaul",
+      "recordIds": [
+        "shaul-king-of-edom",
+        "shaul-son-of-simeon"
+      ],
+      "priorCitedReferences": [
+        "Genesis 36:37",
+        "Genesis 46:10"
+      ],
+      "reviewNote": "Genesis 36:37 identifies the king from Rehoboth; Genesis 46:10 lists Simeon’s son. No explicit link.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "shechem",
+      "recordIds": [
+        "shechem-son-of-gilead",
+        "shechem-son-of-hamor"
+      ],
+      "priorCitedReferences": [
+        "Numbers 26:31",
+        "Genesis 34:2-4"
+      ],
+      "reviewNote": "Numbers 26:31 lists Gilead’s descendants; Genesis 34:2–4 names Hamor’s son. Separate contexts.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "shelah",
+      "recordIds": [
+        "shelah-son-of-arpachshad",
+        "shelah-son-of-judah"
+      ],
+      "priorCitedReferences": [
+        "Genesis 10:24",
+        "Genesis 11:12-13",
+        "Luke 3:35",
+        "Genesis 38:5"
+      ],
+      "reviewNote": "Genesis 10:24 names Arpachshad’s son; Genesis 38:5 names Judah’s son. Distinct fathers; Luke genealogy remains a separate account.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "shemaiah",
+      "recordIds": [
+        "shemaiah-father-of-delaiah",
+        "shemaiah-father-of-uriah",
+        "shemaiah-nehelamite"
+      ],
+      "priorCitedReferences": [
+        "Jeremiah 36:12",
+        "Jeremiah 26:20",
+        "Jeremiah 29:24"
+      ],
+      "reviewNote": "Jeremiah 36:12 names Delaiah’s father; 26:20 names Uriah’s father; 29:24 names the Nehelamite. No explicit identity link.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "shephatiah",
+      "recordIds": [
+        "shephatiah-son-of-david",
+        "shephatiah-son-of-mattan"
+      ],
+      "priorCitedReferences": [
+        "2 Samuel 3:4",
+        "Jeremiah 38:1"
+      ],
+      "reviewNote": "2 Samuel 3:4 lists David’s son; Jeremiah 38:1 names Mattan’s son. Distinct fathers.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "shimei",
+      "recordIds": [
+        "shimei-ancestor-of-mordecai",
+        "shimei-son-of-gershon"
+      ],
+      "priorCitedReferences": [
+        "Esther 2:5",
+        "Exodus 6:17"
+      ],
+      "reviewNote": "Esther 2:5 names an ancestor of Mordecai; Exodus 6:17 lists Gershon’s son. No explicit cross-identification.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "simeon",
+      "recordIds": [
+        "simeon-called-niger",
+        "simeon-in-luke-genealogy",
+        "simeon-in-temple",
+        "simeon-son-of-jacob"
+      ],
+      "priorCitedReferences": [
+        "Acts 13:1",
+        "Luke 3:30",
+        "Luke 2:25",
+        "Genesis 29:33"
+      ],
+      "reviewNote": "Acts 13:1 names Simeon called Niger; Luke 3:30 lists Simeon in the genealogy; Luke 2:25 names the man in Jerusalem; Genesis 29:33 names Leah’s son. Do not merge these contexts without evidence.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "tabeel",
+      "recordIds": [
+        "tabeel",
+        "tabeel-of-isaiah"
+      ],
+      "priorCitedReferences": [
+        "Ezra 4:7",
+        "Isaiah 7:6"
+      ],
+      "reviewNote": "Ezra 4:7 names a correspondent; Isaiah 7:6 mentions the son of Tabeel. No explicit cross-identification.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "talmai",
+      "recordIds": [
+        "talmai-king-of-geshur",
+        "talmai-of-anak"
+      ],
+      "priorCitedReferences": [
+        "2 Samuel 3:3",
+        "Numbers 13:22"
+      ],
+      "reviewNote": "2 Samuel 3:3 identifies the king of Geshur, Ammihud’s son; Numbers 13:22 lists Talmai among Anak’s descendants. No explicit link.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "tarshish",
+      "recordIds": [
+        "tarshish-prince-of-persia",
+        "tarshish-son-of-javan"
+      ],
+      "priorCitedReferences": [
+        "Esther 1:14",
+        "Genesis 10:4"
+      ],
+      "reviewNote": "Esther 1:14 lists a prince; Genesis 10:4 lists a son of Javan. Separate contexts.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "uri",
+      "recordIds": [
+        "uri-father-of-bezalel",
+        "uri-father-of-geber"
+      ],
+      "priorCitedReferences": [
+        "Exodus 31:2",
+        "Exodus 35:30",
+        "Exodus 38:22",
+        "1 Kings 4:19"
+      ],
+      "reviewNote": "Exodus 31:2 names Bezalel’s father and Hur’s son; 1 Kings 4:19 names Geber’s father. No explicit identity link.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "uriah",
+      "recordIds": [
+        "uriah-priest-isaiah",
+        "uriah-son-of-shemaiah",
+        "uriah-the-hittite"
+      ],
+      "priorCitedReferences": [
+        "Isaiah 8:2",
+        "Jeremiah 26:20",
+        "2 Samuel 11:3"
+      ],
+      "reviewNote": "Isaiah 8:2 names the priest; Jeremiah 26:20 names Shemaiah’s son; 2 Samuel 11:3 names the Hittite. Keep separate pending evidence.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "zadok",
+      "recordIds": [
+        "zadok-ancestor-of-ezra",
+        "zadok-in-matthew"
+      ],
+      "priorCitedReferences": [
+        "Ezra 7:2",
+        "Matthew 1:14"
+      ],
+      "reviewNote": "Ezra 7:2 lists Zadok in Ezra’s ancestry; Matthew 1:14 lists Zadok in the genealogy of Jesus. No explicit identity link.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "zechariah",
+      "recordIds": [
+        "zechariah-father-of-abi",
+        "zechariah-prophet",
+        "zechariah-son-of-jeberechiah",
+        "zechariah-son-of-meshelemiah"
+      ],
+      "priorCitedReferences": [
+        "2 Kings 18:2",
+        "Zechariah 1:1",
+        "Isaiah 8:2",
+        "1 Chronicles 26:2"
+      ],
+      "reviewNote": "2 Kings 18:2 names Abi’s father; Zechariah 1:1 names Berechiah’s son; Isaiah 8:2 names Jeberechiah’s son; 1 Chronicles 26:2 names Meshelemiah’s son. Do not merge on name alone.",
+      "decision": "retain-separate-pending-review"
+    },
+    {
+      "sharedName": "zohar",
+      "recordIds": [
+        "zohar-father-of-ephron",
+        "zohar-son-of-simeon"
+      ],
+      "priorCitedReferences": [
+        "Genesis 23:8",
+        "Genesis 25:9",
+        "Genesis 46:10"
+      ],
+      "reviewNote": "Genesis 23:8 names Ephron’s father; Genesis 46:10 lists Simeon’s son. No explicit cross-identification.",
+      "decision": "retain-separate-pending-review"
+    }
+  ],
+  "deferredOccurrences": [
+    [
+      "1 Chronicles 23:10",
+      "Jeush",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 24:17",
+      "Gamul",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 24:27",
+      "Jaaziah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 24:27",
+      "Shoham",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 24:27",
+      "Ibri",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 25:2",
+      "Asharelah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 25:3",
+      "Zeri",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 26:5",
+      "Peullethai",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 26:7",
+      "Othni",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 26:7",
+      "Rephael",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 26:7",
+      "Semachiah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 26:11",
+      "Tebaliah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 27:6",
+      "Ammizabad",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 27:8",
+      "Shamhuth",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 27:15",
+      "Heldai",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 27:26",
+      "Ezri",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 27:29",
+      "Shitrai",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 27:30",
+      "Obil",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 20:5",
+      "Jair",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 26:2",
+      "Meshelemiah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 26:2",
+      "Jathniel",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 25:4",
+      "Bukkiah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 25:4",
+      "Eliathah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 25:4",
+      "Giddalti",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 25:4",
+      "Romamti-Ezer",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 25:4",
+      "Joshbekashah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 25:4",
+      "Mallothi",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 25:4",
+      "Hothir",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 25:4",
+      "Mahazioth",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "2 Chronicles 17:16",
+      "Amasiah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "2 Chronicles 20:37",
+      "Dodavahu",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "2 Chronicles 23:1",
+      "Elishaphat",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "2 Chronicles 24:26",
+      "Shimeath",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "2 Chronicles 29:14",
+      "Jehuel",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "2 Chronicles 31:12",
+      "Conaniah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "2 Chronicles 31:13",
+      "Ismachiah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "2 Chronicles 31:14",
+      "Imnah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "2 Chronicles 34:8",
+      "Azaliah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "Ezra 8:6",
+      "Ebed",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "Ezra 8:10",
+      "Josiphiah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "Ezra 8:12",
+      "Hakkatan",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "Ezra 10:15",
+      "Jahzeiah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "Ezra 10:15",
+      "Tikvah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "Ezra 10:22",
+      "Elasah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "Ezra 10:23",
+      "Kelaiah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "Ezra 10:24",
+      "Telem",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "Ezra 10:25",
+      "Ramiah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "Ezra 10:25",
+      "Izziah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "Ezra 10:27",
+      "Aziza",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "Nehemiah 3:20",
+      "Zabbai",
+      "another occurrence in this batch; not automatically linked"
+    ],
+    [
+      "Nehemiah 11:7",
+      "Jeshaiah",
+      "another occurrence in this batch; not automatically linked"
+    ],
+    [
+      "Nehemiah 12:15",
+      "Helkai",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "Nehemiah 12:17",
+      "Piltai",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "Nehemiah 12:20",
+      "Kallai",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "Nehemiah 12:42",
+      "Jezrahiah",
+      "existing name or alias; identity not assigned"
+    ],
+    [
+      "1 Chronicles 18:16",
+      "Shavsha",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 11:27",
+      "Shammoth",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 23:10",
+      "Zina",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 23:9",
+      "Shelomoth",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 23:19",
+      "Jeriah",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 27:4",
+      "Dodai",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "2 Chronicles 34:22",
+      "Tokhath",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "2 Chronicles 34:22",
+      "Hasrah",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "Ezra 10:31",
+      "Isshijah",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "Ezra 10:31",
+      "Shimeon",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "Nehemiah 10:6",
+      "Ginnethon",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "Nehemiah 10:19",
+      "Nobai",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "Nehemiah 11:14",
+      "Haggedolim",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "Nehemiah 12:5",
+      "Maadiah",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "Nehemiah 10:8",
+      "Bilgai",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 24:18",
+      "Maaziah",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 24:7",
+      "Jehoiarib",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "Ezra 8:16",
+      "Joiarib",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "Nehemiah 11:8",
+      "Sallai",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "Nehemiah 10:26",
+      "Ahiah",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 27:2",
+      "Zabdiel",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 26:4",
+      "Sacar",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 11:30",
+      "Heled",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 11:31",
+      "Ithai",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 11:32",
+      "Hurai",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 12:6",
+      "Azarel",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 12:5",
+      "Jerimoth",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 23:23",
+      "Jeremoth",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 25:3",
+      "Jeshaiah",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 11:34",
+      "Shagee",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 11:11",
+      "Jashobeam",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 11:35",
+      "Ur",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 11:12",
+      "Dodo",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 11:35",
+      "Eliphal",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "1 Chronicles 11:34",
+      "Hashem",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ],
+    [
+      "2 Chronicles 24:26",
+      "Shimrith",
+      "conservative deferral: potential spelling/identity ambiguity or designation"
+    ]
+  ],
+  "limitations": [
+    "Partial selected passages, not exhaustive coverage.",
+    "Reconstructed prior import packages; not a fresh checkout.",
+    "No external biography or tradition used. New person records are named occurrences, not verified distinct persons.",
+    "WEB research index only; NKJV and original formatting cross-check pending.",
+    "All original identity groups have targeted notes after this pass, but unresolved cases and newly flagged groups still require verification."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "shiza-parent-unspecified-adina",
+  "fromPersonId": "shiza",
+  "toPersonId": "adina",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 11:42"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "henadad-parent-unspecified-bavvai",
+  "fromPersonId": "henadad",
+  "toPersonId": "bavvai",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

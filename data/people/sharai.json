@@ -1,0 +1,14 @@
+{
+  "id": "sharai",
+  "name": "Sharai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 10:40"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+}

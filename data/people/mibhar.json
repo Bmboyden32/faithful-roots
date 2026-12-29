@@ -1,0 +1,14 @@
+{
+  "id": "mibhar",
+  "name": "Mibhar",
+  "sex": "male",
+  "scriptureReferences": [
+    "1 Chronicles 11:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+}

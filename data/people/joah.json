@@ -1,0 +1,14 @@
+{
+  "id": "joah",
+  "name": "Joah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Chronicles 29:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+}

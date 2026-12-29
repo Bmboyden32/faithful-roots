@@ -1,0 +1,14 @@
+{
+  "id": "hosah",
+  "name": "Hosah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 16:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+}

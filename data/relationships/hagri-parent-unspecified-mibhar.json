@@ -1,0 +1,14 @@
+{
+  "id": "hagri-parent-unspecified-mibhar",
+  "fromPersonId": "hagri",
+  "toPersonId": "mibhar",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 11:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "beninu",
+  "name": "Beninu",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 10:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+}

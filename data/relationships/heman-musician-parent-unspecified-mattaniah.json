@@ -1,0 +1,14 @@
+{
+  "id": "heman-musician-parent-unspecified-mattaniah",
+  "fromPersonId": "heman-musician",
+  "toPersonId": "mattaniah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 25:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

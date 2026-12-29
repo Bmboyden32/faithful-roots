@@ -1,0 +1,14 @@
+{
+  "id": "ezbai-parent-unspecified-naarai",
+  "fromPersonId": "ezbai",
+  "toPersonId": "naarai",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 11:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

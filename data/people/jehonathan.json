@@ -1,0 +1,14 @@
+{
+  "id": "jehonathan",
+  "name": "Jehonathan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 12:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "rehum",
+  "name": "Rehum",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 3:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+}

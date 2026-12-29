@@ -1,0 +1,14 @@
+{
+  "id": "jeremai",
+  "name": "Jeremai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 10:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+}

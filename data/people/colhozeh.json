@@ -1,0 +1,14 @@
+{
+  "id": "colhozeh",
+  "name": "Colhozeh",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 3:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+}

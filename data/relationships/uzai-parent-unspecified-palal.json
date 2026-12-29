@@ -1,0 +1,14 @@
+{
+  "id": "uzai-parent-unspecified-palal",
+  "fromPersonId": "uzai",
+  "toPersonId": "palal",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

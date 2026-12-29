@@ -1,0 +1,14 @@
+{
+  "id": "bilgah",
+  "name": "Bilgah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 24:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+}

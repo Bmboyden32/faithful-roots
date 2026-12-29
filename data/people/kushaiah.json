@@ -1,0 +1,14 @@
+{
+  "id": "kushaiah",
+  "name": "Kushaiah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 15:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+}

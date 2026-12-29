@@ -1,0 +1,14 @@
+{
+  "id": "anan",
+  "name": "Anan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Nehemiah 10:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "colhozeh-parent-unspecified-shallun",
+  "fromPersonId": "colhozeh",
+  "toPersonId": "shallun",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

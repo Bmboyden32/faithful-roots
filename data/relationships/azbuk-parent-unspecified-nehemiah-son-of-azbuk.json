@@ -1,0 +1,14 @@
+{
+  "id": "azbuk-parent-unspecified-nehemiah-son-of-azbuk",
+  "fromPersonId": "azbuk",
+  "toPersonId": "nehemiah-son-of-azbuk",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

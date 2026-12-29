@@ -1,0 +1,14 @@
+{
+  "id": "joelah",
+  "name": "Joelah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 12:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+}

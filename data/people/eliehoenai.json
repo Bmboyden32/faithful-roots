@@ -1,0 +1,14 @@
+{
+  "id": "eliehoenai",
+  "name": "Eliehoenai",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Ezra 8:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+}

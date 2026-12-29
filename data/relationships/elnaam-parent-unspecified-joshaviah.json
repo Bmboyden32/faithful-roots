@@ -1,0 +1,14 @@
+{
+  "id": "elnaam-parent-unspecified-joshaviah",
+  "fromPersonId": "elnaam",
+  "toPersonId": "joshaviah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 11:46"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}
