@@ -4,7 +4,9 @@
   "toPersonId": "sarah",
   "type": "half-sibling",
   "scriptureReferences": [
-    "Genesis 20:12"
+    "Genesis 20:12",
+    "Genesis 20:2",
+    "Genesis 20:11"
   ],
   "sourceIds": [
     "web"

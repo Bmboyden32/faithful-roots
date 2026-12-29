@@ -4,7 +4,8 @@
   "toPersonId": "medan",
   "type": "biological-parent",
   "scriptureReferences": [
-    "Genesis 25:2"
+    "Genesis 25:2",
+    "Genesis 25:1"
   ],
   "sourceIds": [
     "web"

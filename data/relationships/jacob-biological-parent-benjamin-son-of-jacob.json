@@ -4,7 +4,9 @@
   "toPersonId": "benjamin-son-of-jacob",
   "type": "biological-parent",
   "scriptureReferences": [
-    "Genesis 35:24"
+    "Genesis 35:24",
+    "Genesis 35:22",
+    "Genesis 35:26"
   ],
   "sourceIds": [
     "web"
