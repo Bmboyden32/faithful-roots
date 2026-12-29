@@ -1,0 +1,15 @@
+{
+  "id": "goliath-sibling-lahmi",
+  "fromPersonId": "goliath",
+  "toPersonId": "lahmi",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 20:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Lahmi is called brother of Goliath the Gittite. The parallel wording in 2 Samuel 21:19 requires translation review."
+}

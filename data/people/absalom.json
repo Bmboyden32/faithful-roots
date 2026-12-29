@@ -3,7 +3,9 @@
   "name": "Absalom",
   "sex": "unknown",
   "scriptureReferences": [
-    "2 Samuel 3:3"
+    "2 Samuel 3:3",
+    "1 Chronicles 3:2",
+    "1 Kings 1:6"
   ],
   "sourceIds": [
     "web"

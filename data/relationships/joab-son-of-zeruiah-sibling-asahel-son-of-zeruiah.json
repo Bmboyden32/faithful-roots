@@ -1,0 +1,15 @@
+{
+  "id": "joab-son-of-zeruiah-sibling-asahel-son-of-zeruiah",
+  "fromPersonId": "joab-son-of-zeruiah",
+  "toPersonId": "asahel-son-of-zeruiah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "2 Samuel 2:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named among the three sons of Zeruiah."
+}

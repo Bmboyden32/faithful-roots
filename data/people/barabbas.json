@@ -3,7 +3,11 @@
   "name": "Barabbas",
   "sex": "unknown",
   "scriptureReferences": [
-    "Matthew 27:16"
+    "Matthew 27:16",
+    "John 18:40",
+    "Luke 23:18",
+    "Mark 15:7",
+    "Matthew 27:17"
   ],
   "sourceIds": [
     "web"
