@@ -1,0 +1,15 @@
+{
+  "id": "hashabiah-in-nehemiah-11-15-genealogical-predecessor-azrikam",
+  "fromPersonId": "hashabiah-in-nehemiah-11-15",
+  "toPersonId": "azrikam",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Nehemiah 11:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

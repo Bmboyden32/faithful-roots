@@ -1,0 +1,15 @@
+{
+  "id": "nethaniah-in-jeremiah-40-8-parent-unspecified-ishmael-son-of-nethaniah",
+  "fromPersonId": "nethaniah-in-jeremiah-40-8",
+  "toPersonId": "ishmael-son-of-nethaniah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Jeremiah 40:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

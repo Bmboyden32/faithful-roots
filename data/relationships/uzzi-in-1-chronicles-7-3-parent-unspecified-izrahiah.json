@@ -1,0 +1,15 @@
+{
+  "id": "uzzi-in-1-chronicles-7-3-parent-unspecified-izrahiah",
+  "fromPersonId": "uzzi-in-1-chronicles-7-3",
+  "toPersonId": "izrahiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 7:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

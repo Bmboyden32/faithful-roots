@@ -1,0 +1,15 @@
+{
+  "id": "jeroham-in-1-chronicles-12-7-parent-unspecified-joelah",
+  "fromPersonId": "jeroham-in-1-chronicles-12-7",
+  "toPersonId": "joelah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 12:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

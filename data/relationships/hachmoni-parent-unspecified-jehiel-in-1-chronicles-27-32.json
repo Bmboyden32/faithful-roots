@@ -1,0 +1,15 @@
+{
+  "id": "hachmoni-parent-unspecified-jehiel-in-1-chronicles-27-32",
+  "fromPersonId": "hachmoni",
+  "toPersonId": "jehiel-in-1-chronicles-27-32",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 27:32"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

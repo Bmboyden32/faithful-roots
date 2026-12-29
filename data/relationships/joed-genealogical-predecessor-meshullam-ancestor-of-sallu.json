@@ -1,0 +1,15 @@
+{
+  "id": "joed-genealogical-predecessor-meshullam-ancestor-of-sallu",
+  "fromPersonId": "joed",
+  "toPersonId": "meshullam-ancestor-of-sallu",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Nehemiah 11:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

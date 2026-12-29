@@ -1,0 +1,15 @@
+{
+  "id": "bani-in-1-chronicles-6-46-genealogical-predecessor-amzi",
+  "fromPersonId": "bani-in-1-chronicles-6-46",
+  "toPersonId": "amzi",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 6:46"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

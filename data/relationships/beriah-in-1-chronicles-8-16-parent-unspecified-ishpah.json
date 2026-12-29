@@ -1,0 +1,15 @@
+{
+  "id": "beriah-in-1-chronicles-8-16-parent-unspecified-ishpah",
+  "fromPersonId": "beriah-in-1-chronicles-8-16",
+  "toPersonId": "ishpah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 8:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

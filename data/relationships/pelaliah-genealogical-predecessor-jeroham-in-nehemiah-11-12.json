@@ -1,0 +1,15 @@
+{
+  "id": "pelaliah-genealogical-predecessor-jeroham-in-nehemiah-11-12",
+  "fromPersonId": "pelaliah",
+  "toPersonId": "jeroham-in-nehemiah-11-12",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Nehemiah 11:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

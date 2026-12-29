@@ -1,0 +1,15 @@
+{
+  "id": "jehohanan-parent-unspecified-ishmael-in-2-chronicles-23-1",
+  "fromPersonId": "jehohanan",
+  "toPersonId": "ishmael-in-2-chronicles-23-1",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Chronicles 23:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

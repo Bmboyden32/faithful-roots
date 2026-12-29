@@ -1,0 +1,15 @@
+{
+  "id": "pedaiah-in-nehemiah-11-7-genealogical-predecessor-joed",
+  "fromPersonId": "pedaiah-in-nehemiah-11-7",
+  "toPersonId": "joed",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Nehemiah 11:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

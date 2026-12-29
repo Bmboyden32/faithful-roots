@@ -1,0 +1,15 @@
+{
+  "id": "ram-son-of-jerahmeel-parent-unspecified-jamin-in-1-chronicles-2-27",
+  "fromPersonId": "ram-son-of-jerahmeel",
+  "toPersonId": "jamin-in-1-chronicles-2-27",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

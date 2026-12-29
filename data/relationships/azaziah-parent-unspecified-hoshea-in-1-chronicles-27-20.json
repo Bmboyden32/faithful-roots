@@ -1,0 +1,15 @@
+{
+  "id": "azaziah-parent-unspecified-hoshea-in-1-chronicles-27-20",
+  "fromPersonId": "azaziah",
+  "toPersonId": "hoshea-in-1-chronicles-27-20",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 27:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

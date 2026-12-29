@@ -1,0 +1,15 @@
+{
+  "id": "zerahiah-in-ezra-8-4-parent-unspecified-eliehoenai",
+  "fromPersonId": "zerahiah-in-ezra-8-4",
+  "toPersonId": "eliehoenai",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Ezra 8:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

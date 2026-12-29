@@ -1,0 +1,783 @@
+{
+  "scope": "Identity 5: STEP-assisted, WEB-checked family relationship expansion",
+  "provenance": "Reconstructed from earlier import ZIPs, not a live repository checkout. STEP candidate rows screened against WEB research index. STEP Bible TIPNR, Tyndale House, CC BY (see source file for license). https://github.com/STEPBible/STEPBible-Data",
+  "before": {
+    "people": 1847,
+    "relationships": 1172,
+    "books": 66,
+    "referenceOccurrencesChecked": 3862,
+    "unconnectedPeople": 599,
+    "personReviewStatuses": {
+      "in-review": 1847
+    }
+  },
+  "after": {
+    "people": 1926,
+    "relationships": 1261,
+    "books": 66,
+    "referenceOccurrencesChecked": 4030,
+    "unconnectedPeople": 539,
+    "personReviewStatuses": {
+      "in-review": 1926
+    }
+  },
+  "findingCounts": {
+    "shared_name_or_alias": 251
+  },
+  "newPeople": 79,
+  "newRelationships": 89,
+  "previouslyUnconnectedNowLinked": 60,
+  "schemaValidation": "All reconstructed person and relationship records pass supplied JSON schemas. Other schemas not run.",
+  "decisions": [
+    {
+      "relationshipId": "jehohanan-parent-unspecified-ishmael-in-2-chronicles-23-1",
+      "reference": "2 Chronicles 23:1",
+      "candidateSourceIdentifiers": [
+        "Jehohanan@2Ch.23.1",
+        "Ishmael@2Ch.23.1"
+      ]
+    },
+    {
+      "relationshipId": "zichri-in-2-chronicles-23-1-parent-unspecified-elishaphat",
+      "reference": "2 Chronicles 23:1",
+      "candidateSourceIdentifiers": [
+        "Zichri@2Ch.23.1",
+        "Elishaphat@2Ch.23.1"
+      ]
+    },
+    {
+      "relationshipId": "hadlai-parent-unspecified-amasa-in-2-chronicles-28-12",
+      "reference": "2 Chronicles 28:12",
+      "candidateSourceIdentifiers": [
+        "Hadlai@2Ch.28.12",
+        "Amasa@2Ch.28.12"
+      ]
+    },
+    {
+      "relationshipId": "meshillemoth-parent-unspecified-berechiah-in-2-chronicles-28-12",
+      "reference": "2 Chronicles 28:12",
+      "candidateSourceIdentifiers": [
+        "Meshillemoth@2Ch.28.12",
+        "Berechiah@2Ch.28.12"
+      ]
+    },
+    {
+      "relationshipId": "shallum-in-2-chronicles-28-12-parent-unspecified-jehizkiah",
+      "reference": "2 Chronicles 28:12",
+      "candidateSourceIdentifiers": [
+        "Shallum@2Ch.28.12",
+        "Jehizkiah@2Ch.28.12"
+      ]
+    },
+    {
+      "relationshipId": "joahaz-parent-unspecified-joah-in-2-chronicles-34-8",
+      "reference": "2 Chronicles 34:8",
+      "candidateSourceIdentifiers": [
+        "Joahaz@2Ch.34.8",
+        "Joah@2Ch.34.8"
+      ]
+    },
+    {
+      "relationshipId": "nethaniah-in-jeremiah-40-8-parent-unspecified-ishmael-son-of-nethaniah",
+      "reference": "Jeremiah 40:8",
+      "candidateSourceIdentifiers": [
+        "Nethaniah@2Ki.25.23-Jer",
+        "Ishmael@2Ki.25.23-Jer"
+      ]
+    },
+    {
+      "relationshipId": "gilead-in-judges-11-1-parent-unspecified-jephthah",
+      "reference": "Judges 11:1",
+      "candidateSourceIdentifiers": [
+        "Gilead@Jdg.11.1-",
+        "Jephthah@Jdg.11.1-Heb"
+      ]
+    },
+    {
+      "relationshipId": "tikvah-in-ezra-10-15-parent-unspecified-jahzeiah",
+      "reference": "Ezra 10:15",
+      "candidateSourceIdentifiers": [
+        "Tikvah@Ezr.10.15",
+        "Jahzeiah@Ezr.10.15"
+      ]
+    },
+    {
+      "relationshipId": "hakkatan-parent-unspecified-johanan-in-ezra-8-12",
+      "reference": "Ezra 8:12",
+      "candidateSourceIdentifiers": [
+        "Hakkatan@Ezr.8.12",
+        "Johanan@Ezr.8.12"
+      ]
+    },
+    {
+      "relationshipId": "zerahiah-in-ezra-8-4-parent-unspecified-eliehoenai",
+      "reference": "Ezra 8:4",
+      "candidateSourceIdentifiers": [
+        "Zerahiah@Ezr.8.4",
+        "Eliehoenai@Ezr.8.4"
+      ]
+    },
+    {
+      "relationshipId": "paruah-parent-unspecified-jehoshaphat-in-1-kings-4-17",
+      "reference": "1 Kings 4:17",
+      "candidateSourceIdentifiers": [
+        "Paruah@1Ki.4.17",
+        "Jehoshaphat@1Ki.4.17"
+      ]
+    },
+    {
+      "relationshipId": "baanah-in-2-samuel-23-29-parent-unspecified-heleb",
+      "reference": "2 Samuel 23:29",
+      "candidateSourceIdentifiers": [
+        "Baanah@2Sa.23.29-1Ch",
+        "Heleb@2Sa.23.29-1Ch"
+      ]
+    },
+    {
+      "relationshipId": "zadok-in-2-kings-15-33-parent-unspecified-jerusha",
+      "reference": "2 Kings 15:33",
+      "candidateSourceIdentifiers": [
+        "Zadok@2Ki.15.33-2Ch",
+        "Jerusha@2Ki.15.33-2Ch"
+      ]
+    },
+    {
+      "relationshipId": "hamutal-parent-unspecified-jehoahaz-in-2-kings-23-31",
+      "reference": "2 Kings 23:31",
+      "candidateSourceIdentifiers": [
+        "Hamutal@2Ki.23.31-Jer",
+        "Jehoahaz@2Ki.23.30-2Ch"
+      ]
+    },
+    {
+      "relationshipId": "dodo-in-1-chronicles-11-26-parent-unspecified-elhanan",
+      "reference": "1 Chronicles 11:26",
+      "candidateSourceIdentifiers": [
+        "Dodo@2Sa.23.24-1Ch",
+        "Elhanan@2Sa.23.24-1Ch"
+      ]
+    },
+    {
+      "relationshipId": "ahlai-in-1-chronicles-11-41-parent-unspecified-zabad",
+      "reference": "1 Chronicles 11:41",
+      "candidateSourceIdentifiers": [
+        "Ahlai@1Ch.11.41",
+        "Zabad@1Ch.11.41"
+      ]
+    },
+    {
+      "relationshipId": "shemaah-parent-unspecified-ahiezer-in-1-chronicles-12-3",
+      "reference": "1 Chronicles 12:3",
+      "candidateSourceIdentifiers": [
+        "Shemaah@1Ch.12.3",
+        "Ahiezer@1Ch.12.3"
+      ]
+    },
+    {
+      "relationshipId": "shemaah-parent-unspecified-joash-in-1-chronicles-12-3",
+      "reference": "1 Chronicles 12:3",
+      "candidateSourceIdentifiers": [
+        "Shemaah@1Ch.12.3",
+        "Joash@1Ch.12.3"
+      ]
+    },
+    {
+      "relationshipId": "jeroham-in-1-chronicles-12-7-parent-unspecified-joelah",
+      "reference": "1 Chronicles 12:7",
+      "candidateSourceIdentifiers": [
+        "Jeroham@1Ch.12.7",
+        "Joelah@1Ch.12.7"
+      ]
+    },
+    {
+      "relationshipId": "azaziah-parent-unspecified-hoshea-in-1-chronicles-27-20",
+      "reference": "1 Chronicles 27:20",
+      "candidateSourceIdentifiers": [
+        "Azaziah@1Ch.27.20",
+        "Hoshea@1Ch.27.20"
+      ]
+    },
+    {
+      "relationshipId": "chelub-in-1-chronicles-27-26-parent-unspecified-ezri",
+      "reference": "1 Chronicles 27:26",
+      "candidateSourceIdentifiers": [
+        "Chelub@1Ch.27.26",
+        "Ezri@1Ch.27.26"
+      ]
+    },
+    {
+      "relationshipId": "hachmoni-parent-unspecified-jehiel-in-1-chronicles-27-32",
+      "reference": "1 Chronicles 27:32",
+      "candidateSourceIdentifiers": [
+        "Hachmoni@1Ch.27.32",
+        "Jehiel@1Ch.27.32"
+      ]
+    },
+    {
+      "relationshipId": "ram-son-of-jerahmeel-parent-unspecified-jamin-in-1-chronicles-2-27",
+      "reference": "1 Chronicles 2:27",
+      "candidateSourceIdentifiers": [
+        "Ram@1Ch.2.25-",
+        "Jamin@1Ch.2.27"
+      ]
+    },
+    {
+      "relationshipId": "ephlal-parent-unspecified-obed-in-1-chronicles-2-37",
+      "reference": "1 Chronicles 2:37",
+      "candidateSourceIdentifiers": [
+        "Ephlal@1Ch.2.37",
+        "Obed@1Ch.2.37-"
+      ]
+    },
+    {
+      "relationshipId": "zabad-in-1-chronicles-2-37-parent-unspecified-ephlal",
+      "reference": "1 Chronicles 2:37",
+      "candidateSourceIdentifiers": [
+        "Zabad@1Ch.2.36-",
+        "Ephlal@1Ch.2.37"
+      ]
+    },
+    {
+      "relationshipId": "sismai-parent-unspecified-shallum-in-1-chronicles-2-40",
+      "reference": "1 Chronicles 2:40",
+      "candidateSourceIdentifiers": [
+        "Sismai@1Ch.2.40",
+        "Shallum@1Ch.2.40-"
+      ]
+    },
+    {
+      "relationshipId": "maacah-in-1-chronicles-2-48-parent-unspecified-sheber",
+      "reference": "1 Chronicles 2:48",
+      "candidateSourceIdentifiers": [
+        "Maacah@1Ch.2.48",
+        "Sheber@1Ch.2.48"
+      ]
+    },
+    {
+      "relationshipId": "maacah-in-1-chronicles-2-48-parent-unspecified-tirhanah",
+      "reference": "1 Chronicles 2:48",
+      "candidateSourceIdentifiers": [
+        "Maacah@1Ch.2.48",
+        "Tirhanah@1Ch.2.48"
+      ]
+    },
+    {
+      "relationshipId": "ezrah-parent-unspecified-epher-in-1-chronicles-4-17",
+      "reference": "1 Chronicles 4:17",
+      "candidateSourceIdentifiers": [
+        "Ezrah@1Ch.4.17",
+        "Epher@1Ch.4.17"
+      ]
+    },
+    {
+      "relationshipId": "ezrah-parent-unspecified-jether-in-1-chronicles-4-17",
+      "reference": "1 Chronicles 4:17",
+      "candidateSourceIdentifiers": [
+        "Ezrah@1Ch.4.17",
+        "Jether@1Ch.4.17"
+      ]
+    },
+    {
+      "relationshipId": "shimon-parent-unspecified-amnon-in-1-chronicles-4-20",
+      "reference": "1 Chronicles 4:20",
+      "candidateSourceIdentifiers": [
+        "Shimon@1Ch.4.20",
+        "Amnon@1Ch.4.20"
+      ]
+    },
+    {
+      "relationshipId": "amaziah-in-1-chronicles-4-34-parent-unspecified-joshah",
+      "reference": "1 Chronicles 4:34",
+      "candidateSourceIdentifiers": [
+        "Amaziah@1Ch.4.34",
+        "Joshah@1Ch.4.34"
+      ]
+    },
+    {
+      "relationshipId": "asiel-genealogical-predecessor-seraiah-in-1-chronicles-4-35",
+      "reference": "1 Chronicles 4:35",
+      "candidateSourceIdentifiers": [
+        "Asiel@1Ch.4.35",
+        "Seraiah@1Ch.4.35"
+      ]
+    },
+    {
+      "relationshipId": "joshibiah-genealogical-predecessor-jehu-in-1-chronicles-4-35",
+      "reference": "1 Chronicles 4:35",
+      "candidateSourceIdentifiers": [
+        "Joshibiah@1Ch.4.35",
+        "Jehu@1Ch.4.35"
+      ]
+    },
+    {
+      "relationshipId": "seraiah-in-1-chronicles-4-35-genealogical-predecessor-joshibiah",
+      "reference": "1 Chronicles 4:35",
+      "candidateSourceIdentifiers": [
+        "Seraiah@1Ch.4.35",
+        "Joshibiah@1Ch.4.35"
+      ]
+    },
+    {
+      "relationshipId": "shimri-genealogical-predecessor-jedaiah-in-1-chronicles-4-37",
+      "reference": "1 Chronicles 4:37",
+      "candidateSourceIdentifiers": [
+        "Shimri@1Ch.4.37",
+        "Jedaiah@1Ch.4.37"
+      ]
+    },
+    {
+      "relationshipId": "jedaiah-in-1-chronicles-4-37-genealogical-predecessor-allon",
+      "reference": "1 Chronicles 4:37",
+      "candidateSourceIdentifiers": [
+        "Jedaiah@1Ch.4.37",
+        "Allon@1Ch.4.37"
+      ]
+    },
+    {
+      "relationshipId": "shemaiah-in-1-chronicles-4-37-genealogical-predecessor-shimri",
+      "reference": "1 Chronicles 4:37",
+      "candidateSourceIdentifiers": [
+        "Shemaiah@1Ch.4.37",
+        "Shimri@1Ch.4.37"
+      ]
+    },
+    {
+      "relationshipId": "huri-genealogical-predecessor-abihail-in-1-chronicles-5-14",
+      "reference": "1 Chronicles 5:14",
+      "candidateSourceIdentifiers": [
+        "Huri@1Ch.5.14",
+        "Abihail@1Ch.5.14"
+      ]
+    },
+    {
+      "relationshipId": "jahdo-genealogical-predecessor-jeshishai",
+      "reference": "1 Chronicles 5:14",
+      "candidateSourceIdentifiers": [
+        "Jahdo@1Ch.5.14",
+        "Jeshishai@1Ch.5.14"
+      ]
+    },
+    {
+      "relationshipId": "jeshishai-genealogical-predecessor-michael-in-1-chronicles-5-14",
+      "reference": "1 Chronicles 5:14",
+      "candidateSourceIdentifiers": [
+        "Jeshishai@1Ch.5.14",
+        "Michael@1Ch.5.14"
+      ]
+    },
+    {
+      "relationshipId": "buz-in-1-chronicles-5-14-genealogical-predecessor-jahdo",
+      "reference": "1 Chronicles 5:14",
+      "candidateSourceIdentifiers": [
+        "Buz@1Ch.5.14",
+        "Jahdo@1Ch.5.14"
+      ]
+    },
+    {
+      "relationshipId": "gilead-in-1-chronicles-5-14-genealogical-predecessor-jaroah",
+      "reference": "1 Chronicles 5:14",
+      "candidateSourceIdentifiers": [
+        "Gilead@1Ch.5.14",
+        "Jaroah@1Ch.5.14"
+      ]
+    },
+    {
+      "relationshipId": "baaseiah-genealogical-predecessor-michael-in-1-chronicles-6-40",
+      "reference": "1 Chronicles 6:40",
+      "candidateSourceIdentifiers": [
+        "Baaseiah@1Ch.6.40",
+        "Michael@1Ch.6.40"
+      ]
+    },
+    {
+      "relationshipId": "malchijah-in-1-chronicles-6-40-genealogical-predecessor-baaseiah",
+      "reference": "1 Chronicles 6:40",
+      "candidateSourceIdentifiers": [
+        "Malchijah@1Ch.6.40",
+        "Baaseiah@1Ch.6.40"
+      ]
+    },
+    {
+      "relationshipId": "bani-in-1-chronicles-6-46-genealogical-predecessor-amzi",
+      "reference": "1 Chronicles 6:46",
+      "candidateSourceIdentifiers": [
+        "Bani@1Ch.6.46",
+        "Amzi@1Ch.6.46"
+      ]
+    },
+    {
+      "relationshipId": "maacah-in-1-chronicles-7-16-parent-unspecified-peresh",
+      "reference": "1 Chronicles 7:16",
+      "candidateSourceIdentifiers": [
+        "Maacah@1Ch.7.15-",
+        "Peresh@1Ch.7.16"
+      ]
+    },
+    {
+      "relationshipId": "hammolecheth-parent-unspecified-abiezer-in-1-chronicles-7-18",
+      "reference": "1 Chronicles 7:18",
+      "candidateSourceIdentifiers": [
+        "Hammolecheth@1Ch.7.18",
+        "Abiezer@1Ch.7.18"
+      ]
+    },
+    {
+      "relationshipId": "hammolecheth-parent-unspecified-mahlah-in-1-chronicles-7-18",
+      "reference": "1 Chronicles 7:18",
+      "candidateSourceIdentifiers": [
+        "Hammolecheth@1Ch.7.18",
+        "Mahlah@1Ch.7.18"
+      ]
+    },
+    {
+      "relationshipId": "izrahiah-parent-unspecified-joel-in-1-chronicles-7-3",
+      "reference": "1 Chronicles 7:3",
+      "candidateSourceIdentifiers": [
+        "Izrahiah@1Ch.7.3",
+        "Joel@1Ch.7.3"
+      ]
+    },
+    {
+      "relationshipId": "izrahiah-parent-unspecified-michael-in-1-chronicles-7-3",
+      "reference": "1 Chronicles 7:3",
+      "candidateSourceIdentifiers": [
+        "Izrahiah@1Ch.7.3",
+        "Michael@1Ch.7.3"
+      ]
+    },
+    {
+      "relationshipId": "izrahiah-parent-unspecified-obadiah-in-1-chronicles-7-3",
+      "reference": "1 Chronicles 7:3",
+      "candidateSourceIdentifiers": [
+        "Izrahiah@1Ch.7.3",
+        "Obadiah@1Ch.7.3"
+      ]
+    },
+    {
+      "relationshipId": "uzzi-in-1-chronicles-7-3-parent-unspecified-izrahiah",
+      "reference": "1 Chronicles 7:3",
+      "candidateSourceIdentifiers": [
+        "Uzzi@1Ch.7.2-",
+        "Izrahiah@1Ch.7.3"
+      ]
+    },
+    {
+      "relationshipId": "beriah-in-1-chronicles-8-16-parent-unspecified-ishpah",
+      "reference": "1 Chronicles 8:16",
+      "candidateSourceIdentifiers": [
+        "Beriah@1Ch.8.13-",
+        "Ishpah@1Ch.8.16"
+      ]
+    },
+    {
+      "relationshipId": "beriah-in-1-chronicles-8-16-parent-unspecified-joha",
+      "reference": "1 Chronicles 8:16",
+      "candidateSourceIdentifiers": [
+        "Beriah@1Ch.8.13-",
+        "Joha@1Ch.8.16"
+      ]
+    },
+    {
+      "relationshipId": "shimei-in-1-chronicles-8-21-parent-unspecified-beraiah",
+      "reference": "1 Chronicles 8:21",
+      "candidateSourceIdentifiers": [
+        "Shimei@1Ch.8.21",
+        "Beraiah@1Ch.8.21"
+      ]
+    },
+    {
+      "relationshipId": "shimei-in-1-chronicles-8-21-parent-unspecified-shimrath",
+      "reference": "1 Chronicles 8:21",
+      "candidateSourceIdentifiers": [
+        "Shimei@1Ch.8.21",
+        "Shimrath@1Ch.8.21"
+      ]
+    },
+    {
+      "relationshipId": "jehoaddah-parent-unspecified-alemeth-in-1-chronicles-8-36",
+      "reference": "1 Chronicles 8:36",
+      "candidateSourceIdentifiers": [
+        "Jehoaddah@1Ch.8.36-",
+        "Alemeth@1Ch.8.36-"
+      ]
+    },
+    {
+      "relationshipId": "jehoaddah-parent-unspecified-azmaveth-in-1-chronicles-8-36",
+      "reference": "1 Chronicles 8:36",
+      "candidateSourceIdentifiers": [
+        "Jehoaddah@1Ch.8.36-",
+        "Azmaveth@1Ch.8.36-"
+      ]
+    },
+    {
+      "relationshipId": "moza-in-1-chronicles-8-37-parent-unspecified-binea",
+      "reference": "1 Chronicles 8:37",
+      "candidateSourceIdentifiers": [
+        "Moza@1Ch.8.36-",
+        "Binea@1Ch.8.37-"
+      ]
+    },
+    {
+      "relationshipId": "meshillemith-genealogical-predecessor-meshullam-in-1-chronicles-9-12",
+      "reference": "1 Chronicles 9:12",
+      "candidateSourceIdentifiers": [
+        "Meshillemith@1Ch.9.12-Neh",
+        "Meshullam@1Ch.9.12-Neh"
+      ]
+    },
+    {
+      "relationshipId": "immer-in-1-chronicles-9-12-genealogical-predecessor-meshillemith",
+      "reference": "1 Chronicles 9:12",
+      "candidateSourceIdentifiers": [
+        "Immer@1Ch.9.12-Neh",
+        "Meshillemith@1Ch.9.12-Neh"
+      ]
+    },
+    {
+      "relationshipId": "meshullam-in-1-chronicles-9-12-genealogical-predecessor-jahzerah",
+      "reference": "1 Chronicles 9:12",
+      "candidateSourceIdentifiers": [
+        "Meshullam@1Ch.9.12-Neh",
+        "Jahzerah@1Ch.9.12"
+      ]
+    },
+    {
+      "relationshipId": "imri-genealogical-predecessor-omri-in-1-chronicles-9-4",
+      "reference": "1 Chronicles 9:4",
+      "candidateSourceIdentifiers": [
+        "Imri@1Ch.9.4",
+        "Omri@1Ch.9.4"
+      ]
+    },
+    {
+      "relationshipId": "ammihud-in-1-chronicles-9-4-genealogical-predecessor-uthai",
+      "reference": "1 Chronicles 9:4",
+      "candidateSourceIdentifiers": [
+        "Ammihud@1Ch.9.4",
+        "Uthai@1Ch.9.4"
+      ]
+    },
+    {
+      "relationshipId": "bani-in-1-chronicles-9-4-genealogical-predecessor-imri",
+      "reference": "1 Chronicles 9:4",
+      "candidateSourceIdentifiers": [
+        "Bani@1Ch.9.4",
+        "Imri@1Ch.9.4"
+      ]
+    },
+    {
+      "relationshipId": "ibnijah-genealogical-predecessor-reuel-in-1-chronicles-9-8",
+      "reference": "1 Chronicles 9:8",
+      "candidateSourceIdentifiers": [
+        "Ibnijah@1Ch.9.8",
+        "Reuel@1Ch.9.8"
+      ]
+    },
+    {
+      "relationshipId": "michri-genealogical-predecessor-uzzi-in-1-chronicles-9-8",
+      "reference": "1 Chronicles 9:8",
+      "candidateSourceIdentifiers": [
+        "Michri@1Ch.9.8",
+        "Uzzi@1Ch.9.8"
+      ]
+    },
+    {
+      "relationshipId": "jeroham-in-1-chronicles-9-8-genealogical-predecessor-ibneiah",
+      "reference": "1 Chronicles 9:8",
+      "candidateSourceIdentifiers": [
+        "Jeroham@1Ch.9.8",
+        "Ibneiah@1Ch.9.8"
+      ]
+    },
+    {
+      "relationshipId": "pelaliah-genealogical-predecessor-jeroham-in-nehemiah-11-12",
+      "reference": "Nehemiah 11:12",
+      "candidateSourceIdentifiers": [
+        "Pelaliah@Neh.11.12",
+        "Jeroham@1Ch.9.12-Neh"
+      ]
+    },
+    {
+      "relationshipId": "amzi-in-nehemiah-11-12-genealogical-predecessor-pelaliah",
+      "reference": "Nehemiah 11:12",
+      "candidateSourceIdentifiers": [
+        "Amzi@Neh.11.12",
+        "Pelaliah@Neh.11.12"
+      ]
+    },
+    {
+      "relationshipId": "azrikam-genealogical-predecessor-hasshub-in-nehemiah-11-15",
+      "reference": "Nehemiah 11:15",
+      "candidateSourceIdentifiers": [
+        "Azrikam@1Ch.9.14-Neh",
+        "Hasshub@1Ch.9.14-Neh"
+      ]
+    },
+    {
+      "relationshipId": "bunni-genealogical-predecessor-hashabiah-in-nehemiah-11-15",
+      "reference": "Nehemiah 11:15",
+      "candidateSourceIdentifiers": [
+        "Bunni@Neh.11.15",
+        "Hashabiah@1Ch.9.14-Neh"
+      ]
+    },
+    {
+      "relationshipId": "hashabiah-in-nehemiah-11-15-genealogical-predecessor-azrikam",
+      "reference": "Nehemiah 11:15",
+      "candidateSourceIdentifiers": [
+        "Hashabiah@1Ch.9.14-Neh",
+        "Azrikam@1Ch.9.14-Neh"
+      ]
+    },
+    {
+      "relationshipId": "mica-genealogical-predecessor-mattaniah-in-nehemiah-11-17",
+      "reference": "Nehemiah 11:17",
+      "candidateSourceIdentifiers": [
+        "Mica@1Ch.9.15-Neh",
+        "Mattaniah@1Ch.9.15-Neh"
+      ]
+    },
+    {
+      "relationshipId": "jeduthun-in-nehemiah-11-17-genealogical-predecessor-galal",
+      "reference": "Nehemiah 11:17",
+      "candidateSourceIdentifiers": [
+        "Jeduthun@1Ch.9.16-Neh",
+        "Galal@1Ch.9.16-Neh"
+      ]
+    },
+    {
+      "relationshipId": "uzziah-in-nehemiah-11-4-genealogical-predecessor-athaiah",
+      "reference": "Nehemiah 11:4",
+      "candidateSourceIdentifiers": [
+        "Uzziah@Neh.11.4",
+        "Athaiah@Neh.11.4"
+      ]
+    },
+    {
+      "relationshipId": "adaiah-in-nehemiah-11-5-genealogical-predecessor-hazaiah",
+      "reference": "Nehemiah 11:5",
+      "candidateSourceIdentifiers": [
+        "Adaiah@Neh.11.5",
+        "Hazaiah@Neh.11.5"
+      ]
+    },
+    {
+      "relationshipId": "joed-genealogical-predecessor-meshullam-ancestor-of-sallu",
+      "reference": "Nehemiah 11:7",
+      "candidateSourceIdentifiers": [
+        "Joed@Neh.11.7",
+        "Meshullam@Neh.11.7"
+      ]
+    },
+    {
+      "relationshipId": "meshullam-ancestor-of-sallu-genealogical-predecessor-sallu-son-of-meshullam",
+      "reference": "Nehemiah 11:7",
+      "candidateSourceIdentifiers": [
+        "Meshullam@Neh.11.7",
+        "Sallu@Neh.11.7"
+      ]
+    },
+    {
+      "relationshipId": "pedaiah-in-nehemiah-11-7-genealogical-predecessor-joed",
+      "reference": "Nehemiah 11:7",
+      "candidateSourceIdentifiers": [
+        "Pedaiah@Neh.11.7",
+        "Joed@Neh.11.7"
+      ]
+    },
+    {
+      "relationshipId": "harumaph-parent-unspecified-jedaiah-in-nehemiah-3-10",
+      "reference": "Nehemiah 3:10",
+      "candidateSourceIdentifiers": [
+        "Harumaph@Neh.3.10",
+        "Jedaiah@Neh.3.10"
+      ]
+    },
+    {
+      "relationshipId": "hashabneiah-parent-unspecified-hattush-in-nehemiah-3-10",
+      "reference": "Nehemiah 3:10",
+      "candidateSourceIdentifiers": [
+        "Hashabneiah@Neh.3.10",
+        "Hattush@Neh.3.10"
+      ]
+    },
+    {
+      "relationshipId": "hallohesh-parent-unspecified-shallum-in-nehemiah-3-12",
+      "reference": "Nehemiah 3:12",
+      "candidateSourceIdentifiers": [
+        "Hallohesh@Neh.3.12-",
+        "Shallum@Neh.3.12"
+      ]
+    },
+    {
+      "relationshipId": "bani-in-nehemiah-3-17-parent-unspecified-rehum",
+      "reference": "Nehemiah 3:17",
+      "candidateSourceIdentifiers": [
+        "Bani@Neh.3.17",
+        "Rehum@Neh.3.17"
+      ]
+    },
+    {
+      "relationshipId": "meshezabel-genealogical-predecessor-berechiah-in-nehemiah-3-4",
+      "reference": "Nehemiah 3:4",
+      "candidateSourceIdentifiers": [
+        "Meshezabel@Neh.3.4",
+        "Berechiah@Neh.3.4-"
+      ]
+    },
+    {
+      "relationshipId": "uriah-in-nehemiah-3-4-genealogical-predecessor-meremoth",
+      "reference": "Nehemiah 3:4",
+      "candidateSourceIdentifiers": [
+        "Uriah@Ezr.8.33-Neh",
+        "Meremoth@Ezr.8.33-Neh"
+      ]
+    },
+    {
+      "relationshipId": "harhaiah-parent-unspecified-uzziel-in-nehemiah-3-8",
+      "reference": "Nehemiah 3:8",
+      "candidateSourceIdentifiers": [
+        "Harhaiah@Neh.3.8",
+        "Uzziel@Neh.3.8"
+      ]
+    }
+  ],
+  "deferredSelectedCandidates": [
+    {
+      "reference": "1 Chronicles 11:28",
+      "parentCandidate": "~Ikkesh",
+      "childCandidate": "ira",
+      "reason": "Existing link or identity requires additional reconciliation."
+    },
+    {
+      "reference": "1 Chronicles 2:39",
+      "parentCandidate": "~Helez",
+      "childCandidate": "eleasah",
+      "reason": "Existing link or identity requires additional reconciliation."
+    },
+    {
+      "reference": "1 Chronicles 3:23",
+      "parentCandidate": "~Neariah",
+      "childCandidate": "hizkiah",
+      "reason": "Existing link or identity requires additional reconciliation."
+    },
+    {
+      "reference": "1 Chronicles 8:36",
+      "parentCandidate": "jehoaddah",
+      "childCandidate": "~Zimri",
+      "reason": "Existing link or identity requires additional reconciliation."
+    },
+    {
+      "reference": "1 Chronicles 8:36",
+      "parentCandidate": "~Ahaz",
+      "childCandidate": "jehoaddah",
+      "reason": "Existing link or identity requires additional reconciliation."
+    }
+  ],
+  "limitations": [
+    "Not exhaustive; only selected candidates reviewed.",
+    "No merges, no existing file replacements, no Scripture edits.",
+    "All additions in review; cross-passage identity and NKJV checks pending.",
+    "Dedicated genealogy records deferred until repository schema is available."
+  ]
+}

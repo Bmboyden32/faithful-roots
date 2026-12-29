@@ -1,0 +1,15 @@
+{
+  "id": "sismai-parent-unspecified-shallum-in-1-chronicles-2-40",
+  "fromPersonId": "sismai",
+  "toPersonId": "shallum-in-1-chronicles-2-40",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:40"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "zabad-in-1-chronicles-2-37-parent-unspecified-ephlal",
+  "fromPersonId": "zabad-in-1-chronicles-2-37",
+  "toPersonId": "ephlal",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "hashabneiah-parent-unspecified-hattush-in-nehemiah-3-10",
+  "fromPersonId": "hashabneiah",
+  "toPersonId": "hattush-in-nehemiah-3-10",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

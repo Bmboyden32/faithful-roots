@@ -1,0 +1,15 @@
+{
+  "id": "huri-genealogical-predecessor-abihail-in-1-chronicles-5-14",
+  "fromPersonId": "huri",
+  "toPersonId": "abihail-in-1-chronicles-5-14",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 5:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

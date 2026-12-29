@@ -1,0 +1,15 @@
+{
+  "id": "ephlal-parent-unspecified-obed-in-1-chronicles-2-37",
+  "fromPersonId": "ephlal",
+  "toPersonId": "obed-in-1-chronicles-2-37",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

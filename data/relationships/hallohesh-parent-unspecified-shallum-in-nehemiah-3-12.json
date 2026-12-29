@@ -1,0 +1,15 @@
+{
+  "id": "hallohesh-parent-unspecified-shallum-in-nehemiah-3-12",
+  "fromPersonId": "hallohesh",
+  "toPersonId": "shallum-in-nehemiah-3-12",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

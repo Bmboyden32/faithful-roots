@@ -1,0 +1,15 @@
+{
+  "id": "tikvah-in-ezra-10-15-parent-unspecified-jahzeiah",
+  "fromPersonId": "tikvah-in-ezra-10-15",
+  "toPersonId": "jahzeiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Ezra 10:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

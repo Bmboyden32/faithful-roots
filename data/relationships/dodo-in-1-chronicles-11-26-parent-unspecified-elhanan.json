@@ -1,0 +1,15 @@
+{
+  "id": "dodo-in-1-chronicles-11-26-parent-unspecified-elhanan",
+  "fromPersonId": "dodo-in-1-chronicles-11-26",
+  "toPersonId": "elhanan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 11:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

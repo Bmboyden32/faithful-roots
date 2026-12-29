@@ -1,0 +1,15 @@
+{
+  "id": "meshezabel-genealogical-predecessor-berechiah-in-nehemiah-3-4",
+  "fromPersonId": "meshezabel",
+  "toPersonId": "berechiah-in-nehemiah-3-4",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Nehemiah 3:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

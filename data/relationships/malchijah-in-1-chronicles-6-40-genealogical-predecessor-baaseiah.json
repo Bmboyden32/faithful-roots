@@ -1,0 +1,15 @@
+{
+  "id": "malchijah-in-1-chronicles-6-40-genealogical-predecessor-baaseiah",
+  "fromPersonId": "malchijah-in-1-chronicles-6-40",
+  "toPersonId": "baaseiah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 6:40"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

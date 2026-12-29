@@ -1,0 +1,15 @@
+{
+  "id": "zichri-in-2-chronicles-23-1-parent-unspecified-elishaphat",
+  "fromPersonId": "zichri-in-2-chronicles-23-1",
+  "toPersonId": "elishaphat",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Chronicles 23:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

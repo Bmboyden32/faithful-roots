@@ -1,0 +1,15 @@
+{
+  "id": "zadok-in-2-kings-15-33-parent-unspecified-jerusha",
+  "fromPersonId": "zadok-in-2-kings-15-33",
+  "toPersonId": "jerusha",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 15:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

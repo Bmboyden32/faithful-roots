@@ -1,0 +1,15 @@
+{
+  "id": "maacah-in-1-chronicles-2-48-parent-unspecified-tirhanah",
+  "fromPersonId": "maacah-in-1-chronicles-2-48",
+  "toPersonId": "tirhanah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:48"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

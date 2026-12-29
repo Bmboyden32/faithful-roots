@@ -1,0 +1,15 @@
+{
+  "id": "moza-in-1-chronicles-8-37-parent-unspecified-binea",
+  "fromPersonId": "moza-in-1-chronicles-8-37",
+  "toPersonId": "binea",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 8:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

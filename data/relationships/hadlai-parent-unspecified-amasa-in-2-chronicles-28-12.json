@@ -1,0 +1,15 @@
+{
+  "id": "hadlai-parent-unspecified-amasa-in-2-chronicles-28-12",
+  "fromPersonId": "hadlai",
+  "toPersonId": "amasa-in-2-chronicles-28-12",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Chronicles 28:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

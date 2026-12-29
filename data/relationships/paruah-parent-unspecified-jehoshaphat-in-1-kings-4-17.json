@@ -1,0 +1,15 @@
+{
+  "id": "paruah-parent-unspecified-jehoshaphat-in-1-kings-4-17",
+  "fromPersonId": "paruah",
+  "toPersonId": "jehoshaphat-in-1-kings-4-17",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 4:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

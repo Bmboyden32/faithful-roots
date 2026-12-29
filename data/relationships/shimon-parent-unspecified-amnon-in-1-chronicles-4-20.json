@@ -1,0 +1,15 @@
+{
+  "id": "shimon-parent-unspecified-amnon-in-1-chronicles-4-20",
+  "fromPersonId": "shimon",
+  "toPersonId": "amnon-in-1-chronicles-4-20",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

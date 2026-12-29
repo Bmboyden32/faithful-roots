@@ -1,0 +1,15 @@
+{
+  "id": "baaseiah-genealogical-predecessor-michael-in-1-chronicles-6-40",
+  "fromPersonId": "baaseiah",
+  "toPersonId": "michael-in-1-chronicles-6-40",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 6:40"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "uzziah-in-nehemiah-11-4-genealogical-predecessor-athaiah",
+  "fromPersonId": "uzziah-in-nehemiah-11-4",
+  "toPersonId": "athaiah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Nehemiah 11:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

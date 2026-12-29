@@ -1,0 +1,15 @@
+{
+  "id": "asiel-genealogical-predecessor-seraiah-in-1-chronicles-4-35",
+  "fromPersonId": "asiel",
+  "toPersonId": "seraiah-in-1-chronicles-4-35",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 4:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

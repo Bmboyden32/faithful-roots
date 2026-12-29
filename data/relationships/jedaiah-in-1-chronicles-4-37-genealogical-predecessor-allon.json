@@ -1,0 +1,15 @@
+{
+  "id": "jedaiah-in-1-chronicles-4-37-genealogical-predecessor-allon",
+  "fromPersonId": "jedaiah-in-1-chronicles-4-37",
+  "toPersonId": "allon",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 4:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

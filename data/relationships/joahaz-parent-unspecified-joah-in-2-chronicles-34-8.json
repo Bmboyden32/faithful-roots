@@ -1,0 +1,15 @@
+{
+  "id": "joahaz-parent-unspecified-joah-in-2-chronicles-34-8",
+  "fromPersonId": "joahaz",
+  "toPersonId": "joah-in-2-chronicles-34-8",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Chronicles 34:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

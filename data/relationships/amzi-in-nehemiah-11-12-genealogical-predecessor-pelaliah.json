@@ -1,0 +1,15 @@
+{
+  "id": "amzi-in-nehemiah-11-12-genealogical-predecessor-pelaliah",
+  "fromPersonId": "amzi-in-nehemiah-11-12",
+  "toPersonId": "pelaliah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Nehemiah 11:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

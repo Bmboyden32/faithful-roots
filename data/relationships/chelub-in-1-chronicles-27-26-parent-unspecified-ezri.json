@@ -1,0 +1,15 @@
+{
+  "id": "chelub-in-1-chronicles-27-26-parent-unspecified-ezri",
+  "fromPersonId": "chelub-in-1-chronicles-27-26",
+  "toPersonId": "ezri",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 27:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

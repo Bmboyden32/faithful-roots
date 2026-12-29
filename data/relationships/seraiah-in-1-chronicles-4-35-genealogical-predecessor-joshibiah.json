@@ -1,0 +1,15 @@
+{
+  "id": "seraiah-in-1-chronicles-4-35-genealogical-predecessor-joshibiah",
+  "fromPersonId": "seraiah-in-1-chronicles-4-35",
+  "toPersonId": "joshibiah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 4:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "baanah-in-2-samuel-23-29-parent-unspecified-heleb",
+  "fromPersonId": "baanah-in-2-samuel-23-29",
+  "toPersonId": "heleb",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 23:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

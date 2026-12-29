@@ -1,0 +1,15 @@
+{
+  "id": "adaiah-in-nehemiah-11-5-genealogical-predecessor-hazaiah",
+  "fromPersonId": "adaiah-in-nehemiah-11-5",
+  "toPersonId": "hazaiah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Nehemiah 11:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

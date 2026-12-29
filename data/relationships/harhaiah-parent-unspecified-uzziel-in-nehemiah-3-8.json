@@ -1,0 +1,15 @@
+{
+  "id": "harhaiah-parent-unspecified-uzziel-in-nehemiah-3-8",
+  "fromPersonId": "harhaiah",
+  "toPersonId": "uzziel-in-nehemiah-3-8",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

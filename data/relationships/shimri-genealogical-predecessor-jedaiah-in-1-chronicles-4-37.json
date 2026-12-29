@@ -1,0 +1,15 @@
+{
+  "id": "shimri-genealogical-predecessor-jedaiah-in-1-chronicles-4-37",
+  "fromPersonId": "shimri",
+  "toPersonId": "jedaiah-in-1-chronicles-4-37",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 4:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

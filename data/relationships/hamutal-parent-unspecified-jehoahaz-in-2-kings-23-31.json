@@ -1,0 +1,15 @@
+{
+  "id": "hamutal-parent-unspecified-jehoahaz-in-2-kings-23-31",
+  "fromPersonId": "hamutal",
+  "toPersonId": "jehoahaz-in-2-kings-23-31",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Kings 23:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

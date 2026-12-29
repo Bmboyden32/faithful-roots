@@ -1,0 +1,15 @@
+{
+  "id": "hakkatan-parent-unspecified-johanan-in-ezra-8-12",
+  "fromPersonId": "hakkatan",
+  "toPersonId": "johanan-in-ezra-8-12",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Ezra 8:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "jeduthun-in-nehemiah-11-17-genealogical-predecessor-galal",
+  "fromPersonId": "jeduthun-in-nehemiah-11-17",
+  "toPersonId": "galal",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Nehemiah 11:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

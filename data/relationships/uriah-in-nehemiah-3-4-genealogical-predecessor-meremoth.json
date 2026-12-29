@@ -1,0 +1,15 @@
+{
+  "id": "uriah-in-nehemiah-3-4-genealogical-predecessor-meremoth",
+  "fromPersonId": "uriah-in-nehemiah-3-4",
+  "toPersonId": "meremoth",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Nehemiah 3:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

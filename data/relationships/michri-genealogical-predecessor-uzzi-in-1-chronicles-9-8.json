@@ -1,0 +1,15 @@
+{
+  "id": "michri-genealogical-predecessor-uzzi-in-1-chronicles-9-8",
+  "fromPersonId": "michri",
+  "toPersonId": "uzzi-in-1-chronicles-9-8",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 9:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}

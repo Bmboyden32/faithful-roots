@@ -1,0 +1,15 @@
+{
+  "id": "gilead-in-judges-11-1-parent-unspecified-jephthah",
+  "fromPersonId": "gilead-in-judges-11-1",
+  "toPersonId": "jephthah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Judges 11:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+}
