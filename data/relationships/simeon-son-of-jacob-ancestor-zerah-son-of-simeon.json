@@ -1,0 +1,15 @@
+{
+  "id": "simeon-son-of-jacob-ancestor-zerah-son-of-simeon",
+  "fromPersonId": "simeon-son-of-jacob",
+  "toPersonId": "zerah-son-of-simeon",
+  "type": "ancestor",
+  "scriptureReferences": [
+    "Numbers 26:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Census family listing; exact generation and possible alternate name are unresolved."
+}

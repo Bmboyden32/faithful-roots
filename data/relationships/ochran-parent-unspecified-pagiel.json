@@ -1,0 +1,14 @@
+{
+  "id": "ochran-parent-unspecified-pagiel",
+  "fromPersonId": "ochran",
+  "toPersonId": "pagiel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 1:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

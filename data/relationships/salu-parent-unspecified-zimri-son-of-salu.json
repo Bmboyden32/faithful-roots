@@ -1,0 +1,14 @@
+{
+  "id": "salu-parent-unspecified-zimri-son-of-salu",
+  "fromPersonId": "salu",
+  "toPersonId": "zimri-son-of-salu",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 25:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "issachar-son-of-jacob-ancestor-jashub-son-of-issachar",
+  "fromPersonId": "issachar-son-of-jacob",
+  "toPersonId": "jashub-son-of-issachar",
+  "type": "ancestor",
+  "scriptureReferences": [
+    "Numbers 26:23",
+    "Numbers 26:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Census family listing; exact generation and possible alternate name are unresolved."
+}

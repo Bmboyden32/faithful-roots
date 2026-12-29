@@ -1,0 +1,14 @@
+{
+  "id": "susi-parent-unspecified-gaddi",
+  "fromPersonId": "susi",
+  "toPersonId": "gaddi",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 13:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

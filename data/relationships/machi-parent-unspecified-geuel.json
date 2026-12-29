@@ -1,0 +1,14 @@
+{
+  "id": "machi-parent-unspecified-geuel",
+  "fromPersonId": "machi",
+  "toPersonId": "geuel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 13:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

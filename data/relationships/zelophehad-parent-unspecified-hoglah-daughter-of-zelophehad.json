@@ -1,0 +1,15 @@
+{
+  "id": "zelophehad-parent-unspecified-hoglah-daughter-of-zelophehad",
+  "fromPersonId": "zelophehad",
+  "toPersonId": "hoglah-daughter-of-zelophehad",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 26:33",
+    "Numbers 27:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

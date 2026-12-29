@@ -1,0 +1,15 @@
+{
+  "id": "uzziel-son-of-kohath-relative-aaron",
+  "fromPersonId": "uzziel-son-of-kohath",
+  "toPersonId": "aaron",
+  "type": "relative",
+  "scriptureReferences": [
+    "Leviticus 10:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Uzziel is called the uncle of Aaron."
+}

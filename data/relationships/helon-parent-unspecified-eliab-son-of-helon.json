@@ -1,0 +1,14 @@
+{
+  "id": "helon-parent-unspecified-eliab-son-of-helon",
+  "fromPersonId": "helon",
+  "toPersonId": "eliab-son-of-helon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 1:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "levi-son-of-jacob-biological-parent-jochebed",
+  "fromPersonId": "levi-son-of-jacob",
+  "toPersonId": "jochebed",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Numbers 26:59"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

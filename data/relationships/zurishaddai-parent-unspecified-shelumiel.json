@@ -1,0 +1,14 @@
+{
+  "id": "zurishaddai-parent-unspecified-shelumiel",
+  "fromPersonId": "zurishaddai",
+  "toPersonId": "shelumiel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 1:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

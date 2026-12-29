@@ -1,0 +1,14 @@
+{
+  "id": "shedeur-parent-unspecified-elizur",
+  "fromPersonId": "shedeur",
+  "toPersonId": "elizur",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 1:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

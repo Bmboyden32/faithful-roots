@@ -1,0 +1,14 @@
+{
+  "id": "michael-father-of-sethur-parent-unspecified-sethur",
+  "fromPersonId": "michael-father-of-sethur",
+  "toPersonId": "sethur",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 13:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

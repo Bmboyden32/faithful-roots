@@ -1,0 +1,14 @@
+{
+  "id": "zaccur-parent-unspecified-shammua",
+  "fromPersonId": "zaccur",
+  "toPersonId": "shammua",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 13:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

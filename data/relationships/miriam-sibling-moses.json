@@ -1,0 +1,14 @@
+{
+  "id": "miriam-sibling-moses",
+  "fromPersonId": "miriam",
+  "toPersonId": "moses",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Numbers 26:59"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

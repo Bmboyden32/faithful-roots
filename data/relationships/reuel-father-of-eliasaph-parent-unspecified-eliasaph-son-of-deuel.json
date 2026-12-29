@@ -1,0 +1,15 @@
+{
+  "id": "reuel-father-of-eliasaph-parent-unspecified-eliasaph-son-of-deuel",
+  "fromPersonId": "reuel-father-of-eliasaph",
+  "toPersonId": "eliasaph-son-of-deuel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 2:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "The parallel list in Numbers 1:14 names Deuel. Identity linkage unresolved."
+}

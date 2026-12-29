@@ -1,0 +1,14 @@
+{
+  "id": "jogli-parent-unspecified-bukki",
+  "fromPersonId": "jogli",
+  "toPersonId": "bukki",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 34:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

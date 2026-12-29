@@ -1,0 +1,15 @@
+{
+  "id": "manasseh-son-of-joseph-ancestor-jair-son-of-manasseh",
+  "fromPersonId": "manasseh-son-of-joseph",
+  "toPersonId": "jair-son-of-manasseh",
+  "type": "ancestor",
+  "scriptureReferences": [
+    "Numbers 32:41"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Called son of Manasseh; exact generation not established here."
+}

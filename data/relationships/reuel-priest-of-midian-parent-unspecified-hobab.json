@@ -1,0 +1,15 @@
+{
+  "id": "reuel-priest-of-midian-parent-unspecified-hobab",
+  "fromPersonId": "reuel-priest-of-midian",
+  "toPersonId": "hobab",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 10:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Reuel named as the Midianite in the passage; relationship to Jethro remains unresolved."
+}

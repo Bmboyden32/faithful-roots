@@ -1,0 +1,15 @@
+{
+  "id": "gilead-son-of-machir-parent-unspecified-asriel-son-of-gilead",
+  "fromPersonId": "gilead-son-of-machir",
+  "toPersonId": "asriel-son-of-gilead",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 26:30",
+    "Numbers 26:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

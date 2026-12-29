@@ -1,0 +1,14 @@
+{
+  "id": "lael-parent-unspecified-eliasaph-son-of-lael",
+  "fromPersonId": "lael",
+  "toPersonId": "eliasaph-son-of-lael",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 3:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

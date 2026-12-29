@@ -1,0 +1,15 @@
+{
+  "id": "gilead-son-of-machir-parent-unspecified-shemida-son-of-gilead",
+  "fromPersonId": "gilead-son-of-machir",
+  "toPersonId": "shemida-son-of-gilead",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 26:30",
+    "Numbers 26:32"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

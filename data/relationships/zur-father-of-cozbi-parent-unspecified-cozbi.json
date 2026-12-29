@@ -1,0 +1,14 @@
+{
+  "id": "zur-father-of-cozbi-parent-unspecified-cozbi",
+  "fromPersonId": "zur-father-of-cozbi",
+  "toPersonId": "cozbi",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 25:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

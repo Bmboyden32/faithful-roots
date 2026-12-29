@@ -1,0 +1,14 @@
+{
+  "id": "hori-father-of-shaphat-parent-unspecified-shaphat",
+  "fromPersonId": "hori-father-of-shaphat",
+  "toPersonId": "shaphat",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 13:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

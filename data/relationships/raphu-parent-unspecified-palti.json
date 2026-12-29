@@ -1,0 +1,14 @@
+{
+  "id": "raphu-parent-unspecified-palti",
+  "fromPersonId": "raphu",
+  "toPersonId": "palti",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 13:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

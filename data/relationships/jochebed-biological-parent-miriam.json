@@ -1,0 +1,14 @@
+{
+  "id": "jochebed-biological-parent-miriam",
+  "fromPersonId": "jochebed",
+  "toPersonId": "miriam",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Numbers 26:59"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

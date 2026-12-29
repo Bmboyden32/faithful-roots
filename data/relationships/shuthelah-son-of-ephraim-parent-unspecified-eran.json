@@ -1,0 +1,14 @@
+{
+  "id": "shuthelah-son-of-ephraim-parent-unspecified-eran",
+  "fromPersonId": "shuthelah-son-of-ephraim",
+  "toPersonId": "eran",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 26:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

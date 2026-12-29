@@ -1,0 +1,14 @@
+{
+  "id": "machir-son-of-manasseh-biological-parent-gilead-son-of-machir",
+  "fromPersonId": "machir-son-of-manasseh",
+  "toPersonId": "gilead-son-of-machir",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Numbers 26:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

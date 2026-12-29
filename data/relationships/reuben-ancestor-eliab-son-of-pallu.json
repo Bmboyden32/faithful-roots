@@ -1,0 +1,17 @@
+{
+  "id": "reuben-ancestor-eliab-son-of-pallu",
+  "fromPersonId": "reuben",
+  "toPersonId": "eliab-son-of-pallu",
+  "type": "ancestor",
+  "scriptureReferences": [
+    "Deuteronomy 11:6",
+    "Numbers 26:5",
+    "Numbers 26:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Deuteronomy names Eliab as son of Reuben; Numbers records Pallu between them."
+}

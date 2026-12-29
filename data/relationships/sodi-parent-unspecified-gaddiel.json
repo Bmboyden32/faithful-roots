@@ -1,0 +1,14 @@
+{
+  "id": "sodi-parent-unspecified-gaddiel",
+  "fromPersonId": "sodi",
+  "toPersonId": "gaddiel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 13:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

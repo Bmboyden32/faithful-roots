@@ -1,0 +1,14 @@
+{
+  "id": "jephunneh-parent-unspecified-caleb",
+  "fromPersonId": "jephunneh",
+  "toPersonId": "caleb",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 13:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "shiphtan-parent-unspecified-kemuel-son-of-shiphtan",
+  "fromPersonId": "shiphtan",
+  "toPersonId": "kemuel-son-of-shiphtan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 34:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

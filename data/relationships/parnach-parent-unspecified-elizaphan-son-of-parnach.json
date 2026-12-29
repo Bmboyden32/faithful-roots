@@ -1,0 +1,14 @@
+{
+  "id": "parnach-parent-unspecified-elizaphan-son-of-parnach",
+  "fromPersonId": "parnach",
+  "toPersonId": "elizaphan-son-of-parnach",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 34:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

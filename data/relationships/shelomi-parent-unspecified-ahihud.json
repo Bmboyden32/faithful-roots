@@ -1,0 +1,14 @@
+{
+  "id": "shelomi-parent-unspecified-ahihud",
+  "fromPersonId": "shelomi",
+  "toPersonId": "ahihud",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 34:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

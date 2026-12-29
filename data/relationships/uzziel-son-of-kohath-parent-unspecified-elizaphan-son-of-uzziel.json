@@ -1,0 +1,14 @@
+{
+  "id": "uzziel-son-of-kohath-parent-unspecified-elizaphan-son-of-uzziel",
+  "fromPersonId": "uzziel-son-of-kohath",
+  "toPersonId": "elizaphan-son-of-uzziel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 3:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

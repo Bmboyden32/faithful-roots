@@ -1,0 +1,14 @@
+{
+  "id": "zuar-parent-unspecified-nethanel",
+  "fromPersonId": "zuar",
+  "toPersonId": "nethanel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 1:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

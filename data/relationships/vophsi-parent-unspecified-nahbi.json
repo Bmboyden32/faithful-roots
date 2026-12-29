@@ -1,0 +1,14 @@
+{
+  "id": "vophsi-parent-unspecified-nahbi",
+  "fromPersonId": "vophsi",
+  "toPersonId": "nahbi",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 13:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

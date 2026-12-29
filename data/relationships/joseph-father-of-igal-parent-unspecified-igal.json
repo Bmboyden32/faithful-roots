@@ -1,0 +1,14 @@
+{
+  "id": "joseph-father-of-igal-parent-unspecified-igal",
+  "fromPersonId": "joseph-father-of-igal",
+  "toPersonId": "igal",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 13:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

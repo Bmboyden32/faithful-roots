@@ -1,0 +1,14 @@
+{
+  "id": "pedahzur-parent-unspecified-gamaliel",
+  "fromPersonId": "pedahzur",
+  "toPersonId": "gamaliel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 1:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

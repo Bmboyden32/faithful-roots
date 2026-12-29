@@ -1,0 +1,15 @@
+{
+  "id": "zippor-parent-unspecified-balak",
+  "fromPersonId": "zippor",
+  "toPersonId": "balak",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 22:2",
+    "Numbers 22:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

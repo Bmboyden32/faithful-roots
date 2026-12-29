@@ -1,0 +1,14 @@
+{
+  "id": "peleth-parent-unspecified-on-son-of-peleth",
+  "fromPersonId": "peleth",
+  "toPersonId": "on-son-of-peleth",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 16:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}
