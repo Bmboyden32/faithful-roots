@@ -1,0 +1,255 @@
+{
+  "before": {
+    "people": 2004,
+    "relationships": 1406,
+    "books": 66,
+    "referenceOccurrencesChecked": 4653,
+    "unconnectedPeople": 530,
+    "personReviewStatuses": {
+      "in-review": 2004
+    }
+  },
+  "after": {
+    "people": 2004,
+    "relationships": 1406,
+    "books": 66,
+    "referenceOccurrencesChecked": 4662,
+    "unconnectedPeople": 530,
+    "personReviewStatuses": {
+      "in-review": 2004
+    }
+  },
+  "findings": {
+    "shared_name_or_alias": 272
+  },
+  "addedPersonCitations": [
+    {
+      "personId": "seth",
+      "reference": "Genesis 5:6"
+    },
+    {
+      "personId": "shem",
+      "reference": "Genesis 11:10"
+    },
+    {
+      "personId": "arpachshad",
+      "reference": "Genesis 11:12"
+    },
+    {
+      "personId": "shelah-son-of-arpachshad",
+      "reference": "Genesis 11:14"
+    },
+    {
+      "personId": "eber-son-of-shelah",
+      "reference": "Genesis 11:16"
+    },
+    {
+      "personId": "peleg",
+      "reference": "Genesis 11:18"
+    },
+    {
+      "personId": "reu",
+      "reference": "Genesis 11:20"
+    },
+    {
+      "personId": "serug",
+      "reference": "Genesis 11:22"
+    },
+    {
+      "personId": "nahor-father-of-terah",
+      "reference": "Genesis 11:24"
+    },
+    {
+      "personId": "terah",
+      "reference": "Genesis 11:26"
+    },
+    {
+      "personId": "uriah-the-hittite",
+      "reference": "Matthew 1:6"
+    }
+  ],
+  "relationshipEvidenceCorrections": [
+    {
+      "relationshipId": "adam-biological-parent-seth",
+      "before": [
+        "Genesis 3:20-21",
+        "Genesis 4:1",
+        "Genesis 4:25",
+        "Genesis 5:3"
+      ],
+      "after": [
+        "Genesis 4:25",
+        "Genesis 5:3"
+      ],
+      "reason": "Genesis 4:1 names Cain rather than Seth; Genesis 3:20-21 is general context, not specific evidence."
+    },
+    {
+      "relationshipId": "eve-biological-parent-seth",
+      "before": [
+        "Genesis 3:20-21",
+        "Genesis 4:1",
+        "Genesis 4:25",
+        "Genesis 5:3"
+      ],
+      "after": [
+        "Genesis 3:20-21",
+        "Genesis 4:25"
+      ],
+      "reason": "Genesis 4:1 concerns Cain; Genesis 5:3 names Adam rather than Eve. Keep Genesis 3:20-21 to identify Eve in the context of Genesis 4:25."
+    },
+    {
+      "relationshipId": "seth-biological-parent-enosh",
+      "before": [
+        "Genesis 4:26"
+      ],
+      "after": [
+        "Genesis 4:26",
+        "Genesis 5:6"
+      ],
+      "reason": "Genesis 5:6 expressly names the father and son."
+    },
+    {
+      "relationshipId": "adam-spouse-eve",
+      "before": [
+        "Genesis 3:20-21"
+      ],
+      "after": [
+        "Genesis 3:20-21",
+        "Genesis 4:1"
+      ],
+      "reason": "Genesis 4:1 explicitly describes Eve as Adam’s wife."
+    }
+  ],
+  "parallelIdentityCandidates": [
+    {
+      "recordIds": [
+        "enosh",
+        "enos-in-luke"
+      ],
+      "references": [
+        "Genesis 5:6-9",
+        "Luke 3:38"
+      ],
+      "rationale": "Seth to Enosh/Enos in both accounts.",
+      "disposition": "retain both IDs pending controlled merge review"
+    },
+    {
+      "recordIds": [
+        "kenan",
+        "cainan-luke-3-37"
+      ],
+      "references": [
+        "Genesis 5:9-12",
+        "Luke 3:37-38"
+      ],
+      "rationale": "Between Enosh and Mahalalel; do not conflate with Cainan in Luke 3:36.",
+      "disposition": "retain both IDs pending controlled merge review"
+    },
+    {
+      "recordIds": [
+        "mahalalel",
+        "mahalaleel-in-luke"
+      ],
+      "references": [
+        "Genesis 5:12-15",
+        "Luke 3:37"
+      ],
+      "rationale": "Between Kenan/Cainan and Jared.",
+      "disposition": "retain both IDs pending controlled merge review"
+    },
+    {
+      "recordIds": [
+        "arpachshad",
+        "arphaxad-in-luke"
+      ],
+      "references": [
+        "Genesis 11:10-12",
+        "Luke 3:36"
+      ],
+      "rationale": "Both associated with Shem; Luke separately lists Cainan between Arphaxad and Shelah.",
+      "disposition": "retain both IDs pending controlled merge review"
+    },
+    {
+      "recordIds": [
+        "ram-son-of-hezron",
+        "aram-in-luke"
+      ],
+      "references": [
+        "Ruth 4:19",
+        "Luke 3:33"
+      ],
+      "rationale": "Between Hezron and Amminadab; NKJV Luke 3:33 uses Ram.",
+      "disposition": "retain both IDs pending controlled merge review"
+    },
+    {
+      "recordIds": [
+        "azariah-king-of-judah",
+        "uzziah-in-matthew"
+      ],
+      "references": [
+        "1 Chronicles 3:12",
+        "Matthew 1:8-9"
+      ],
+      "rationale": "Parallel royal identity supported; Matthew preserves a telescoped line.",
+      "disposition": "retain both IDs pending controlled merge review"
+    }
+  ],
+  "nkJVSpellingCrossChecks": [
+    {
+      "personId": "jannai",
+      "nkJVSpelling": "Janna",
+      "reference": "Luke 3:24"
+    },
+    {
+      "personId": "mattathias-luke-3-25",
+      "nkJVSpelling": "Mattathiah",
+      "reference": "Luke 3:25"
+    },
+    {
+      "personId": "mattathias-luke-3-26",
+      "nkJVSpelling": "Mattathiah",
+      "reference": "Luke 3:26"
+    },
+    {
+      "personId": "semein",
+      "nkJVSpelling": "Semei",
+      "reference": "Luke 3:26"
+    },
+    {
+      "personId": "joanan",
+      "nkJVSpelling": "Joannas",
+      "reference": "Luke 3:27"
+    },
+    {
+      "personId": "mattatha",
+      "nkJVSpelling": "Mattathah",
+      "reference": "Luke 3:31"
+    },
+    {
+      "personId": "aram-in-luke",
+      "nkJVSpelling": "Ram",
+      "reference": "Luke 3:33"
+    },
+    {
+      "personId": "mahalaleel-in-luke",
+      "nkJVSpelling": "Mahalalel",
+      "reference": "Luke 3:37"
+    },
+    {
+      "personId": "enos-in-luke",
+      "nkJVSpelling": "Enosh",
+      "reference": "Luke 3:38"
+    },
+    {
+      "personId": "jechoniah-in-matthew",
+      "nkJVSpelling": "Jeconiah",
+      "reference": "Matthew 1:11-12"
+    }
+  ],
+  "limitations": [
+    "Reconstructed archive, not live checkout; matching aggregate totals do not prove identical contents.",
+    "Actual genealogy and coverage schemas unavailable; structured research only.",
+    "No record merges or deletions. Full NKJV verification and Biblical completeness not established.",
+    "Prior review queues still open; all person records remain in-review."
+  ]
+}
