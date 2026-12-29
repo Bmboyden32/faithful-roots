@@ -1,0 +1,14 @@
+{
+  "id": "besodeiah-parent-unspecified-meshullam-son-of-besodeiah",
+  "fromPersonId": "besodeiah",
+  "toPersonId": "meshullam-son-of-besodeiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "jeribai-sibling-joshaviah",
+  "fromPersonId": "jeribai",
+  "toPersonId": "joshaviah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 11:46"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

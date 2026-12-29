@@ -1,0 +1,14 @@
+{
+  "id": "shemaiah-son-of-shecaniah-parent-unspecified-bariah",
+  "fromPersonId": "shemaiah-son-of-shecaniah",
+  "toPersonId": "bariah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 3:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

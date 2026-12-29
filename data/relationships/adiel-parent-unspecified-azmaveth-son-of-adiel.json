@@ -1,0 +1,14 @@
+{
+  "id": "adiel-parent-unspecified-azmaveth-son-of-adiel",
+  "fromPersonId": "adiel",
+  "toPersonId": "azmaveth-son-of-adiel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 27:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

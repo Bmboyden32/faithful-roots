@@ -1,0 +1,14 @@
+{
+  "id": "helem-father-of-zophah-parent-unspecified-shelesh",
+  "fromPersonId": "helem-father-of-zophah",
+  "toPersonId": "shelesh",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 7:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

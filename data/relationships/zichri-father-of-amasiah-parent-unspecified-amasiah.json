@@ -1,0 +1,14 @@
+{
+  "id": "zichri-father-of-amasiah-parent-unspecified-amasiah",
+  "fromPersonId": "zichri-father-of-amasiah",
+  "toPersonId": "amasiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Chronicles 17:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

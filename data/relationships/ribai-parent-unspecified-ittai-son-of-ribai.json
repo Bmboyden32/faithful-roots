@@ -1,0 +1,14 @@
+{
+  "id": "ribai-parent-unspecified-ittai-son-of-ribai",
+  "fromPersonId": "ribai",
+  "toPersonId": "ittai-son-of-ribai",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 23:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

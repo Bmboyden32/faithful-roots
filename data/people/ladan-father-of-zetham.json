@@ -1,0 +1,14 @@
+{
+  "id": "ladan-father-of-zetham",
+  "name": "Ladan",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 23:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual."
+}

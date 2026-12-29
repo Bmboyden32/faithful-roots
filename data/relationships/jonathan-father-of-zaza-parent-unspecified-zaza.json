@@ -1,0 +1,14 @@
+{
+  "id": "jonathan-father-of-zaza-parent-unspecified-zaza",
+  "fromPersonId": "jonathan-father-of-zaza",
+  "toPersonId": "zaza",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

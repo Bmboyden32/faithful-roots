@@ -1,0 +1,14 @@
+{
+  "id": "ahijah-son-of-shisha-sibling-elihoreph",
+  "fromPersonId": "ahijah-son-of-shisha",
+  "toPersonId": "elihoreph",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Kings 4:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

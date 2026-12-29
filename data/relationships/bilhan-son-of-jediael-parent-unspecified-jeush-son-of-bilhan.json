@@ -1,0 +1,14 @@
+{
+  "id": "bilhan-son-of-jediael-parent-unspecified-jeush-son-of-bilhan",
+  "fromPersonId": "bilhan-son-of-jediael",
+  "toPersonId": "jeush-son-of-bilhan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 7:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

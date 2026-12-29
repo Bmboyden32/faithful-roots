@@ -1,0 +1,14 @@
+{
+  "id": "jahdai-parent-unspecified-geshan",
+  "fromPersonId": "jahdai",
+  "toPersonId": "geshan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:47"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

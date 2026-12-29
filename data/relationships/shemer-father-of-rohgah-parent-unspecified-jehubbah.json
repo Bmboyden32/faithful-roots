@@ -1,0 +1,14 @@
+{
+  "id": "shemer-father-of-rohgah-parent-unspecified-jehubbah",
+  "fromPersonId": "shemer-father-of-rohgah",
+  "toPersonId": "jehubbah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 7:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

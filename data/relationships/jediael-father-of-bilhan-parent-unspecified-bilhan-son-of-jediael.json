@@ -1,0 +1,14 @@
+{
+  "id": "jediael-father-of-bilhan-parent-unspecified-bilhan-son-of-jediael",
+  "fromPersonId": "jediael-father-of-bilhan",
+  "toPersonId": "bilhan-son-of-jediael",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 7:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

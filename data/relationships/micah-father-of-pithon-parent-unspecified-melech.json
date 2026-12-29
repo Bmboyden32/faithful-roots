@@ -1,0 +1,14 @@
+{
+  "id": "micah-father-of-pithon-parent-unspecified-melech",
+  "fromPersonId": "micah-father-of-pithon",
+  "toPersonId": "melech",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 8:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

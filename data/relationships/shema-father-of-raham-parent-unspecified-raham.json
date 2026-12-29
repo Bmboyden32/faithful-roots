@@ -1,0 +1,14 @@
+{
+  "id": "shema-father-of-raham-parent-unspecified-raham",
+  "fromPersonId": "shema-father-of-raham",
+  "toPersonId": "raham",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:44"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

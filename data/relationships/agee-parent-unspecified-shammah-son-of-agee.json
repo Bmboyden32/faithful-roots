@@ -1,0 +1,14 @@
+{
+  "id": "agee-parent-unspecified-shammah-son-of-agee",
+  "fromPersonId": "agee",
+  "toPersonId": "shammah-son-of-agee",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 23:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

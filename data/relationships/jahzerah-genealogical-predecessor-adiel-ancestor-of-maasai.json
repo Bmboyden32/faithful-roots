@@ -1,0 +1,15 @@
+{
+  "id": "jahzerah-genealogical-predecessor-adiel-ancestor-of-maasai",
+  "fromPersonId": "jahzerah",
+  "toPersonId": "adiel-ancestor-of-maasai",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 9:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Listed genealogical sequence; immediate biological parentage is not asserted."
+}

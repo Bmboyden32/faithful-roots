@@ -1,0 +1,14 @@
+{
+  "id": "eliezer-son-of-dodavahu",
+  "name": "Eliezer",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Chronicles 20:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual."
+}

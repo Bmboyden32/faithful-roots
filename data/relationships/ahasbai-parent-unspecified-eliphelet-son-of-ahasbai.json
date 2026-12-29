@@ -1,0 +1,14 @@
+{
+  "id": "ahasbai-parent-unspecified-eliphelet-son-of-ahasbai",
+  "fromPersonId": "ahasbai",
+  "toPersonId": "eliphelet-son-of-ahasbai",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 23:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "zalaph-parent-unspecified-hanun-son-of-zalaph",
+  "fromPersonId": "zalaph",
+  "toPersonId": "hanun-son-of-zalaph",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

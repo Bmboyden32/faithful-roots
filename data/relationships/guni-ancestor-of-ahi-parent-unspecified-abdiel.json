@@ -1,0 +1,14 @@
+{
+  "id": "guni-ancestor-of-ahi-parent-unspecified-abdiel",
+  "fromPersonId": "guni-ancestor-of-ahi",
+  "toPersonId": "abdiel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 5:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "anath-father-of-shamgar-parent-unspecified-shamgar",
+  "fromPersonId": "anath-father-of-shamgar",
+  "toPersonId": "shamgar",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Judges 3:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

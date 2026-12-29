@@ -1,0 +1,14 @@
+{
+  "id": "jonathan-father-of-zaza-parent-unspecified-peleth-son-of-jonathan",
+  "fromPersonId": "jonathan-father-of-zaza",
+  "toPersonId": "peleth-son-of-jonathan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

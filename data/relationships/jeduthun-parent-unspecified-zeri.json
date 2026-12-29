@@ -1,0 +1,14 @@
+{
+  "id": "jeduthun-parent-unspecified-zeri",
+  "fromPersonId": "jeduthun",
+  "toPersonId": "zeri",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 25:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,358 @@
+{
+  "scope": "Context-specific WEB relationship expansion; pending Biblical review and NKJV verification.",
+  "provenance": "Reconstructed from previous ZIP imports; initial counts match GitHub audit #4. Not a live checkout.",
+  "newPersonRecords": 75,
+  "newRelationships": 104,
+  "before": {
+    "people": 1772,
+    "relationships": 1068,
+    "books": 66,
+    "referenceOccurrencesChecked": 3683,
+    "unconnectedPeople": 657,
+    "personReviewStatuses": {
+      "in-review": 1772
+    }
+  },
+  "after": {
+    "people": 1847,
+    "relationships": 1172,
+    "books": 66,
+    "referenceOccurrencesChecked": 3862,
+    "unconnectedPeople": 599,
+    "personReviewStatuses": {
+      "in-review": 1847
+    }
+  },
+  "findingCounts": {
+    "shared_name_or_alias": 213
+  },
+  "newPersonIds": [
+    "abijah-son-of-becher",
+    "adiel-ancestor-of-maasai",
+    "ahaz-son-of-micah",
+    "ahi-son-of-abdiel",
+    "ahi-son-of-shemer",
+    "ahian-son-of-shemida",
+    "akkub-son-of-elioenai",
+    "amasai-son-of-elkanah",
+    "anath-father-of-shamgar",
+    "anathoth-son-of-becher",
+    "aram-son-of-shemer",
+    "azarel-ancestor-of-amashsai",
+    "azariah-son-of-maaseiah",
+    "azmaveth-son-of-adiel",
+    "azrikam-son-of-azel",
+    "becher-father-of-zemirah",
+    "benjamin-son-of-bilhan",
+    "bilhan-son-of-jediael",
+    "chenaanah-son-of-bilhan",
+    "delaiah-son-of-elioenai",
+    "ehud-son-of-bilhan",
+    "eliashib-son-of-elioenai",
+    "eliezer-son-of-becher",
+    "eliezer-son-of-dodavahu",
+    "elioenai-father-of-anani",
+    "elioenai-son-of-becher",
+    "eliphelet-son-of-ahasbai",
+    "elkanah-father-of-ahimoth",
+    "elzabad-son-of-shemaiah",
+    "guni-ancestor-of-ahi",
+    "hanan-son-of-azel",
+    "hanun-son-of-zalaph",
+    "hattush-son-of-shemaiah",
+    "helem-father-of-zophah",
+    "hodaviah-son-of-elioenai",
+    "hotham-the-aroerite",
+    "igal-son-of-shemaiah",
+    "ishi-father-of-zoheth",
+    "ishmael-son-of-azel",
+    "ittai-son-of-ribai",
+    "jediael-father-of-bilhan",
+    "jehiel-son-of-ladan",
+    "jeremoth-son-of-becher",
+    "jeshua-son-of-azaniah",
+    "jeush-son-of-bilhan",
+    "joash-son-of-becher",
+    "joel-son-of-ladan",
+    "johanan-son-of-elioenai",
+    "jonathan-father-of-zaza",
+    "kish-son-of-abdi",
+    "ladan-father-of-zetham",
+    "maaseiah-son-of-ananiah",
+    "meshullam-son-of-besodeiah",
+    "micah-father-of-pithon",
+    "micah-father-of-shamir",
+    "nathan-father-of-azariah-and-zabud",
+    "neariah-son-of-shemaiah",
+    "obadiah-son-of-azel",
+    "obed-son-of-shemaiah",
+    "omri-son-of-becher",
+    "pelaiah-son-of-elioenai",
+    "peleth-son-of-jonathan",
+    "shammah-son-of-agee",
+    "shaphat-son-of-adlai",
+    "shaphat-son-of-shemaiah",
+    "shecaniah-father-of-shemaiah",
+    "shechem-son-of-shemida",
+    "shema-father-of-raham",
+    "shemaiah-father-of-othni",
+    "shemaiah-son-of-shecaniah",
+    "shemer-father-of-rohgah",
+    "shemida-father-of-likhi",
+    "tarshish-son-of-bilhan",
+    "ulam-father-of-bedan",
+    "zichri-father-of-amasiah"
+  ],
+  "newRelationshipIds": [
+    "abdi-parent-unspecified-kish-son-of-abdi",
+    "abdiel-parent-unspecified-ahi-son-of-abdiel",
+    "adiel-ancestor-of-maasai-genealogical-predecessor-maasai",
+    "adiel-parent-unspecified-azmaveth-son-of-adiel",
+    "adlai-parent-unspecified-shaphat-son-of-adlai",
+    "agee-parent-unspecified-shammah-son-of-agee",
+    "ahasbai-parent-unspecified-eliphelet-son-of-ahasbai",
+    "ahijah-son-of-shisha-sibling-elihoreph",
+    "ahzai-genealogical-predecessor-azarel-ancestor-of-amashsai",
+    "ananiah-parent-unspecified-maaseiah-son-of-ananiah",
+    "anath-father-of-shamgar-parent-unspecified-shamgar",
+    "azaniah-parent-unspecified-jeshua-son-of-azaniah",
+    "azarel-ancestor-of-amashsai-genealogical-predecessor-amashsai",
+    "azel-parent-unspecified-azrikam-son-of-azel",
+    "azel-parent-unspecified-hanan-son-of-azel",
+    "azel-parent-unspecified-ishmael-son-of-azel",
+    "azel-parent-unspecified-obadiah-son-of-azel",
+    "becher-father-of-zemirah-parent-unspecified-abijah-son-of-becher",
+    "becher-father-of-zemirah-parent-unspecified-alemeth",
+    "becher-father-of-zemirah-parent-unspecified-anathoth-son-of-becher",
+    "becher-father-of-zemirah-parent-unspecified-eliezer-son-of-becher",
+    "becher-father-of-zemirah-parent-unspecified-elioenai-son-of-becher",
+    "becher-father-of-zemirah-parent-unspecified-jeremoth-son-of-becher",
+    "becher-father-of-zemirah-parent-unspecified-joash-son-of-becher",
+    "becher-father-of-zemirah-parent-unspecified-omri-son-of-becher",
+    "becher-father-of-zemirah-parent-unspecified-zemirah",
+    "besodeiah-parent-unspecified-meshullam-son-of-besodeiah",
+    "bilhan-son-of-jediael-parent-unspecified-ahishahar",
+    "bilhan-son-of-jediael-parent-unspecified-benjamin-son-of-bilhan",
+    "bilhan-son-of-jediael-parent-unspecified-chenaanah-son-of-bilhan",
+    "bilhan-son-of-jediael-parent-unspecified-ehud-son-of-bilhan",
+    "bilhan-son-of-jediael-parent-unspecified-jeush-son-of-bilhan",
+    "bilhan-son-of-jediael-parent-unspecified-tarshish-son-of-bilhan",
+    "bilhan-son-of-jediael-parent-unspecified-zethan",
+    "dodavahu-parent-unspecified-eliezer-son-of-dodavahu",
+    "elioenai-father-of-anani-parent-unspecified-akkub-son-of-elioenai",
+    "elioenai-father-of-anani-parent-unspecified-anani",
+    "elioenai-father-of-anani-parent-unspecified-delaiah-son-of-elioenai",
+    "elioenai-father-of-anani-parent-unspecified-eliashib-son-of-elioenai",
+    "elioenai-father-of-anani-parent-unspecified-hodaviah-son-of-elioenai",
+    "elioenai-father-of-anani-parent-unspecified-johanan-son-of-elioenai",
+    "elioenai-father-of-anani-parent-unspecified-pelaiah-son-of-elioenai",
+    "elkanah-father-of-ahimoth-parent-unspecified-ahimoth",
+    "elkanah-father-of-ahimoth-parent-unspecified-amasai-son-of-elkanah",
+    "guni-ancestor-of-ahi-parent-unspecified-abdiel",
+    "hazzelelponi-sibling-idbash",
+    "hazzelelponi-sibling-ishma",
+    "helem-father-of-zophah-parent-unspecified-amal",
+    "helem-father-of-zophah-parent-unspecified-imna",
+    "helem-father-of-zophah-parent-unspecified-shelesh",
+    "helem-father-of-zophah-parent-unspecified-zophah",
+    "hotham-the-aroerite-parent-unspecified-jeiel",
+    "hotham-the-aroerite-parent-unspecified-shama",
+    "ishi-father-of-zoheth-parent-unspecified-ben-zoheth",
+    "ishi-father-of-zoheth-parent-unspecified-zoheth",
+    "jahdai-parent-unspecified-geshan",
+    "jahdai-parent-unspecified-regem",
+    "jahzerah-genealogical-predecessor-adiel-ancestor-of-maasai",
+    "jediael-father-of-bilhan-parent-unspecified-bilhan-son-of-jediael",
+    "jeduthun-parent-unspecified-hashabiah",
+    "jeduthun-parent-unspecified-zeri",
+    "jeribai-sibling-joshaviah",
+    "joah-parent-unspecified-eden",
+    "jonathan-father-of-zaza-parent-unspecified-peleth-son-of-jonathan",
+    "jonathan-father-of-zaza-parent-unspecified-zaza",
+    "ladan-father-of-zetham-parent-unspecified-jehiel-son-of-ladan",
+    "ladan-father-of-zetham-parent-unspecified-joel-son-of-ladan",
+    "ladan-father-of-zetham-parent-unspecified-zetham",
+    "maaseiah-son-of-ananiah-parent-unspecified-azariah-son-of-maaseiah",
+    "micah-father-of-pithon-parent-unspecified-ahaz-son-of-micah",
+    "micah-father-of-pithon-parent-unspecified-melech",
+    "micah-father-of-pithon-parent-unspecified-pithon",
+    "micah-father-of-pithon-parent-unspecified-tarea",
+    "micah-father-of-shamir-parent-unspecified-shamir",
+    "nathan-father-of-azariah-and-zabud-parent-unspecified-azariah-son-of-nathan",
+    "nathan-father-of-azariah-and-zabud-parent-unspecified-zabud",
+    "raham-parent-unspecified-jorkeam",
+    "ribai-parent-unspecified-ittai-son-of-ribai",
+    "shama-sibling-jeiel",
+    "sharar-parent-unspecified-ahiam",
+    "shecaniah-father-of-shemaiah-parent-unspecified-shemaiah-son-of-shecaniah",
+    "shema-father-of-raham-parent-unspecified-raham",
+    "shemaiah-father-of-othni-parent-unspecified-elzabad-son-of-shemaiah",
+    "shemaiah-father-of-othni-parent-unspecified-obed-son-of-shemaiah",
+    "shemaiah-father-of-othni-parent-unspecified-othni",
+    "shemaiah-father-of-othni-parent-unspecified-rephael",
+    "shemaiah-son-of-shecaniah-parent-unspecified-bariah",
+    "shemaiah-son-of-shecaniah-parent-unspecified-hattush-son-of-shemaiah",
+    "shemaiah-son-of-shecaniah-parent-unspecified-igal-son-of-shemaiah",
+    "shemaiah-son-of-shecaniah-parent-unspecified-neariah-son-of-shemaiah",
+    "shemaiah-son-of-shecaniah-parent-unspecified-shaphat-son-of-shemaiah",
+    "shemer-father-of-rohgah-parent-unspecified-ahi-son-of-shemer",
+    "shemer-father-of-rohgah-parent-unspecified-aram-son-of-shemer",
+    "shemer-father-of-rohgah-parent-unspecified-jehubbah",
+    "shemer-father-of-rohgah-parent-unspecified-rohgah",
+    "shemida-father-of-likhi-parent-unspecified-ahian-son-of-shemida",
+    "shemida-father-of-likhi-parent-unspecified-aniam",
+    "shemida-father-of-likhi-parent-unspecified-likhi",
+    "shemida-father-of-likhi-parent-unspecified-shechem-son-of-shemida",
+    "ulam-father-of-bedan-parent-unspecified-bedan",
+    "zalaph-parent-unspecified-hanun-son-of-zalaph",
+    "zeruiah-sibling-abigail-sister-of-zeruiah",
+    "zichri-father-of-amasiah-parent-unspecified-amasiah",
+    "zimmah-parent-unspecified-joah"
+  ],
+  "gospelGenealogyResearch": {
+    "Matthew": {
+      "passage": "Matthew 1:1-17",
+      "verses": [
+        {
+          "reference": "Matthew 1:1",
+          "webResearchIndexText": "The book of the genealogy of Jesus Christ, the son of David, the son of Abraham."
+        },
+        {
+          "reference": "Matthew 1:2",
+          "webResearchIndexText": "Abraham became the father of Isaac. Isaac became the father of Jacob. Jacob became the father of Judah and his brothers."
+        },
+        {
+          "reference": "Matthew 1:3",
+          "webResearchIndexText": "Judah became the father of Perez and Zerah by Tamar. Perez became the father of Hezron. Hezron became the father of Ram."
+        },
+        {
+          "reference": "Matthew 1:4",
+          "webResearchIndexText": "Ram became the father of Amminadab. Amminadab became the father of Nahshon. Nahshon became the father of Salmon."
+        },
+        {
+          "reference": "Matthew 1:5",
+          "webResearchIndexText": "Salmon became the father of Boaz by Rahab. Boaz became the father of Obed by Ruth. Obed became the father of Jesse."
+        },
+        {
+          "reference": "Matthew 1:6",
+          "webResearchIndexText": "Jesse became the father of King David. David the king became the father of Solomon by her who had been Uriah’s wife."
+        },
+        {
+          "reference": "Matthew 1:7",
+          "webResearchIndexText": "Solomon became the father of Rehoboam. Rehoboam became the father of Abijah. Abijah became the father of Asa."
+        },
+        {
+          "reference": "Matthew 1:8",
+          "webResearchIndexText": "Asa became the father of Jehoshaphat. Jehoshaphat became the father of Joram. Joram became the father of Uzziah."
+        },
+        {
+          "reference": "Matthew 1:9",
+          "webResearchIndexText": "Uzziah became the father of Jotham. Jotham became the father of Ahaz. Ahaz became the father of Hezekiah."
+        },
+        {
+          "reference": "Matthew 1:10",
+          "webResearchIndexText": "Hezekiah became the father of Manasseh. Manasseh became the father of Amon. Amon became the father of Josiah."
+        },
+        {
+          "reference": "Matthew 1:11",
+          "webResearchIndexText": "Josiah became the father of Jechoniah and his brothers at the time of the exile to Babylon."
+        },
+        {
+          "reference": "Matthew 1:12",
+          "webResearchIndexText": "After the exile to Babylon, Jechoniah became the father of Shealtiel. Shealtiel became the father of Zerubbabel."
+        },
+        {
+          "reference": "Matthew 1:13",
+          "webResearchIndexText": "Zerubbabel became the father of Abiud. Abiud became the father of Eliakim. Eliakim became the father of Azor."
+        },
+        {
+          "reference": "Matthew 1:14",
+          "webResearchIndexText": "Azor became the father of Zadok. Zadok became the father of Achim. Achim became the father of Eliud."
+        },
+        {
+          "reference": "Matthew 1:15",
+          "webResearchIndexText": "Eliud became the father of Eleazar. Eleazar became the father of Matthan. Matthan became the father of Jacob."
+        },
+        {
+          "reference": "Matthew 1:16",
+          "webResearchIndexText": "Jacob became the father of Joseph, the husband of Mary, from whom was born Jesus, who is called Christ."
+        },
+        {
+          "reference": "Matthew 1:17",
+          "webResearchIndexText": "So all the generations from Abraham to David are fourteen generations; from David to the exile to Babylon fourteen generations; and from the carrying away to Babylon to the Christ, fourteen generations."
+        }
+      ],
+      "notes": "Matthew 1:16 names Joseph as Mary’s husband and Jesus as born of Mary; it does not identify Joseph as Jesus’ biological father."
+    },
+    "Luke": {
+      "passage": "Luke 3:23-38",
+      "verses": [
+        {
+          "reference": "Luke 3:23",
+          "webResearchIndexText": "Jesus himself, when he began to teach, was about thirty years old, being the son (as was supposed) of Joseph, the son of Heli,"
+        },
+        {
+          "reference": "Luke 3:24",
+          "webResearchIndexText": "the son of Matthat, the son of Levi, the son of Melchi, the son of Jannai, the son of Joseph,"
+        },
+        {
+          "reference": "Luke 3:25",
+          "webResearchIndexText": "the son of Mattathias, the son of Amos, the son of Nahum, the son of Esli, the son of Naggai,"
+        },
+        {
+          "reference": "Luke 3:26",
+          "webResearchIndexText": "the son of Maath, the son of Mattathias, the son of Semein, the son of Joseph, the son of Judah,"
+        },
+        {
+          "reference": "Luke 3:27",
+          "webResearchIndexText": "the son of Joanan, the son of Rhesa, the son of Zerubbabel, the son of Shealtiel, the son of Neri,"
+        },
+        {
+          "reference": "Luke 3:28",
+          "webResearchIndexText": "the son of Melchi, the son of Addi, the son of Cosam, the son of Elmodam, the son of Er,"
+        },
+        {
+          "reference": "Luke 3:29",
+          "webResearchIndexText": "the son of Jose, the son of Eliezer, the son of Jorim, the son of Matthat, the son of Levi,"
+        },
+        {
+          "reference": "Luke 3:30",
+          "webResearchIndexText": "the son of Simeon, the son of Judah, the son of Joseph, the son of Jonan, the son of Eliakim,"
+        },
+        {
+          "reference": "Luke 3:31",
+          "webResearchIndexText": "the son of Melea, the son of Menan, the son of Mattatha, the son of Nathan, the son of David,"
+        },
+        {
+          "reference": "Luke 3:32",
+          "webResearchIndexText": "the son of Jesse, the son of Obed, the son of Boaz, the son of Salmon, the son of Nahshon,"
+        },
+        {
+          "reference": "Luke 3:33",
+          "webResearchIndexText": "the son of Amminadab, the son of Aram, the son of Hezron, the son of Perez, the son of Judah,"
+        },
+        {
+          "reference": "Luke 3:34",
+          "webResearchIndexText": "the son of Jacob, the son of Isaac, the son of Abraham, the son of Terah, the son of Nahor,"
+        },
+        {
+          "reference": "Luke 3:35",
+          "webResearchIndexText": "the son of Serug, the son of Reu, the son of Peleg, the son of Eber, the son of Shelah,"
+        },
+        {
+          "reference": "Luke 3:36",
+          "webResearchIndexText": "the son of Cainan, the son of Arphaxad, the son of Shem, the son of Noah, the son of Lamech,"
+        },
+        {
+          "reference": "Luke 3:37",
+          "webResearchIndexText": "the son of Methuselah, the son of Enoch, the son of Jared, the son of Mahalaleel, the son of Cainan,"
+        },
+        {
+          "reference": "Luke 3:38",
+          "webResearchIndexText": "the son of Enos, the son of Seth, the son of Adam, the son of God."
+        }
+      ],
+      "notes": "Luke 3:23 includes the qualifier “as was supposed”; the genealogy is presented separately, without asserting an inferred maternal line or immediate biological parentage."
+    }
+  }
+}

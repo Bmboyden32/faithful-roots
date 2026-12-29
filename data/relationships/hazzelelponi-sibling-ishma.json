@@ -1,0 +1,14 @@
+{
+  "id": "hazzelelponi-sibling-ishma",
+  "fromPersonId": "hazzelelponi",
+  "toPersonId": "ishma",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 4:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

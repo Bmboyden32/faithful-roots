@@ -1,0 +1,14 @@
+{
+  "id": "elioenai-father-of-anani-parent-unspecified-johanan-son-of-elioenai",
+  "fromPersonId": "elioenai-father-of-anani",
+  "toPersonId": "johanan-son-of-elioenai",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 3:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

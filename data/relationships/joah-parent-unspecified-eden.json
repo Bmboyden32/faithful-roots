@@ -1,0 +1,14 @@
+{
+  "id": "joah-parent-unspecified-eden",
+  "fromPersonId": "joah",
+  "toPersonId": "eden",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Chronicles 29:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

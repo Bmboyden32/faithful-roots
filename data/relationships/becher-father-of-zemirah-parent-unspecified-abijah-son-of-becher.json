@@ -1,0 +1,14 @@
+{
+  "id": "becher-father-of-zemirah-parent-unspecified-abijah-son-of-becher",
+  "fromPersonId": "becher-father-of-zemirah",
+  "toPersonId": "abijah-son-of-becher",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 7:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

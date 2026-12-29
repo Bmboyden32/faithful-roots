@@ -1,0 +1,14 @@
+{
+  "id": "shammah-son-of-agee",
+  "name": "Shammah",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Samuel 23:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual."
+}

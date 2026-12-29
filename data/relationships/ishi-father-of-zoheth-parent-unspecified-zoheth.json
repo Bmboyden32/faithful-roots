@@ -1,0 +1,14 @@
+{
+  "id": "ishi-father-of-zoheth-parent-unspecified-zoheth",
+  "fromPersonId": "ishi-father-of-zoheth",
+  "toPersonId": "zoheth",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

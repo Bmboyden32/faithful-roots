@@ -1,0 +1,14 @@
+{
+  "id": "zeruiah-sibling-abigail-sister-of-zeruiah",
+  "fromPersonId": "zeruiah",
+  "toPersonId": "abigail-sister-of-zeruiah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 2:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "dodavahu-parent-unspecified-eliezer-son-of-dodavahu",
+  "fromPersonId": "dodavahu",
+  "toPersonId": "eliezer-son-of-dodavahu",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Chronicles 20:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

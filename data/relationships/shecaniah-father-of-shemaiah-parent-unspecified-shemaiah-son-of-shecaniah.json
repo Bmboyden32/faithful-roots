@@ -1,0 +1,14 @@
+{
+  "id": "shecaniah-father-of-shemaiah-parent-unspecified-shemaiah-son-of-shecaniah",
+  "fromPersonId": "shecaniah-father-of-shemaiah",
+  "toPersonId": "shemaiah-son-of-shecaniah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 3:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

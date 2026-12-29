@@ -1,0 +1,14 @@
+{
+  "id": "ahaz-son-of-micah",
+  "name": "Ahaz",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 8:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual."
+}

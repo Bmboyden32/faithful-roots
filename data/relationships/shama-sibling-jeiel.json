@@ -1,0 +1,14 @@
+{
+  "id": "shama-sibling-jeiel",
+  "fromPersonId": "shama",
+  "toPersonId": "jeiel",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 11:44"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

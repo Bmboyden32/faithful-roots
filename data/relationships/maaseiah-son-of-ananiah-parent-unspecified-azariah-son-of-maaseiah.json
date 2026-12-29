@@ -1,0 +1,14 @@
+{
+  "id": "maaseiah-son-of-ananiah-parent-unspecified-azariah-son-of-maaseiah",
+  "fromPersonId": "maaseiah-son-of-ananiah",
+  "toPersonId": "azariah-son-of-maaseiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

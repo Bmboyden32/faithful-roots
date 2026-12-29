@@ -1,0 +1,14 @@
+{
+  "id": "abdiel-parent-unspecified-ahi-son-of-abdiel",
+  "fromPersonId": "abdiel",
+  "toPersonId": "ahi-son-of-abdiel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 5:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

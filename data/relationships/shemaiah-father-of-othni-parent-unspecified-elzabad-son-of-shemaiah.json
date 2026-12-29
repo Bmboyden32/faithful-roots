@@ -1,0 +1,14 @@
+{
+  "id": "shemaiah-father-of-othni-parent-unspecified-elzabad-son-of-shemaiah",
+  "fromPersonId": "shemaiah-father-of-othni",
+  "toPersonId": "elzabad-son-of-shemaiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 26:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "sharar-parent-unspecified-ahiam",
+  "fromPersonId": "sharar",
+  "toPersonId": "ahiam",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 23:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

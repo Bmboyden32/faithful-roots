@@ -1,0 +1,15 @@
+{
+  "id": "ahzai-genealogical-predecessor-azarel-ancestor-of-amashsai",
+  "fromPersonId": "ahzai",
+  "toPersonId": "azarel-ancestor-of-amashsai",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Nehemiah 11:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Listed genealogical sequence; immediate biological parentage is not asserted."
+}

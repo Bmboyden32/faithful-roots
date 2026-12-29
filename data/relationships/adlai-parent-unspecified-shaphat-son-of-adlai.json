@@ -1,0 +1,14 @@
+{
+  "id": "adlai-parent-unspecified-shaphat-son-of-adlai",
+  "fromPersonId": "adlai",
+  "toPersonId": "shaphat-son-of-adlai",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 27:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

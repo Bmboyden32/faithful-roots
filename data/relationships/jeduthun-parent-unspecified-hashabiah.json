@@ -1,0 +1,14 @@
+{
+  "id": "jeduthun-parent-unspecified-hashabiah",
+  "fromPersonId": "jeduthun",
+  "toPersonId": "hashabiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 25:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

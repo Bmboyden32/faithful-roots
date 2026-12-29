@@ -1,0 +1,14 @@
+{
+  "id": "ulam-father-of-bedan-parent-unspecified-bedan",
+  "fromPersonId": "ulam-father-of-bedan",
+  "toPersonId": "bedan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 7:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

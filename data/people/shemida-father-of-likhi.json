@@ -1,0 +1,14 @@
+{
+  "id": "shemida-father-of-likhi",
+  "name": "Shemida",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Chronicles 7:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual."
+}

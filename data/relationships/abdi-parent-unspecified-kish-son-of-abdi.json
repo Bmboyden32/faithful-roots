@@ -1,0 +1,14 @@
+{
+  "id": "abdi-parent-unspecified-kish-son-of-abdi",
+  "fromPersonId": "abdi",
+  "toPersonId": "kish-son-of-abdi",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Chronicles 29:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

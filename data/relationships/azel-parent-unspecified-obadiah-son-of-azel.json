@@ -1,0 +1,14 @@
+{
+  "id": "azel-parent-unspecified-obadiah-son-of-azel",
+  "fromPersonId": "azel",
+  "toPersonId": "obadiah-son-of-azel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 8:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

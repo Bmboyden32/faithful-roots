@@ -1,0 +1,14 @@
+{
+  "id": "shemida-father-of-likhi-parent-unspecified-shechem-son-of-shemida",
+  "fromPersonId": "shemida-father-of-likhi",
+  "toPersonId": "shechem-son-of-shemida",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 7:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

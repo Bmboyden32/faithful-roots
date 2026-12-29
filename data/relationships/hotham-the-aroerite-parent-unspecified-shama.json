@@ -1,0 +1,14 @@
+{
+  "id": "hotham-the-aroerite-parent-unspecified-shama",
+  "fromPersonId": "hotham-the-aroerite",
+  "toPersonId": "shama",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 11:44"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ananiah-parent-unspecified-maaseiah-son-of-ananiah",
+  "fromPersonId": "ananiah",
+  "toPersonId": "maaseiah-son-of-ananiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

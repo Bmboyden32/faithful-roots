@@ -1,0 +1,14 @@
+{
+  "id": "shemida-father-of-likhi-parent-unspecified-likhi",
+  "fromPersonId": "shemida-father-of-likhi",
+  "toPersonId": "likhi",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 7:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

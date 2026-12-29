@@ -1,0 +1,14 @@
+{
+  "id": "nathan-father-of-azariah-and-zabud-parent-unspecified-azariah-son-of-nathan",
+  "fromPersonId": "nathan-father-of-azariah-and-zabud",
+  "toPersonId": "azariah-son-of-nathan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 4:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

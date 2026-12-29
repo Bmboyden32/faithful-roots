@@ -1,0 +1,14 @@
+{
+  "id": "zimmah-parent-unspecified-joah",
+  "fromPersonId": "zimmah",
+  "toPersonId": "joah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Chronicles 29:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

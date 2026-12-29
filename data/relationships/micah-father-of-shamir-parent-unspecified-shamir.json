@@ -1,0 +1,14 @@
+{
+  "id": "micah-father-of-shamir-parent-unspecified-shamir",
+  "fromPersonId": "micah-father-of-shamir",
+  "toPersonId": "shamir",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 24:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

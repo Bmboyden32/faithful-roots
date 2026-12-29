@@ -1,0 +1,14 @@
+{
+  "id": "elkanah-father-of-ahimoth-parent-unspecified-amasai-son-of-elkanah",
+  "fromPersonId": "elkanah-father-of-ahimoth",
+  "toPersonId": "amasai-son-of-elkanah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 6:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

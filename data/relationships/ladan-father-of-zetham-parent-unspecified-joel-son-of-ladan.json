@@ -1,0 +1,14 @@
+{
+  "id": "ladan-father-of-zetham-parent-unspecified-joel-son-of-ladan",
+  "fromPersonId": "ladan-father-of-zetham",
+  "toPersonId": "joel-son-of-ladan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 23:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

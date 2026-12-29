@@ -1,0 +1,14 @@
+{
+  "id": "raham-parent-unspecified-jorkeam",
+  "fromPersonId": "raham",
+  "toPersonId": "jorkeam",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:44"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}
