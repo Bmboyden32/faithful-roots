@@ -1,0 +1,13 @@
+{
+  "id": "onesiphorus",
+  "name": "Onesiphorus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Timothy 1:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "mary-sister-of-martha",
+  "name": "Mary",
+  "sex": "female",
+  "scriptureReferences": [
+    "Luke 10:39",
+    "John 11:1",
+    "John 11:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

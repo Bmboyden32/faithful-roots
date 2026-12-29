@@ -1,0 +1,14 @@
+{
+  "id": "priscilla",
+  "name": "Priscilla",
+  "sex": "female",
+  "scriptureReferences": [
+    "Acts 18:2",
+    "Romans 16:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

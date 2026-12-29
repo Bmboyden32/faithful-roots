@@ -1,0 +1,14 @@
+{
+  "id": "barachiah-parent-unspecified-zachariah-son-of-barachiah",
+  "fromPersonId": "barachiah",
+  "toPersonId": "zachariah-son-of-barachiah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Matthew 23:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

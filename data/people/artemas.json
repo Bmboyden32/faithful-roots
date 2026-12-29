@@ -1,0 +1,13 @@
+{
+  "id": "artemas",
+  "name": "Artemas",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Titus 3:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

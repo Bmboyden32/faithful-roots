@@ -1,0 +1,13 @@
+{
+  "id": "nereus",
+  "name": "Nereus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Romans 16:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

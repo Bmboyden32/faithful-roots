@@ -1,0 +1,15 @@
+{
+  "id": "asher-ancestor-anna-prophetess",
+  "fromPersonId": "asher",
+  "toPersonId": "anna-prophetess",
+  "type": "ancestor",
+  "scriptureReferences": [
+    "Luke 2:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Tribal descent; not immediate parentage."
+}

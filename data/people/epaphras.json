@@ -1,0 +1,14 @@
+{
+  "id": "epaphras",
+  "name": "Epaphras",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Colossians 1:7",
+    "Philemon 1:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

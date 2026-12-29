@@ -1,0 +1,18 @@
+{
+  "id": "martha-sibling-lazarus-of-bethany",
+  "fromPersonId": "martha",
+  "toPersonId": "lazarus-of-bethany",
+  "type": "sibling",
+  "scriptureReferences": [
+    "John 11:1",
+    "John 11:2",
+    "John 11:3",
+    "John 11:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Narrative names Martha as Mary’s sister and Lazarus as their brother."
+}

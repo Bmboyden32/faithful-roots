@@ -1,0 +1,15 @@
+{
+  "id": "judah-luke-3-26-genealogical-predecessor-joseph-luke-3-26",
+  "fromPersonId": "judah-luke-3-26",
+  "toPersonId": "joseph-luke-3-26",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

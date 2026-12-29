@@ -1,0 +1,14 @@
+{
+  "id": "joanna",
+  "name": "Joanna",
+  "sex": "female",
+  "scriptureReferences": [
+    "Luke 8:3",
+    "Luke 24:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

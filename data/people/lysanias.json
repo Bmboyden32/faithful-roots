@@ -1,0 +1,13 @@
+{
+  "id": "lysanias",
+  "name": "Lysanias",
+  "sex": "male",
+  "scriptureReferences": [
+    "Luke 3:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

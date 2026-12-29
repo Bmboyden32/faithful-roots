@@ -1,0 +1,14 @@
+{
+  "id": "simon-pharisee",
+  "name": "Simon",
+  "sex": "male",
+  "scriptureReferences": [
+    "Luke 7:40"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

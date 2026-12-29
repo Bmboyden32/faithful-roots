@@ -1,0 +1,14 @@
+{
+  "id": "simon-father-of-judas-iscariot-parent-unspecified-judas-iscariot",
+  "fromPersonId": "simon-father-of-judas-iscariot",
+  "toPersonId": "judas-iscariot",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "John 6:71"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "melchi-luke-3-28-genealogical-predecessor-neri",
+  "fromPersonId": "melchi-luke-3-28",
+  "toPersonId": "neri",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:27",
+    "Luke 3:28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "agabus",
+  "name": "Agabus",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 11:28",
+    "Acts 21:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

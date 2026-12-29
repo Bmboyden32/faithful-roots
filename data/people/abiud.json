@@ -1,0 +1,13 @@
+{
+  "id": "abiud",
+  "name": "Abiud",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 1:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

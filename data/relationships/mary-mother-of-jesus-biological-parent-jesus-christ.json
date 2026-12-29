@@ -1,0 +1,14 @@
+{
+  "id": "mary-mother-of-jesus-biological-parent-jesus-christ",
+  "fromPersonId": "mary-mother-of-jesus",
+  "toPersonId": "jesus-christ",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Matthew 1:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

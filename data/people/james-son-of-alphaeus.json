@@ -1,0 +1,16 @@
+{
+  "id": "james-son-of-alphaeus",
+  "name": "James",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 10:3",
+    "Mark 3:18",
+    "Acts 1:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

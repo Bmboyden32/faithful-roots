@@ -1,0 +1,15 @@
+{
+  "id": "zerubbabel-in-matthew-genealogical-predecessor-abiud",
+  "fromPersonId": "zerubbabel-in-matthew",
+  "toPersonId": "abiud",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Matthew 1:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Matthew 1 genealogy; not an assertion of immediate biological parentage."
+}

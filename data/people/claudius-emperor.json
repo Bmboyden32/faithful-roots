@@ -1,0 +1,14 @@
+{
+  "id": "claudius-emperor",
+  "name": "Claudius",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 11:28",
+    "Acts 18:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

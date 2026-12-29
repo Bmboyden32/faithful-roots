@@ -1,0 +1,14 @@
+{
+  "id": "aquila-spouse-priscilla",
+  "fromPersonId": "aquila",
+  "toPersonId": "priscilla",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Acts 18:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

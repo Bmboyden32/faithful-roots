@@ -1,0 +1,15 @@
+{
+  "id": "eliakim-in-matthew-genealogical-predecessor-azor",
+  "fromPersonId": "eliakim-in-matthew",
+  "toPersonId": "azor",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Matthew 1:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Matthew 1 genealogy; not an assertion of immediate biological parentage."
+}

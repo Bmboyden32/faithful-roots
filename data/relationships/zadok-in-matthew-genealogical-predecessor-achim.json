@@ -1,0 +1,15 @@
+{
+  "id": "zadok-in-matthew-genealogical-predecessor-achim",
+  "fromPersonId": "zadok-in-matthew",
+  "toPersonId": "achim",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Matthew 1:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Matthew 1 genealogy; not an assertion of immediate biological parentage."
+}

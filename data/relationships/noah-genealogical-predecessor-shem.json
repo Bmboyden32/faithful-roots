@@ -1,0 +1,15 @@
+{
+  "id": "noah-genealogical-predecessor-shem",
+  "fromPersonId": "noah",
+  "toPersonId": "shem",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

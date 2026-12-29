@@ -1,0 +1,13 @@
+{
+  "id": "phlegon",
+  "name": "Phlegon",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Romans 16:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

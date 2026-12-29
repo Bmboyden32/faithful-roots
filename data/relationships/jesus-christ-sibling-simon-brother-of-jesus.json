@@ -1,0 +1,17 @@
+{
+  "id": "jesus-christ-sibling-simon-brother-of-jesus",
+  "fromPersonId": "jesus-christ",
+  "toPersonId": "simon-brother-of-jesus",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Matthew 13:54",
+    "Matthew 13:55",
+    "Matthew 13:57"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Text calls them brothers; biological mechanism not asserted."
+}

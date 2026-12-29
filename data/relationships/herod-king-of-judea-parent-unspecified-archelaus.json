@@ -1,0 +1,14 @@
+{
+  "id": "herod-king-of-judea-parent-unspecified-archelaus",
+  "fromPersonId": "herod-king-of-judea",
+  "toPersonId": "archelaus",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Matthew 2:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

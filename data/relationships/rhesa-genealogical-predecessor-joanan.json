@@ -1,0 +1,15 @@
+{
+  "id": "rhesa-genealogical-predecessor-joanan",
+  "fromPersonId": "rhesa",
+  "toPersonId": "joanan",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

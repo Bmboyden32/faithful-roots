@@ -1,0 +1,14 @@
+{
+  "id": "alphaeus-father-of-james-parent-unspecified-james-son-of-alphaeus",
+  "fromPersonId": "alphaeus-father-of-james",
+  "toPersonId": "james-son-of-alphaeus",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Matthew 10:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

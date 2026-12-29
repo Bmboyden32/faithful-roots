@@ -1,0 +1,15 @@
+{
+  "id": "annas-relative-caiaphas",
+  "fromPersonId": "annas",
+  "toPersonId": "caiaphas",
+  "type": "relative",
+  "scriptureReferences": [
+    "John 18:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Father-in-law."
+}

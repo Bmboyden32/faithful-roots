@@ -1,0 +1,13 @@
+{
+  "id": "phanuel",
+  "name": "Phanuel",
+  "sex": "male",
+  "scriptureReferences": [
+    "Luke 2:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

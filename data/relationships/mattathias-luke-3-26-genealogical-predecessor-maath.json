@@ -1,0 +1,15 @@
+{
+  "id": "mattathias-luke-3-26-genealogical-predecessor-maath",
+  "fromPersonId": "mattathias-luke-3-26",
+  "toPersonId": "maath",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

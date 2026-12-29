@@ -1,0 +1,14 @@
+{
+  "id": "zebedee-parent-unspecified-james-son-of-zebedee",
+  "fromPersonId": "zebedee",
+  "toPersonId": "james-son-of-zebedee",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Matthew 4:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

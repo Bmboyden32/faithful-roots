@@ -1,0 +1,16 @@
+{
+  "id": "claudius-lysias",
+  "name": "Lysias",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 23:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Claudius Lysias"
+  ]
+}

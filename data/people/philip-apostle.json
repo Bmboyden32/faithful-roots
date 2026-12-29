@@ -1,0 +1,16 @@
+{
+  "id": "philip-apostle",
+  "name": "Philip",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 10:3",
+    "John 1:43",
+    "Acts 1:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

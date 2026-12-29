@@ -1,0 +1,14 @@
+{
+  "id": "silas",
+  "name": "Silas",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 15:22",
+    "Acts 16:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

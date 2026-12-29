@@ -1,0 +1,15 @@
+{
+  "id": "alphaeus-father-of-james",
+  "name": "Alphaeus",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 10:3",
+    "Mark 3:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

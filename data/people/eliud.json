@@ -1,0 +1,14 @@
+{
+  "id": "eliud",
+  "name": "Eliud",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 1:14",
+    "Matthew 1:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

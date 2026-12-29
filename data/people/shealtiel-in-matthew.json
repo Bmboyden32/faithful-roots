@@ -1,0 +1,14 @@
+{
+  "id": "shealtiel-in-matthew",
+  "name": "Shealtiel",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 1:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Genealogy occurrence retained pending reconciliation with other genealogies or spelling variants."
+}

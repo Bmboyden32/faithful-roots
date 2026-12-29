@@ -1,0 +1,15 @@
+{
+  "id": "melchi-luke-3-24-genealogical-predecessor-levi-luke-3-24",
+  "fromPersonId": "melchi-luke-3-24",
+  "toPersonId": "levi-luke-3-24",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "gaius-in-1-corinthians",
+  "name": "Gaius",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Corinthians 1:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "jechoniah-in-matthew",
+  "name": "Jechoniah",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 1:11",
+    "Matthew 1:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Genealogy occurrence retained pending reconciliation with other genealogies or spelling variants."
+}

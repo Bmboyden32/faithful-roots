@@ -1,0 +1,14 @@
+{
+  "id": "joseph-husband-of-mary-spouse-mary-mother-of-jesus",
+  "fromPersonId": "joseph-husband-of-mary",
+  "toPersonId": "mary-mother-of-jesus",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Matthew 1:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

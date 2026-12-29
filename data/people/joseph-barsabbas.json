@@ -1,0 +1,18 @@
+{
+  "id": "joseph-barsabbas",
+  "name": "Joseph",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 1:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Barsabbas",
+    "Justus"
+  ],
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

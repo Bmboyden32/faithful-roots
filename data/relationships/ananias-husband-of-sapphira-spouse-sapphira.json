@@ -1,0 +1,14 @@
+{
+  "id": "ananias-husband-of-sapphira-spouse-sapphira",
+  "fromPersonId": "ananias-husband-of-sapphira",
+  "toPersonId": "sapphira",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Acts 5:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

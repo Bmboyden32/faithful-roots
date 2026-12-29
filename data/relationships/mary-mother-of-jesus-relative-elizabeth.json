@@ -1,0 +1,16 @@
+{
+  "id": "mary-mother-of-jesus-relative-elizabeth",
+  "fromPersonId": "mary-mother-of-jesus",
+  "toPersonId": "elizabeth",
+  "type": "relative",
+  "scriptureReferences": [
+    "Luke 1:30",
+    "Luke 1:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke calls Elizabeth Mary’s relative."
+}

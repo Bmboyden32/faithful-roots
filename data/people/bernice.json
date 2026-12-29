@@ -1,0 +1,13 @@
+{
+  "id": "bernice",
+  "name": "Bernice",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Acts 25:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

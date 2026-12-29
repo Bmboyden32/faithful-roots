@@ -1,0 +1,16 @@
+{
+  "id": "enos-in-luke-genealogical-predecessor-cainan-luke-3-37",
+  "fromPersonId": "enos-in-luke",
+  "toPersonId": "cainan-luke-3-37",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:37",
+    "Luke 3:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

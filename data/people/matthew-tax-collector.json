@@ -1,0 +1,14 @@
+{
+  "id": "matthew-tax-collector",
+  "name": "Matthew",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 9:9",
+    "Matthew 10:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

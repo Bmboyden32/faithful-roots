@@ -1,0 +1,15 @@
+{
+  "id": "joseph-husband-of-mary-genealogical-predecessor-jesus-christ",
+  "fromPersonId": "joseph-husband-of-mary",
+  "toPersonId": "jesus-christ",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3:23 qualifies the relationship with “as was supposed”; not biological paternity."
+}

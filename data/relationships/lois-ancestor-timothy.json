@@ -1,0 +1,16 @@
+{
+  "id": "lois-ancestor-timothy",
+  "fromPersonId": "lois",
+  "toPersonId": "timothy",
+  "type": "ancestor",
+  "scriptureReferences": [
+    "2 Timothy 1:2",
+    "2 Timothy 1:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Grandmother; maternal or paternal side not specified."
+}

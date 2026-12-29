@@ -1,0 +1,13 @@
+{
+  "id": "barabbas",
+  "name": "Barabbas",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Matthew 27:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

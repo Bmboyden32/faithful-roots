@@ -1,0 +1,13 @@
+{
+  "id": "tertullus",
+  "name": "Tertullus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Acts 24:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

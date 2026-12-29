@@ -1,0 +1,15 @@
+{
+  "id": "er-in-luke-genealogical-predecessor-elmodam",
+  "fromPersonId": "er-in-luke",
+  "toPersonId": "elmodam",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

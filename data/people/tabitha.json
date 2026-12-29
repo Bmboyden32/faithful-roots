@@ -1,0 +1,16 @@
+{
+  "id": "tabitha",
+  "name": "Tabitha",
+  "sex": "female",
+  "scriptureReferences": [
+    "Acts 9:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Dorcas"
+  ]
+}

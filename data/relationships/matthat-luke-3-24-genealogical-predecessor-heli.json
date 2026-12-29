@@ -1,0 +1,16 @@
+{
+  "id": "matthat-luke-3-24-genealogical-predecessor-heli",
+  "fromPersonId": "matthat-luke-3-24",
+  "toPersonId": "heli",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:23",
+    "Luke 3:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

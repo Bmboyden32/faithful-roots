@@ -1,0 +1,14 @@
+{
+  "id": "simon-father-of-judas-iscariot",
+  "name": "Simon",
+  "sex": "male",
+  "scriptureReferences": [
+    "John 6:71"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

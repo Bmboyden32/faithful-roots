@@ -1,0 +1,14 @@
+{
+  "id": "alexander-coppersmith",
+  "name": "Alexander",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Timothy 4:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

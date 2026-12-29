@@ -1,0 +1,16 @@
+{
+  "id": "zacharias-father-of-john",
+  "name": "Zacharias",
+  "sex": "male",
+  "scriptureReferences": [
+    "Luke 1:5",
+    "Luke 1:13",
+    "Luke 1:63",
+    "Luke 3:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

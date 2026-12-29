@@ -1,0 +1,16 @@
+{
+  "id": "boaz-genealogical-predecessor-obed-son-of-boaz",
+  "fromPersonId": "boaz",
+  "toPersonId": "obed-son-of-boaz",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Matthew 1:5",
+    "Luke 3:32"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Matthew 1 genealogy; not an assertion of immediate biological parentage. Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

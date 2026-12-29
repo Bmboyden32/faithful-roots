@@ -1,0 +1,15 @@
+{
+  "id": "zacharias-father-of-john-parent-unspecified-john-the-baptist",
+  "fromPersonId": "zacharias-father-of-john",
+  "toPersonId": "john-the-baptist",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Luke 1:13",
+    "Luke 3:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

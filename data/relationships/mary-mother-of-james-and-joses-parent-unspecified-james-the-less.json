@@ -1,0 +1,14 @@
+{
+  "id": "mary-mother-of-james-and-joses-parent-unspecified-james-the-less",
+  "fromPersonId": "mary-mother-of-james-and-joses",
+  "toPersonId": "james-the-less",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Mark 15:40"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "euodia",
+  "name": "Euodia",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Philippians 4:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

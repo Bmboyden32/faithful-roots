@@ -1,0 +1,13 @@
+{
+  "id": "epaenetus",
+  "name": "Epaenetus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Romans 16:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

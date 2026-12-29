@@ -1,0 +1,13 @@
+{
+  "id": "epaphroditus",
+  "name": "Epaphroditus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Philippians 2:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

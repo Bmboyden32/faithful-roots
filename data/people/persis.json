@@ -1,0 +1,13 @@
+{
+  "id": "persis",
+  "name": "Persis",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Romans 16:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "judas-iscariot",
+  "name": "Judas",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 10:4",
+    "John 6:71",
+    "Acts 1:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Iscariot"
+  ],
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

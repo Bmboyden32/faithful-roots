@@ -1,0 +1,13 @@
+{
+  "id": "hermogenes",
+  "name": "Hermogenes",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Timothy 1:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

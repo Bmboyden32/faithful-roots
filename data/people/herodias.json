@@ -1,0 +1,14 @@
+{
+  "id": "herodias",
+  "name": "Herodias",
+  "sex": "female",
+  "scriptureReferences": [
+    "Matthew 14:3",
+    "Mark 6:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

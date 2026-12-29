@@ -1,0 +1,13 @@
+{
+  "id": "antipas",
+  "name": "Antipas",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Revelation 2:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

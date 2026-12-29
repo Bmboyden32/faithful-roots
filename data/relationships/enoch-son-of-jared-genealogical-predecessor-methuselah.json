@@ -1,0 +1,15 @@
+{
+  "id": "enoch-son-of-jared-genealogical-predecessor-methuselah",
+  "fromPersonId": "enoch-son-of-jared",
+  "toPersonId": "methuselah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

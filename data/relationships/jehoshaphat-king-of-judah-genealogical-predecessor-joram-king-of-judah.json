@@ -5,12 +5,13 @@
   "type": "genealogical-predecessor",
   "scriptureReferences": [
     "1 Chronicles 3:10",
-    "1 Chronicles 3:11"
+    "1 Chronicles 3:11",
+    "Matthew 1:8"
   ],
   "sourceIds": [
     "web"
   ],
   "certainty": "explicit",
   "reviewStatus": "in-review",
-  "notes": "Sequence explicitly recorded in 1 Chronicles 3; no generation reconstruction."
+  "notes": "Sequence explicitly recorded in 1 Chronicles 3; no generation reconstruction. Matthew 1 genealogy; not an assertion of immediate biological parentage."
 }

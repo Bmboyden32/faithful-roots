@@ -1,0 +1,13 @@
+{
+  "id": "claudia",
+  "name": "Claudia",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Timothy 4:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

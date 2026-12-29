@@ -1,0 +1,14 @@
+{
+  "id": "agrippa",
+  "name": "Agrippa",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 25:13",
+    "Acts 26:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

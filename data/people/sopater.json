@@ -1,0 +1,13 @@
+{
+  "id": "sopater",
+  "name": "Sopater",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 20:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

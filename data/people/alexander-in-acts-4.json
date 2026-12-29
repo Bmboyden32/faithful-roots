@@ -1,0 +1,14 @@
+{
+  "id": "alexander-in-acts-4",
+  "name": "Alexander",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Acts 4:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

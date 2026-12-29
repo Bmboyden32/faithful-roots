@@ -1,0 +1,16 @@
+{
+  "id": "cainan-luke-3-36-genealogical-predecessor-shelah-son-of-arpachshad",
+  "fromPersonId": "cainan-luke-3-36",
+  "toPersonId": "shelah-son-of-arpachshad",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:35",
+    "Luke 3:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

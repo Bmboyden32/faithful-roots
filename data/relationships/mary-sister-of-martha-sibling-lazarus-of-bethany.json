@@ -1,0 +1,14 @@
+{
+  "id": "mary-sister-of-martha-sibling-lazarus-of-bethany",
+  "fromPersonId": "mary-sister-of-martha",
+  "toPersonId": "lazarus-of-bethany",
+  "type": "sibling",
+  "scriptureReferences": [
+    "John 11:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

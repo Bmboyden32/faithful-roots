@@ -1,0 +1,15 @@
+{
+  "id": "arphaxad-in-luke-genealogical-predecessor-cainan-luke-3-36",
+  "fromPersonId": "arphaxad-in-luke",
+  "toPersonId": "cainan-luke-3-36",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

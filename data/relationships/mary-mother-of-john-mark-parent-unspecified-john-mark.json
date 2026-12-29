@@ -1,0 +1,14 @@
+{
+  "id": "mary-mother-of-john-mark-parent-unspecified-john-mark",
+  "fromPersonId": "mary-mother-of-john-mark",
+  "toPersonId": "john-mark",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Acts 12:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

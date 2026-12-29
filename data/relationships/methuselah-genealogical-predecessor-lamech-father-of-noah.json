@@ -1,0 +1,16 @@
+{
+  "id": "methuselah-genealogical-predecessor-lamech-father-of-noah",
+  "fromPersonId": "methuselah",
+  "toPersonId": "lamech-father-of-noah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:36",
+    "Luke 3:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

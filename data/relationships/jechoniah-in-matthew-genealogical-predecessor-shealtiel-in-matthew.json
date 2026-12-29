@@ -1,0 +1,15 @@
+{
+  "id": "jechoniah-in-matthew-genealogical-predecessor-shealtiel-in-matthew",
+  "fromPersonId": "jechoniah-in-matthew",
+  "toPersonId": "shealtiel-in-matthew",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Matthew 1:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Matthew 1 genealogy; not an assertion of immediate biological parentage."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "semein",
+  "name": "Semein",
+  "sex": "male",
+  "scriptureReferences": [
+    "Luke 3:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

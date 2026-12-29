@@ -1,0 +1,13 @@
+{
+  "id": "narcissus",
+  "name": "Narcissus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Romans 16:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

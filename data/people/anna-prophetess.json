@@ -1,0 +1,13 @@
+{
+  "id": "anna-prophetess",
+  "name": "Anna",
+  "sex": "female",
+  "scriptureReferences": [
+    "Luke 2:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

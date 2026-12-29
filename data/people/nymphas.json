@@ -1,0 +1,13 @@
+{
+  "id": "nymphas",
+  "name": "Nymphas",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Colossians 4:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

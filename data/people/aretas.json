@@ -1,0 +1,13 @@
+{
+  "id": "aretas",
+  "name": "Aretas",
+  "sex": "male",
+  "scriptureReferences": [
+    "2 Corinthians 11:32"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

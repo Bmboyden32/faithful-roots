@@ -1,0 +1,15 @@
+{
+  "id": "achim-genealogical-predecessor-eliud",
+  "fromPersonId": "achim",
+  "toPersonId": "eliud",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Matthew 1:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Matthew 1 genealogy; not an assertion of immediate biological parentage."
+}

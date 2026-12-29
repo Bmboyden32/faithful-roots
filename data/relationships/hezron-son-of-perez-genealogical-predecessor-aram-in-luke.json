@@ -1,0 +1,15 @@
+{
+  "id": "hezron-son-of-perez-genealogical-predecessor-aram-in-luke",
+  "fromPersonId": "hezron-son-of-perez",
+  "toPersonId": "aram-in-luke",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

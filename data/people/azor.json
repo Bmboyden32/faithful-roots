@@ -1,0 +1,14 @@
+{
+  "id": "azor",
+  "name": "Azor",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 1:13",
+    "Matthew 1:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

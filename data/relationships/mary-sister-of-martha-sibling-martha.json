@@ -1,0 +1,14 @@
+{
+  "id": "mary-sister-of-martha-sibling-martha",
+  "fromPersonId": "mary-sister-of-martha",
+  "toPersonId": "martha",
+  "type": "sibling",
+  "scriptureReferences": [
+    "John 11:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

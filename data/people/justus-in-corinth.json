@@ -1,0 +1,14 @@
+{
+  "id": "justus-in-corinth",
+  "name": "Justus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Acts 18:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

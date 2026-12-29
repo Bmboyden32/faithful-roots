@@ -1,0 +1,14 @@
+{
+  "id": "alphaeus-father-of-levi-parent-unspecified-levi-son-of-alphaeus",
+  "fromPersonId": "alphaeus-father-of-levi",
+  "toPersonId": "levi-son-of-alphaeus",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Mark 2:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "zerubbabel-in-matthew",
+  "name": "Zerubbabel",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 1:12",
+    "Matthew 1:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Genealogy occurrence retained pending reconciliation with other genealogies or spelling variants."
+}

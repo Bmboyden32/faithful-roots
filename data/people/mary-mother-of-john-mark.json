@@ -1,0 +1,14 @@
+{
+  "id": "mary-mother-of-john-mark",
+  "name": "Mary",
+  "sex": "female",
+  "scriptureReferences": [
+    "Acts 12:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

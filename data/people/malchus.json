@@ -1,0 +1,13 @@
+{
+  "id": "malchus",
+  "name": "Malchus",
+  "sex": "male",
+  "scriptureReferences": [
+    "John 18:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

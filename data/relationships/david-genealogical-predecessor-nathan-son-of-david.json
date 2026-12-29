@@ -1,0 +1,15 @@
+{
+  "id": "david-genealogical-predecessor-nathan-son-of-david",
+  "fromPersonId": "david",
+  "toPersonId": "nathan-son-of-david",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

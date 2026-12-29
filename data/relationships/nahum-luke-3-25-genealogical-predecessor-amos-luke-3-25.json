@@ -1,0 +1,15 @@
+{
+  "id": "nahum-luke-3-25-genealogical-predecessor-amos-luke-3-25",
+  "fromPersonId": "nahum-luke-3-25",
+  "toPersonId": "amos-luke-3-25",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

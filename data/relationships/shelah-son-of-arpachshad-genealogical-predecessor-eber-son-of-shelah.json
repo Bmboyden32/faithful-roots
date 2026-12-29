@@ -1,0 +1,15 @@
+{
+  "id": "shelah-son-of-arpachshad-genealogical-predecessor-eber-son-of-shelah",
+  "fromPersonId": "shelah-son-of-arpachshad",
+  "toPersonId": "eber-son-of-shelah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

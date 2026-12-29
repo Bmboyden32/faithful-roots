@@ -1,0 +1,13 @@
+{
+  "id": "crescens",
+  "name": "Crescens",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Timothy 4:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

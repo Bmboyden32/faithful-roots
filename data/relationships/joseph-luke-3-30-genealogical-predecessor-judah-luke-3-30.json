@@ -1,0 +1,15 @@
+{
+  "id": "joseph-luke-3-30-genealogical-predecessor-judah-luke-3-30",
+  "fromPersonId": "joseph-luke-3-30",
+  "toPersonId": "judah-luke-3-30",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

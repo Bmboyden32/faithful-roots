@@ -1,0 +1,13 @@
+{
+  "id": "fortunatus",
+  "name": "Fortunatus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Corinthians 16:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

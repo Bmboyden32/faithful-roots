@@ -1,0 +1,13 @@
+{
+  "id": "clement",
+  "name": "Clement",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Philippians 4:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

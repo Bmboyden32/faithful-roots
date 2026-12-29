@@ -1,0 +1,15 @@
+{
+  "id": "naggai-genealogical-predecessor-esli",
+  "fromPersonId": "naggai",
+  "toPersonId": "esli",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

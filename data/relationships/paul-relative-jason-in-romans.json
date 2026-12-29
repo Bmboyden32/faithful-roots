@@ -1,0 +1,16 @@
+{
+  "id": "paul-relative-jason-in-romans",
+  "fromPersonId": "paul",
+  "toPersonId": "jason-in-romans",
+  "type": "relative",
+  "scriptureReferences": [
+    "Romans 16:21",
+    "Romans 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Paul calls Jason his relative."
+}

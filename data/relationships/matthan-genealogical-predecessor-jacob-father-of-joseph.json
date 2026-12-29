@@ -1,0 +1,15 @@
+{
+  "id": "matthan-genealogical-predecessor-jacob-father-of-joseph",
+  "fromPersonId": "matthan",
+  "toPersonId": "jacob-father-of-joseph",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Matthew 1:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Matthew 1 genealogy; not an assertion of immediate biological parentage."
+}

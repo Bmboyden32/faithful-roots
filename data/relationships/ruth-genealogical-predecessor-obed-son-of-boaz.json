@@ -1,0 +1,15 @@
+{
+  "id": "ruth-genealogical-predecessor-obed-son-of-boaz",
+  "fromPersonId": "ruth",
+  "toPersonId": "obed-son-of-boaz",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Matthew 1:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Matthew names Ruth in the parentage statement."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "rufus-in-romans",
+  "name": "Rufus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Romans 16:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

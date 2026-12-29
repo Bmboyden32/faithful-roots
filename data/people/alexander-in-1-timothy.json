@@ -1,0 +1,14 @@
+{
+  "id": "alexander-in-1-timothy",
+  "name": "Alexander",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "1 Timothy 1:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

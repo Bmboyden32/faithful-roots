@@ -1,0 +1,13 @@
+{
+  "id": "zacchaeus",
+  "name": "Zacchaeus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Luke 19:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

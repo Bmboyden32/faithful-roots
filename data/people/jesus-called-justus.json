@@ -1,0 +1,17 @@
+{
+  "id": "jesus-called-justus",
+  "name": "Jesus",
+  "sex": "male",
+  "scriptureReferences": [
+    "Colossians 4:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Justus"
+  ],
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

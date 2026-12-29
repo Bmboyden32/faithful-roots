@@ -1,0 +1,15 @@
+{
+  "id": "tamar-daughter-in-law-of-judah-genealogical-predecessor-perez",
+  "fromPersonId": "tamar-daughter-in-law-of-judah",
+  "toPersonId": "perez",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Matthew 1:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Matthew names Tamar in the parentage statement."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "trophimus",
+  "name": "Trophimus",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 20:4",
+    "Acts 21:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

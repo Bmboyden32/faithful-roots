@@ -1,0 +1,13 @@
+{
+  "id": "urbanus",
+  "name": "Urbanus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Romans 16:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

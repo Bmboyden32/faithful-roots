@@ -1,0 +1,13 @@
+{
+  "id": "archelaus",
+  "name": "Archelaus",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 2:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

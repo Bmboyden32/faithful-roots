@@ -1,0 +1,15 @@
+{
+  "id": "aristarchus",
+  "name": "Aristarchus",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 19:29",
+    "Acts 20:4",
+    "Acts 27:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

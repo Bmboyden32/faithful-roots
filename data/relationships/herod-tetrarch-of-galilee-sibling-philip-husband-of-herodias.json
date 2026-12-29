@@ -1,0 +1,14 @@
+{
+  "id": "herod-tetrarch-of-galilee-sibling-philip-husband-of-herodias",
+  "fromPersonId": "herod-tetrarch-of-galilee",
+  "toPersonId": "philip-husband-of-herodias",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Matthew 14:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

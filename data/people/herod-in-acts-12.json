@@ -1,0 +1,15 @@
+{
+  "id": "herod-in-acts-12",
+  "name": "Herod",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 12:1",
+    "Acts 12:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

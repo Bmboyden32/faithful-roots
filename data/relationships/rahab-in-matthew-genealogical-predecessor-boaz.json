@@ -1,0 +1,15 @@
+{
+  "id": "rahab-in-matthew-genealogical-predecessor-boaz",
+  "fromPersonId": "rahab-in-matthew",
+  "toPersonId": "boaz",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Matthew 1:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Matthew identifies Rahab in the parentage statement; cross-book identity remains unresolved."
+}

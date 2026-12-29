@@ -1,0 +1,15 @@
+{
+  "id": "james-brother-of-jesus",
+  "name": "James",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 13:55",
+    "Galatians 1:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

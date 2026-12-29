@@ -1,0 +1,15 @@
+{
+  "id": "seth-genealogical-predecessor-enos-in-luke",
+  "fromPersonId": "seth",
+  "toPersonId": "enos-in-luke",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

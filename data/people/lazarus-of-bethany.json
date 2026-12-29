@@ -1,0 +1,15 @@
+{
+  "id": "lazarus-of-bethany",
+  "name": "Lazarus",
+  "sex": "male",
+  "scriptureReferences": [
+    "John 11:1",
+    "John 11:2",
+    "John 11:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

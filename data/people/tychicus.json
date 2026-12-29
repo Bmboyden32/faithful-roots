@@ -1,0 +1,15 @@
+{
+  "id": "tychicus",
+  "name": "Tychicus",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 20:4",
+    "Ephesians 6:21",
+    "Colossians 4:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

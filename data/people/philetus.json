@@ -1,0 +1,13 @@
+{
+  "id": "philetus",
+  "name": "Philetus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Timothy 2:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

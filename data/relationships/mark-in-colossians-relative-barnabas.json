@@ -1,0 +1,15 @@
+{
+  "id": "mark-in-colossians-relative-barnabas",
+  "fromPersonId": "mark-in-colossians",
+  "toPersonId": "barnabas",
+  "type": "relative",
+  "scriptureReferences": [
+    "Colossians 4:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Cousin; this Mark is not automatically identified with John Mark."
+}

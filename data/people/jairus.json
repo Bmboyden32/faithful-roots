@@ -1,0 +1,13 @@
+{
+  "id": "jairus",
+  "name": "Jairus",
+  "sex": "male",
+  "scriptureReferences": [
+    "Mark 5:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

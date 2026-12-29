@@ -1,0 +1,15 @@
+{
+  "id": "caiaphas",
+  "name": "Caiaphas",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 26:3",
+    "Luke 3:2",
+    "John 18:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

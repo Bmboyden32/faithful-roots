@@ -1,0 +1,15 @@
+{
+  "id": "aram-in-luke-genealogical-predecessor-amminadab-father-of-elisheba",
+  "fromPersonId": "aram-in-luke",
+  "toPersonId": "amminadab-father-of-elisheba",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

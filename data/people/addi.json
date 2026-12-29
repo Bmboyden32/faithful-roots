@@ -1,0 +1,13 @@
+{
+  "id": "addi",
+  "name": "Addi",
+  "sex": "male",
+  "scriptureReferences": [
+    "Luke 3:28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

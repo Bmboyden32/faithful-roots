@@ -1,0 +1,13 @@
+{
+  "id": "publius",
+  "name": "Publius",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Acts 28:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

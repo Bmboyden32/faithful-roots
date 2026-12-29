@@ -1,0 +1,15 @@
+{
+  "id": "annas",
+  "name": "Annas",
+  "sex": "male",
+  "scriptureReferences": [
+    "Luke 3:2",
+    "John 18:13",
+    "Acts 4:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "paul",
+  "name": "Paul",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 13:9",
+    "Romans 1:1",
+    "1 Corinthians 1:1",
+    "2 Corinthians 1:1",
+    "Galatians 1:1",
+    "Ephesians 1:1",
+    "Philippians 1:1",
+    "Colossians 1:1",
+    "1 Thessalonians 1:1",
+    "2 Thessalonians 1:1",
+    "1 Timothy 1:1",
+    "2 Timothy 1:1",
+    "Titus 1:1",
+    "Philemon 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Saul"
+  ],
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

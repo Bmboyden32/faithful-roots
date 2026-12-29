@@ -1,0 +1,15 @@
+{
+  "id": "philip-the-evangelist",
+  "name": "Philip",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 6:5",
+    "Acts 21:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "zerubbabel-in-luke-genealogical-predecessor-rhesa",
+  "fromPersonId": "zerubbabel-in-luke",
+  "toPersonId": "rhesa",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

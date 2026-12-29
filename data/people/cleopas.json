@@ -1,0 +1,13 @@
+{
+  "id": "cleopas",
+  "name": "Cleopas",
+  "sex": "male",
+  "scriptureReferences": [
+    "Luke 24:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

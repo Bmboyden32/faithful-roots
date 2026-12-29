@@ -1,0 +1,14 @@
+{
+  "id": "simon-of-cyrene-parent-unspecified-alexander-son-of-simon",
+  "fromPersonId": "simon-of-cyrene",
+  "toPersonId": "alexander-son-of-simon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Mark 15:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

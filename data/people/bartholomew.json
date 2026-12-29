@@ -1,0 +1,14 @@
+{
+  "id": "bartholomew",
+  "name": "Bartholomew",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 10:3",
+    "Acts 1:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

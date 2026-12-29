@@ -1,0 +1,13 @@
+{
+  "id": "zenas",
+  "name": "Zenas",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Titus 3:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

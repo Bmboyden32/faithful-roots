@@ -1,0 +1,14 @@
+{
+  "id": "joseph-luke-3-24",
+  "name": "Joseph",
+  "sex": "male",
+  "scriptureReferences": [
+    "Luke 3:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

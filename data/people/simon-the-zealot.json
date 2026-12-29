@@ -1,0 +1,15 @@
+{
+  "id": "simon-the-zealot",
+  "name": "Simon",
+  "sex": "male",
+  "scriptureReferences": [
+    "Luke 6:15",
+    "Acts 1:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

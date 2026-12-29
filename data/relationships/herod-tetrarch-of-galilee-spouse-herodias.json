@@ -1,0 +1,14 @@
+{
+  "id": "herod-tetrarch-of-galilee-spouse-herodias",
+  "fromPersonId": "herod-tetrarch-of-galilee",
+  "toPersonId": "herodias",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Mark 6:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

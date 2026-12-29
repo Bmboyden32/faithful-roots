@@ -1,0 +1,15 @@
+{
+  "id": "zacharias-father-of-john-spouse-elizabeth",
+  "fromPersonId": "zacharias-father-of-john",
+  "toPersonId": "elizabeth",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Luke 1:5",
+    "Luke 1:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

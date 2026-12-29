@@ -1,0 +1,13 @@
+{
+  "id": "drusilla",
+  "name": "Drusilla",
+  "sex": "female",
+  "scriptureReferences": [
+    "Acts 24:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

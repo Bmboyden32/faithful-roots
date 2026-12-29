@@ -1,0 +1,13 @@
+{
+  "id": "manaen",
+  "name": "Manaen",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 13:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

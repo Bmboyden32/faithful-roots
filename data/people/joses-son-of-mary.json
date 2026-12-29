@@ -1,0 +1,14 @@
+{
+  "id": "joses-son-of-mary",
+  "name": "Joses",
+  "sex": "male",
+  "scriptureReferences": [
+    "Mark 15:40"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

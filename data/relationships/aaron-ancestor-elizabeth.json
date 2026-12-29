@@ -1,0 +1,15 @@
+{
+  "id": "aaron-ancestor-elizabeth",
+  "fromPersonId": "aaron",
+  "toPersonId": "elizabeth",
+  "type": "ancestor",
+  "scriptureReferences": [
+    "Luke 1:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Described as of the daughters of Aaron."
+}

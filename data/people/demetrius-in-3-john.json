@@ -1,0 +1,14 @@
+{
+  "id": "demetrius-in-3-john",
+  "name": "Demetrius",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "3 John 1:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

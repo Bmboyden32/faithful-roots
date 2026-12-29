@@ -1,0 +1,14 @@
+{
+  "id": "aquila",
+  "name": "Aquila",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 18:2",
+    "Romans 16:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

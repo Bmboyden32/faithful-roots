@@ -1,0 +1,13 @@
+{
+  "id": "apphia",
+  "name": "Apphia",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Philemon 1:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "phoebe",
+  "name": "Phoebe",
+  "sex": "female",
+  "scriptureReferences": [
+    "Romans 16:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

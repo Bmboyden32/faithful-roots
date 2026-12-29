@@ -1,0 +1,16 @@
+{
+  "id": "lebbaeus-thaddaeus",
+  "name": "Lebbaeus",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 10:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Thaddaeus"
+  ]
+}

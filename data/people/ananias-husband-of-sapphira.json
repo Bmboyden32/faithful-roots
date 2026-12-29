@@ -1,0 +1,14 @@
+{
+  "id": "ananias-husband-of-sapphira",
+  "name": "Ananias",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 5:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

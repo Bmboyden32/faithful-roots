@@ -1,0 +1,14 @@
+{
+  "id": "peter-sibling-andrew",
+  "fromPersonId": "peter",
+  "toPersonId": "andrew",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Matthew 4:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

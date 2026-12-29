@@ -1,0 +1,15 @@
+{
+  "id": "eliezer-in-luke-genealogical-predecessor-jose-in-luke",
+  "fromPersonId": "eliezer-in-luke",
+  "toPersonId": "jose-in-luke",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

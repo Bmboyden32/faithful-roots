@@ -1,0 +1,13 @@
+{
+  "id": "susanna",
+  "name": "Susanna",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Luke 8:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

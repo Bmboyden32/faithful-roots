@@ -1,0 +1,13 @@
+{
+  "id": "damaris",
+  "name": "Damaris",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Acts 17:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

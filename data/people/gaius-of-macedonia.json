@@ -1,0 +1,14 @@
+{
+  "id": "gaius-of-macedonia",
+  "name": "Gaius",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 19:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

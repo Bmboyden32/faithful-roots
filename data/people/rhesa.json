@@ -1,0 +1,13 @@
+{
+  "id": "rhesa",
+  "name": "Rhesa",
+  "sex": "male",
+  "scriptureReferences": [
+    "Luke 3:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

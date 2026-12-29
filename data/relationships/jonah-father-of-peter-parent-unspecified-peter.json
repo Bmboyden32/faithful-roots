@@ -1,0 +1,14 @@
+{
+  "id": "jonah-father-of-peter-parent-unspecified-peter",
+  "fromPersonId": "jonah-father-of-peter",
+  "toPersonId": "peter",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "John 1:42"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

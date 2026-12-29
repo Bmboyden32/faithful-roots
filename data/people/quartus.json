@@ -1,0 +1,13 @@
+{
+  "id": "quartus",
+  "name": "Quartus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Romans 16:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

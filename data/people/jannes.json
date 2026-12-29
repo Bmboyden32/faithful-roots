@@ -1,0 +1,13 @@
+{
+  "id": "jannes",
+  "name": "Jannes",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Timothy 3:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

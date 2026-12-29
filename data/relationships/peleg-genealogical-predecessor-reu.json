@@ -1,0 +1,15 @@
+{
+  "id": "peleg-genealogical-predecessor-reu",
+  "fromPersonId": "peleg",
+  "toPersonId": "reu",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

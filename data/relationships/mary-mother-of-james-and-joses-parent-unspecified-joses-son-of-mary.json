@@ -1,0 +1,14 @@
+{
+  "id": "mary-mother-of-james-and-joses-parent-unspecified-joses-son-of-mary",
+  "fromPersonId": "mary-mother-of-james-and-joses",
+  "toPersonId": "joses-son-of-mary",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Mark 15:40"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

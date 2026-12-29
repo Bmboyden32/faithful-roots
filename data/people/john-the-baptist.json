@@ -1,0 +1,18 @@
+{
+  "id": "john-the-baptist",
+  "name": "John",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 3:1",
+    "Luke 1:13",
+    "Luke 1:63",
+    "Luke 3:2",
+    "Mark 6:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

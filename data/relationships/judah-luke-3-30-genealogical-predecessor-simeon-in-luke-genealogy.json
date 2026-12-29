@@ -1,0 +1,15 @@
+{
+  "id": "judah-luke-3-30-genealogical-predecessor-simeon-in-luke-genealogy",
+  "fromPersonId": "judah-luke-3-30",
+  "toPersonId": "simeon-in-luke-genealogy",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

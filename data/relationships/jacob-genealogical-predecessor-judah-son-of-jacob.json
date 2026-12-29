@@ -1,0 +1,17 @@
+{
+  "id": "jacob-genealogical-predecessor-judah-son-of-jacob",
+  "fromPersonId": "jacob",
+  "toPersonId": "judah-son-of-jacob",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Matthew 1:2",
+    "Luke 3:33",
+    "Luke 3:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Matthew 1 genealogy; not an assertion of immediate biological parentage. Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

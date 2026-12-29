@@ -1,0 +1,18 @@
+{
+  "id": "john-mark",
+  "name": "Mark",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 12:12",
+    "Acts 15:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "John"
+  ],
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

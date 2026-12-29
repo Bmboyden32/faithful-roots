@@ -1,0 +1,16 @@
+{
+  "id": "porcius-festus",
+  "name": "Festus",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 24:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Porcius Festus"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "josiah-king-of-judah-genealogical-predecessor-jechoniah-in-matthew",
+  "fromPersonId": "josiah-king-of-judah",
+  "toPersonId": "jechoniah-in-matthew",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Matthew 1:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Matthew 1 genealogy; not an assertion of immediate biological parentage."
+}

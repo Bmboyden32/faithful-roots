@@ -1,0 +1,14 @@
+{
+  "id": "clopas-spouse-mary-wife-of-clopas",
+  "fromPersonId": "clopas",
+  "toPersonId": "mary-wife-of-clopas",
+  "type": "spouse",
+  "scriptureReferences": [
+    "John 19:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "matthias",
+  "name": "Matthias",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 1:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

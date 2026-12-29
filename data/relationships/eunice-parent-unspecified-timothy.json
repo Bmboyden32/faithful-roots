@@ -1,0 +1,15 @@
+{
+  "id": "eunice-parent-unspecified-timothy",
+  "fromPersonId": "eunice",
+  "toPersonId": "timothy",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Timothy 1:2",
+    "2 Timothy 1:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

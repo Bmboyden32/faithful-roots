@@ -1,0 +1,13 @@
+{
+  "id": "sapphira",
+  "name": "Sapphira",
+  "sex": "female",
+  "scriptureReferences": [
+    "Acts 5:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

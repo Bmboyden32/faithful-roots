@@ -1,0 +1,14 @@
+{
+  "id": "simon-the-leper",
+  "name": "Simon",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 26:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

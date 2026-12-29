@@ -1,0 +1,13 @@
+{
+  "id": "judas-author-of-jude",
+  "name": "Jude",
+  "sex": "male",
+  "scriptureReferences": [
+    "Jude 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

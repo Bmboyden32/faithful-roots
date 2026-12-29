@@ -1,0 +1,13 @@
+{
+  "id": "nicanor",
+  "name": "Nicanor",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Acts 6:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

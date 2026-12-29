@@ -1,0 +1,13 @@
+{
+  "id": "gallio",
+  "name": "Gallio",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Acts 18:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

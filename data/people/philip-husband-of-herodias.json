@@ -1,0 +1,15 @@
+{
+  "id": "philip-husband-of-herodias",
+  "name": "Philip",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 14:3",
+    "Mark 6:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

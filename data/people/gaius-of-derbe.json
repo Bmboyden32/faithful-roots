@@ -1,0 +1,14 @@
+{
+  "id": "gaius-of-derbe",
+  "name": "Gaius",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 20:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

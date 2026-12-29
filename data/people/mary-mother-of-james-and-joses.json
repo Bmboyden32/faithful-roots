@@ -1,0 +1,14 @@
+{
+  "id": "mary-mother-of-james-and-joses",
+  "name": "Mary",
+  "sex": "female",
+  "scriptureReferences": [
+    "Mark 15:40"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sosipater",
+  "name": "Sosipater",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Romans 16:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

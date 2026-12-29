@@ -1,0 +1,14 @@
+{
+  "id": "nathanael",
+  "name": "Nathanael",
+  "sex": "male",
+  "scriptureReferences": [
+    "John 1:45",
+    "John 21:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

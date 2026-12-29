@@ -1,0 +1,13 @@
+{
+  "id": "mnason",
+  "name": "Mnason",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Acts 21:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

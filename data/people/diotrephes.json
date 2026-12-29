@@ -1,0 +1,13 @@
+{
+  "id": "diotrephes",
+  "name": "Diotrephes",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "3 John 1:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

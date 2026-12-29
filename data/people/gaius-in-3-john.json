@@ -1,0 +1,14 @@
+{
+  "id": "gaius-in-3-john",
+  "name": "Gaius",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "3 John 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

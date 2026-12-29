@@ -1,0 +1,13 @@
+{
+  "id": "patrobas",
+  "name": "Patrobas",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Romans 16:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "elizabeth",
+  "name": "Elizabeth",
+  "sex": "female",
+  "scriptureReferences": [
+    "Luke 1:5",
+    "Luke 1:13",
+    "Luke 1:57",
+    "Luke 1:60",
+    "Luke 1:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

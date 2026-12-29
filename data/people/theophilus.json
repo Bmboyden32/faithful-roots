@@ -1,0 +1,14 @@
+{
+  "id": "theophilus",
+  "name": "Theophilus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Luke 1:3",
+    "Acts 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

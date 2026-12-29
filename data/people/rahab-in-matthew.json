@@ -1,0 +1,14 @@
+{
+  "id": "rahab-in-matthew",
+  "name": "Rahab",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Matthew 1:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

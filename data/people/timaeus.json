@@ -1,0 +1,13 @@
+{
+  "id": "timaeus",
+  "name": "Timaeus",
+  "sex": "male",
+  "scriptureReferences": [
+    "Mark 10:46"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

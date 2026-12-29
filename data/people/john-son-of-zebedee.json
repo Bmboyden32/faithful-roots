@@ -1,0 +1,15 @@
+{
+  "id": "john-son-of-zebedee",
+  "name": "John",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 4:21",
+    "Matthew 10:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

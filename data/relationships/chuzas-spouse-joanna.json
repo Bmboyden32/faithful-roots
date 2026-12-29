@@ -1,0 +1,14 @@
+{
+  "id": "chuzas-spouse-joanna",
+  "fromPersonId": "chuzas",
+  "toPersonId": "joanna",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Luke 8:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

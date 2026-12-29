@@ -1,0 +1,15 @@
+{
+  "id": "heli-genealogical-predecessor-joseph-husband-of-mary",
+  "fromPersonId": "heli",
+  "toPersonId": "joseph-husband-of-mary",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

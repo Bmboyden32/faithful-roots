@@ -1,0 +1,16 @@
+{
+  "id": "john-in-revelation",
+  "name": "John",
+  "sex": "male",
+  "scriptureReferences": [
+    "Revelation 1:1",
+    "Revelation 1:4",
+    "Revelation 1:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

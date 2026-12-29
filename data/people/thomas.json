@@ -1,0 +1,19 @@
+{
+  "id": "thomas",
+  "name": "Thomas",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 10:3",
+    "John 11:16",
+    "John 20:24",
+    "Acts 1:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Didymus"
+  ]
+}

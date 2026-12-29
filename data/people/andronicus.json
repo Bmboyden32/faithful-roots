@@ -1,0 +1,13 @@
+{
+  "id": "andronicus",
+  "name": "Andronicus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Romans 16:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

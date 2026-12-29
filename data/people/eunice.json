@@ -1,0 +1,13 @@
+{
+  "id": "eunice",
+  "name": "Eunice",
+  "sex": "female",
+  "scriptureReferences": [
+    "2 Timothy 1:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

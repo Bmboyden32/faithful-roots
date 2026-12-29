@@ -1,0 +1,15 @@
+{
+  "id": "eber-son-of-shelah-genealogical-predecessor-peleg",
+  "fromPersonId": "eber-son-of-shelah",
+  "toPersonId": "peleg",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

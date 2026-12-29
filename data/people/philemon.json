@@ -1,0 +1,13 @@
+{
+  "id": "philemon",
+  "name": "Philemon",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Philemon 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

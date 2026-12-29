@@ -1,0 +1,14 @@
+{
+  "id": "timaeus-parent-unspecified-bartimaeus",
+  "fromPersonId": "timaeus",
+  "toPersonId": "bartimaeus",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Mark 10:46"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "titus",
+  "name": "Titus",
+  "sex": "male",
+  "scriptureReferences": [
+    "2 Corinthians 2:13",
+    "Galatians 2:1",
+    "Titus 1:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

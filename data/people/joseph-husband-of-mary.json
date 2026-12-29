@@ -1,0 +1,18 @@
+{
+  "id": "joseph-husband-of-mary",
+  "name": "Joseph",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 1:16",
+    "Matthew 1:19",
+    "Luke 1:27",
+    "Luke 2:4",
+    "Luke 3:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

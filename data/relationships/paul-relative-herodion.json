@@ -1,0 +1,16 @@
+{
+  "id": "paul-relative-herodion",
+  "fromPersonId": "paul",
+  "toPersonId": "herodion",
+  "type": "relative",
+  "scriptureReferences": [
+    "Romans 16:11",
+    "Romans 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Paul calls Herodion his kinsman."
+}

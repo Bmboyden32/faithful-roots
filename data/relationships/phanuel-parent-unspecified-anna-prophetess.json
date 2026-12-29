@@ -1,0 +1,14 @@
+{
+  "id": "phanuel-parent-unspecified-anna-prophetess",
+  "fromPersonId": "phanuel",
+  "toPersonId": "anna-prophetess",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Luke 2:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

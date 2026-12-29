@@ -1,0 +1,14 @@
+{
+  "id": "elizabeth-biological-parent-john-the-baptist",
+  "fromPersonId": "elizabeth",
+  "toPersonId": "john-the-baptist",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Luke 1:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "enos-in-luke",
+  "name": "Enos",
+  "sex": "male",
+  "scriptureReferences": [
+    "Luke 3:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Genealogy occurrence retained pending reconciliation with other genealogies or spelling variants."
+}

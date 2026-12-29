@@ -1,0 +1,15 @@
+{
+  "id": "uzziah-in-matthew",
+  "name": "Uzziah",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 1:8",
+    "Matthew 1:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Genealogy occurrence retained pending reconciliation with other genealogies or spelling variants."
+}

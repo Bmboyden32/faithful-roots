@@ -1,0 +1,17 @@
+{
+  "id": "bar-jesus",
+  "name": "Bar Jesus",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 13:6",
+    "Acts 13:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Elymas"
+  ]
+}

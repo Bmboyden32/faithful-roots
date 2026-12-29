@@ -1,0 +1,14 @@
+{
+  "id": "judas-brother-of-jesus",
+  "name": "Judas",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 13:55"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

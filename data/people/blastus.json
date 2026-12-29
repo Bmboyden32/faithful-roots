@@ -1,0 +1,13 @@
+{
+  "id": "blastus",
+  "name": "Blastus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Acts 12:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

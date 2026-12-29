@@ -1,0 +1,14 @@
+{
+  "id": "archippus",
+  "name": "Archippus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Colossians 4:17",
+    "Philemon 1:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

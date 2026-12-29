@@ -1,0 +1,13 @@
+{
+  "id": "tertius",
+  "name": "Tertius",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Romans 16:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

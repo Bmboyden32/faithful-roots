@@ -1,0 +1,13 @@
+{
+  "id": "amplias",
+  "name": "Amplias",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Romans 16:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "mary-mother-of-jesus",
+  "name": "Mary",
+  "sex": "female",
+  "scriptureReferences": [
+    "Matthew 1:16",
+    "Matthew 1:18",
+    "Luke 1:27",
+    "Luke 1:30",
+    "Luke 2:34",
+    "Acts 1:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

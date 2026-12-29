@@ -1,0 +1,16 @@
+{
+  "id": "serug-genealogical-predecessor-nahor-father-of-terah",
+  "fromPersonId": "serug",
+  "toPersonId": "nahor-father-of-terah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:34",
+    "Luke 3:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

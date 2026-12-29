@@ -1,0 +1,17 @@
+{
+  "id": "judas-barsabbas",
+  "name": "Judas",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 15:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Barsabbas"
+  ],
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

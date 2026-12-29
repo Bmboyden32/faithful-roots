@@ -1,0 +1,15 @@
+{
+  "id": "gamaliel-in-acts",
+  "name": "Gamaliel",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 5:34",
+    "Acts 22:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "neri-genealogical-predecessor-shealtiel-in-luke",
+  "fromPersonId": "neri",
+  "toPersonId": "shealtiel-in-luke",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

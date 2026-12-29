@@ -1,0 +1,13 @@
+{
+  "id": "sergius-paulus",
+  "name": "Sergius Paulus",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 13:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

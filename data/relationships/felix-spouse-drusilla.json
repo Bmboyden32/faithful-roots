@@ -1,0 +1,14 @@
+{
+  "id": "felix-spouse-drusilla",
+  "fromPersonId": "felix",
+  "toPersonId": "drusilla",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Acts 24:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "eutychus",
+  "name": "Eutychus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Acts 20:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

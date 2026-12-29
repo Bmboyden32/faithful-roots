@@ -1,0 +1,13 @@
+{
+  "id": "esli",
+  "name": "Esli",
+  "sex": "male",
+  "scriptureReferences": [
+    "Luke 3:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

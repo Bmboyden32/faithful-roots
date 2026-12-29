@@ -1,0 +1,13 @@
+{
+  "id": "cornelius",
+  "name": "Cornelius",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Acts 10:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

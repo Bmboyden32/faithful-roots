@@ -1,0 +1,15 @@
+{
+  "id": "levi-luke-3-29-genealogical-predecessor-matthat-luke-3-29",
+  "fromPersonId": "levi-luke-3-29",
+  "toPersonId": "matthat-luke-3-29",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

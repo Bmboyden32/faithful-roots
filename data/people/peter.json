@@ -1,0 +1,26 @@
+{
+  "id": "peter",
+  "name": "Peter",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 4:18",
+    "Matthew 10:2",
+    "John 1:42",
+    "John 18:10",
+    "Acts 1:13",
+    "Galatians 2:7",
+    "Galatians 2:9",
+    "1 Peter 1:1",
+    "2 Peter 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Simon",
+    "Cephas"
+  ],
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

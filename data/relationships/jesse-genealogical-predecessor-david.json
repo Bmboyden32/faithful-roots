@@ -4,12 +4,15 @@
   "toPersonId": "david",
   "type": "genealogical-predecessor",
   "scriptureReferences": [
-    "Ruth 4:22"
+    "Ruth 4:22",
+    "Matthew 1:6",
+    "Luke 3:31",
+    "Luke 3:32"
   ],
   "sourceIds": [
     "web"
   ],
   "certainty": "explicit",
   "reviewStatus": "in-review",
-  "notes": "Explicitly recorded in the genealogy in Ruth 4:18–22."
+  "notes": "Explicitly recorded in the genealogy in Ruth 4:18–22. Matthew 1 genealogy; not an assertion of immediate biological parentage. Luke 3 genealogy; not an assertion of immediate biological parentage."
 }

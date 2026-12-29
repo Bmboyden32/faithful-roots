@@ -1,0 +1,15 @@
+{
+  "id": "mahalaleel-in-luke-genealogical-predecessor-jared",
+  "fromPersonId": "mahalaleel-in-luke",
+  "toPersonId": "jared",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "eliakim-in-luke-genealogical-predecessor-jonan",
+  "fromPersonId": "eliakim-in-luke",
+  "toPersonId": "jonan",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

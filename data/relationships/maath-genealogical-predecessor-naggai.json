@@ -1,0 +1,16 @@
+{
+  "id": "maath-genealogical-predecessor-naggai",
+  "fromPersonId": "maath",
+  "toPersonId": "naggai",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:25",
+    "Luke 3:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

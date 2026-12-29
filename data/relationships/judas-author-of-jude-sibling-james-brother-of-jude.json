@@ -1,0 +1,14 @@
+{
+  "id": "judas-author-of-jude-sibling-james-brother-of-jude",
+  "fromPersonId": "judas-author-of-jude",
+  "toPersonId": "james-brother-of-jude",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Jude 1:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "apelles",
+  "name": "Apelles",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Romans 16:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

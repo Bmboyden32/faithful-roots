@@ -1,0 +1,15 @@
+{
+  "id": "joseph-of-arimathea",
+  "name": "Joseph",
+  "sex": "male",
+  "scriptureReferences": [
+    "Matthew 27:57",
+    "John 19:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

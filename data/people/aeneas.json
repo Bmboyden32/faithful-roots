@@ -1,0 +1,13 @@
+{
+  "id": "aeneas",
+  "name": "Aeneas",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Acts 9:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

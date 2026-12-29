@@ -1,0 +1,16 @@
+{
+  "id": "mattathias-luke-3-25-genealogical-predecessor-joseph-luke-3-24",
+  "fromPersonId": "mattathias-luke-3-25",
+  "toPersonId": "joseph-luke-3-24",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:24",
+    "Luke 3:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

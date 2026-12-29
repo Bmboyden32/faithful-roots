@@ -1,0 +1,14 @@
+{
+  "id": "philip-husband-of-herodias-spouse-herodias",
+  "fromPersonId": "philip-husband-of-herodias",
+  "toPersonId": "herodias",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Matthew 14:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

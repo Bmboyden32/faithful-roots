@@ -1,0 +1,14 @@
+{
+  "id": "salome",
+  "name": "Salome",
+  "sex": "female",
+  "scriptureReferences": [
+    "Mark 15:40",
+    "Mark 16:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

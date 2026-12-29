@@ -1,0 +1,14 @@
+{
+  "id": "melchi-luke-3-28",
+  "name": "Melchi",
+  "sex": "male",
+  "scriptureReferences": [
+    "Luke 3:28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "apollos",
+  "name": "Apollos",
+  "sex": "male",
+  "scriptureReferences": [
+    "Acts 18:24",
+    "1 Corinthians 1:12",
+    "Titus 3:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

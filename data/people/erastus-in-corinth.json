@@ -1,0 +1,14 @@
+{
+  "id": "erastus-in-corinth",
+  "name": "Erastus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Timothy 4:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+}

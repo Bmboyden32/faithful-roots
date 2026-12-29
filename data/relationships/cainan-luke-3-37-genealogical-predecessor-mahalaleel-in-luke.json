@@ -1,0 +1,15 @@
+{
+  "id": "cainan-luke-3-37-genealogical-predecessor-mahalaleel-in-luke",
+  "fromPersonId": "cainan-luke-3-37",
+  "toPersonId": "mahalaleel-in-luke",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Luke 3:37"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Luke 3 genealogy; not an assertion of immediate biological parentage."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sceva",
+  "name": "Sceva",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Acts 19:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

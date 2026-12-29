@@ -1,0 +1,14 @@
+{
+  "id": "james-son-of-zebedee-sibling-john-son-of-zebedee",
+  "fromPersonId": "james-son-of-zebedee",
+  "toPersonId": "john-son-of-zebedee",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Matthew 4:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

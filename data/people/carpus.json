@@ -1,0 +1,13 @@
+{
+  "id": "carpus",
+  "name": "Carpus",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "2 Timothy 4:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

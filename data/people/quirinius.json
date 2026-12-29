@@ -1,0 +1,13 @@
+{
+  "id": "quirinius",
+  "name": "Quirinius",
+  "sex": "male",
+  "scriptureReferences": [
+    "Luke 2:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

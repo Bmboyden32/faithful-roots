@@ -1,0 +1,15 @@
+{
+  "id": "martha",
+  "name": "Martha",
+  "sex": "female",
+  "scriptureReferences": [
+    "Luke 10:38",
+    "John 11:1",
+    "John 11:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

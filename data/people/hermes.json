@@ -1,0 +1,13 @@
+{
+  "id": "hermes",
+  "name": "Hermes",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Romans 16:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}
