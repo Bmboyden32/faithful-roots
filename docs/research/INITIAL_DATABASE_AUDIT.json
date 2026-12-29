@@ -1,0 +1,1892 @@
+{
+  "scope": {
+    "people": 1451,
+    "relationships": 975,
+    "books": 66,
+    "referenceOccurrencesChecked": 3228,
+    "unconnectedPeople": 451,
+    "personReviewStatuses": {
+      "in-review": 1451
+    }
+  },
+  "resolvedReferenceOccurrencesByBook": {
+    "Genesis": 802,
+    "Exodus": 143,
+    "Leviticus": 4,
+    "Numbers": 261,
+    "Deuteronomy": 9,
+    "Joshua": 25,
+    "Judges": 45,
+    "Ruth": 45,
+    "1 Samuel": 96,
+    "2 Samuel": 136,
+    "1 Kings": 81,
+    "2 Kings": 93,
+    "1 Chronicles": 266,
+    "2 Chronicles": 13,
+    "Ezra": 58,
+    "Nehemiah": 36,
+    "Esther": 90,
+    "Job": 24,
+    "Psalms": 1,
+    "Proverbs": 6,
+    "Ecclesiastes": 0,
+    "Song of Solomon": 0,
+    "Isaiah": 12,
+    "Jeremiah": 146,
+    "Lamentations": 0,
+    "Ezekiel": 15,
+    "Daniel": 20,
+    "Hosea": 24,
+    "Joel": 3,
+    "Amos": 2,
+    "Obadiah": 1,
+    "Jonah": 3,
+    "Micah": 1,
+    "Nahum": 1,
+    "Habakkuk": 1,
+    "Zephaniah": 9,
+    "Haggai": 8,
+    "Zechariah": 20,
+    "Malachi": 1,
+    "Matthew": 168,
+    "Mark": 26,
+    "Luke": 224,
+    "John": 39,
+    "Acts": 107,
+    "Romans": 48,
+    "1 Corinthians": 10,
+    "2 Corinthians": 3,
+    "Galatians": 5,
+    "Ephesians": 2,
+    "Philippians": 5,
+    "Colossians": 12,
+    "1 Thessalonians": 2,
+    "2 Thessalonians": 2,
+    "1 Timothy": 4,
+    "2 Timothy": 27,
+    "Titus": 5,
+    "Philemon": 8,
+    "Hebrews": 4,
+    "James": 2,
+    "1 Peter": 2,
+    "2 Peter": 3,
+    "1 John": 2,
+    "2 John": 1,
+    "3 John": 3,
+    "Jude": 6,
+    "Revelation": 7
+  },
+  "findingCounts": {
+    "endpoint_name_not_found": 39,
+    "shared_name_or_alias": 175
+  },
+  "findings": [
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "abraham-biological-parent-ishbak",
+        "abraham"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "abraham-biological-parent-jokshan",
+        "abraham"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "abraham-biological-parent-medan",
+        "abraham"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "abraham-biological-parent-midian-son-of-abraham",
+        "abraham"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "abraham-biological-parent-shuah-son-of-abraham",
+        "abraham"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "abraham-biological-parent-zimran",
+        "abraham"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "abraham-half-sibling-sarah",
+        "abraham"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "abraham-half-sibling-sarah",
+        "sarah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "er-son-of-judah-sibling-onan",
+        "er-son-of-judah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "esau-spouse-basemath-daughter-of-ishmael",
+        "esau"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "gad-son-of-jacob-ancestor-arod-son-of-gad",
+        "gad-son-of-jacob"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "gad-son-of-jacob-ancestor-ozni-son-of-gad",
+        "gad-son-of-jacob"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "jacob-biological-parent-benjamin-son-of-jacob",
+        "jacob"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "jacob-biological-parent-joseph-son-of-jacob",
+        "jacob"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "judah-son-of-jacob-biological-parent-er-son-of-judah",
+        "judah-son-of-jacob"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "judah-son-of-jacob-biological-parent-onan",
+        "judah-son-of-jacob"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "judah-son-of-jacob-biological-parent-shelah-son-of-judah",
+        "judah-son-of-jacob"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "keturah-biological-parent-ishbak",
+        "keturah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "keturah-biological-parent-jokshan",
+        "keturah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "keturah-biological-parent-medan",
+        "keturah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "keturah-biological-parent-midian-son-of-abraham",
+        "keturah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "keturah-biological-parent-shuah-son-of-abraham",
+        "keturah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "keturah-biological-parent-zimran",
+        "keturah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "leah-biological-parent-dinah",
+        "leah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "leah-biological-parent-judah-son-of-jacob",
+        "leah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "leah-biological-parent-levi-son-of-jacob",
+        "leah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "leah-biological-parent-simeon-son-of-jacob",
+        "leah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "leah-sibling-rachel",
+        "leah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "manasseh-son-of-joseph-sibling-ephraim-son-of-joseph",
+        "manasseh-son-of-joseph"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "manasseh-son-of-joseph-sibling-ephraim-son-of-joseph",
+        "ephraim-son-of-joseph"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "nahor-son-of-terah-biological-parent-gaham",
+        "nahor-son-of-terah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "nahor-son-of-terah-biological-parent-maacah-child-of-nahor",
+        "nahor-son-of-terah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "nahor-son-of-terah-biological-parent-tahash",
+        "nahor-son-of-terah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "nahor-son-of-terah-biological-parent-tebah",
+        "nahor-son-of-terah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "nahor-son-of-terah-other-reumah",
+        "nahor-son-of-terah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "simeon-son-of-jacob-ancestor-zerah-son-of-simeon",
+        "simeon-son-of-jacob"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "tamar-daughter-in-law-of-judah-biological-parent-perez",
+        "tamar-daughter-in-law-of-judah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "tamar-daughter-in-law-of-judah-biological-parent-zerah-son-of-judah",
+        "tamar-daughter-in-law-of-judah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "endpoint_name_not_found",
+      "recordIds": [
+        "zipporah-biological-parent-gershom-son-of-moses",
+        "zipporah"
+      ],
+      "detail": "May be a pronoun, spelling variant, or contextual reference."
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "abigail-sister-of-zeruiah",
+        "abigail-wife-of-nabal"
+      ],
+      "detail": "abigail"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "abihail-father-of-zuriel",
+        "abihail-wife-of-abishur"
+      ],
+      "detail": "abihail"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "abimelech-king-of-gerar",
+        "abimelech-son-of-gideon"
+      ],
+      "detail": "abimelech"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "abiram",
+        "abiram-son-of-hiel"
+      ],
+      "detail": "abiram"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "achbor-father-of-baal-hanan",
+        "achbor-father-of-elnathan"
+      ],
+      "detail": "achbor"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "adah-daughter-of-elon",
+        "adah-wife-of-lamech"
+      ],
+      "detail": "adah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "ahab-king-of-israel",
+        "ahab-son-of-kolaiah"
+      ],
+      "detail": "ahab"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "ahasuerus-father-of-darius",
+        "ahasuerus-of-esther",
+        "ahasuerus-of-ezra-4"
+      ],
+      "detail": "ahasuerus"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "ahinoam-jezreelitess",
+        "ahinoam-wife-of-saul"
+      ],
+      "detail": "ahinoam"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "ahitub-ancestor-of-abiathar",
+        "ahitub-ancestor-of-ezra"
+      ],
+      "detail": "ahitub"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "aiah-father-of-rizpah",
+        "aiah-son-of-zibeon"
+      ],
+      "detail": "aiah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "alexander-coppersmith",
+        "alexander-in-1-timothy",
+        "alexander-in-acts",
+        "alexander-in-acts-4",
+        "alexander-son-of-simon"
+      ],
+      "detail": "alexander"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "alphaeus-father-of-james",
+        "alphaeus-father-of-levi"
+      ],
+      "detail": "alphaeus"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "amariah-ancestor-of-ezra",
+        "amariah-ancestor-of-zephaniah"
+      ],
+      "detail": "amariah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "amaziah-king-of-judah",
+        "amaziah-priest-of-bethel"
+      ],
+      "detail": "amaziah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "ammihud-father-of-elishama",
+        "ammihud-father-of-pedahel",
+        "ammihud-father-of-shemuel"
+      ],
+      "detail": "ammihud"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "amos-luke-3-25",
+        "amos-prophet"
+      ],
+      "detail": "amos"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "anah-child-of-zibeon",
+        "anah-son-of-seir"
+      ],
+      "detail": "anah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "ananias-disciple-in-damascus",
+        "ananias-high-priest",
+        "ananias-husband-of-sapphira"
+      ],
+      "detail": "ananias"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "aram-in-luke",
+        "aram-son-of-kemuel",
+        "aram-son-of-shem"
+      ],
+      "detail": "aram"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "ard-son-of-bela",
+        "ard-son-of-benjamin"
+      ],
+      "detail": "ard"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "arioch-captain-of-babylon",
+        "arioch-king-of-ellasar"
+      ],
+      "detail": "arioch"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "azariah-abednego",
+        "azariah-earlier-ancestor-of-ezra",
+        "azariah-king-of-judah",
+        "azariah-later-ancestor-of-ezra",
+        "azariah-son-of-nathan"
+      ],
+      "detail": "azariah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "azubah-mother-of-jehoshaphat",
+        "azubah-wife-of-caleb"
+      ],
+      "detail": "azubah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "azzur-father-of-hananiah",
+        "azzur-father-of-jaazaniah"
+      ],
+      "detail": "azzur"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "joseph-barsabbas",
+        "judas-barsabbas"
+      ],
+      "detail": "barsabbas"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "basemath-daughter-of-elon",
+        "basemath-daughter-of-ishmael"
+      ],
+      "detail": "basemath"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "becher-son-of-benjamin",
+        "becher-son-of-ephraim"
+      ],
+      "detail": "becher"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "beeri-father-of-hosea",
+        "beeri-father-of-judith"
+      ],
+      "detail": "beeri"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "bela-king-of-edom",
+        "bela-son-of-benjamin"
+      ],
+      "detail": "bela"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "beor-father-of-balaam",
+        "beor-father-of-bela"
+      ],
+      "detail": "beor"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "bukki",
+        "bukki-ancestor-of-ezra"
+      ],
+      "detail": "bukki"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "cainan-luke-3-36",
+        "cainan-luke-3-37"
+      ],
+      "detail": "cainan"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "caleb",
+        "caleb-son-of-hezron"
+      ],
+      "detail": "caleb"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "carmi-father-of-achan",
+        "carmi-son-of-reuben"
+      ],
+      "detail": "carmi"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "cush-son-of-ham",
+        "cush-the-benjamite"
+      ],
+      "detail": "cush"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "cushi-ancestor-of-jehudi",
+        "cushi-father-of-zephaniah"
+      ],
+      "detail": "cushi"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "daniel-mentioned-by-ezekiel",
+        "daniel-prophet"
+      ],
+      "detail": "daniel"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "darius-king-in-haggai",
+        "darius-the-mede"
+      ],
+      "detail": "darius"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "deborah-nurse-of-rebekah",
+        "deborah-prophetess"
+      ],
+      "detail": "deborah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "dedan-son-of-jokshan",
+        "dedan-son-of-raamah"
+      ],
+      "detail": "dedan"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "demetrius-in-3-john",
+        "demetrius-silversmith"
+      ],
+      "detail": "demetrius"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "dishon-child-of-anah",
+        "dishon-son-of-seir"
+      ],
+      "detail": "dishon"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "eleazar-in-matthew",
+        "eleazar-son-of-aaron"
+      ],
+      "detail": "eleazar"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "eliab-son-of-helon",
+        "eliab-son-of-jesse",
+        "eliab-son-of-pallu"
+      ],
+      "detail": "eliab"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "eliakim-in-luke",
+        "eliakim-in-matthew",
+        "jehoiakim"
+      ],
+      "detail": "eliakim"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "eliasaph-son-of-deuel",
+        "eliasaph-son-of-lael"
+      ],
+      "detail": "eliasaph"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "eliezer-in-luke",
+        "eliezer-of-damascus",
+        "eliezer-son-of-moses"
+      ],
+      "detail": "eliezer"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "elihu-ancestor-of-samuel",
+        "elihu-son-of-barachel"
+      ],
+      "detail": "elihu"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "eliphaz-son-of-esau",
+        "eliphaz-the-temanite"
+      ],
+      "detail": "eliphaz"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "elishama",
+        "elishama-ancestor-of-ishmael",
+        "elishama-scribe-jeremiah"
+      ],
+      "detail": "elishama"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "elizaphan-son-of-parnach",
+        "elizaphan-son-of-uzziel"
+      ],
+      "detail": "elizaphan"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "elkanah-father-of-samuel",
+        "elkanah-son-of-korah"
+      ],
+      "detail": "elkanah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "elnathan-father-of-nehushta",
+        "elnathan-son-of-achbor"
+      ],
+      "detail": "elnathan"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "elon-son-of-zebulun",
+        "elon-the-hittite"
+      ],
+      "detail": "elon"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "enoch-son-of-cain",
+        "enoch-son-of-jared"
+      ],
+      "detail": "enoch"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "er-in-luke",
+        "er-son-of-judah"
+      ],
+      "detail": "er"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "erastus-city-treasurer",
+        "erastus-in-acts",
+        "erastus-in-corinth"
+      ],
+      "detail": "erastus"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "gaius-host-of-paul",
+        "gaius-in-1-corinthians",
+        "gaius-in-3-john",
+        "gaius-of-derbe",
+        "gaius-of-macedonia"
+      ],
+      "detail": "gaius"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "gamaliel",
+        "gamaliel-in-acts"
+      ],
+      "detail": "gamaliel"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "gedaliah-ancestor-of-zephaniah",
+        "gedaliah-son-of-ahikam",
+        "gedaliah-son-of-pashhur"
+      ],
+      "detail": "gedaliah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "gemariah-son-of-hilkiah",
+        "gemariah-son-of-shaphan"
+      ],
+      "detail": "gemariah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "gomer-son-of-japheth",
+        "gomer-wife-of-hosea"
+      ],
+      "detail": "gomer"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "hadad-king-of-edom",
+        "hadad-son-of-ishmael"
+      ],
+      "detail": "hadad"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "hananiah-ancestor-of-irijah",
+        "hananiah-father-of-zedekiah",
+        "hananiah-shadrach",
+        "hananiah-son-of-azzur"
+      ],
+      "detail": "hananiah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "hanoch-son-of-midian",
+        "hanoch-son-of-reuben"
+      ],
+      "detail": "hanoch"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "havilah-son-of-cush",
+        "havilah-son-of-joktan"
+      ],
+      "detail": "havilah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "heber-kenite",
+        "heber-son-of-beriah"
+      ],
+      "detail": "heber"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "heman-musician",
+        "heman-son-of-lotan"
+      ],
+      "detail": "heman"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "hepher-son-of-ashhur",
+        "hepher-son-of-gilead"
+      ],
+      "detail": "hepher"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "herod-in-acts-12",
+        "herod-king-of-judea",
+        "herod-tetrarch-of-galilee"
+      ],
+      "detail": "herod"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "hezekiah-ancestor-of-zephaniah",
+        "hezekiah-king-of-judah"
+      ],
+      "detail": "hezekiah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "hezron-son-of-perez",
+        "hezron-son-of-reuben"
+      ],
+      "detail": "hezron"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "hilkiah-ancestor-of-ezra",
+        "hilkiah-father-of-gemariah",
+        "hilkiah-father-of-jeremiah"
+      ],
+      "detail": "hilkiah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "hori-father-of-shaphat",
+        "hori-son-of-lotan"
+      ],
+      "detail": "hori"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "hoshea-king-of-israel",
+        "joshua-son-of-nun"
+      ],
+      "detail": "hoshea"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "hur-companion-of-moses",
+        "hur-father-of-uri",
+        "hur-king-of-midian"
+      ],
+      "detail": "hur"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "iddo-ancestor-of-zechariah",
+        "iddo-father-of-ahinadab"
+      ],
+      "detail": "iddo"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "ishmael-son-of-abraham",
+        "ishmael-son-of-nethaniah"
+      ],
+      "detail": "ishmael"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "ishvi-son-of-asher",
+        "ishvi-son-of-saul"
+      ],
+      "detail": "ishvi"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "jaazaniah-son-of-azzur",
+        "jaazaniah-son-of-jeremiah",
+        "jaazaniah-son-of-shaphan"
+      ],
+      "detail": "jaazaniah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "jacob",
+        "jacob-father-of-joseph"
+      ],
+      "detail": "jacob"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "jair-ancestor-of-mordecai",
+        "jair-son-of-manasseh"
+      ],
+      "detail": "jair"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "james-author-of-epistle",
+        "james-brother-of-jesus",
+        "james-brother-of-jude",
+        "james-son-of-alphaeus",
+        "james-son-of-zebedee",
+        "james-the-less"
+      ],
+      "detail": "james"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "japhia-king-of-lachish",
+        "japhia-son-of-david"
+      ],
+      "detail": "japhia"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "jason-in-romans",
+        "jason-of-thessalonica"
+      ],
+      "detail": "jason"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "jehoshaphat-king-of-judah",
+        "jehoshaphat-son-of-ahilud"
+      ],
+      "detail": "jehoshaphat"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "jerahmeel-kings-son",
+        "jerahmeel-son-of-hezron"
+      ],
+      "detail": "jerahmeel"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "jeremiah-father-of-hamutal",
+        "jeremiah-prophet",
+        "jeremiah-son-of-habazziniah"
+      ],
+      "detail": "jeremiah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "jesus-called-justus",
+        "jesus-christ"
+      ],
+      "detail": "jesus"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "jezaniah-son-of-hoshaiah",
+        "jezaniah-the-maacathite-son"
+      ],
+      "detail": "jezaniah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "joash-father-of-gideon",
+        "joash-king-of-judah"
+      ],
+      "detail": "joash"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "jobab-king-of-edom",
+        "jobab-son-of-joktan"
+      ],
+      "detail": "jobab"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "johanan-son-of-josiah",
+        "johanan-son-of-kareah"
+      ],
+      "detail": "johanan"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "john-in-acts-4",
+        "john-in-revelation",
+        "john-mark",
+        "john-son-of-zebedee",
+        "john-the-baptist"
+      ],
+      "detail": "john"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "jonah",
+        "jonah-father-of-peter"
+      ],
+      "detail": "jonah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "jonathan-scribe-jeremiah",
+        "jonathan-son-of-kareah",
+        "jonathan-son-of-saul"
+      ],
+      "detail": "jonathan"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "joseph-barsabbas",
+        "joseph-father-of-igal",
+        "joseph-husband-of-mary",
+        "joseph-luke-3-24",
+        "joseph-luke-3-26",
+        "joseph-luke-3-30",
+        "joseph-of-arimathea",
+        "joseph-son-of-jacob"
+      ],
+      "detail": "joseph"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "barnabas",
+        "joses-brother-of-jesus",
+        "joses-son-of-mary"
+      ],
+      "detail": "joses"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "joshua-son-of-jehozadak",
+        "joshua-son-of-nun"
+      ],
+      "detail": "joshua"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "josiah-king-of-judah",
+        "josiah-son-of-zephaniah"
+      ],
+      "detail": "josiah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "jotham-king-of-judah",
+        "jotham-son-of-gideon"
+      ],
+      "detail": "jotham"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "judah-luke-3-26",
+        "judah-luke-3-30",
+        "judah-of-damascus",
+        "judah-son-of-jacob"
+      ],
+      "detail": "judah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "judas-barsabbas",
+        "judas-brother-of-jesus",
+        "judas-iscariot",
+        "judas-not-iscariot",
+        "judas-of-galilee",
+        "judas-of-james"
+      ],
+      "detail": "judas"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "jesus-called-justus",
+        "joseph-barsabbas",
+        "justus-in-corinth"
+      ],
+      "detail": "justus"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "kemuel-son-of-nahor",
+        "kemuel-son-of-shiphtan"
+      ],
+      "detail": "kemuel"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "kenaz-father-of-othniel",
+        "kenaz-son-of-eliphaz"
+      ],
+      "detail": "kenaz"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "kish-ancestor-of-mordecai",
+        "kish-father-of-saul"
+      ],
+      "detail": "kish"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "korah-son-of-esau",
+        "korah-son-of-izhar"
+      ],
+      "detail": "korah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "lamech-father-of-noah",
+        "lamech-son-of-methushael"
+      ],
+      "detail": "lamech"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "levi-luke-3-24",
+        "levi-luke-3-29",
+        "levi-son-of-alphaeus",
+        "levi-son-of-jacob"
+      ],
+      "detail": "levi"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "lucius-in-romans",
+        "lucius-of-cyrene"
+      ],
+      "detail": "lucius"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "maacah-child-of-nahor",
+        "maacah-mother-of-absalom"
+      ],
+      "detail": "maacah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "maaseiah-father-of-zedekiah",
+        "maaseiah-father-of-zephaniah",
+        "maaseiah-son-of-shallum"
+      ],
+      "detail": "maaseiah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "manasseh-king-of-judah",
+        "manasseh-son-of-joseph"
+      ],
+      "detail": "manasseh"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "john-mark",
+        "mark-in-colossians"
+      ],
+      "detail": "mark"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "mary-in-romans",
+        "mary-magdalene",
+        "mary-mother-of-james-and-joses",
+        "mary-mother-of-jesus",
+        "mary-mother-of-john-mark",
+        "mary-sister-of-martha",
+        "mary-wife-of-clopas"
+      ],
+      "detail": "mary"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "mattathias-luke-3-25",
+        "mattathias-luke-3-26"
+      ],
+      "detail": "mattathias"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "matthat-luke-3-24",
+        "matthat-luke-3-29"
+      ],
+      "detail": "matthat"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "melchi-luke-3-24",
+        "melchi-luke-3-28"
+      ],
+      "detail": "melchi"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "meshullam-ancestor-of-sallu",
+        "meshullam-ancestor-of-shaphan"
+      ],
+      "detail": "meshullam"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "micaiah-son-of-gemariah",
+        "micaiah-son-of-imlah"
+      ],
+      "detail": "micaiah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "milcah-daughter-of-zelophehad",
+        "milcah-wife-of-nahor"
+      ],
+      "detail": "milcah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "mishael-meshach",
+        "mishael-son-of-uzziel"
+      ],
+      "detail": "mishael"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "naaman-son-of-bela",
+        "naaman-son-of-benjamin"
+      ],
+      "detail": "naaman"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "nadab-son-of-aaron",
+        "nadab-son-of-shammai"
+      ],
+      "detail": "nadab"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "nahor-father-of-terah",
+        "nahor-son-of-terah"
+      ],
+      "detail": "nahor"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "nahum",
+        "nahum-luke-3-25"
+      ],
+      "detail": "nahum"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "nemuel-son-of-eliab",
+        "nemuel-son-of-simeon"
+      ],
+      "detail": "nemuel"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "nepheg-son-of-david",
+        "nepheg-son-of-izhar"
+      ],
+      "detail": "nepheg"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "nethanel",
+        "nethanel-son-of-jesse"
+      ],
+      "detail": "nethanel"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "nethaniah-father-of-ishmael",
+        "nethaniah-father-of-jehudi"
+      ],
+      "detail": "nethaniah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "noah",
+        "noah-daughter-of-zelophehad"
+      ],
+      "detail": "noah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "onam-son-of-jerahmeel",
+        "onam-son-of-shobal"
+      ],
+      "detail": "onam"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "palti",
+        "palti-son-of-laish"
+      ],
+      "detail": "palti"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "pashhur-father-of-gedaliah",
+        "pashhur-son-of-immer",
+        "pashhur-son-of-malchijah"
+      ],
+      "detail": "pashhur"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "philip-apostle",
+        "philip-husband-of-herodias",
+        "philip-tetrarch",
+        "philip-the-evangelist"
+      ],
+      "detail": "philip"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "phinehas-son-of-eleazar",
+        "phinehas-son-of-eli"
+      ],
+      "detail": "phinehas"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "rahab",
+        "rahab-in-matthew"
+      ],
+      "detail": "rahab"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "ram-son-of-hezron",
+        "ram-son-of-jerahmeel"
+      ],
+      "detail": "ram"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "reuel-father-of-eliasaph",
+        "reuel-priest-of-midian",
+        "reuel-son-of-esau"
+      ],
+      "detail": "reuel"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "rufus-in-romans",
+        "rufus-son-of-simon"
+      ],
+      "detail": "rufus"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "paul",
+        "saul"
+      ],
+      "detail": "saul"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "seraiah-ancestor-of-ezra",
+        "seraiah-son-of-azriel",
+        "seraiah-son-of-neriah",
+        "seraiah-son-of-tanhumeth"
+      ],
+      "detail": "seraiah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "shallum-ancestor-of-ezra",
+        "shallum-father-of-maaseiah",
+        "shallum-husband-of-huldah",
+        "shallum-son-of-jabesh",
+        "shallum-son-of-josiah",
+        "shallum-uncle-of-jeremiah"
+      ],
+      "detail": "shallum"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "shammua",
+        "shammua-son-of-david"
+      ],
+      "detail": "shammua"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "shaphan-father-of-elasah",
+        "shaphan-father-of-jaazaniah",
+        "shaphan-the-scribe"
+      ],
+      "detail": "shaphan"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "shaphat",
+        "shaphat-father-of-elisha"
+      ],
+      "detail": "shaphat"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "shaul-king-of-edom",
+        "shaul-son-of-simeon"
+      ],
+      "detail": "shaul"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "shealtiel-father-of-zerubbabel",
+        "shealtiel-in-luke",
+        "shealtiel-in-matthew"
+      ],
+      "detail": "shealtiel"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "sheba-son-of-bichri",
+        "sheba-son-of-jokshan",
+        "sheba-son-of-joktan",
+        "sheba-son-of-raamah"
+      ],
+      "detail": "sheba"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "shechem-son-of-gilead",
+        "shechem-son-of-hamor"
+      ],
+      "detail": "shechem"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "shelah-son-of-arpachshad",
+        "shelah-son-of-judah"
+      ],
+      "detail": "shelah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "shelemiah-ancestor-of-jehudi",
+        "shelemiah-father-of-irijah",
+        "shelemiah-father-of-jehucal",
+        "shelemiah-father-of-jucal",
+        "shelemiah-son-of-abdeel"
+      ],
+      "detail": "shelemiah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "shemaiah-father-of-delaiah",
+        "shemaiah-father-of-uriah",
+        "shemaiah-nehelamite"
+      ],
+      "detail": "shemaiah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "shephatiah-son-of-david",
+        "shephatiah-son-of-mattan"
+      ],
+      "detail": "shephatiah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "shimei-ancestor-of-mordecai",
+        "shimei-son-of-gershon"
+      ],
+      "detail": "shimei"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "simeon-called-niger",
+        "simeon-in-luke-genealogy",
+        "simeon-in-temple",
+        "simeon-son-of-jacob"
+      ],
+      "detail": "simeon"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "peter",
+        "simon-brother-of-jesus",
+        "simon-father-of-judas-iscariot",
+        "simon-of-cyrene",
+        "simon-of-samaria",
+        "simon-pharisee",
+        "simon-the-leper",
+        "simon-the-zealot"
+      ],
+      "detail": "simon"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "sosthenes-in-corinthians",
+        "sosthenes-synagogue-ruler"
+      ],
+      "detail": "sosthenes"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "tabeel",
+        "tabeel-of-isaiah"
+      ],
+      "detail": "tabeel"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "talmai-king-of-geshur",
+        "talmai-of-anak"
+      ],
+      "detail": "talmai"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "tarshish-prince-of-persia",
+        "tarshish-son-of-javan"
+      ],
+      "detail": "tarshish"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "timna-concubine-of-eliphaz",
+        "timna-sister-of-lotan"
+      ],
+      "detail": "timna"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "uri-father-of-bezalel",
+        "uri-father-of-geber"
+      ],
+      "detail": "uri"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "uriah-priest-isaiah",
+        "uriah-son-of-shemaiah",
+        "uriah-the-hittite"
+      ],
+      "detail": "uriah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "uz-son-of-aram",
+        "uz-son-of-dishan",
+        "uz-son-of-nahor"
+      ],
+      "detail": "uz"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "zadok-ancestor-of-ezra",
+        "zadok-in-matthew"
+      ],
+      "detail": "zadok"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "zechariah-father-of-abi",
+        "zechariah-prophet",
+        "zechariah-son-of-jeberechiah",
+        "zechariah-son-of-meshelemiah"
+      ],
+      "detail": "zechariah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "zedekiah-son-of-hananiah",
+        "zedekiah-son-of-jehoiakim",
+        "zedekiah-son-of-josiah",
+        "zedekiah-son-of-maaseiah"
+      ],
+      "detail": "zedekiah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "zephaniah-father-of-hen",
+        "zephaniah-father-of-josiah",
+        "zephaniah-prophet",
+        "zephaniah-son-of-maaseiah"
+      ],
+      "detail": "zephaniah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "zerah-ancestor-of-achan",
+        "zerah-of-bozrah",
+        "zerah-son-of-judah",
+        "zerah-son-of-reuel",
+        "zerah-son-of-simeon"
+      ],
+      "detail": "zerah"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "zerubbabel-in-luke",
+        "zerubbabel-in-matthew",
+        "zerubbabel-son-of-shealtiel"
+      ],
+      "detail": "zerubbabel"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "zohar-father-of-ephron",
+        "zohar-son-of-simeon"
+      ],
+      "detail": "zohar"
+    },
+    {
+      "category": "shared_name_or_alias",
+      "recordIds": [
+        "zur-father-of-cozbi",
+        "zur-king-of-midian"
+      ],
+      "detail": "zur"
+    }
+  ]
+}
