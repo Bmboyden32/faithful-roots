@@ -1,0 +1,14 @@
+{
+  "id": "gamaliel",
+  "name": "Gamaliel",
+  "sex": "male",
+  "description": "Named leader of the tribe of Manasseh; named as a son of Pedahzur.",
+  "scriptureReferences": [
+    "Numbers 1:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

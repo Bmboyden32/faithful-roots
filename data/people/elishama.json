@@ -1,0 +1,14 @@
+{
+  "id": "elishama",
+  "name": "Elishama",
+  "sex": "male",
+  "description": "Named leader of the tribe of Ephraim; named as a son of Ammihud.",
+  "scriptureReferences": [
+    "Numbers 1:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

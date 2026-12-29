@@ -1,0 +1,14 @@
+{
+  "id": "ahihud",
+  "name": "Ahihud",
+  "sex": "male",
+  "description": "Named to divide the land for the tribe of Asher; named as a son of Shelomi.",
+  "scriptureReferences": [
+    "Numbers 34:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

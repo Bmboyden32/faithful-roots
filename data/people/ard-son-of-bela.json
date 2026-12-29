@@ -1,0 +1,15 @@
+{
+  "id": "ard-son-of-bela",
+  "name": "Ard",
+  "sex": "male",
+  "description": "Named among the sons of Bela in the census.",
+  "scriptureReferences": [
+    "Numbers 26:40"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Identity linkage is unresolved; see docs/research/LEVITICUS_NUMBERS_DEUTERONOMY_REVIEW.md."
+}

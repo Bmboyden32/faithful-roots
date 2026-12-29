@@ -1,0 +1,14 @@
+{
+  "id": "elizur",
+  "name": "Elizur",
+  "sex": "male",
+  "description": "Named leader of the tribe of Reuben; named as a son of Shedeur.",
+  "scriptureReferences": [
+    "Numbers 1:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

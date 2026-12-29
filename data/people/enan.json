@@ -1,0 +1,14 @@
+{
+  "id": "enan",
+  "name": "Enan",
+  "sex": "male",
+  "description": "Named as the parent of Ahira.",
+  "scriptureReferences": [
+    "Numbers 1:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

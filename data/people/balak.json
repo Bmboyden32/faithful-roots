@@ -1,0 +1,15 @@
+{
+  "id": "balak",
+  "name": "Balak",
+  "sex": "male",
+  "description": "King of Moab; named as a son of Zippor.",
+  "scriptureReferences": [
+    "Numbers 22:2",
+    "Numbers 22:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

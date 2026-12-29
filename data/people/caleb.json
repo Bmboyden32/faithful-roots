@@ -1,0 +1,18 @@
+{
+  "id": "caleb",
+  "name": "Caleb",
+  "sex": "male",
+  "description": "Sent to spy out Canaan from the tribe of Judah; named as a son of Jephunneh.",
+  "scriptureReferences": [
+    "Numbers 13:6",
+    "Numbers 26:65",
+    "Numbers 32:12",
+    "Numbers 34:19",
+    "Deuteronomy 1:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

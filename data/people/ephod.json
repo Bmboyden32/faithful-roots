@@ -1,0 +1,14 @@
+{
+  "id": "ephod",
+  "name": "Ephod",
+  "sex": "male",
+  "description": "Named as the parent of Hanniel.",
+  "scriptureReferences": [
+    "Numbers 34:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

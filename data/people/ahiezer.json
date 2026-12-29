@@ -1,0 +1,14 @@
+{
+  "id": "ahiezer",
+  "name": "Ahiezer",
+  "sex": "male",
+  "description": "Named leader of the tribe of Dan; named as a son of Ammishaddai.",
+  "scriptureReferences": [
+    "Numbers 1:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

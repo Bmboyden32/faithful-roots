@@ -1,0 +1,15 @@
+{
+  "id": "gilead-son-of-machir",
+  "name": "Gilead",
+  "sex": "male",
+  "description": "Son of Machir; named in the Manasseh genealogy.",
+  "scriptureReferences": [
+    "Numbers 26:29",
+    "Numbers 27:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

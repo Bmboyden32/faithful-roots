@@ -1,0 +1,14 @@
+{
+  "id": "jogli",
+  "name": "Jogli",
+  "sex": "male",
+  "description": "Named as the parent of Bukki.",
+  "scriptureReferences": [
+    "Numbers 34:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

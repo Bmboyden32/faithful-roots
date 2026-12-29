@@ -1,0 +1,15 @@
+{
+  "id": "agag-mentioned-by-balaam",
+  "name": "Agag",
+  "sex": "male",
+  "description": "Named in Balaam’s oracle as the figure with whom Israel’s king is compared.",
+  "scriptureReferences": [
+    "Numbers 24:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Identity linkage is unresolved; see docs/research/LEVITICUS_NUMBERS_DEUTERONOMY_REVIEW.md."
+}

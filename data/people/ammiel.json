@@ -1,0 +1,14 @@
+{
+  "id": "ammiel",
+  "name": "Ammiel",
+  "sex": "male",
+  "description": "Sent to spy out Canaan from the tribe of Dan; named as a son of Gemalli.",
+  "scriptureReferences": [
+    "Numbers 13:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

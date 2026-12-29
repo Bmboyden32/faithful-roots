@@ -1,0 +1,15 @@
+{
+  "id": "balaam",
+  "name": "Balaam",
+  "sex": "male",
+  "description": "Man summoned by Balak; named as a son of Beor.",
+  "scriptureReferences": [
+    "Numbers 22:5",
+    "Deuteronomy 23:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

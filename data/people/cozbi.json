@@ -1,0 +1,14 @@
+{
+  "id": "cozbi",
+  "name": "Cozbi",
+  "sex": "female",
+  "description": "Midianite woman named in the incident at Peor; named as a daughter of Zur.",
+  "scriptureReferences": [
+    "Numbers 25:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

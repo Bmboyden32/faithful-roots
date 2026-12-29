@@ -1,0 +1,14 @@
+{
+  "id": "hepher-son-of-gilead",
+  "name": "Hepher",
+  "sex": "male",
+  "description": "Named among the sons of Gilead.",
+  "scriptureReferences": [
+    "Numbers 26:32"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "bukki",
+  "name": "Bukki",
+  "sex": "male",
+  "description": "Named to divide the land for the tribe of Dan; named as a son of Jogli.",
+  "scriptureReferences": [
+    "Numbers 34:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

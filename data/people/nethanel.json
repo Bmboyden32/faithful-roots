@@ -1,0 +1,14 @@
+{
+  "id": "nethanel",
+  "name": "Nethanel",
+  "sex": "male",
+  "description": "Named leader of the tribe of Issachar; named as a son of Zuar.",
+  "scriptureReferences": [
+    "Numbers 1:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

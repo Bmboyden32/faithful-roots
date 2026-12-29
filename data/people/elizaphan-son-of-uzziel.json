@@ -1,0 +1,15 @@
+{
+  "id": "elizaphan-son-of-uzziel",
+  "name": "Elizaphan",
+  "sex": "male",
+  "description": "Leader of the Kohathite fathers’ house; son of Uzziel.",
+  "scriptureReferences": [
+    "Numbers 3:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Identity linkage is unresolved; see docs/research/LEVITICUS_NUMBERS_DEUTERONOMY_REVIEW.md."
+}

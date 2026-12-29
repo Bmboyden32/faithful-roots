@@ -1,0 +1,15 @@
+{
+  "id": "jair-son-of-manasseh",
+  "name": "Jair",
+  "sex": "male",
+  "description": "Named as son of Manasseh; captured villages and named them Havvoth Jair.",
+  "scriptureReferences": [
+    "Numbers 32:41",
+    "Deuteronomy 3:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

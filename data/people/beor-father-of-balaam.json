@@ -1,0 +1,15 @@
+{
+  "id": "beor-father-of-balaam",
+  "name": "Beor",
+  "sex": "male",
+  "description": "Named as the parent of Balaam.",
+  "scriptureReferences": [
+    "Numbers 22:5",
+    "Deuteronomy 23:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

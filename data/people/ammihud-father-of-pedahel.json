@@ -1,0 +1,14 @@
+{
+  "id": "ammihud-father-of-pedahel",
+  "name": "Ammihud",
+  "sex": "male",
+  "description": "Named as the parent of Pedahel.",
+  "scriptureReferences": [
+    "Numbers 34:28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

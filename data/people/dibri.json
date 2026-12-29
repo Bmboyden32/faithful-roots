@@ -1,0 +1,14 @@
+{
+  "id": "dibri",
+  "name": "Dibri",
+  "sex": "male",
+  "description": "Named as the parent of Shelomith.",
+  "scriptureReferences": [
+    "Leviticus 24:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

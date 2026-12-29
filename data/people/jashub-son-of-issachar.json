@@ -1,0 +1,16 @@
+{
+  "id": "jashub-son-of-issachar",
+  "name": "Jashub",
+  "sex": "male",
+  "description": "Named in the census among the families of Issachar.",
+  "scriptureReferences": [
+    "Numbers 26:23",
+    "Numbers 26:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Identity linkage is unresolved; see docs/research/LEVITICUS_NUMBERS_DEUTERONOMY_REVIEW.md."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "iezer-son-of-gilead",
+  "name": "Iezer",
+  "sex": "male",
+  "description": "Named among the sons of Gilead.",
+  "scriptureReferences": [
+    "Numbers 26:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

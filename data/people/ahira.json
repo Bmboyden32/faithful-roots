@@ -1,0 +1,14 @@
+{
+  "id": "ahira",
+  "name": "Ahira",
+  "sex": "male",
+  "description": "Named leader of the tribe of Naphtali; named as a son of Enan.",
+  "scriptureReferences": [
+    "Numbers 1:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

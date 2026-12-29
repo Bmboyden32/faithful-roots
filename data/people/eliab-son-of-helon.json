@@ -1,0 +1,14 @@
+{
+  "id": "eliab-son-of-helon",
+  "name": "Eliab",
+  "sex": "male",
+  "description": "Named leader of the tribe of Zebulun; named as a son of Helon.",
+  "scriptureReferences": [
+    "Numbers 1:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

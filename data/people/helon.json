@@ -1,0 +1,14 @@
+{
+  "id": "helon",
+  "name": "Helon",
+  "sex": "male",
+  "description": "Named as the parent of Eliab.",
+  "scriptureReferences": [
+    "Numbers 1:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

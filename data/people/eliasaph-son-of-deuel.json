@@ -1,0 +1,14 @@
+{
+  "id": "eliasaph-son-of-deuel",
+  "name": "Eliasaph",
+  "sex": "male",
+  "description": "Named leader of the tribe of Gad; named as a son of Deuel.",
+  "scriptureReferences": [
+    "Numbers 1:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "lael",
+  "name": "Lael",
+  "sex": "male",
+  "description": "Named as the parent of Eliasaph.",
+  "scriptureReferences": [
+    "Numbers 3:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

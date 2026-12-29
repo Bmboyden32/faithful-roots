@@ -1,0 +1,14 @@
+{
+  "id": "joseph-father-of-igal",
+  "name": "Joseph",
+  "sex": "male",
+  "description": "Named as the parent of Igal.",
+  "scriptureReferences": [
+    "Numbers 13:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "gaddi",
+  "name": "Gaddi",
+  "sex": "male",
+  "description": "Sent to spy out Canaan from the tribe of Manasseh; named as a son of Susi.",
+  "scriptureReferences": [
+    "Numbers 13:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

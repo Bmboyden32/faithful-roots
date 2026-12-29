@@ -1,0 +1,15 @@
+{
+  "id": "ahiram-son-of-benjamin",
+  "name": "Ahiram",
+  "sex": "male",
+  "description": "Named in the census among the families of Benjamin.",
+  "scriptureReferences": [
+    "Numbers 26:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Identity linkage is unresolved; see docs/research/LEVITICUS_NUMBERS_DEUTERONOMY_REVIEW.md."
+}

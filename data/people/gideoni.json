@@ -1,0 +1,14 @@
+{
+  "id": "gideoni",
+  "name": "Gideoni",
+  "sex": "male",
+  "description": "Named as the parent of Abidan.",
+  "scriptureReferences": [
+    "Numbers 1:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

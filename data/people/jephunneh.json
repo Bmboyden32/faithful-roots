@@ -1,0 +1,14 @@
+{
+  "id": "jephunneh",
+  "name": "Jephunneh",
+  "sex": "male",
+  "description": "Named as the parent of Caleb.",
+  "scriptureReferences": [
+    "Numbers 13:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

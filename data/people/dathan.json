@@ -1,0 +1,14 @@
+{
+  "id": "dathan",
+  "name": "Dathan",
+  "sex": "male",
+  "description": "Named among the sons of Eliab.",
+  "scriptureReferences": [
+    "Numbers 26:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

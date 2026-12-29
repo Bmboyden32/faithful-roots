@@ -1,0 +1,14 @@
+{
+  "id": "ammishaddai",
+  "name": "Ammishaddai",
+  "sex": "male",
+  "description": "Named as the parent of Ahiezer.",
+  "scriptureReferences": [
+    "Numbers 1:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

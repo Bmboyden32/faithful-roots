@@ -5,11 +5,17 @@
   "description": "Son of Nun and servant of Moses.",
   "scriptureReferences": [
     "Exodus 24:13",
-    "Exodus 33:11"
+    "Exodus 33:11",
+    "Numbers 13:8",
+    "Numbers 13:16",
+    "Deuteronomy 1:38"
   ],
   "sourceIds": [
     "web"
   ],
   "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "reviewStatus": "in-review",
+  "aliases": [
+    "Hoshea"
+  ]
 }

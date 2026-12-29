@@ -1,0 +1,14 @@
+{
+  "id": "elidad",
+  "name": "Elidad",
+  "sex": "male",
+  "description": "Named to divide the land for the tribe of Benjamin; named as a son of Chislon.",
+  "scriptureReferences": [
+    "Numbers 34:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

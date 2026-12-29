@@ -1,0 +1,14 @@
+{
+  "id": "chislon",
+  "name": "Chislon",
+  "sex": "male",
+  "description": "Named as the parent of Elidad.",
+  "scriptureReferences": [
+    "Numbers 34:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

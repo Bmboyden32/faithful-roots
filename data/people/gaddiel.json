@@ -1,0 +1,14 @@
+{
+  "id": "gaddiel",
+  "name": "Gaddiel",
+  "sex": "male",
+  "description": "Sent to spy out Canaan from the tribe of Zebulun; named as a son of Sodi.",
+  "scriptureReferences": [
+    "Numbers 13:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

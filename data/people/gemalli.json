@@ -1,0 +1,14 @@
+{
+  "id": "gemalli",
+  "name": "Gemalli",
+  "sex": "male",
+  "description": "Named as the parent of Ammiel.",
+  "scriptureReferences": [
+    "Numbers 13:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

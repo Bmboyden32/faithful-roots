@@ -1,0 +1,14 @@
+{
+  "id": "deuel",
+  "name": "Deuel",
+  "sex": "male",
+  "description": "Named as the parent of Eliasaph.",
+  "scriptureReferences": [
+    "Numbers 1:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

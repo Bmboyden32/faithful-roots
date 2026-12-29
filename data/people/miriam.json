@@ -2,9 +2,10 @@
   "id": "miriam",
   "name": "Miriam",
   "sex": "female",
-  "description": "Prophetess and sister of Aaron.",
+  "description": "Prophetess; sister of Aaron and Moses, born to Jochebed and Amram.",
   "scriptureReferences": [
-    "Exodus 15:20"
+    "Exodus 15:20",
+    "Numbers 26:59"
   ],
   "sourceIds": [
     "web"

@@ -1,0 +1,14 @@
+{
+  "id": "asriel-son-of-gilead",
+  "name": "Asriel",
+  "sex": "male",
+  "description": "Named among the sons of Gilead.",
+  "scriptureReferences": [
+    "Numbers 26:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

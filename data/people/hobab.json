@@ -1,0 +1,14 @@
+{
+  "id": "hobab",
+  "name": "Hobab",
+  "sex": "male",
+  "description": "Son of Reuel the Midianite; Moses asked him to travel with Israel.",
+  "scriptureReferences": [
+    "Numbers 10:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

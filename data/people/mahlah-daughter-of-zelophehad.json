@@ -1,0 +1,16 @@
+{
+  "id": "mahlah-daughter-of-zelophehad",
+  "name": "Mahlah",
+  "sex": "female",
+  "description": "Daughter of Zelophehad.",
+  "scriptureReferences": [
+    "Numbers 26:33",
+    "Numbers 27:1",
+    "Numbers 36:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

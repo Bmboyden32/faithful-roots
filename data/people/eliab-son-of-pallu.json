@@ -1,0 +1,15 @@
+{
+  "id": "eliab-son-of-pallu",
+  "name": "Eliab",
+  "sex": "male",
+  "description": "Son of Pallu; named as father of Nemuel, Dathan and Abiram.",
+  "scriptureReferences": [
+    "Numbers 26:8",
+    "Numbers 26:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

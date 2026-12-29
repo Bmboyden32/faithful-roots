@@ -1,0 +1,15 @@
+{
+  "id": "eldad",
+  "name": "Eldad",
+  "sex": "male",
+  "description": "Named among the men who prophesied in the camp.",
+  "scriptureReferences": [
+    "Numbers 11:26",
+    "Numbers 11:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

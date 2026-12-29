@@ -1,0 +1,14 @@
+{
+  "id": "elizaphan-son-of-parnach",
+  "name": "Elizaphan",
+  "sex": "male",
+  "description": "Named to divide the land for the tribe of Zebulun; named as a son of Parnach.",
+  "scriptureReferences": [
+    "Numbers 34:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

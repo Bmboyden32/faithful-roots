@@ -1,0 +1,14 @@
+{
+  "id": "ammihud-father-of-shemuel",
+  "name": "Ammihud",
+  "sex": "male",
+  "description": "Named as the parent of Shemuel.",
+  "scriptureReferences": [
+    "Numbers 34:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

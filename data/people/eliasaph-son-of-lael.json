@@ -1,0 +1,14 @@
+{
+  "id": "eliasaph-son-of-lael",
+  "name": "Eliasaph",
+  "sex": "male",
+  "description": "Leader of the Gershonite fathers’ house; named as a son of Lael.",
+  "scriptureReferences": [
+    "Numbers 3:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

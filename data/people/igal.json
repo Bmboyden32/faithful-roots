@@ -1,0 +1,14 @@
+{
+  "id": "igal",
+  "name": "Igal",
+  "sex": "male",
+  "description": "Sent to spy out Canaan from the tribe of Issachar; named as a son of Joseph.",
+  "scriptureReferences": [
+    "Numbers 13:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

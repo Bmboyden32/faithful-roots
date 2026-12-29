@@ -1,0 +1,14 @@
+{
+  "id": "nahbi",
+  "name": "Nahbi",
+  "sex": "male",
+  "description": "Sent to spy out Canaan from the tribe of Naphtali; named as a son of Vophsi.",
+  "scriptureReferences": [
+    "Numbers 13:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "machi",
+  "name": "Machi",
+  "sex": "male",
+  "description": "Named as the parent of Geuel.",
+  "scriptureReferences": [
+    "Numbers 13:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

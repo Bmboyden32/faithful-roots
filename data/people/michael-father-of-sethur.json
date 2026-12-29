@@ -1,0 +1,14 @@
+{
+  "id": "michael-father-of-sethur",
+  "name": "Michael",
+  "sex": "male",
+  "description": "Named as the parent of Sethur.",
+  "scriptureReferences": [
+    "Numbers 13:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

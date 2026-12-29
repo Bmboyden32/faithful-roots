@@ -1,0 +1,14 @@
+{
+  "id": "abidan",
+  "name": "Abidan",
+  "sex": "male",
+  "description": "Named leader of the tribe of Benjamin; named as a son of Gideoni.",
+  "scriptureReferences": [
+    "Numbers 1:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

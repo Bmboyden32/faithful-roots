@@ -1,0 +1,14 @@
+{
+  "id": "eran",
+  "name": "Eran",
+  "sex": "male",
+  "description": "Named in the census; named as a son of Shuthelah.",
+  "scriptureReferences": [
+    "Numbers 26:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

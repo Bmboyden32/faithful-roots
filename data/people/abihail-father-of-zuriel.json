@@ -1,0 +1,14 @@
+{
+  "id": "abihail-father-of-zuriel",
+  "name": "Abihail",
+  "sex": "male",
+  "description": "Named as the parent of Zuriel.",
+  "scriptureReferences": [
+    "Numbers 3:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}
