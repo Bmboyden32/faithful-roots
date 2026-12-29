@@ -1,0 +1,14 @@
+{
+  "id": "ammihud-father-of-shemuel-parent-unspecified-shemuel",
+  "fromPersonId": "ammihud-father-of-shemuel",
+  "toPersonId": "shemuel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 34:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

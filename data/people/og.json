@@ -1,0 +1,15 @@
+{
+  "id": "og",
+  "name": "Og",
+  "sex": "male",
+  "description": "King of Bashan.",
+  "scriptureReferences": [
+    "Numbers 21:33",
+    "Deuteronomy 3:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

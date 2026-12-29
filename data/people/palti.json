@@ -1,0 +1,14 @@
+{
+  "id": "palti",
+  "name": "Palti",
+  "sex": "male",
+  "description": "Sent to spy out Canaan from the tribe of Benjamin; named as a son of Raphu.",
+  "scriptureReferences": [
+    "Numbers 13:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

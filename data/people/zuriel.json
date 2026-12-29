@@ -1,0 +1,14 @@
+{
+  "id": "zuriel",
+  "name": "Zuriel",
+  "sex": "male",
+  "description": "Leader of the Merarite fathers’ house; named as a son of Abihail.",
+  "scriptureReferences": [
+    "Numbers 3:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

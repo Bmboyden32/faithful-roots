@@ -1,0 +1,14 @@
+{
+  "id": "parnach",
+  "name": "Parnach",
+  "sex": "male",
+  "description": "Named as the parent of Elizaphan.",
+  "scriptureReferences": [
+    "Numbers 34:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

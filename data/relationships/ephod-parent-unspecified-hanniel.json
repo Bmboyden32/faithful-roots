@@ -1,0 +1,14 @@
+{
+  "id": "ephod-parent-unspecified-hanniel",
+  "fromPersonId": "ephod",
+  "toPersonId": "hanniel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 34:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

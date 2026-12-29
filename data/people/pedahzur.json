@@ -1,0 +1,14 @@
+{
+  "id": "pedahzur",
+  "name": "Pedahzur",
+  "sex": "male",
+  "description": "Named as the parent of Gamaliel.",
+  "scriptureReferences": [
+    "Numbers 1:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

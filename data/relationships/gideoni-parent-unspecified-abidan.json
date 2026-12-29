@@ -1,0 +1,14 @@
+{
+  "id": "gideoni-parent-unspecified-abidan",
+  "fromPersonId": "gideoni",
+  "toPersonId": "abidan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 1:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

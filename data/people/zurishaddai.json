@@ -1,0 +1,14 @@
+{
+  "id": "zurishaddai",
+  "name": "Zurishaddai",
+  "sex": "male",
+  "description": "Named as the parent of Shelumiel.",
+  "scriptureReferences": [
+    "Numbers 1:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

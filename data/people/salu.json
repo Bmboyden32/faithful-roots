@@ -1,0 +1,14 @@
+{
+  "id": "salu",
+  "name": "Salu",
+  "sex": "male",
+  "description": "Named as the parent of Zimri.",
+  "scriptureReferences": [
+    "Numbers 25:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

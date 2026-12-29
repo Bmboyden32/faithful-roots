@@ -1,0 +1,14 @@
+{
+  "id": "zuar",
+  "name": "Zuar",
+  "sex": "male",
+  "description": "Named as the parent of Nethanel.",
+  "scriptureReferences": [
+    "Numbers 1:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

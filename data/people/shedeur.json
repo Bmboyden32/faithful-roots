@@ -1,0 +1,14 @@
+{
+  "id": "shedeur",
+  "name": "Shedeur",
+  "sex": "male",
+  "description": "Named as the parent of Elizur.",
+  "scriptureReferences": [
+    "Numbers 1:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

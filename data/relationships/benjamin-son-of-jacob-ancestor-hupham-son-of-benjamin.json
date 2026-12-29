@@ -1,0 +1,16 @@
+{
+  "id": "benjamin-son-of-jacob-ancestor-hupham-son-of-benjamin",
+  "fromPersonId": "benjamin-son-of-jacob",
+  "toPersonId": "hupham-son-of-benjamin",
+  "type": "ancestor",
+  "scriptureReferences": [
+    "Numbers 26:38",
+    "Numbers 26:39"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Census family listing; exact generation and possible alternate name are unresolved."
+}

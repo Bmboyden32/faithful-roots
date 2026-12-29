@@ -1,0 +1,14 @@
+{
+  "id": "nobah",
+  "name": "Nobah",
+  "sex": "male",
+  "description": "Took Kenath and its villages and named it after himself.",
+  "scriptureReferences": [
+    "Numbers 32:42"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

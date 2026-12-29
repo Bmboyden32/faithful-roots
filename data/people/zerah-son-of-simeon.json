@@ -1,0 +1,15 @@
+{
+  "id": "zerah-son-of-simeon",
+  "name": "Zerah",
+  "sex": "male",
+  "description": "Named in the census among the families of Simeon.",
+  "scriptureReferences": [
+    "Numbers 26:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Identity linkage is unresolved; see docs/research/LEVITICUS_NUMBERS_DEUTERONOMY_REVIEW.md."
+}

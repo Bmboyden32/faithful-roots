@@ -1,0 +1,14 @@
+{
+  "id": "ephraim-son-of-joseph-parent-unspecified-becher-son-of-ephraim",
+  "fromPersonId": "ephraim-son-of-joseph",
+  "toPersonId": "becher-son-of-ephraim",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 26:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

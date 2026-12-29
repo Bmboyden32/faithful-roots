@@ -1,0 +1,14 @@
+{
+  "id": "peleth",
+  "name": "Peleth",
+  "sex": "male",
+  "description": "Named as the parent of On.",
+  "scriptureReferences": [
+    "Numbers 16:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "shiphtan",
+  "name": "Shiphtan",
+  "sex": "male",
+  "description": "Named as the parent of Kemuel.",
+  "scriptureReferences": [
+    "Numbers 34:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

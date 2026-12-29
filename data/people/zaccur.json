@@ -1,0 +1,14 @@
+{
+  "id": "zaccur",
+  "name": "Zaccur",
+  "sex": "male",
+  "description": "Named as the parent of Shammua.",
+  "scriptureReferences": [
+    "Numbers 13:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

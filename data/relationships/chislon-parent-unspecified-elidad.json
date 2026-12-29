@@ -1,0 +1,14 @@
+{
+  "id": "chislon-parent-unspecified-elidad",
+  "fromPersonId": "chislon",
+  "toPersonId": "elidad",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 34:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "reba-king-of-midian",
+  "name": "Reba",
+  "sex": "male",
+  "description": "Named among the five kings of Midian.",
+  "scriptureReferences": [
+    "Numbers 31:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

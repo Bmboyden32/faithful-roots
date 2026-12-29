@@ -1,0 +1,14 @@
+{
+  "id": "ammihud-father-of-pedahel-parent-unspecified-pedahel",
+  "fromPersonId": "ammihud-father-of-pedahel",
+  "toPersonId": "pedahel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 34:28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

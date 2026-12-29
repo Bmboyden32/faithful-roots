@@ -1,0 +1,15 @@
+{
+  "id": "zippor",
+  "name": "Zippor",
+  "sex": "male",
+  "description": "Named as the parent of Balak.",
+  "scriptureReferences": [
+    "Numbers 22:2",
+    "Numbers 22:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

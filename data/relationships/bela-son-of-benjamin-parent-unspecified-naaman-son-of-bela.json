@@ -1,0 +1,15 @@
+{
+  "id": "bela-son-of-benjamin-parent-unspecified-naaman-son-of-bela",
+  "fromPersonId": "bela-son-of-benjamin",
+  "toPersonId": "naaman-son-of-bela",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 26:40"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Identity linkage with the same name in Genesis 46:21 is unresolved."
+}

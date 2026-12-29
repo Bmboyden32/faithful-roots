@@ -1,0 +1,14 @@
+{
+  "id": "amminadab-father-of-elisheba-parent-unspecified-nahshon",
+  "fromPersonId": "amminadab-father-of-elisheba",
+  "toPersonId": "nahshon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 1:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

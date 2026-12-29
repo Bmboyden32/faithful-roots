@@ -1,0 +1,15 @@
+{
+  "id": "zephon-son-of-gad",
+  "name": "Zephon",
+  "sex": "male",
+  "description": "Named in the census among the families of Gad.",
+  "scriptureReferences": [
+    "Numbers 26:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Identity linkage is unresolved; see docs/research/LEVITICUS_NUMBERS_DEUTERONOMY_REVIEW.md."
+}

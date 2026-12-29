@@ -1,0 +1,14 @@
+{
+  "id": "pedahel",
+  "name": "Pedahel",
+  "sex": "male",
+  "description": "Named to divide the land for the tribe of Naphtali; named as a son of Ammihud.",
+  "scriptureReferences": [
+    "Numbers 34:28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

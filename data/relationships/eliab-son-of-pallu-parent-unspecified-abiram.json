@@ -1,0 +1,14 @@
+{
+  "id": "eliab-son-of-pallu-parent-unspecified-abiram",
+  "fromPersonId": "eliab-son-of-pallu",
+  "toPersonId": "abiram",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 26:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

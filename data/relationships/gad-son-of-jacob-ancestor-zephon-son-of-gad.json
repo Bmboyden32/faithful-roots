@@ -1,0 +1,15 @@
+{
+  "id": "gad-son-of-jacob-ancestor-zephon-son-of-gad",
+  "fromPersonId": "gad-son-of-jacob",
+  "toPersonId": "zephon-son-of-gad",
+  "type": "ancestor",
+  "scriptureReferences": [
+    "Numbers 26:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Census family listing; exact generation and possible alternate name are unresolved."
+}

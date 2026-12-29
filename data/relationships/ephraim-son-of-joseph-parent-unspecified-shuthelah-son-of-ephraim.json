@@ -1,0 +1,14 @@
+{
+  "id": "ephraim-son-of-joseph-parent-unspecified-shuthelah-son-of-ephraim",
+  "fromPersonId": "ephraim-son-of-joseph",
+  "toPersonId": "shuthelah-son-of-ephraim",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 26:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

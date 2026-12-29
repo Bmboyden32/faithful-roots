@@ -1,0 +1,15 @@
+{
+  "id": "reuel-father-of-eliasaph",
+  "name": "Reuel",
+  "sex": "male",
+  "description": "Named as the father of Eliasaph, the leader of Gad.",
+  "scriptureReferences": [
+    "Numbers 2:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Identity linkage is unresolved; see docs/research/LEVITICUS_NUMBERS_DEUTERONOMY_REVIEW.md."
+}

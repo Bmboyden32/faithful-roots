@@ -1,0 +1,14 @@
+{
+  "id": "shaphat",
+  "name": "Shaphat",
+  "sex": "male",
+  "description": "Sent to spy out Canaan from the tribe of Simeon; named as a son of Hori.",
+  "scriptureReferences": [
+    "Numbers 13:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "azzan-parent-unspecified-paltiel",
+  "fromPersonId": "azzan",
+  "toPersonId": "paltiel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 34:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

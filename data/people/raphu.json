@@ -1,0 +1,14 @@
+{
+  "id": "raphu",
+  "name": "Raphu",
+  "sex": "male",
+  "description": "Named as the parent of Palti.",
+  "scriptureReferences": [
+    "Numbers 13:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

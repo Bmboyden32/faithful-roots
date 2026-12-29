@@ -1,0 +1,14 @@
+{
+  "id": "zur-father-of-cozbi",
+  "name": "Zur",
+  "sex": "male",
+  "description": "Named as the parent of Cozbi.",
+  "scriptureReferences": [
+    "Numbers 25:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

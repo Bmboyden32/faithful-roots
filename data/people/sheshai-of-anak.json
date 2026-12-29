@@ -1,0 +1,14 @@
+{
+  "id": "sheshai-of-anak",
+  "name": "Sheshai",
+  "sex": "male",
+  "description": "Named among the children of Anak at Hebron.",
+  "scriptureReferences": [
+    "Numbers 13:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -4,7 +4,9 @@
   "sex": "male",
   "description": "Father of Joshua.",
   "scriptureReferences": [
-    "Exodus 33:11"
+    "Exodus 33:11",
+    "Numbers 13:8",
+    "Numbers 13:16"
   ],
   "sourceIds": [
     "web"

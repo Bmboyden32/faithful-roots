@@ -1,0 +1,15 @@
+{
+  "id": "anak-ancestor-talmai-of-anak",
+  "fromPersonId": "anak",
+  "toPersonId": "talmai-of-anak",
+  "type": "ancestor",
+  "scriptureReferences": [
+    "Numbers 13:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "The passage calls them children of Anak; exact generation is not specified."
+}

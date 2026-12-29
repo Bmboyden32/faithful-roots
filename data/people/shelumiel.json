@@ -1,0 +1,14 @@
+{
+  "id": "shelumiel",
+  "name": "Shelumiel",
+  "sex": "male",
+  "description": "Named leader of the tribe of Simeon; named as a son of Zurishaddai.",
+  "scriptureReferences": [
+    "Numbers 1:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

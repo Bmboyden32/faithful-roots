@@ -1,0 +1,14 @@
+{
+  "id": "amram-father-of-moses-biological-parent-miriam",
+  "fromPersonId": "amram-father-of-moses",
+  "toPersonId": "miriam",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Numbers 26:59"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

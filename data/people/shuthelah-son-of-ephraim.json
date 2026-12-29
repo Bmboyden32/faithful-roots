@@ -1,0 +1,14 @@
+{
+  "id": "shuthelah-son-of-ephraim",
+  "name": "Shuthelah",
+  "sex": "male",
+  "description": "Named among the sons of Ephraim in the census.",
+  "scriptureReferences": [
+    "Numbers 26:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "susi",
+  "name": "Susi",
+  "sex": "male",
+  "description": "Named as the parent of Gaddi.",
+  "scriptureReferences": [
+    "Numbers 13:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

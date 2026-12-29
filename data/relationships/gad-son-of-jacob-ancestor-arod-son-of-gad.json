@@ -1,0 +1,15 @@
+{
+  "id": "gad-son-of-jacob-ancestor-arod-son-of-gad",
+  "fromPersonId": "gad-son-of-jacob",
+  "toPersonId": "arod-son-of-gad",
+  "type": "ancestor",
+  "scriptureReferences": [
+    "Numbers 26:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Census family listing; exact generation and possible alternate name are unresolved."
+}

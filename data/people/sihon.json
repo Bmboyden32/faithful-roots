@@ -1,0 +1,15 @@
+{
+  "id": "sihon",
+  "name": "Sihon",
+  "sex": "male",
+  "description": "King of the Amorites.",
+  "scriptureReferences": [
+    "Numbers 21:21",
+    "Deuteronomy 2:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

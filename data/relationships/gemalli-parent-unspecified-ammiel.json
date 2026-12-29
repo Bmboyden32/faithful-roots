@@ -1,0 +1,14 @@
+{
+  "id": "gemalli-parent-unspecified-ammiel",
+  "fromPersonId": "gemalli",
+  "toPersonId": "ammiel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 13:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

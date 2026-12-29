@@ -1,0 +1,15 @@
+{
+  "id": "beor-father-of-balaam-parent-unspecified-balaam",
+  "fromPersonId": "beor-father-of-balaam",
+  "toPersonId": "balaam",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 22:5",
+    "Deuteronomy 23:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

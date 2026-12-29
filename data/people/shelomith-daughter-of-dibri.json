@@ -1,0 +1,14 @@
+{
+  "id": "shelomith-daughter-of-dibri",
+  "name": "Shelomith",
+  "sex": "female",
+  "description": "Mother of the man brought to Moses; named as a daughter of Dibri.",
+  "scriptureReferences": [
+    "Leviticus 24:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

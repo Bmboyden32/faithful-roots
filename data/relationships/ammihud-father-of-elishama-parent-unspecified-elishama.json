@@ -1,0 +1,14 @@
+{
+  "id": "ammihud-father-of-elishama-parent-unspecified-elishama",
+  "fromPersonId": "ammihud-father-of-elishama",
+  "toPersonId": "elishama",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 1:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

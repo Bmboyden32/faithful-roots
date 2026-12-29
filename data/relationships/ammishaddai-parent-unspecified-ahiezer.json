@@ -1,0 +1,14 @@
+{
+  "id": "ammishaddai-parent-unspecified-ahiezer",
+  "fromPersonId": "ammishaddai",
+  "toPersonId": "ahiezer",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 1:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ochran",
+  "name": "Ochran",
+  "sex": "male",
+  "description": "Named as the parent of Pagiel.",
+  "scriptureReferences": [
+    "Numbers 1:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

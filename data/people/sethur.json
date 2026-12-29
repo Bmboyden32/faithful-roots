@@ -1,0 +1,14 @@
+{
+  "id": "sethur",
+  "name": "Sethur",
+  "sex": "male",
+  "description": "Sent to spy out Canaan from the tribe of Asher; named as a son of Michael.",
+  "scriptureReferences": [
+    "Numbers 13:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

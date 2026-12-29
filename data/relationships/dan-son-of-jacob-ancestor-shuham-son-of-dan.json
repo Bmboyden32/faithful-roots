@@ -1,0 +1,15 @@
+{
+  "id": "dan-son-of-jacob-ancestor-shuham-son-of-dan",
+  "fromPersonId": "dan-son-of-jacob",
+  "toPersonId": "shuham-son-of-dan",
+  "type": "ancestor",
+  "scriptureReferences": [
+    "Numbers 26:42"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Census family listing; exact generation and possible alternate name are unresolved."
+}

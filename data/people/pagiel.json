@@ -1,0 +1,14 @@
+{
+  "id": "pagiel",
+  "name": "Pagiel",
+  "sex": "male",
+  "description": "Named leader of the tribe of Asher; named as a son of Ochran.",
+  "scriptureReferences": [
+    "Numbers 1:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

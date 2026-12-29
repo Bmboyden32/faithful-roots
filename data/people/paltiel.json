@@ -1,0 +1,14 @@
+{
+  "id": "paltiel",
+  "name": "Paltiel",
+  "sex": "male",
+  "description": "Named to divide the land for the tribe of Issachar; named as a son of Azzan.",
+  "scriptureReferences": [
+    "Numbers 34:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

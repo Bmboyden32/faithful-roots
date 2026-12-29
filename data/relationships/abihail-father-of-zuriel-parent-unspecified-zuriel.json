@@ -1,0 +1,14 @@
+{
+  "id": "abihail-father-of-zuriel-parent-unspecified-zuriel",
+  "fromPersonId": "abihail-father-of-zuriel",
+  "toPersonId": "zuriel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Numbers 3:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

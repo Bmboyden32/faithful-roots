@@ -1,0 +1,15 @@
+{
+  "id": "zelophehad",
+  "name": "Zelophehad",
+  "sex": "male",
+  "description": "Son of Hepher; father of five daughters and no sons.",
+  "scriptureReferences": [
+    "Numbers 26:33",
+    "Numbers 27:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

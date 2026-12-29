@@ -1,0 +1,15 @@
+{
+  "id": "benjamin-son-of-jacob-ancestor-ahiram-son-of-benjamin",
+  "fromPersonId": "benjamin-son-of-jacob",
+  "toPersonId": "ahiram-son-of-benjamin",
+  "type": "ancestor",
+  "scriptureReferences": [
+    "Numbers 26:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Census family listing; exact generation and possible alternate name are unresolved."
+}

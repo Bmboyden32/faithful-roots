@@ -1,0 +1,14 @@
+{
+  "id": "on-son-of-peleth",
+  "name": "On",
+  "sex": "male",
+  "description": "Named with Korah, Dathan and Abiram; named as a son of Peleth.",
+  "scriptureReferences": [
+    "Numbers 16:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "dibri-parent-unspecified-shelomith-daughter-of-dibri",
+  "fromPersonId": "dibri",
+  "toPersonId": "shelomith-daughter-of-dibri",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Leviticus 24:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

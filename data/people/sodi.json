@@ -1,0 +1,14 @@
+{
+  "id": "sodi",
+  "name": "Sodi",
+  "sex": "male",
+  "description": "Named as the parent of Gaddiel.",
+  "scriptureReferences": [
+    "Numbers 13:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

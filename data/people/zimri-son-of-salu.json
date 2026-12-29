@@ -1,0 +1,14 @@
+{
+  "id": "zimri-son-of-salu",
+  "name": "Zimri",
+  "sex": "male",
+  "description": "Prince of a Simeonite fathers’ house; named as a son of Salu.",
+  "scriptureReferences": [
+    "Numbers 25:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

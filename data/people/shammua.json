@@ -1,0 +1,14 @@
+{
+  "id": "shammua",
+  "name": "Shammua",
+  "sex": "male",
+  "description": "Sent to spy out Canaan from the tribe of Reuben; named as a son of Zaccur.",
+  "scriptureReferences": [
+    "Numbers 13:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}
