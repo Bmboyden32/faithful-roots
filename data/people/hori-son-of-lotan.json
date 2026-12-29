@@ -1,0 +1,14 @@
+{
+  "id": "hori-son-of-lotan",
+  "name": "Hori",
+  "sex": "male",
+  "description": "Child of Lotan.",
+  "scriptureReferences": [
+    "Genesis 36:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

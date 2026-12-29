@@ -1,0 +1,14 @@
+{
+  "id": "eliphaz-son-of-esau",
+  "name": "Eliphaz",
+  "sex": "male",
+  "description": "Child of Adah.",
+  "scriptureReferences": [
+    "Genesis 36:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

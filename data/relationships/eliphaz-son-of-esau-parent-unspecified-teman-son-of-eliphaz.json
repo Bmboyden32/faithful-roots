@@ -1,0 +1,14 @@
+{
+  "id": "eliphaz-son-of-esau-parent-unspecified-teman-son-of-eliphaz",
+  "fromPersonId": "eliphaz-son-of-esau",
+  "toPersonId": "teman-son-of-eliphaz",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

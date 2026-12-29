@@ -1,0 +1,14 @@
+{
+  "id": "shammah-son-of-reuel",
+  "name": "Shammah",
+  "sex": "male",
+  "description": "Child of Reuel.",
+  "scriptureReferences": [
+    "Genesis 36:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

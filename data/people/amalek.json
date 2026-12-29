@@ -1,0 +1,14 @@
+{
+  "id": "amalek",
+  "name": "Amalek",
+  "sex": "male",
+  "description": "Child of Timna.",
+  "scriptureReferences": [
+    "Genesis 36:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

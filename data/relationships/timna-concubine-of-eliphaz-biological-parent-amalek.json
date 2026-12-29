@@ -1,0 +1,14 @@
+{
+  "id": "timna-concubine-of-eliphaz-biological-parent-amalek",
+  "fromPersonId": "timna-concubine-of-eliphaz",
+  "toPersonId": "amalek",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 36:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

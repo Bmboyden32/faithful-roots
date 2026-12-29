@@ -1,0 +1,14 @@
+{
+  "id": "reuel-son-of-esau-parent-unspecified-nahath-son-of-reuel",
+  "fromPersonId": "reuel-son-of-esau",
+  "toPersonId": "nahath-son-of-reuel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

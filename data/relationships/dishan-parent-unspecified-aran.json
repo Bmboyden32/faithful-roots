@@ -1,0 +1,14 @@
+{
+  "id": "dishan-parent-unspecified-aran",
+  "fromPersonId": "dishan",
+  "toPersonId": "aran",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

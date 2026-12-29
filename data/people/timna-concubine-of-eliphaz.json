@@ -1,0 +1,15 @@
+{
+  "id": "timna-concubine-of-eliphaz",
+  "name": "Timna",
+  "sex": "female",
+  "description": "Concubine of Eliphaz and mother of Amalek.",
+  "scriptureReferences": [
+    "Genesis 36:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Not merged with Lotan’s sister Timna; the text does not explicitly equate them."
+}

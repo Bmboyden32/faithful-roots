@@ -1,0 +1,14 @@
+{
+  "id": "shobal-son-of-seir-parent-unspecified-shepho",
+  "fromPersonId": "shobal-son-of-seir",
+  "toPersonId": "shepho",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "eliphaz-son-of-esau-parent-unspecified-gatam",
+  "fromPersonId": "eliphaz-son-of-esau",
+  "toPersonId": "gatam",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

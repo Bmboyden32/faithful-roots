@@ -1,0 +1,15 @@
+{
+  "id": "hemdan",
+  "name": "Hemdan",
+  "sex": "male",
+  "description": "Named as a child of Dishon.",
+  "scriptureReferences": [
+    "Genesis 36:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "The identity of Dishon in this verse is not resolved; parent link deferred."
+}

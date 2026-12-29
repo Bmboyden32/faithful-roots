@@ -1,0 +1,15 @@
+{
+  "id": "esau-biological-parent-jeush-son-of-esau",
+  "fromPersonId": "esau",
+  "toPersonId": "jeush-son-of-esau",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 36:5",
+    "Genesis 36:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

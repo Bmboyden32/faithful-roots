@@ -1,0 +1,14 @@
+{
+  "id": "zibeon-son-of-seir-parent-unspecified-aiah-son-of-zibeon",
+  "fromPersonId": "zibeon-son-of-seir",
+  "toPersonId": "aiah-son-of-zibeon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

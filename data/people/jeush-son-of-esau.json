@@ -1,0 +1,15 @@
+{
+  "id": "jeush-son-of-esau",
+  "name": "Jeush",
+  "sex": "male",
+  "description": "Child of Oholibamah.",
+  "scriptureReferences": [
+    "Genesis 36:5",
+    "Genesis 36:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

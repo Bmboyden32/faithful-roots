@@ -1,0 +1,15 @@
+{
+  "id": "reuel-son-of-esau",
+  "name": "Reuel",
+  "sex": "male",
+  "description": "Child of Basemath.",
+  "scriptureReferences": [
+    "Genesis 36:4",
+    "Genesis 36:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

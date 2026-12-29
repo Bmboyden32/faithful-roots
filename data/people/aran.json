@@ -1,0 +1,14 @@
+{
+  "id": "aran",
+  "name": "Aran",
+  "sex": "male",
+  "description": "Child of Dishan.",
+  "scriptureReferences": [
+    "Genesis 36:28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

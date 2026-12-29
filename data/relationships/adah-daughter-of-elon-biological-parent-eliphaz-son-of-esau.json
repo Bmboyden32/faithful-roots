@@ -1,0 +1,14 @@
+{
+  "id": "adah-daughter-of-elon-biological-parent-eliphaz-son-of-esau",
+  "fromPersonId": "adah-daughter-of-elon",
+  "toPersonId": "eliphaz-son-of-esau",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 36:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

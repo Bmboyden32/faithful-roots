@@ -1,0 +1,14 @@
+{
+  "id": "lotan-parent-unspecified-hori-son-of-lotan",
+  "fromPersonId": "lotan",
+  "toPersonId": "hori-son-of-lotan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

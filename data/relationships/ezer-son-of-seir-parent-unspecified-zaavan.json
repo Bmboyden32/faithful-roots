@@ -1,0 +1,14 @@
+{
+  "id": "ezer-son-of-seir-parent-unspecified-zaavan",
+  "fromPersonId": "ezer-son-of-seir",
+  "toPersonId": "zaavan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "esau-biological-parent-reuel-son-of-esau",
+  "fromPersonId": "esau",
+  "toPersonId": "reuel-son-of-esau",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 36:4",
+    "Genesis 36:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

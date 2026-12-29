@@ -1,0 +1,15 @@
+{
+  "id": "esau-spouse-oholibamah-wife-of-esau",
+  "fromPersonId": "esau",
+  "toPersonId": "oholibamah-wife-of-esau",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 36:2",
+    "Genesis 36:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

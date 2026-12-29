@@ -1,0 +1,14 @@
+{
+  "id": "eliphaz-son-of-esau-parent-unspecified-omar",
+  "fromPersonId": "eliphaz-son-of-esau",
+  "toPersonId": "omar",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

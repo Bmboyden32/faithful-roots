@@ -1,0 +1,14 @@
+{
+  "id": "omar",
+  "name": "Omar",
+  "sex": "male",
+  "description": "Child of Eliphaz.",
+  "scriptureReferences": [
+    "Genesis 36:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

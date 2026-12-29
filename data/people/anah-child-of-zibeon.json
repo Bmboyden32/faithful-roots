@@ -1,0 +1,15 @@
+{
+  "id": "anah-child-of-zibeon",
+  "name": "Anah",
+  "sex": "male",
+  "description": "Child of Zibeon.",
+  "scriptureReferences": [
+    "Genesis 36:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "The Anah named among Zibeon’s children is not merged with the Anah listed among Seir’s sons. Genesis 36:2,14,24-25 require attention to wording and identity."
+}

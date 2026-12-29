@@ -1,0 +1,16 @@
+{
+  "id": "oholibamah-wife-of-esau",
+  "name": "Oholibamah",
+  "sex": "female",
+  "description": "Wife of Esau, named as daughter of Anah.",
+  "scriptureReferences": [
+    "Genesis 36:2",
+    "Genesis 36:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Genesis 36:2,14,25 name Anah; the exact identity of Anah is deferred."
+}

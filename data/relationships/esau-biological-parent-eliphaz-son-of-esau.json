@@ -1,0 +1,14 @@
+{
+  "id": "esau-biological-parent-eliphaz-son-of-esau",
+  "fromPersonId": "esau",
+  "toPersonId": "eliphaz-son-of-esau",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 36:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

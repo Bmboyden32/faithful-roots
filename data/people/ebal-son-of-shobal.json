@@ -1,0 +1,14 @@
+{
+  "id": "ebal-son-of-shobal",
+  "name": "Ebal",
+  "sex": "male",
+  "description": "Child of Shobal.",
+  "scriptureReferences": [
+    "Genesis 36:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

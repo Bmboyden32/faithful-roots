@@ -1,0 +1,14 @@
+{
+  "id": "lotan-sibling-timna-sister-of-lotan",
+  "fromPersonId": "lotan",
+  "toPersonId": "timna-sister-of-lotan",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 36:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

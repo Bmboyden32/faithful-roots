@@ -1,0 +1,14 @@
+{
+  "id": "aiah-son-of-zibeon",
+  "name": "Aiah",
+  "sex": "male",
+  "description": "Child of Zibeon.",
+  "scriptureReferences": [
+    "Genesis 36:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

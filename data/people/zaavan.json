@@ -1,0 +1,14 @@
+{
+  "id": "zaavan",
+  "name": "Zaavan",
+  "sex": "male",
+  "description": "Child of Ezer.",
+  "scriptureReferences": [
+    "Genesis 36:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

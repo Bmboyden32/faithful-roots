@@ -1,0 +1,14 @@
+{
+  "id": "reuel-son-of-esau-parent-unspecified-mizzah",
+  "fromPersonId": "reuel-son-of-esau",
+  "toPersonId": "mizzah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

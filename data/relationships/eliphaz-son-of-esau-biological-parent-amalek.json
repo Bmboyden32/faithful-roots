@@ -1,0 +1,14 @@
+{
+  "id": "eliphaz-son-of-esau-biological-parent-amalek",
+  "fromPersonId": "eliphaz-son-of-esau",
+  "toPersonId": "amalek",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 36:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

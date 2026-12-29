@@ -1,0 +1,15 @@
+{
+  "id": "beor-father-of-bela",
+  "name": "Beor",
+  "sex": "male",
+  "description": "Named as father of a king of Edom.",
+  "scriptureReferences": [
+    "Genesis 36:32"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Identity with similarly named people elsewhere is not asserted."
+}

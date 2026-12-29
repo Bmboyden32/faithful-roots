@@ -1,0 +1,14 @@
+{
+  "id": "shobal-son-of-seir-parent-unspecified-manahath-son-of-shobal",
+  "fromPersonId": "shobal-son-of-seir",
+  "toPersonId": "manahath-son-of-shobal",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

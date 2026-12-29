@@ -1,0 +1,15 @@
+{
+  "id": "dishon-child-of-anah",
+  "name": "Dishon",
+  "sex": "male",
+  "description": "Named as a child of Anah.",
+  "scriptureReferences": [
+    "Genesis 36:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Which Anah is intended and whether this is the Dishon of Genesis 36:21 require review."
+}

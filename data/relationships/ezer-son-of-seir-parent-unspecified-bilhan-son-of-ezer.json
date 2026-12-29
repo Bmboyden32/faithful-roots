@@ -1,0 +1,14 @@
+{
+  "id": "ezer-son-of-seir-parent-unspecified-bilhan-son-of-ezer",
+  "fromPersonId": "ezer-son-of-seir",
+  "toPersonId": "bilhan-son-of-ezer",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

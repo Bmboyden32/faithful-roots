@@ -1,0 +1,15 @@
+{
+  "id": "eliphaz-son-of-esau-other-timna-concubine-of-eliphaz",
+  "fromPersonId": "eliphaz-son-of-esau",
+  "toPersonId": "timna-concubine-of-eliphaz",
+  "type": "other",
+  "scriptureReferences": [
+    "Genesis 36:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Concubine."
+}

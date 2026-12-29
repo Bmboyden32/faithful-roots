@@ -1,0 +1,15 @@
+{
+  "id": "timna-sister-of-lotan",
+  "name": "Timna",
+  "sex": "female",
+  "description": "Sister of Lotan.",
+  "scriptureReferences": [
+    "Genesis 36:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Not merged with the concubine of Eliphaz."
+}

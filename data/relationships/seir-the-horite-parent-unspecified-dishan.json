@@ -1,0 +1,14 @@
+{
+  "id": "seir-the-horite-parent-unspecified-dishan",
+  "fromPersonId": "seir-the-horite",
+  "toPersonId": "dishan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:20-21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

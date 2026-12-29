@@ -1,0 +1,14 @@
+{
+  "id": "nahath-son-of-reuel",
+  "name": "Nahath",
+  "sex": "male",
+  "description": "Child of Reuel.",
+  "scriptureReferences": [
+    "Genesis 36:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}
