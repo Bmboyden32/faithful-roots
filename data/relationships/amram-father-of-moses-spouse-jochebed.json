@@ -1,0 +1,14 @@
+{
+  "id": "amram-father-of-moses-spouse-jochebed",
+  "fromPersonId": "amram-father-of-moses",
+  "toPersonId": "jochebed",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Exodus 6:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

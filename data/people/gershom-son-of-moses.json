@@ -1,0 +1,17 @@
+{
+  "id": "gershom-son-of-moses",
+  "name": "Gershom",
+  "sex": "male",
+  "description": "Son of Moses and Zipporah.",
+  "scriptureReferences": [
+    "Exodus 2:21",
+    "Exodus 2:22",
+    "Exodus 18:3",
+    "Exodus 18:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "putiel-other-eleazar-son-of-aaron",
+  "fromPersonId": "putiel",
+  "toPersonId": "eleazar-son-of-aaron",
+  "type": "other",
+  "scriptureReferences": [
+    "Exodus 6:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Eleazar married a daughter of Putiel; her name is not supplied."
+}

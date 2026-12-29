@@ -1,0 +1,15 @@
+{
+  "id": "amram-father-of-moses-relative-jochebed",
+  "fromPersonId": "amram-father-of-moses",
+  "toPersonId": "jochebed",
+  "type": "relative",
+  "scriptureReferences": [
+    "Exodus 6:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Jochebed is described as Amram's father's sister."
+}

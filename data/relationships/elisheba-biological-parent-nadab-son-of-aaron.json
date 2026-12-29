@@ -1,0 +1,14 @@
+{
+  "id": "elisheba-biological-parent-nadab-son-of-aaron",
+  "fromPersonId": "elisheba",
+  "toPersonId": "nadab-son-of-aaron",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Exodus 6:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

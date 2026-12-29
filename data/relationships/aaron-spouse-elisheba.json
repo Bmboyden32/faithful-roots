@@ -1,0 +1,14 @@
+{
+  "id": "aaron-spouse-elisheba",
+  "fromPersonId": "aaron",
+  "toPersonId": "elisheba",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Exodus 6:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

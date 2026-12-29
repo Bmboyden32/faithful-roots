@@ -1,0 +1,15 @@
+{
+  "id": "abihu",
+  "name": "Abihu",
+  "sex": "male",
+  "description": "Son of Aaron and Elisheba.",
+  "scriptureReferences": [
+    "Exodus 6:23",
+    "Exodus 28:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "zipporah",
+  "name": "Zipporah",
+  "sex": "female",
+  "description": "Wife of Moses and mother of Gershom and Eliezer.",
+  "scriptureReferences": [
+    "Exodus 2:21",
+    "Exodus 2:22",
+    "Exodus 18:2",
+    "Exodus 18:3",
+    "Exodus 18:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

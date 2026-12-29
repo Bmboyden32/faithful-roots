@@ -1,0 +1,14 @@
+{
+  "id": "zipporah-biological-parent-gershom-son-of-moses",
+  "fromPersonId": "zipporah",
+  "toPersonId": "gershom-son-of-moses",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Exodus 2:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

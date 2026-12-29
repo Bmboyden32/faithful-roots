@@ -1,0 +1,14 @@
+{
+  "id": "nun-parent-unspecified-joshua-son-of-nun",
+  "fromPersonId": "nun",
+  "toPersonId": "joshua-son-of-nun",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Exodus 33:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

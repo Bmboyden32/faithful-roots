@@ -1,0 +1,16 @@
+{
+  "id": "ahisamach-parent-unspecified-oholiab",
+  "fromPersonId": "ahisamach",
+  "toPersonId": "oholiab",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Exodus 31:6",
+    "Exodus 35:34",
+    "Exodus 38:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

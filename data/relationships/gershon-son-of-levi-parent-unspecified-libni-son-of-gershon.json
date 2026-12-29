@@ -1,0 +1,14 @@
+{
+  "id": "gershon-son-of-levi-parent-unspecified-libni-son-of-gershon",
+  "fromPersonId": "gershon-son-of-levi",
+  "toPersonId": "libni-son-of-gershon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Exodus 6:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

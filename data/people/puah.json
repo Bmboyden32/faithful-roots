@@ -1,0 +1,14 @@
+{
+  "id": "puah",
+  "name": "Puah",
+  "sex": "female",
+  "description": "Hebrew midwife named by the king of Egypt.",
+  "scriptureReferences": [
+    "Exodus 1:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

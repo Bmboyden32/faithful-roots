@@ -1,0 +1,16 @@
+{
+  "id": "bezalel-son-of-uri",
+  "name": "Bezalel",
+  "sex": "male",
+  "description": "Son of Uri, called for the work of the tabernacle.",
+  "scriptureReferences": [
+    "Exodus 31:2",
+    "Exodus 35:30",
+    "Exodus 38:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

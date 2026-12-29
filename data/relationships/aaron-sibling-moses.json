@@ -1,0 +1,15 @@
+{
+  "id": "aaron-sibling-moses",
+  "fromPersonId": "aaron",
+  "toPersonId": "moses",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Exodus 4:14",
+    "Exodus 28:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

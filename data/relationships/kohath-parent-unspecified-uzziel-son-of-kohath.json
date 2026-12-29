@@ -1,0 +1,14 @@
+{
+  "id": "kohath-parent-unspecified-uzziel-son-of-kohath",
+  "fromPersonId": "kohath",
+  "toPersonId": "uzziel-son-of-kohath",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Exodus 6:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

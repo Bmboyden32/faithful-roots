@@ -1,0 +1,14 @@
+{
+  "id": "mahli-son-of-merari",
+  "name": "Mahli",
+  "sex": "male",
+  "description": "Listed among Merari's sons.",
+  "scriptureReferences": [
+    "Exodus 6:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

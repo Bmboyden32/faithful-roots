@@ -1,0 +1,15 @@
+{
+  "id": "moses",
+  "name": "Moses",
+  "sex": "male",
+  "description": "Son of Amram and Jochebed; named Moses by Pharaoh's daughter.",
+  "scriptureReferences": [
+    "Exodus 2:10",
+    "Exodus 6:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

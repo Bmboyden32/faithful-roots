@@ -1,0 +1,16 @@
+{
+  "id": "eleazar-son-of-aaron",
+  "name": "Eleazar",
+  "sex": "male",
+  "description": "Son of Aaron and Elisheba; father of Phinehas.",
+  "scriptureReferences": [
+    "Exodus 6:23",
+    "Exodus 6:25",
+    "Exodus 28:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

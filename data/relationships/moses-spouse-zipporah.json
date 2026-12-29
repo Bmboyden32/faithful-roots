@@ -1,0 +1,14 @@
+{
+  "id": "moses-spouse-zipporah",
+  "fromPersonId": "moses",
+  "toPersonId": "zipporah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Exodus 18:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "eliezer-son-of-moses",
+  "name": "Eliezer",
+  "sex": "male",
+  "description": "Son of Moses and Zipporah.",
+  "scriptureReferences": [
+    "Exodus 18:2",
+    "Exodus 18:3",
+    "Exodus 18:4",
+    "Exodus 18:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

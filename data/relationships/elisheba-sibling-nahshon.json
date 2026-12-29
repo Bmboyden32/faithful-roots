@@ -1,0 +1,14 @@
+{
+  "id": "elisheba-sibling-nahshon",
+  "fromPersonId": "elisheba",
+  "toPersonId": "nahshon",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Exodus 6:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

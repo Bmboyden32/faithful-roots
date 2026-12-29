@@ -1,0 +1,16 @@
+{
+  "id": "ahisamach",
+  "name": "Ahisamach",
+  "sex": "male",
+  "description": "Father of Oholiab.",
+  "scriptureReferences": [
+    "Exodus 31:6",
+    "Exodus 35:34",
+    "Exodus 38:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "oholiab",
+  "name": "Oholiab",
+  "sex": "male",
+  "description": "Son of Ahisamach, appointed for the work of the tabernacle.",
+  "scriptureReferences": [
+    "Exodus 31:6",
+    "Exodus 35:34",
+    "Exodus 38:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

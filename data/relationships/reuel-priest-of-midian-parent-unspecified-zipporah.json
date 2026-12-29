@@ -1,0 +1,15 @@
+{
+  "id": "reuel-priest-of-midian-parent-unspecified-zipporah",
+  "fromPersonId": "reuel-priest-of-midian",
+  "toPersonId": "zipporah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Exodus 2:18",
+    "Exodus 2:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

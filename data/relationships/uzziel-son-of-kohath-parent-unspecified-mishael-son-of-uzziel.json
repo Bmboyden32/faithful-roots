@@ -1,0 +1,14 @@
+{
+  "id": "uzziel-son-of-kohath-parent-unspecified-mishael-son-of-uzziel",
+  "fromPersonId": "uzziel-son-of-kohath",
+  "toPersonId": "mishael-son-of-uzziel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Exodus 6:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "sithri",
+  "name": "Sithri",
+  "sex": "male",
+  "description": "Listed among Uzziel's sons.",
+  "scriptureReferences": [
+    "Exodus 6:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

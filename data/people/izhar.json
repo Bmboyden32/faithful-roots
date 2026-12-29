@@ -1,0 +1,14 @@
+{
+  "id": "izhar",
+  "name": "Izhar",
+  "sex": "male",
+  "description": "Listed among Kohath's sons.",
+  "scriptureReferences": [
+    "Exodus 6:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

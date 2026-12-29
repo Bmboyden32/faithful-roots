@@ -1,0 +1,14 @@
+{
+  "id": "izhar-parent-unspecified-korah-son-of-izhar",
+  "fromPersonId": "izhar",
+  "toPersonId": "korah-son-of-izhar",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Exodus 6:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

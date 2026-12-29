@@ -1,0 +1,17 @@
+{
+  "id": "hur-companion-of-moses",
+  "name": "Hur",
+  "sex": "male",
+  "description": "Went with Moses and Aaron to the hill and helped support Moses' hands.",
+  "scriptureReferences": [
+    "Exodus 17:10",
+    "Exodus 17:12",
+    "Exodus 24:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Identity linkage remains unresolved; see docs/EXODUS_RESEARCH_REVIEW.md."
+}

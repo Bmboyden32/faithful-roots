@@ -1,0 +1,16 @@
+{
+  "id": "uri-father-of-bezalel",
+  "name": "Uri",
+  "sex": "male",
+  "description": "Son of Hur and father of Bezalel.",
+  "scriptureReferences": [
+    "Exodus 31:2",
+    "Exodus 35:30",
+    "Exodus 38:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

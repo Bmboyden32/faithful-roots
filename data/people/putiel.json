@@ -1,0 +1,14 @@
+{
+  "id": "putiel",
+  "name": "Putiel",
+  "sex": "male",
+  "description": "Father of the unnamed woman who became Eleazar's wife.",
+  "scriptureReferences": [
+    "Exodus 6:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

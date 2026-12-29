@@ -1,0 +1,14 @@
+{
+  "id": "kohath-parent-unspecified-amram-father-of-moses",
+  "fromPersonId": "kohath",
+  "toPersonId": "amram-father-of-moses",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Exodus 6:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

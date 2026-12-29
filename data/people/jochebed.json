@@ -1,0 +1,14 @@
+{
+  "id": "jochebed",
+  "name": "Jochebed",
+  "sex": "female",
+  "description": "Wife of Amram and mother of Aaron and Moses.",
+  "scriptureReferences": [
+    "Exodus 6:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

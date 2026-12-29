@@ -1,0 +1,14 @@
+{
+  "id": "miriam-sibling-aaron",
+  "fromPersonId": "miriam",
+  "toPersonId": "aaron",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Exodus 15:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

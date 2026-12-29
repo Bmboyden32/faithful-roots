@@ -1,0 +1,14 @@
+{
+  "id": "aaron-biological-parent-eleazar-son-of-aaron",
+  "fromPersonId": "aaron",
+  "toPersonId": "eleazar-son-of-aaron",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Exodus 6:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

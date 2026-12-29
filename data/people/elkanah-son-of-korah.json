@@ -1,0 +1,14 @@
+{
+  "id": "elkanah-son-of-korah",
+  "name": "Elkanah",
+  "sex": "male",
+  "description": "Listed among Korah's sons.",
+  "scriptureReferences": [
+    "Exodus 6:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

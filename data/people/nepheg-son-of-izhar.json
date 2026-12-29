@@ -1,0 +1,14 @@
+{
+  "id": "nepheg-son-of-izhar",
+  "name": "Nepheg",
+  "sex": "male",
+  "description": "Listed among Izhar's sons.",
+  "scriptureReferences": [
+    "Exodus 6:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

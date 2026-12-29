@@ -1,0 +1,15 @@
+{
+  "id": "aaron",
+  "name": "Aaron",
+  "sex": "male",
+  "description": "Brother of Moses and son of Amram and Jochebed.",
+  "scriptureReferences": [
+    "Exodus 4:14",
+    "Exodus 6:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

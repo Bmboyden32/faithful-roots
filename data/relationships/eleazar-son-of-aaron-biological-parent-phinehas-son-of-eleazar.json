@@ -1,0 +1,14 @@
+{
+  "id": "eleazar-son-of-aaron-biological-parent-phinehas-son-of-eleazar",
+  "fromPersonId": "eleazar-son-of-aaron",
+  "toPersonId": "phinehas-son-of-eleazar",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Exodus 6:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

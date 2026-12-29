@@ -1,0 +1,14 @@
+{
+  "id": "merari-parent-unspecified-mahli-son-of-merari",
+  "fromPersonId": "merari",
+  "toPersonId": "mahli-son-of-merari",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Exodus 6:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

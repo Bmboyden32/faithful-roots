@@ -1,0 +1,17 @@
+{
+  "id": "hur-father-of-uri",
+  "name": "Hur",
+  "sex": "male",
+  "description": "Named as the father of Uri in Bezalel's lineage.",
+  "scriptureReferences": [
+    "Exodus 31:2",
+    "Exodus 35:30",
+    "Exodus 38:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Identity linkage remains unresolved; see docs/EXODUS_RESEARCH_REVIEW.md."
+}

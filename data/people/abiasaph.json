@@ -1,0 +1,14 @@
+{
+  "id": "abiasaph",
+  "name": "Abiasaph",
+  "sex": "male",
+  "description": "Listed among Korah's sons.",
+  "scriptureReferences": [
+    "Exodus 6:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

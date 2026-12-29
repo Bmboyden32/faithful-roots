@@ -1,0 +1,14 @@
+{
+  "id": "elisheba",
+  "name": "Elisheba",
+  "sex": "female",
+  "description": "Daughter of Amminadab, sister of Nahshon and wife of Aaron.",
+  "scriptureReferences": [
+    "Exodus 6:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

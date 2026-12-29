@@ -1,0 +1,16 @@
+{
+  "id": "hur-father-of-uri-parent-unspecified-uri-father-of-bezalel",
+  "fromPersonId": "hur-father-of-uri",
+  "toPersonId": "uri-father-of-bezalel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Exodus 31:2",
+    "Exodus 35:30",
+    "Exodus 38:22"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

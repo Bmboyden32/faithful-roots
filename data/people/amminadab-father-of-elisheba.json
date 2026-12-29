@@ -1,0 +1,14 @@
+{
+  "id": "amminadab-father-of-elisheba",
+  "name": "Amminadab",
+  "sex": "male",
+  "description": "Father of Elisheba.",
+  "scriptureReferences": [
+    "Exodus 6:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

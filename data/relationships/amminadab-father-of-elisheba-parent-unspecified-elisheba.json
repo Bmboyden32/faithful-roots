@@ -1,0 +1,14 @@
+{
+  "id": "amminadab-father-of-elisheba-parent-unspecified-elisheba",
+  "fromPersonId": "amminadab-father-of-elisheba",
+  "toPersonId": "elisheba",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Exodus 6:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "reuel-priest-of-midian",
+  "name": "Reuel",
+  "sex": "male",
+  "description": "Father of the daughters who returned from the well; gave Zipporah to Moses.",
+  "scriptureReferences": [
+    "Exodus 2:16",
+    "Exodus 2:18",
+    "Exodus 2:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Identity linkage remains unresolved; see docs/EXODUS_RESEARCH_REVIEW.md."
+}

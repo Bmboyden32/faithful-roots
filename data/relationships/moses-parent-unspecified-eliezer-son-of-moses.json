@@ -1,0 +1,15 @@
+{
+  "id": "moses-parent-unspecified-eliezer-son-of-moses",
+  "fromPersonId": "moses",
+  "toPersonId": "eliezer-son-of-moses",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Exodus 18:4",
+    "Exodus 18:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

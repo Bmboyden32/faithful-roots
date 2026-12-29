@@ -1,0 +1,14 @@
+{
+  "id": "shimei-son-of-gershon",
+  "name": "Shimei",
+  "sex": "male",
+  "description": "Listed among the sons of Gershon.",
+  "scriptureReferences": [
+    "Exodus 6:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

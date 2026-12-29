@@ -1,0 +1,15 @@
+{
+  "id": "joshua-son-of-nun",
+  "name": "Joshua",
+  "sex": "male",
+  "description": "Son of Nun and servant of Moses.",
+  "scriptureReferences": [
+    "Exodus 24:13",
+    "Exodus 33:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

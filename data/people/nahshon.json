@@ -1,0 +1,14 @@
+{
+  "id": "nahshon",
+  "name": "Nahshon",
+  "sex": "male",
+  "description": "Brother of Elisheba.",
+  "scriptureReferences": [
+    "Exodus 6:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

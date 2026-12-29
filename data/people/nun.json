@@ -1,0 +1,14 @@
+{
+  "id": "nun",
+  "name": "Nun",
+  "sex": "male",
+  "description": "Father of Joshua.",
+  "scriptureReferences": [
+    "Exodus 33:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

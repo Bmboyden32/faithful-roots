@@ -1,0 +1,14 @@
+{
+  "id": "miriam",
+  "name": "Miriam",
+  "sex": "female",
+  "description": "Prophetess and sister of Aaron.",
+  "scriptureReferences": [
+    "Exodus 15:20"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}
