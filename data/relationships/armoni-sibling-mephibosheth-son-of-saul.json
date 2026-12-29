@@ -1,0 +1,15 @@
+{
+  "id": "armoni-sibling-mephibosheth-son-of-saul",
+  "fromPersonId": "armoni",
+  "toPersonId": "mephibosheth-son-of-saul",
+  "type": "sibling",
+  "scriptureReferences": [
+    "2 Samuel 21:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named sons of Rizpah and Saul."
+}

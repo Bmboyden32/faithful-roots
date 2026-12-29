@@ -1,0 +1,15 @@
+{
+  "id": "james-the-less-sibling-joses-son-of-mary",
+  "fromPersonId": "james-the-less",
+  "toPersonId": "joses-son-of-mary",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Mark 15:40"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named sons of the same Mary."
+}

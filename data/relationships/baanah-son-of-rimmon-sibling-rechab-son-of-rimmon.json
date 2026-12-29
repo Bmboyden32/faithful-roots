@@ -1,0 +1,15 @@
+{
+  "id": "baanah-son-of-rimmon-sibling-rechab-son-of-rimmon",
+  "fromPersonId": "baanah-son-of-rimmon",
+  "toPersonId": "rechab-son-of-rimmon",
+  "type": "sibling",
+  "scriptureReferences": [
+    "2 Samuel 4:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named sons of Rimmon."
+}

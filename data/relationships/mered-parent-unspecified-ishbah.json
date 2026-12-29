@@ -1,0 +1,15 @@
+{
+  "id": "mered-parent-unspecified-ishbah",
+  "fromPersonId": "mered",
+  "toPersonId": "ishbah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Ishbah is listed among the children borne by Mered’s wife."
+}

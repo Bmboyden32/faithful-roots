@@ -1,0 +1,15 @@
+{
+  "id": "abinadab-son-of-jesse-sibling-eliab-son-of-jesse",
+  "fromPersonId": "abinadab-son-of-jesse",
+  "toPersonId": "eliab-son-of-jesse",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 2:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named as children of the same parent in the cited passage; no claim about full versus half sibling status."
+}

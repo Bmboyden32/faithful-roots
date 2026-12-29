@@ -1,0 +1,15 @@
+{
+  "id": "sheber-sibling-tirhanah",
+  "fromPersonId": "sheber",
+  "toPersonId": "tirhanah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 2:48"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both borne by Maacah."
+}

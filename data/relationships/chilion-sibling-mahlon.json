@@ -1,0 +1,15 @@
+{
+  "id": "chilion-sibling-mahlon",
+  "fromPersonId": "chilion",
+  "toPersonId": "mahlon",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Ruth 1:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named sons of Elimelech."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "jeush-son-of-esau-sibling-korah-son-of-esau",
+  "fromPersonId": "jeush-son-of-esau",
+  "toPersonId": "korah-son-of-esau",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 36:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named as children of the same parent in the cited passage; no claim about full versus half sibling status."
+}

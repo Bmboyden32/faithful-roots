@@ -1,0 +1,15 @@
+{
+  "id": "jekamiah-in-1-chronicles-2-41-genealogical-predecessor-elishama-in-1-chronicles-2-41",
+  "fromPersonId": "jekamiah-in-1-chronicles-2-41",
+  "toPersonId": "elishama-in-1-chronicles-2-41",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 2:41"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named genealogy; immediate biological parentage not asserted."
+}

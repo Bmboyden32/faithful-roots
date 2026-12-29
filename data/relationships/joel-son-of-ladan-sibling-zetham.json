@@ -1,0 +1,15 @@
+{
+  "id": "joel-son-of-ladan-sibling-zetham",
+  "fromPersonId": "joel-son-of-ladan",
+  "toPersonId": "zetham",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 23:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named as children of the same parent in the cited passage; no claim about full versus half sibling status."
+}

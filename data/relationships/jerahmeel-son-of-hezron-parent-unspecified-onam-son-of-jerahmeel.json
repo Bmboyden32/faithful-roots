@@ -1,0 +1,15 @@
+{
+  "id": "jerahmeel-son-of-hezron-parent-unspecified-onam-son-of-jerahmeel",
+  "fromPersonId": "jerahmeel-son-of-hezron",
+  "toPersonId": "onam-son-of-jerahmeel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Onam is the son in the family account of Jerahmeel and his wife Atarah."
+}

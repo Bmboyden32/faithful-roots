@@ -1,0 +1,15 @@
+{
+  "id": "jaaziah-parent-unspecified-beno-son-of-jaaziah",
+  "fromPersonId": "jaaziah",
+  "toPersonId": "beno-son-of-jaaziah",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 24:26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named as son in WEB; parallel wording and textual interpretation remain for review."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "bocheru-sibling-sheariah",
+  "fromPersonId": "bocheru",
+  "toPersonId": "sheariah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 8:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named as children of the same parent in the cited passage; no claim about full versus half sibling status."
+}

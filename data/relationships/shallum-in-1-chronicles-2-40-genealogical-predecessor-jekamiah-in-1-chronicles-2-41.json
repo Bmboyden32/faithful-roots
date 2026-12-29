@@ -1,0 +1,16 @@
+{
+  "id": "shallum-in-1-chronicles-2-40-genealogical-predecessor-jekamiah-in-1-chronicles-2-41",
+  "fromPersonId": "shallum-in-1-chronicles-2-40",
+  "toPersonId": "jekamiah-in-1-chronicles-2-41",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 2:40",
+    "1 Chronicles 2:41"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Continuous named genealogy across consecutive verses; immediate biological parentage not asserted."
+}

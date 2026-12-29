@@ -1,0 +1,15 @@
+{
+  "id": "jonathan-son-of-saul-sibling-merab",
+  "fromPersonId": "jonathan-son-of-saul",
+  "toPersonId": "merab",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Samuel 14:49"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named as children of the same parent in the cited passage; no claim about full versus half sibling status."
+}

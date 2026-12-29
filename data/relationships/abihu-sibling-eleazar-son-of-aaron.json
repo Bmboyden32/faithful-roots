@@ -1,0 +1,15 @@
+{
+  "id": "abihu-sibling-eleazar-son-of-aaron",
+  "fromPersonId": "abihu",
+  "toPersonId": "eleazar-son-of-aaron",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Exodus 6:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named as children of the same parent in the cited passage; no claim about full versus half sibling status."
+}

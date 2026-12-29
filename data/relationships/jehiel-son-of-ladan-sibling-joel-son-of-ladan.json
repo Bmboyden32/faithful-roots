@@ -1,0 +1,15 @@
+{
+  "id": "jehiel-son-of-ladan-sibling-joel-son-of-ladan",
+  "fromPersonId": "jehiel-son-of-ladan",
+  "toPersonId": "joel-son-of-ladan",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 23:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named as children of the same parent in the cited passage; no claim about full versus half sibling status."
+}

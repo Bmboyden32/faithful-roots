@@ -1,0 +1,15 @@
+{
+  "id": "joelah-sibling-zebadiah-in-1-chronicles-12-7",
+  "fromPersonId": "joelah",
+  "toPersonId": "zebadiah-in-1-chronicles-12-7",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 12:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named sons of Jeroham of Gedor."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mahol-parent-unspecified-darda",
+  "fromPersonId": "mahol",
+  "toPersonId": "darda",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Kings 4:31"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Darda is included among the sons of Mahol."
+}

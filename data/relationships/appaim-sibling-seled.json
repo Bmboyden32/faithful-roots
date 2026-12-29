@@ -1,0 +1,15 @@
+{
+  "id": "appaim-sibling-seled",
+  "fromPersonId": "appaim",
+  "toPersonId": "seled",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 2:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named sons of Nadab."
+}

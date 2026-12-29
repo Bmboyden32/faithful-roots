@@ -1,0 +1,15 @@
+{
+  "id": "azariah-son-of-nathan-sibling-zabud",
+  "fromPersonId": "azariah-son-of-nathan",
+  "toPersonId": "zabud",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Kings 4:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named sons of Nathan in the same court list; shared parent as identified by the existing records."
+}

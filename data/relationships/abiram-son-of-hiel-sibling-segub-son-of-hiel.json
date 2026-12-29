@@ -1,0 +1,15 @@
+{
+  "id": "abiram-son-of-hiel-sibling-segub-son-of-hiel",
+  "fromPersonId": "abiram-son-of-hiel",
+  "toPersonId": "segub-son-of-hiel",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Kings 16:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both described as sons of Hiel."
+}

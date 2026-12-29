@@ -1,0 +1,15 @@
+{
+  "id": "melech-sibling-tarea",
+  "fromPersonId": "melech",
+  "toPersonId": "tarea",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 8:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named as children of the same parent in the cited passage; no claim about full versus half sibling status."
+}

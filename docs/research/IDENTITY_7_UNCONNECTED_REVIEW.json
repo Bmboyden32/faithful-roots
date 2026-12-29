@@ -1,0 +1,4332 @@
+{
+  "count": 532,
+  "records": [
+    {
+      "personId": "abagtha",
+      "name": "Abagtha",
+      "scriptureReferences": [
+        "Esther 1:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "abiezer",
+      "name": "Abiezer",
+      "scriptureReferences": [
+        "1 Chronicles 11:28"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "abimelech-king-of-gerar",
+      "name": "Abimelech",
+      "scriptureReferences": [
+        "Genesis 20:2-7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "abishag",
+      "name": "Abishag",
+      "scriptureReferences": [
+        "1 Kings 1:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "achaicus",
+      "name": "Achaicus",
+      "scriptureReferences": [
+        "1 Corinthians 16:17"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "admatha",
+      "name": "Admatha",
+      "scriptureReferences": [
+        "Esther 1:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "adnah",
+      "name": "Adnah",
+      "scriptureReferences": [
+        "1 Chronicles 12:20"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "adoni-zedek",
+      "name": "Adoni-Zedek",
+      "scriptureReferences": [
+        "Joshua 10:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "aeneas",
+      "name": "Aeneas",
+      "scriptureReferences": [
+        "Acts 9:33"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "agabus",
+      "name": "Agabus",
+      "scriptureReferences": [
+        "Acts 11:28",
+        "Acts 21:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "agag-mentioned-by-balaam",
+      "name": "Agag",
+      "scriptureReferences": [
+        "Numbers 24:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "agrippa",
+      "name": "Agrippa",
+      "scriptureReferences": [
+        "Acts 25:13",
+        "Acts 26:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ahasuerus-of-esther",
+      "name": "Ahasuerus",
+      "scriptureReferences": [
+        "Esther 1:9",
+        "Esther 1:10",
+        "Esther 2:17"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ahasuerus-of-ezra-4",
+      "name": "Ahasuerus",
+      "scriptureReferences": [
+        "Ezra 4:6"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ahishar",
+      "name": "Ahishar",
+      "scriptureReferences": [
+        "1 Kings 4:6"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ahithophel",
+      "name": "Ahithophel",
+      "scriptureReferences": [
+        "2 Samuel 15:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ahuzzath",
+      "name": "Ahuzzath",
+      "scriptureReferences": [
+        "Genesis 26:26"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "akkub",
+      "name": "Akkub",
+      "scriptureReferences": [
+        "Nehemiah 11:19"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "alexander-coppersmith",
+      "name": "Alexander",
+      "scriptureReferences": [
+        "2 Timothy 4:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "alexander-in-1-timothy",
+      "name": "Alexander",
+      "scriptureReferences": [
+        "1 Timothy 1:20"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "alexander-in-acts",
+      "name": "Alexander",
+      "scriptureReferences": [
+        "Acts 19:33"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "alexander-in-acts-4",
+      "name": "Alexander",
+      "scriptureReferences": [
+        "Acts 4:6"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "amasai",
+      "name": "Amasai",
+      "scriptureReferences": [
+        "1 Chronicles 12:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "amaziah-priest-of-bethel",
+      "name": "Amaziah",
+      "scriptureReferences": [
+        "Amos 7:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ammizabad",
+      "name": "Ammizabad",
+      "scriptureReferences": [
+        "1 Chronicles 27:6"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "amok",
+      "name": "Amok",
+      "scriptureReferences": [
+        "Nehemiah 12:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "amos-prophet",
+      "name": "Amos",
+      "scriptureReferences": [
+        "Amos 1:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "amplias",
+      "name": "Amplias",
+      "scriptureReferences": [
+        "Romans 16:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "amraphel",
+      "name": "Amraphel",
+      "scriptureReferences": [
+        "Genesis 14:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "anaiah",
+      "name": "Anaiah",
+      "scriptureReferences": [
+        "Nehemiah 10:22"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "anan",
+      "name": "Anan",
+      "scriptureReferences": [
+        "Nehemiah 10:26"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ananias-disciple-in-damascus",
+      "name": "Ananias",
+      "scriptureReferences": [
+        "Acts 9:10",
+        "Acts 22:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ananias-high-priest",
+      "name": "Ananias",
+      "scriptureReferences": [
+        "Acts 23:2",
+        "Acts 24:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "antipas",
+      "name": "Antipas",
+      "scriptureReferences": [
+        "Revelation 2:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "apelles",
+      "name": "Apelles",
+      "scriptureReferences": [
+        "Romans 16:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "apollos",
+      "name": "Apollos",
+      "scriptureReferences": [
+        "Acts 18:24",
+        "1 Corinthians 1:12",
+        "Titus 3:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "apphia",
+      "name": "Apphia",
+      "scriptureReferences": [
+        "Philemon 1:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "archippus",
+      "name": "Archippus",
+      "scriptureReferences": [
+        "Colossians 4:17",
+        "Philemon 1:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ardon",
+      "name": "Ardon",
+      "scriptureReferences": [
+        "1 Chronicles 2:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "aretas",
+      "name": "Aretas",
+      "scriptureReferences": [
+        "2 Corinthians 11:32"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ariel",
+      "name": "Ariel",
+      "scriptureReferences": [
+        "Ezra 8:16"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "arioch-captain-of-babylon",
+      "name": "Arioch",
+      "scriptureReferences": [
+        "Daniel 2:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "arioch-king-of-ellasar",
+      "name": "Arioch",
+      "scriptureReferences": [
+        "Genesis 14:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "aristarchus",
+      "name": "Aristarchus",
+      "scriptureReferences": [
+        "Acts 19:29",
+        "Acts 20:4",
+        "Acts 27:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "aristobulus",
+      "name": "Aristobulus",
+      "scriptureReferences": [
+        "Romans 16:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "artaxerxes-of-ezra-4",
+      "name": "Artaxerxes",
+      "scriptureReferences": [
+        "Ezra 4:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "artemas",
+      "name": "Artemas",
+      "scriptureReferences": [
+        "Titus 3:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "arza",
+      "name": "Arza",
+      "scriptureReferences": [
+        "1 Kings 16:9"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "asaiah",
+      "name": "Asaiah",
+      "scriptureReferences": [
+        "1 Chronicles 15:6"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "asaph",
+      "name": "Asaph",
+      "scriptureReferences": [
+        "1 Chronicles 15:17"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "asharelah",
+      "name": "Asharelah",
+      "scriptureReferences": [
+        "1 Chronicles 25:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ashpenaz",
+      "name": "Ashpenaz",
+      "scriptureReferences": [
+        "Daniel 1:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "asyncritus",
+      "name": "Asyncritus",
+      "scriptureReferences": [
+        "Romans 16:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "athlai",
+      "name": "Athlai",
+      "scriptureReferences": [
+        "Ezra 10:28"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "augustus",
+      "name": "Augustus",
+      "scriptureReferences": [
+        "Luke 2:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "azariah-abednego",
+      "name": "Azariah",
+      "scriptureReferences": [
+        "Daniel 1:6",
+        "Daniel 1:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "aziza",
+      "name": "Aziza",
+      "scriptureReferences": [
+        "Ezra 10:27"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "azmaveth",
+      "name": "Azmaveth",
+      "scriptureReferences": [
+        "1 Chronicles 11:33"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "baalis",
+      "name": "Baalis",
+      "scriptureReferences": [
+        "Jeremiah 40:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "baasha",
+      "name": "Baasha",
+      "scriptureReferences": [
+        "1 Kings 15:16"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bakbakkar",
+      "name": "Bakbakkar",
+      "scriptureReferences": [
+        "1 Chronicles 9:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bakbukiah",
+      "name": "Bakbukiah",
+      "scriptureReferences": [
+        "Nehemiah 11:17"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bar-jesus",
+      "name": "Bar Jesus",
+      "scriptureReferences": [
+        "Acts 13:6",
+        "Acts 13:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "barabbas",
+      "name": "Barabbas",
+      "scriptureReferences": [
+        "Matthew 27:16"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bartholomew",
+      "name": "Bartholomew",
+      "scriptureReferences": [
+        "Matthew 10:3",
+        "Acts 1:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bealiah",
+      "name": "Bealiah",
+      "scriptureReferences": [
+        "1 Chronicles 12:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bedeiah",
+      "name": "Bedeiah",
+      "scriptureReferences": [
+        "Ezra 10:35"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "beerah",
+      "name": "Beerah",
+      "scriptureReferences": [
+        "1 Chronicles 5:4-6"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "beninu",
+      "name": "Beninu",
+      "scriptureReferences": [
+        "Nehemiah 10:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bera",
+      "name": "Bera",
+      "scriptureReferences": [
+        "Genesis 14:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "beracah",
+      "name": "Beracah",
+      "scriptureReferences": [
+        "1 Chronicles 12:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bered",
+      "name": "Bered",
+      "scriptureReferences": [
+        "1 Chronicles 7:20"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bernice",
+      "name": "Bernice",
+      "scriptureReferences": [
+        "Acts 25:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bidkar",
+      "name": "Bidkar",
+      "scriptureReferences": [
+        "2 Kings 9:25"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bigtha",
+      "name": "Bigtha",
+      "scriptureReferences": [
+        "Esther 1:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bigthan",
+      "name": "Bigthan",
+      "scriptureReferences": [
+        "Esther 2:21"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bilgah",
+      "name": "Bilgah",
+      "scriptureReferences": [
+        "1 Chronicles 24:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bilshan",
+      "name": "Bilshan",
+      "scriptureReferences": [
+        "Ezra 2:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "binnui",
+      "name": "Binnui",
+      "scriptureReferences": [
+        "Ezra 10:30"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "birsha",
+      "name": "Birsha",
+      "scriptureReferences": [
+        "Genesis 14:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bishlam",
+      "name": "Bishlam",
+      "scriptureReferences": [
+        "Ezra 4:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "biztha",
+      "name": "Biztha",
+      "scriptureReferences": [
+        "Esther 1:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "blastus",
+      "name": "Blastus",
+      "scriptureReferences": [
+        "Acts 12:20"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "bohan",
+      "name": "Bohan",
+      "scriptureReferences": [
+        "Joshua 15:6"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "carpus",
+      "name": "Carpus",
+      "scriptureReferences": [
+        "2 Timothy 4:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "carshena",
+      "name": "Carshena",
+      "scriptureReferences": [
+        "Esther 1:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "chedorlaomer",
+      "name": "Chedorlaomer",
+      "scriptureReferences": [
+        "Genesis 14:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "chelal",
+      "name": "Chelal",
+      "scriptureReferences": [
+        "Ezra 10:30"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "cheluhi",
+      "name": "Cheluhi",
+      "scriptureReferences": [
+        "Ezra 10:35"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "chenani",
+      "name": "Chenani",
+      "scriptureReferences": [
+        "Nehemiah 9:4"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "chenaniah",
+      "name": "Chenaniah",
+      "scriptureReferences": [
+        "1 Chronicles 26:29"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "cheran",
+      "name": "Cheran",
+      "scriptureReferences": [
+        "Genesis 36:26"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "chimham",
+      "name": "Chimham",
+      "scriptureReferences": [
+        "2 Samuel 19:37"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "chloe",
+      "name": "Chloe",
+      "scriptureReferences": [
+        "1 Corinthians 1:11"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "claudia",
+      "name": "Claudia",
+      "scriptureReferences": [
+        "2 Timothy 4:21"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "claudius-emperor",
+      "name": "Claudius",
+      "scriptureReferences": [
+        "Acts 11:28",
+        "Acts 18:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "claudius-lysias",
+      "name": "Lysias",
+      "scriptureReferences": [
+        "Acts 23:26"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "clement",
+      "name": "Clement",
+      "scriptureReferences": [
+        "Philippians 4:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "cleopas",
+      "name": "Cleopas",
+      "scriptureReferences": [
+        "Luke 24:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "conaniah",
+      "name": "Conaniah",
+      "scriptureReferences": [
+        "2 Chronicles 31:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "cornelius",
+      "name": "Cornelius",
+      "scriptureReferences": [
+        "Acts 10:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "crescens",
+      "name": "Crescens",
+      "scriptureReferences": [
+        "2 Timothy 4:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "crispus",
+      "name": "Crispus",
+      "scriptureReferences": [
+        "Acts 18:8",
+        "1 Corinthians 1:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "cush-the-benjamite",
+      "name": "Cush",
+      "scriptureReferences": [
+        "Psalms 7 (superscription)"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "cyrus",
+      "name": "Cyrus",
+      "scriptureReferences": [
+        "2 Chronicles 36:22"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "damaris",
+      "name": "Damaris",
+      "scriptureReferences": [
+        "Acts 17:34"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "daniel-mentioned-by-ezekiel",
+      "name": "Daniel",
+      "scriptureReferences": [
+        "Ezekiel 14:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "daniel-prophet",
+      "name": "Daniel",
+      "scriptureReferences": [
+        "Daniel 1:6",
+        "Daniel 1:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "dara-son-of-zerah",
+      "name": "Dara",
+      "scriptureReferences": [
+        "1 Chronicles 2:6"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "darius-king-in-haggai",
+      "name": "Darius",
+      "scriptureReferences": [
+        "Haggai 1:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "debir",
+      "name": "Debir",
+      "scriptureReferences": [
+        "Joshua 10:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "deborah-nurse-of-rebekah",
+      "name": "Deborah",
+      "scriptureReferences": [
+        "Genesis 35:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "delilah",
+      "name": "Delilah",
+      "scriptureReferences": [
+        "Judges 16:4"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "demas",
+      "name": "Demas",
+      "scriptureReferences": [
+        "Colossians 4:14",
+        "2 Timothy 4:10",
+        "Philemon 1:24"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "demetrius-in-3-john",
+      "name": "Demetrius",
+      "scriptureReferences": [
+        "3 John 1:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "demetrius-silversmith",
+      "name": "Demetrius",
+      "scriptureReferences": [
+        "Acts 19:24"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "dionysius",
+      "name": "Dionysius",
+      "scriptureReferences": [
+        "Acts 17:34"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "diotrephes",
+      "name": "Diotrephes",
+      "scriptureReferences": [
+        "3 John 1:9"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "dishon-child-of-anah",
+      "name": "Dishon",
+      "scriptureReferences": [
+        "Genesis 36:25"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "doeg",
+      "name": "Doeg",
+      "scriptureReferences": [
+        "1 Samuel 21:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ebedmelech",
+      "name": "Ebedmelech",
+      "scriptureReferences": [
+        "Jeremiah 38:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "eglon",
+      "name": "Eglon",
+      "scriptureReferences": [
+        "Judges 3:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ela",
+      "name": "Ela",
+      "scriptureReferences": [
+        "1 Kings 4:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "eldad",
+      "name": "Eldad",
+      "scriptureReferences": [
+        "Numbers 11:26",
+        "Numbers 11:27"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "elead",
+      "name": "Elead",
+      "scriptureReferences": [
+        "1 Chronicles 7:21"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "eleadah",
+      "name": "Eleadah",
+      "scriptureReferences": [
+        "1 Chronicles 7:20"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "eliahba",
+      "name": "Eliahba",
+      "scriptureReferences": [
+        "2 Samuel 23:32"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "eliel",
+      "name": "Eliel",
+      "scriptureReferences": [
+        "1 Chronicles 11:46"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "elienai",
+      "name": "Elienai",
+      "scriptureReferences": [
+        "1 Chronicles 8:19-21"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "eliezer-of-damascus",
+      "name": "Eliezer",
+      "scriptureReferences": [
+        "Genesis 15:2-4"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "elijah",
+      "name": "Elijah",
+      "scriptureReferences": [
+        "1 Kings 17:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "elika",
+      "name": "Elika",
+      "scriptureReferences": [
+        "2 Samuel 23:25"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "elioenai",
+      "name": "Elioenai",
+      "scriptureReferences": [
+        "Ezra 10:22"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "elishama-scribe-jeremiah",
+      "name": "Elishama",
+      "scriptureReferences": [
+        "Jeremiah 36:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "eluzai",
+      "name": "Eluzai",
+      "scriptureReferences": [
+        "1 Chronicles 12:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "elzabad",
+      "name": "Elzabad",
+      "scriptureReferences": [
+        "1 Chronicles 12:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "epaenetus",
+      "name": "Epaenetus",
+      "scriptureReferences": [
+        "Romans 16:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "epaphras",
+      "name": "Epaphras",
+      "scriptureReferences": [
+        "Colossians 1:7",
+        "Philemon 1:23"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "epaphroditus",
+      "name": "Epaphroditus",
+      "scriptureReferences": [
+        "Philippians 2:25"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ephai",
+      "name": "Ephai",
+      "scriptureReferences": [
+        "Jeremiah 40:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "erastus-city-treasurer",
+      "name": "Erastus",
+      "scriptureReferences": [
+        "Romans 16:23"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "erastus-in-acts",
+      "name": "Erastus",
+      "scriptureReferences": [
+        "Acts 19:22"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "erastus-in-corinth",
+      "name": "Erastus",
+      "scriptureReferences": [
+        "2 Timothy 4:20"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "eshban",
+      "name": "Eshban",
+      "scriptureReferences": [
+        "Genesis 36:26"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ethni",
+      "name": "Ethni",
+      "scriptureReferences": [
+        "1 Chronicles 6:41"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "eubulus",
+      "name": "Eubulus",
+      "scriptureReferences": [
+        "2 Timothy 4:21"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "euodia",
+      "name": "Euodia",
+      "scriptureReferences": [
+        "Philippians 4:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "eutychus",
+      "name": "Eutychus",
+      "scriptureReferences": [
+        "Acts 20:9"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "evi-king-of-midian",
+      "name": "Evi",
+      "scriptureReferences": [
+        "Numbers 31:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "evilmerodach",
+      "name": "Evilmerodach",
+      "scriptureReferences": [
+        "Jeremiah 52:31"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "fortunatus",
+      "name": "Fortunatus",
+      "scriptureReferences": [
+        "1 Corinthians 16:17"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "gabbai",
+      "name": "Gabbai",
+      "scriptureReferences": [
+        "Nehemiah 11:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "gaius-host-of-paul",
+      "name": "Gaius",
+      "scriptureReferences": [
+        "Romans 16:23"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "gaius-in-1-corinthians",
+      "name": "Gaius",
+      "scriptureReferences": [
+        "1 Corinthians 1:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "gaius-in-3-john",
+      "name": "Gaius",
+      "scriptureReferences": [
+        "3 John 1:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "gaius-of-derbe",
+      "name": "Gaius",
+      "scriptureReferences": [
+        "Acts 20:4"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "gaius-of-macedonia",
+      "name": "Gaius",
+      "scriptureReferences": [
+        "Acts 19:29"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "gallio",
+      "name": "Gallio",
+      "scriptureReferences": [
+        "Acts 18:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "gamaliel-in-acts",
+      "name": "Gamaliel",
+      "scriptureReferences": [
+        "Acts 5:34",
+        "Acts 22:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "gamul",
+      "name": "Gamul",
+      "scriptureReferences": [
+        "1 Chronicles 24:17"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "gareb",
+      "name": "Gareb",
+      "scriptureReferences": [
+        "2 Samuel 23:38"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "gehazi",
+      "name": "Gehazi",
+      "scriptureReferences": [
+        "2 Kings 4:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "genubath",
+      "name": "Genubath",
+      "scriptureReferences": [
+        "1 Kings 11:20"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "geshem-the-arabian",
+      "name": "Geshem",
+      "scriptureReferences": [
+        "Nehemiah 2:19"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "gilalai",
+      "name": "Gilalai",
+      "scriptureReferences": [
+        "Nehemiah 12:36"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "gishpa",
+      "name": "Gishpa",
+      "scriptureReferences": [
+        "Nehemiah 11:21"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "goliath",
+      "name": "Goliath",
+      "scriptureReferences": [
+        "1 Samuel 17:4"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "habakkuk",
+      "name": "Habakkuk",
+      "scriptureReferences": [
+        "Habakkuk 1:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "haggai",
+      "name": "Haggai",
+      "scriptureReferences": [
+        "Ezra 5:1",
+        "Haggai 1:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "haggiah",
+      "name": "Haggiah",
+      "scriptureReferences": [
+        "1 Chronicles 6:29-30"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hammuel",
+      "name": "Hammuel",
+      "scriptureReferences": [
+        "1 Chronicles 4:26"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hananiah-shadrach",
+      "name": "Hananiah",
+      "scriptureReferences": [
+        "Daniel 1:6",
+        "Daniel 1:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "happizzez",
+      "name": "Happizzez",
+      "scriptureReferences": [
+        "1 Chronicles 24:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "harbona",
+      "name": "Harbona",
+      "scriptureReferences": [
+        "Esther 1:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "harim",
+      "name": "Harim",
+      "scriptureReferences": [
+        "1 Chronicles 24:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hasadiah",
+      "name": "Hasadiah",
+      "scriptureReferences": [
+        "1 Chronicles 3:20"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hashabnah",
+      "name": "Hashabnah",
+      "scriptureReferences": [
+        "Nehemiah 10:25"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hashbaddanah",
+      "name": "Hashbaddanah",
+      "scriptureReferences": [
+        "Nehemiah 8:4"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hashubah",
+      "name": "Hashubah",
+      "scriptureReferences": [
+        "1 Chronicles 3:20"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hassenuah",
+      "name": "Hassenuah",
+      "scriptureReferences": [
+        "1 Chronicles 9:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hasshub",
+      "name": "Hasshub",
+      "scriptureReferences": [
+        "Nehemiah 3:11"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hathach",
+      "name": "Hathach",
+      "scriptureReferences": [
+        "Esther 4:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hattush",
+      "name": "Hattush",
+      "scriptureReferences": [
+        "Ezra 8:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hazael",
+      "name": "Hazael",
+      "scriptureReferences": [
+        "1 Kings 19:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "haziel",
+      "name": "Haziel",
+      "scriptureReferences": [
+        "1 Chronicles 23:9"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hegai",
+      "name": "Hegai",
+      "scriptureReferences": [
+        "Esther 2:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "heldai-of-zechariah",
+      "name": "Heldai",
+      "scriptureReferences": [
+        "Zechariah 6:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "helem-of-zechariah",
+      "name": "Helem",
+      "scriptureReferences": [
+        "Zechariah 6:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "helez",
+      "name": "Helez",
+      "scriptureReferences": [
+        "1 Chronicles 11:27"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "helkai",
+      "name": "Helkai",
+      "scriptureReferences": [
+        "Nehemiah 12:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hemdan",
+      "name": "Hemdan",
+      "scriptureReferences": [
+        "Genesis 36:26"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "heresh",
+      "name": "Heresh",
+      "scriptureReferences": [
+        "1 Chronicles 9:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hermas",
+      "name": "Hermas",
+      "scriptureReferences": [
+        "Romans 16:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hermes",
+      "name": "Hermes",
+      "scriptureReferences": [
+        "Romans 16:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hermogenes",
+      "name": "Hermogenes",
+      "scriptureReferences": [
+        "2 Timothy 1:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "herod-in-acts-12",
+      "name": "Herod",
+      "scriptureReferences": [
+        "Acts 12:1",
+        "Acts 12:20"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hezir",
+      "name": "Hezir",
+      "scriptureReferences": [
+        "1 Chronicles 24:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hezro",
+      "name": "Hezro",
+      "scriptureReferences": [
+        "2 Samuel 23:35"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hiddai",
+      "name": "Hiddai",
+      "scriptureReferences": [
+        "2 Samuel 23:30"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hirah",
+      "name": "Hirah",
+      "scriptureReferences": [
+        "Genesis 38:1",
+        "Genesis 38:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hizkiah",
+      "name": "Hizkiah",
+      "scriptureReferences": [
+        "1 Chronicles 3:23"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hodiah",
+      "name": "Hodiah",
+      "scriptureReferences": [
+        "Nehemiah 8:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hoham",
+      "name": "Hoham",
+      "scriptureReferences": [
+        "Joshua 10:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hophra",
+      "name": "Hophra",
+      "scriptureReferences": [
+        "Jeremiah 44:30"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "horam",
+      "name": "Horam",
+      "scriptureReferences": [
+        "Joshua 10:33"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hosah",
+      "name": "Hosah",
+      "scriptureReferences": [
+        "1 Chronicles 16:38"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hoshama",
+      "name": "Hoshama",
+      "scriptureReferences": [
+        "1 Chronicles 3:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "huppah",
+      "name": "Huppah",
+      "scriptureReferences": [
+        "1 Chronicles 24:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hur-companion-of-moses",
+      "name": "Hur",
+      "scriptureReferences": [
+        "Exodus 17:10",
+        "Exodus 17:12",
+        "Exodus 24:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hur-king-of-midian",
+      "name": "Hur",
+      "scriptureReferences": [
+        "Numbers 31:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hushai",
+      "name": "Hushai",
+      "scriptureReferences": [
+        "2 Samuel 15:32"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "husham",
+      "name": "Husham",
+      "scriptureReferences": [
+        "Genesis 36:34"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "hymenaeus",
+      "name": "Hymenaeus",
+      "scriptureReferences": [
+        "1 Timothy 1:20",
+        "2 Timothy 2:17"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ibri",
+      "name": "Ibri",
+      "scriptureReferences": [
+        "1 Chronicles 24:27"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ibzan",
+      "name": "Ibzan",
+      "scriptureReferences": [
+        "Judges 12:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ikkesh",
+      "name": "Ikkesh",
+      "scriptureReferences": [
+        "2 Samuel 23:26"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ira",
+      "name": "Ira",
+      "scriptureReferences": [
+        "1 Chronicles 11:28"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ishbosheth",
+      "name": "Ishbosheth",
+      "scriptureReferences": [
+        "2 Samuel 3:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ishmaiah",
+      "name": "Ishmaiah",
+      "scriptureReferences": [
+        "1 Chronicles 12:4"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ismachiah",
+      "name": "Ismachiah",
+      "scriptureReferences": [
+        "2 Chronicles 31:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ithiel-addressed-by-agur",
+      "name": "Ithiel",
+      "scriptureReferences": [
+        "Proverbs 30:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ithmah",
+      "name": "Ithmah",
+      "scriptureReferences": [
+        "1 Chronicles 11:46"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ithran-son-of-dishon",
+      "name": "Ithran",
+      "scriptureReferences": [
+        "Genesis 36:26"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "izziah",
+      "name": "Izziah",
+      "scriptureReferences": [
+        "Ezra 10:25"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jaakobah",
+      "name": "Jaakobah",
+      "scriptureReferences": [
+        "1 Chronicles 4:36"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jaareshiah",
+      "name": "Jaareshiah",
+      "scriptureReferences": [
+        "1 Chronicles 8:26-27"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jaasiel",
+      "name": "Jaasiel",
+      "scriptureReferences": [
+        "1 Chronicles 11:47"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jaasu",
+      "name": "Jaasu",
+      "scriptureReferences": [
+        "Ezra 10:37"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jabez",
+      "name": "Jabez",
+      "scriptureReferences": [
+        "1 Chronicles 4:9-10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jabin-king-of-hazor-judges",
+      "name": "Jabin",
+      "scriptureReferences": [
+        "Judges 4:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jacan",
+      "name": "Jacan",
+      "scriptureReferences": [
+        "1 Chronicles 5:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jaddua",
+      "name": "Jaddua",
+      "scriptureReferences": [
+        "Nehemiah 12:11"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jadon",
+      "name": "Jadon",
+      "scriptureReferences": [
+        "Nehemiah 3:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jahaziel",
+      "name": "Jahaziel",
+      "scriptureReferences": [
+        "1 Chronicles 12:4"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jairus",
+      "name": "Jairus",
+      "scriptureReferences": [
+        "Mark 5:22"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jakim",
+      "name": "Jakim",
+      "scriptureReferences": [
+        "1 Chronicles 8:19-21"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jambres",
+      "name": "Jambres",
+      "scriptureReferences": [
+        "2 Timothy 3:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "james-author-of-epistle",
+      "name": "James",
+      "scriptureReferences": [
+        "James 1:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jamlech",
+      "name": "Jamlech",
+      "scriptureReferences": [
+        "1 Chronicles 4:34"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "janai",
+      "name": "Janai",
+      "scriptureReferences": [
+        "1 Chronicles 5:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jannes",
+      "name": "Jannes",
+      "scriptureReferences": [
+        "2 Timothy 3:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "japhia-king-of-lachish",
+      "name": "Japhia",
+      "scriptureReferences": [
+        "Joshua 10:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jarib",
+      "name": "Jarib",
+      "scriptureReferences": [
+        "Ezra 8:16"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jason-of-thessalonica",
+      "name": "Jason",
+      "scriptureReferences": [
+        "Acts 17:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jaziz",
+      "name": "Jaziz",
+      "scriptureReferences": [
+        "1 Chronicles 27:30"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jeatherai",
+      "name": "Jeatherai",
+      "scriptureReferences": [
+        "1 Chronicles 6:20-21"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jecoliah",
+      "name": "Jecoliah",
+      "scriptureReferences": [
+        "2 Kings 15:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jedaiah-of-zechariah",
+      "name": "Jedaiah",
+      "scriptureReferences": [
+        "Zechariah 6:10",
+        "Zechariah 6:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jehdeiah",
+      "name": "Jehdeiah",
+      "scriptureReferences": [
+        "1 Chronicles 24:20"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jehezkel",
+      "name": "Jehezkel",
+      "scriptureReferences": [
+        "1 Chronicles 24:16"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jehoiada-priest-jeremiah",
+      "name": "Jehoiada",
+      "scriptureReferences": [
+        "Jeremiah 29:26"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jehonathan",
+      "name": "Jehonathan",
+      "scriptureReferences": [
+        "Nehemiah 12:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jehosheba",
+      "name": "Jehosheba",
+      "scriptureReferences": [
+        "2 Kings 11:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jehu-king-of-israel",
+      "name": "Jehu",
+      "scriptureReferences": [
+        "1 Kings 19:16",
+        "2 Kings 9:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jehuel",
+      "name": "Jehuel",
+      "scriptureReferences": [
+        "2 Chronicles 29:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jekameam",
+      "name": "Jekameam",
+      "scriptureReferences": [
+        "1 Chronicles 23:19"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jekuthiel",
+      "name": "Jekuthiel",
+      "scriptureReferences": [
+        "1 Chronicles 4:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jerahmeel-kings-son",
+      "name": "Jerahmeel",
+      "scriptureReferences": [
+        "Jeremiah 36:26"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jered",
+      "name": "Jered",
+      "scriptureReferences": [
+        "1 Chronicles 4:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jeremai",
+      "name": "Jeremai",
+      "scriptureReferences": [
+        "Ezra 10:33"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jerijah",
+      "name": "Jerijah",
+      "scriptureReferences": [
+        "1 Chronicles 26:31"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jerioth",
+      "name": "Jerioth",
+      "scriptureReferences": [
+        "1 Chronicles 2:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jeshebeab",
+      "name": "Jeshebeab",
+      "scriptureReferences": [
+        "1 Chronicles 24:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jesher",
+      "name": "Jesher",
+      "scriptureReferences": [
+        "1 Chronicles 2:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jeshohaiah",
+      "name": "Jeshohaiah",
+      "scriptureReferences": [
+        "1 Chronicles 4:36"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jesimiel",
+      "name": "Jesimiel",
+      "scriptureReferences": [
+        "1 Chronicles 4:36"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jesus-called-justus",
+      "name": "Jesus",
+      "scriptureReferences": [
+        "Colossians 4:11"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jeuel",
+      "name": "Jeuel",
+      "scriptureReferences": [
+        "2 Chronicles 29:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jezaniah-the-maacathite-son",
+      "name": "Jezaniah",
+      "scriptureReferences": [
+        "Jeremiah 40:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jeziel",
+      "name": "Jeziel",
+      "scriptureReferences": [
+        "1 Chronicles 12:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jezrahiah",
+      "name": "Jezrahiah",
+      "scriptureReferences": [
+        "Nehemiah 12:42"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "joezer",
+      "name": "Joezer",
+      "scriptureReferences": [
+        "1 Chronicles 12:6"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "john-in-acts-4",
+      "name": "John",
+      "scriptureReferences": [
+        "Acts 4:6"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "john-in-revelation",
+      "name": "John",
+      "scriptureReferences": [
+        "Revelation 1:1",
+        "Revelation 1:4",
+        "Revelation 1:9"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jokim",
+      "name": "Jokim",
+      "scriptureReferences": [
+        "1 Chronicles 4:22"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jonathan-scribe-jeremiah",
+      "name": "Jonathan",
+      "scriptureReferences": [
+        "Jeremiah 37:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jorai",
+      "name": "Jorai",
+      "scriptureReferences": [
+        "1 Chronicles 5:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "joseph-barsabbas",
+      "name": "Joseph",
+      "scriptureReferences": [
+        "Acts 1:23"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "joseph-of-arimathea",
+      "name": "Joseph",
+      "scriptureReferences": [
+        "Matthew 27:57",
+        "John 19:38"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "joshaphat",
+      "name": "Joshaphat",
+      "scriptureReferences": [
+        "1 Chronicles 11:43"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "josiphiah",
+      "name": "Josiphiah",
+      "scriptureReferences": [
+        "Ezra 8:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "jozabad",
+      "name": "Jozabad",
+      "scriptureReferences": [
+        "1 Chronicles 12:4"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "judah-of-damascus",
+      "name": "Judah",
+      "scriptureReferences": [
+        "Acts 9:11"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "judas-barsabbas",
+      "name": "Judas",
+      "scriptureReferences": [
+        "Acts 15:22"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "judas-not-iscariot",
+      "name": "Judas",
+      "scriptureReferences": [
+        "John 14:22"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "judas-of-galilee",
+      "name": "Judas",
+      "scriptureReferences": [
+        "Acts 5:37"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "judas-of-james",
+      "name": "Judas",
+      "scriptureReferences": [
+        "Luke 6:16",
+        "Acts 1:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "julia",
+      "name": "Julia",
+      "scriptureReferences": [
+        "Romans 16:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "julius",
+      "name": "Julius",
+      "scriptureReferences": [
+        "Acts 27:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "justus-in-corinth",
+      "name": "Justus",
+      "scriptureReferences": [
+        "Acts 18:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "kallai",
+      "name": "Kallai",
+      "scriptureReferences": [
+        "Nehemiah 12:20"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "karkas",
+      "name": "Karkas",
+      "scriptureReferences": [
+        "Esther 1:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "kelaiah-also-called-kelita",
+      "name": "Kelaiah",
+      "scriptureReferences": [
+        "Ezra 10:23"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "kore",
+      "name": "Kore",
+      "scriptureReferences": [
+        "1 Chronicles 9:19"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "kushaiah",
+      "name": "Kushaiah",
+      "scriptureReferences": [
+        "1 Chronicles 15:17"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ladan",
+      "name": "Ladan",
+      "scriptureReferences": [
+        "1 Chronicles 7:26"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "lahmi",
+      "name": "Lahmi",
+      "scriptureReferences": [
+        "1 Chronicles 20:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "lebbaeus-thaddaeus",
+      "name": "Lebbaeus",
+      "scriptureReferences": [
+        "Matthew 10:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "lemuel",
+      "name": "Lemuel",
+      "scriptureReferences": [
+        "Proverbs 31:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "linus",
+      "name": "Linus",
+      "scriptureReferences": [
+        "2 Timothy 4:21"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "lucius-of-cyrene",
+      "name": "Lucius",
+      "scriptureReferences": [
+        "Acts 13:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "luke-physician",
+      "name": "Luke",
+      "scriptureReferences": [
+        "Colossians 4:14",
+        "2 Timothy 4:11",
+        "Philemon 1:24"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "lydia",
+      "name": "Lydia",
+      "scriptureReferences": [
+        "Acts 16:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "lysanias",
+      "name": "Lysanias",
+      "scriptureReferences": [
+        "Luke 3:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "maadai",
+      "name": "Maadai",
+      "scriptureReferences": [
+        "Ezra 10:34"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "maai",
+      "name": "Maai",
+      "scriptureReferences": [
+        "Nehemiah 12:36"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "machbannai",
+      "name": "Machbannai",
+      "scriptureReferences": [
+        "1 Chronicles 12:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "machnadebai",
+      "name": "Machnadebai",
+      "scriptureReferences": [
+        "Ezra 10:40"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "magpiash",
+      "name": "Magpiash",
+      "scriptureReferences": [
+        "Nehemiah 10:20"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "maharai",
+      "name": "Maharai",
+      "scriptureReferences": [
+        "2 Samuel 23:28"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "mahath",
+      "name": "Mahath",
+      "scriptureReferences": [
+        "1 Chronicles 6:35"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "maher-shalal-hash-baz",
+      "name": "Maher Shalal Hash Baz",
+      "scriptureReferences": [
+        "Isaiah 8:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "malachi",
+      "name": "Malachi",
+      "scriptureReferences": [
+        "Malachi 1:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "malchiram",
+      "name": "Malchiram",
+      "scriptureReferences": [
+        "1 Chronicles 3:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "malchus",
+      "name": "Malchus",
+      "scriptureReferences": [
+        "John 18:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "malluch",
+      "name": "Malluch",
+      "scriptureReferences": [
+        "Ezra 10:29"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "marsena",
+      "name": "Marsena",
+      "scriptureReferences": [
+        "Esther 1:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "mary-in-romans",
+      "name": "Mary",
+      "scriptureReferences": [
+        "Romans 16:6"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "mary-magdalene",
+      "name": "Mary",
+      "scriptureReferences": [
+        "Luke 8:2",
+        "Matthew 27:56",
+        "John 20:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "mattattah",
+      "name": "Mattattah",
+      "scriptureReferences": [
+        "Ezra 10:33"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "mattenai",
+      "name": "Mattenai",
+      "scriptureReferences": [
+        "Ezra 10:33"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "matthew-tax-collector",
+      "name": "Matthew",
+      "scriptureReferences": [
+        "Matthew 9:9",
+        "Matthew 10:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "matthias",
+      "name": "Matthias",
+      "scriptureReferences": [
+        "Acts 1:23"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "mattithiah",
+      "name": "Mattithiah",
+      "scriptureReferences": [
+        "1 Chronicles 9:31"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "medad",
+      "name": "Medad",
+      "scriptureReferences": [
+        "Numbers 11:26",
+        "Numbers 11:27"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "mehuman",
+      "name": "Mehuman",
+      "scriptureReferences": [
+        "Esther 1:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "melatiah",
+      "name": "Melatiah",
+      "scriptureReferences": [
+        "Nehemiah 3:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "melchizedek",
+      "name": "Melchizedek",
+      "scriptureReferences": [
+        "Genesis 14:18-20"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "memucan",
+      "name": "Memucan",
+      "scriptureReferences": [
+        "Esther 1:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "meonothai",
+      "name": "Meonothai",
+      "scriptureReferences": [
+        "1 Chronicles 4:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "meraiah",
+      "name": "Meraiah",
+      "scriptureReferences": [
+        "Nehemiah 12:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "meres",
+      "name": "Meres",
+      "scriptureReferences": [
+        "Esther 1:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "meshobab",
+      "name": "Meshobab",
+      "scriptureReferences": [
+        "1 Chronicles 4:34"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "micah-of-morasheth",
+      "name": "Micah",
+      "scriptureReferences": [
+        "Jeremiah 26:18",
+        "Micah 1:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "mijamin",
+      "name": "Mijamin",
+      "scriptureReferences": [
+        "1 Chronicles 24:9"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "milalai",
+      "name": "Milalai",
+      "scriptureReferences": [
+        "Nehemiah 12:36"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "mishael-meshach",
+      "name": "Mishael",
+      "scriptureReferences": [
+        "Daniel 1:6",
+        "Daniel 1:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "mishmannah",
+      "name": "Mishmannah",
+      "scriptureReferences": [
+        "1 Chronicles 12:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "mispar",
+      "name": "Mispar",
+      "scriptureReferences": [
+        "Ezra 2:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "mnason",
+      "name": "Mnason",
+      "scriptureReferences": [
+        "Acts 21:16"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "naboth",
+      "name": "Naboth",
+      "scriptureReferences": [
+        "1 Kings 21:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "naharai",
+      "name": "Naharai",
+      "scriptureReferences": [
+        "2 Samuel 23:37"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "nahum",
+      "name": "Nahum",
+      "scriptureReferences": [
+        "Nahum 1:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "narcissus",
+      "name": "Narcissus",
+      "scriptureReferences": [
+        "Romans 16:11"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "nathanael",
+      "name": "Nathanael",
+      "scriptureReferences": [
+        "John 1:45",
+        "John 21:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "nebushazban",
+      "name": "Nebushazban",
+      "scriptureReferences": [
+        "Jeremiah 39:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "nebuzaradan",
+      "name": "Nebuzaradan",
+      "scriptureReferences": [
+        "2 Kings 25:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "nedabiah",
+      "name": "Nedabiah",
+      "scriptureReferences": [
+        "1 Chronicles 3:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "nereus",
+      "name": "Nereus",
+      "scriptureReferences": [
+        "Romans 16:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "nergal-sharezer-rabmag",
+      "name": "Nergal Sharezer",
+      "scriptureReferences": [
+        "Jeremiah 39:3",
+        "Jeremiah 39:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "nicanor",
+      "name": "Nicanor",
+      "scriptureReferences": [
+        "Acts 6:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "nicodemus",
+      "name": "Nicodemus",
+      "scriptureReferences": [
+        "John 3:1",
+        "John 19:39"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "nicolaus",
+      "name": "Nicolaus",
+      "scriptureReferences": [
+        "Acts 6:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "nimshi",
+      "name": "Nimshi",
+      "scriptureReferences": [
+        "1 Kings 19:16"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "nobah",
+      "name": "Nobah",
+      "scriptureReferences": [
+        "Numbers 32:42"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "nogah",
+      "name": "Nogah",
+      "scriptureReferences": [
+        "1 Chronicles 3:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "nymphas",
+      "name": "Nymphas",
+      "scriptureReferences": [
+        "Colossians 4:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "obadiah-prophet",
+      "name": "Obadiah",
+      "scriptureReferences": [
+        "Obadiah 1:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "obil",
+      "name": "Obil",
+      "scriptureReferences": [
+        "1 Chronicles 27:30"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "og",
+      "name": "Og",
+      "scriptureReferences": [
+        "Numbers 21:33",
+        "Deuteronomy 3:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ohel",
+      "name": "Ohel",
+      "scriptureReferences": [
+        "1 Chronicles 3:20"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "olympas",
+      "name": "Olympas",
+      "scriptureReferences": [
+        "Romans 16:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "onesimus",
+      "name": "Onesimus",
+      "scriptureReferences": [
+        "Colossians 4:9",
+        "Philemon 1:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "onesiphorus",
+      "name": "Onesiphorus",
+      "scriptureReferences": [
+        "2 Timothy 1:16"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "oreb",
+      "name": "Oreb",
+      "scriptureReferences": [
+        "Judges 7:25"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "orpah",
+      "name": "Orpah",
+      "scriptureReferences": [
+        "Ruth 1:4"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "osnappar",
+      "name": "Osnappar",
+      "scriptureReferences": [
+        "Ezra 4:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "paarai",
+      "name": "Paarai",
+      "scriptureReferences": [
+        "2 Samuel 23:35"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "parmenas",
+      "name": "Parmenas",
+      "scriptureReferences": [
+        "Acts 6:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "patrobas",
+      "name": "Patrobas",
+      "scriptureReferences": [
+        "Romans 16:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "pelaiah",
+      "name": "Pelaiah",
+      "scriptureReferences": [
+        "Nehemiah 8:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "persis",
+      "name": "Persis",
+      "scriptureReferences": [
+        "Romans 16:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "pethahiah",
+      "name": "Pethahiah",
+      "scriptureReferences": [
+        "1 Chronicles 24:16"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "peullethai",
+      "name": "Peullethai",
+      "scriptureReferences": [
+        "1 Chronicles 26:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "phicol",
+      "name": "Phicol",
+      "scriptureReferences": [
+        "Genesis 21:22",
+        "Genesis 21:32"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "philemon",
+      "name": "Philemon",
+      "scriptureReferences": [
+        "Philemon 1:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "philetus",
+      "name": "Philetus",
+      "scriptureReferences": [
+        "2 Timothy 2:17"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "philip-apostle",
+      "name": "Philip",
+      "scriptureReferences": [
+        "Matthew 10:3",
+        "John 1:43",
+        "Acts 1:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "philip-tetrarch",
+      "name": "Philip",
+      "scriptureReferences": [
+        "Luke 3:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "philip-the-evangelist",
+      "name": "Philip",
+      "scriptureReferences": [
+        "Acts 6:5",
+        "Acts 21:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "philologus",
+      "name": "Philologus",
+      "scriptureReferences": [
+        "Romans 16:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "phlegon",
+      "name": "Phlegon",
+      "scriptureReferences": [
+        "Romans 16:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "phoebe",
+      "name": "Phoebe",
+      "scriptureReferences": [
+        "Romans 16:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "phygelus",
+      "name": "Phygelus",
+      "scriptureReferences": [
+        "2 Timothy 1:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "pilha",
+      "name": "Pilha",
+      "scriptureReferences": [
+        "Nehemiah 10:24"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "piltai",
+      "name": "Piltai",
+      "scriptureReferences": [
+        "Nehemiah 12:17"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "piram",
+      "name": "Piram",
+      "scriptureReferences": [
+        "Joshua 10:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "pispa",
+      "name": "Pispa",
+      "scriptureReferences": [
+        "1 Chronicles 7:38"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "pontius-pilate",
+      "name": "Pilate",
+      "scriptureReferences": [
+        "Matthew 27:2",
+        "Luke 3:1",
+        "1 Timothy 6:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "porcius-festus",
+      "name": "Festus",
+      "scriptureReferences": [
+        "Acts 24:27"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "potiphar",
+      "name": "Potiphar",
+      "scriptureReferences": [
+        "Genesis 39:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "prochorus",
+      "name": "Prochorus",
+      "scriptureReferences": [
+        "Acts 6:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "puah",
+      "name": "Puah",
+      "scriptureReferences": [
+        "Exodus 1:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "publius",
+      "name": "Publius",
+      "scriptureReferences": [
+        "Acts 28:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "pudens",
+      "name": "Pudens",
+      "scriptureReferences": [
+        "2 Timothy 4:21"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "purah",
+      "name": "Purah",
+      "scriptureReferences": [
+        "Judges 7:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "quartus",
+      "name": "Quartus",
+      "scriptureReferences": [
+        "Romans 16:23"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "quirinius",
+      "name": "Quirinius",
+      "scriptureReferences": [
+        "Luke 2:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "rahab",
+      "name": "Rahab",
+      "scriptureReferences": [
+        "Joshua 2:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "rakem",
+      "name": "Rakem",
+      "scriptureReferences": [
+        "1 Chronicles 7:16"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ramiah",
+      "name": "Ramiah",
+      "scriptureReferences": [
+        "Ezra 10:25"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "reba-king-of-midian",
+      "name": "Reba",
+      "scriptureReferences": [
+        "Numbers 31:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "reelaiah",
+      "name": "Reelaiah",
+      "scriptureReferences": [
+        "Ezra 2:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "regem-melech",
+      "name": "Regem Melech",
+      "scriptureReferences": [
+        "Zechariah 7:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "rehabiah",
+      "name": "Rehabiah",
+      "scriptureReferences": [
+        "1 Chronicles 23:17"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "rei",
+      "name": "Rei",
+      "scriptureReferences": [
+        "1 Kings 1:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "rekem-king-of-midian",
+      "name": "Rekem",
+      "scriptureReferences": [
+        "Numbers 31:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "rephah",
+      "name": "Rephah",
+      "scriptureReferences": [
+        "1 Chronicles 7:25"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "rhoda",
+      "name": "Rhoda",
+      "scriptureReferences": [
+        "Acts 12:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "rufus-in-romans",
+      "name": "Rufus",
+      "scriptureReferences": [
+        "Romans 16:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "salome",
+      "name": "Salome",
+      "scriptureReferences": [
+        "Mark 15:40",
+        "Mark 16:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "samlah",
+      "name": "Samlah",
+      "scriptureReferences": [
+        "Genesis 36:36"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sanballat",
+      "name": "Sanballat",
+      "scriptureReferences": [
+        "Nehemiah 2:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "saph",
+      "name": "Saph",
+      "scriptureReferences": [
+        "2 Samuel 21:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "saraph",
+      "name": "Saraph",
+      "scriptureReferences": [
+        "1 Chronicles 4:22"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sceva",
+      "name": "Sceva",
+      "scriptureReferences": [
+        "Acts 19:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "secundus",
+      "name": "Secundus",
+      "scriptureReferences": [
+        "Acts 20:4"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "semachiah",
+      "name": "Semachiah",
+      "scriptureReferences": [
+        "1 Chronicles 26:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sennacherib",
+      "name": "Sennacherib",
+      "scriptureReferences": [
+        "2 Kings 18:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "seorim",
+      "name": "Seorim",
+      "scriptureReferences": [
+        "1 Chronicles 24:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sergius-paulus",
+      "name": "Sergius Paulus",
+      "scriptureReferences": [
+        "Acts 13:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shaashgaz",
+      "name": "Shaashgaz",
+      "scriptureReferences": [
+        "Esther 2:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shabbethai",
+      "name": "Shabbethai",
+      "scriptureReferences": [
+        "Ezra 10:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shalmaneser",
+      "name": "Shalmaneser",
+      "scriptureReferences": [
+        "2 Kings 17:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shamhuth",
+      "name": "Shamhuth",
+      "scriptureReferences": [
+        "1 Chronicles 27:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shamsherai",
+      "name": "Shamsherai",
+      "scriptureReferences": [
+        "1 Chronicles 8:26-27"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shapham",
+      "name": "Shapham",
+      "scriptureReferences": [
+        "1 Chronicles 5:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sharai",
+      "name": "Sharai",
+      "scriptureReferences": [
+        "Ezra 10:40"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sharezer-of-bethel",
+      "name": "Sharezer",
+      "scriptureReferences": [
+        "Zechariah 7:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shashai",
+      "name": "Shashai",
+      "scriptureReferences": [
+        "Ezra 10:40"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shaul-king-of-edom",
+      "name": "Shaul",
+      "scriptureReferences": [
+        "Genesis 36:37"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sheal",
+      "name": "Sheal",
+      "scriptureReferences": [
+        "Ezra 10:29"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shebuel",
+      "name": "Shebuel",
+      "scriptureReferences": [
+        "1 Chronicles 23:16"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shecaniah",
+      "name": "Shecaniah",
+      "scriptureReferences": [
+        "1 Chronicles 24:11"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sheerah",
+      "name": "Sheerah",
+      "scriptureReferences": [
+        "1 Chronicles 7:24"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shehariah",
+      "name": "Shehariah",
+      "scriptureReferences": [
+        "1 Chronicles 8:26-27"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shemaiah-nehelamite",
+      "name": "Shemaiah",
+      "scriptureReferences": [
+        "Jeremiah 29:24"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shemariah",
+      "name": "Shemariah",
+      "scriptureReferences": [
+        "1 Chronicles 12:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shemeber",
+      "name": "Shemeber",
+      "scriptureReferences": [
+        "Genesis 14:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shenazzar",
+      "name": "Shenazzar",
+      "scriptureReferences": [
+        "1 Chronicles 3:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sherebiah",
+      "name": "Sherebiah",
+      "scriptureReferences": [
+        "Ezra 8:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shethar",
+      "name": "Shethar",
+      "scriptureReferences": [
+        "Esther 1:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shetharbozenai",
+      "name": "Shetharbozenai",
+      "scriptureReferences": [
+        "Ezra 5:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shimshai",
+      "name": "Shimshai",
+      "scriptureReferences": [
+        "Ezra 4:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shinab",
+      "name": "Shinab",
+      "scriptureReferences": [
+        "Genesis 14:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shiphrah",
+      "name": "Shiphrah",
+      "scriptureReferences": [
+        "Exodus 1:15"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shishak",
+      "name": "Shishak",
+      "scriptureReferences": [
+        "1 Kings 11:40"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shitrai",
+      "name": "Shitrai",
+      "scriptureReferences": [
+        "1 Chronicles 27:29"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shobach",
+      "name": "Shobach",
+      "scriptureReferences": [
+        "2 Samuel 10:16"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shobek",
+      "name": "Shobek",
+      "scriptureReferences": [
+        "Nehemiah 10:24"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shoham",
+      "name": "Shoham",
+      "scriptureReferences": [
+        "1 Chronicles 24:27"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "shua-father-in-law-of-judah",
+      "name": "Shua",
+      "scriptureReferences": [
+        "Genesis 38:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sibbecai",
+      "name": "Sibbecai",
+      "scriptureReferences": [
+        "2 Samuel 21:18"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sihon",
+      "name": "Sihon",
+      "scriptureReferences": [
+        "Numbers 21:21",
+        "Deuteronomy 2:24"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "silas",
+      "name": "Silas",
+      "scriptureReferences": [
+        "Acts 15:22",
+        "Acts 16:19"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "silvanus",
+      "name": "Silvanus",
+      "scriptureReferences": [
+        "1 Thessalonians 1:1",
+        "2 Thessalonians 1:1",
+        "1 Peter 5:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "simeon-called-niger",
+      "name": "Simeon",
+      "scriptureReferences": [
+        "Acts 13:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "simeon-in-temple",
+      "name": "Simeon",
+      "scriptureReferences": [
+        "Luke 2:25"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "simon-of-samaria",
+      "name": "Simon",
+      "scriptureReferences": [
+        "Acts 8:9"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "simon-pharisee",
+      "name": "Simon",
+      "scriptureReferences": [
+        "Luke 7:40"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "simon-the-leper",
+      "name": "Simon",
+      "scriptureReferences": [
+        "Matthew 26:6"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "simon-the-zealot",
+      "name": "Simon",
+      "scriptureReferences": [
+        "Luke 6:15",
+        "Acts 1:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sippai",
+      "name": "Sippai",
+      "scriptureReferences": [
+        "1 Chronicles 20:4"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sisera-commander-of-jabin",
+      "name": "Sisera",
+      "scriptureReferences": [
+        "Judges 4:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "so-king-of-egypt",
+      "name": "So",
+      "scriptureReferences": [
+        "2 Kings 17:4"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sopater",
+      "name": "Sopater",
+      "scriptureReferences": [
+        "Acts 20:4"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sosthenes-in-corinthians",
+      "name": "Sosthenes",
+      "scriptureReferences": [
+        "1 Corinthians 1:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "sosthenes-synagogue-ruler",
+      "name": "Sosthenes",
+      "scriptureReferences": [
+        "Acts 18:17"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "stachys",
+      "name": "Stachys",
+      "scriptureReferences": [
+        "Romans 16:9"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "stephanas",
+      "name": "Stephanas",
+      "scriptureReferences": [
+        "1 Corinthians 1:16",
+        "1 Corinthians 16:17"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "stephen",
+      "name": "Stephen",
+      "scriptureReferences": [
+        "Acts 6:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "susanna",
+      "name": "Susanna",
+      "scriptureReferences": [
+        "Luke 8:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "syntyche",
+      "name": "Syntyche",
+      "scriptureReferences": [
+        "Philippians 4:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tabeel",
+      "name": "Tabeel",
+      "scriptureReferences": [
+        "Ezra 4:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tabeel-of-isaiah",
+      "name": "Tabeel",
+      "scriptureReferences": [
+        "Isaiah 7:6"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tabitha",
+      "name": "Tabitha",
+      "scriptureReferences": [
+        "Acts 9:36"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tahpenes",
+      "name": "Tahpenes",
+      "scriptureReferences": [
+        "1 Kings 11:19"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "talmon",
+      "name": "Talmon",
+      "scriptureReferences": [
+        "Nehemiah 11:19"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tarshish-prince-of-persia",
+      "name": "Tarshish",
+      "scriptureReferences": [
+        "Esther 1:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tattenai",
+      "name": "Tattenai",
+      "scriptureReferences": [
+        "Ezra 5:3"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tebaliah",
+      "name": "Tebaliah",
+      "scriptureReferences": [
+        "1 Chronicles 26:11"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "telem",
+      "name": "Telem",
+      "scriptureReferences": [
+        "Ezra 10:24"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "teresh",
+      "name": "Teresh",
+      "scriptureReferences": [
+        "Esther 2:21"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tertius",
+      "name": "Tertius",
+      "scriptureReferences": [
+        "Romans 16:22"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tertullus",
+      "name": "Tertullus",
+      "scriptureReferences": [
+        "Acts 24:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "theophilus",
+      "name": "Theophilus",
+      "scriptureReferences": [
+        "Luke 1:3",
+        "Acts 1:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "theudas",
+      "name": "Theudas",
+      "scriptureReferences": [
+        "Acts 5:36"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "thomas",
+      "name": "Thomas",
+      "scriptureReferences": [
+        "Matthew 10:3",
+        "John 11:16",
+        "John 20:24",
+        "Acts 1:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tiberius",
+      "name": "Tiberius",
+      "scriptureReferences": [
+        "Luke 3:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tidal",
+      "name": "Tidal",
+      "scriptureReferences": [
+        "Genesis 14:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "timon",
+      "name": "Timon",
+      "scriptureReferences": [
+        "Acts 6:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tirhakah",
+      "name": "Tirhakah",
+      "scriptureReferences": [
+        "2 Kings 19:9"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "titus",
+      "name": "Titus",
+      "scriptureReferences": [
+        "2 Corinthians 2:13",
+        "Galatians 2:1",
+        "Titus 1:4"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "toah",
+      "name": "Toah",
+      "scriptureReferences": [
+        "1 Chronicles 6:34"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tobadonijah",
+      "name": "Tobadonijah",
+      "scriptureReferences": [
+        "2 Chronicles 17:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tobiah-the-ammonite",
+      "name": "Tobiah",
+      "scriptureReferences": [
+        "Nehemiah 2:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tobijah-of-zechariah",
+      "name": "Tobijah",
+      "scriptureReferences": [
+        "Zechariah 6:10",
+        "Zechariah 6:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "toi",
+      "name": "Toi",
+      "scriptureReferences": [
+        "2 Samuel 8:9"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "trophimus",
+      "name": "Trophimus",
+      "scriptureReferences": [
+        "Acts 20:4",
+        "Acts 21:29"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tryphaena",
+      "name": "Tryphaena",
+      "scriptureReferences": [
+        "Romans 16:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tryphosa",
+      "name": "Tryphosa",
+      "scriptureReferences": [
+        "Romans 16:12"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tychicus",
+      "name": "Tychicus",
+      "scriptureReferences": [
+        "Acts 20:4",
+        "Ephesians 6:21",
+        "Colossians 4:7"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "tyrannus",
+      "name": "Tyrannus",
+      "scriptureReferences": [
+        "Acts 19:9"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ucal",
+      "name": "Ucal",
+      "scriptureReferences": [
+        "Proverbs 30:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "uel",
+      "name": "Uel",
+      "scriptureReferences": [
+        "Ezra 10:34"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "unno",
+      "name": "Unno",
+      "scriptureReferences": [
+        "Nehemiah 12:9"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "urbanus",
+      "name": "Urbanus",
+      "scriptureReferences": [
+        "Romans 16:9"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "uriah-priest-isaiah",
+      "name": "Uriah",
+      "scriptureReferences": [
+        "Isaiah 8:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "uriel",
+      "name": "Uriel",
+      "scriptureReferences": [
+        "1 Chronicles 15:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "uzzia",
+      "name": "Uzzia",
+      "scriptureReferences": [
+        "1 Chronicles 11:44"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "vaniah",
+      "name": "Vaniah",
+      "scriptureReferences": [
+        "Ezra 10:36"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "vashti",
+      "name": "Vashti",
+      "scriptureReferences": [
+        "Esther 1:9"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zabbai",
+      "name": "Zabbai",
+      "scriptureReferences": [
+        "Ezra 10:28"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zabbud",
+      "name": "Zabbud",
+      "scriptureReferences": [
+        "Ezra 8:14"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zacchaeus",
+      "name": "Zacchaeus",
+      "scriptureReferences": [
+        "Luke 19:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zaham",
+      "name": "Zaham",
+      "scriptureReferences": [
+        "2 Chronicles 11:19"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zalmon",
+      "name": "Zalmon",
+      "scriptureReferences": [
+        "2 Samuel 23:28"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zalmunna",
+      "name": "Zalmunna",
+      "scriptureReferences": [
+        "Judges 8:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zebah",
+      "name": "Zebah",
+      "scriptureReferences": [
+        "Judges 8:5"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zebina",
+      "name": "Zebina",
+      "scriptureReferences": [
+        "Ezra 10:43"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zebul",
+      "name": "Zebul",
+      "scriptureReferences": [
+        "Judges 9:28"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zeeb",
+      "name": "Zeeb",
+      "scriptureReferences": [
+        "Judges 7:25"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zelek",
+      "name": "Zelek",
+      "scriptureReferences": [
+        "2 Samuel 23:37"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zenas",
+      "name": "Zenas",
+      "scriptureReferences": [
+        "Titus 3:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zethar",
+      "name": "Zethar",
+      "scriptureReferences": [
+        "Esther 1:10"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zia",
+      "name": "Zia",
+      "scriptureReferences": [
+        "1 Chronicles 5:13"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ziba",
+      "name": "Ziba",
+      "scriptureReferences": [
+        "2 Samuel 9:2"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zibiah",
+      "name": "Zibiah",
+      "scriptureReferences": [
+        "2 Kings 12:1"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "ziha",
+      "name": "Ziha",
+      "scriptureReferences": [
+        "Nehemiah 11:21"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zillethai",
+      "name": "Zillethai",
+      "scriptureReferences": [
+        "1 Chronicles 8:19-21"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zophai",
+      "name": "Zophai",
+      "scriptureReferences": [
+        "1 Chronicles 6:26"
+      ],
+      "status": "requires review; no relationship asserted"
+    },
+    {
+      "personId": "zur-king-of-midian",
+      "name": "Zur",
+      "scriptureReferences": [
+        "Numbers 31:8"
+      ],
+      "status": "requires review; no relationship asserted"
+    }
+  ]
+}

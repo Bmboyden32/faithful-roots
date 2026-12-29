@@ -1,0 +1,15 @@
+{
+  "id": "milcah-wife-of-nahor-sibling-iscah",
+  "fromPersonId": "milcah-wife-of-nahor",
+  "toPersonId": "iscah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 11:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both identified as daughters of Haran; no full versus half sibling classification."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "peleth-son-of-jonathan-sibling-zaza",
+  "fromPersonId": "peleth-son-of-jonathan",
+  "toPersonId": "zaza",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 2:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named sons of Jonathan."
+}

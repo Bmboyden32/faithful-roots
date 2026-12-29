@@ -1,0 +1,15 @@
+{
+  "id": "manaen-other-herod-tetrarch-of-galilee",
+  "fromPersonId": "manaen",
+  "toPersonId": "herod-tetrarch-of-galilee",
+  "type": "other",
+  "scriptureReferences": [
+    "Acts 13:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "WEB explicitly calls Manaen the foster brother of Herod the tetrarch; not a biological sibling assertion."
+}

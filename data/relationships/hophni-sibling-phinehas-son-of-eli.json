@@ -1,0 +1,15 @@
+{
+  "id": "hophni-sibling-phinehas-son-of-eli",
+  "fromPersonId": "hophni",
+  "toPersonId": "phinehas-son-of-eli",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Samuel 1:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named sons of Eli."
+}

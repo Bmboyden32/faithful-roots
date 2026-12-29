@@ -1,0 +1,15 @@
+{
+  "id": "ahban-sibling-molid",
+  "fromPersonId": "ahban",
+  "toPersonId": "molid",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 2:29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both sons of Abishur and Abihail in this verse."
+}

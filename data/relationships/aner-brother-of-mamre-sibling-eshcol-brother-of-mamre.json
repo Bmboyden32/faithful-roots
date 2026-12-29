@@ -1,0 +1,15 @@
+{
+  "id": "aner-brother-of-mamre-sibling-eshcol-brother-of-mamre",
+  "fromPersonId": "aner-brother-of-mamre",
+  "toPersonId": "eshcol-brother-of-mamre",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 14:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named brothers of Mamre; no full versus half sibling classification."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "alexander-son-of-simon-sibling-rufus-son-of-simon",
+  "fromPersonId": "alexander-son-of-simon",
+  "toPersonId": "rufus-son-of-simon",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Mark 15:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named sons of Simon of Cyrene."
+}

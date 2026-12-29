@@ -1,0 +1,15 @@
+{
+  "id": "jediael-son-of-meshelemiah-sibling-zechariah-son-of-meshelemiah",
+  "fromPersonId": "jediael-son-of-meshelemiah",
+  "toPersonId": "zechariah-son-of-meshelemiah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 26:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named as children of the same parent in the cited passage; no claim about full versus half sibling status."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "noah-daughter-of-zelophehad-sibling-tirzah-daughter-of-zelophehad",
+  "fromPersonId": "noah-daughter-of-zelophehad",
+  "toPersonId": "tirzah-daughter-of-zelophehad",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Numbers 26:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named as children of the same parent in the cited passage; no claim about full versus half sibling status."
+}

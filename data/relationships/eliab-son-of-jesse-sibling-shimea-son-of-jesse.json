@@ -1,0 +1,15 @@
+{
+  "id": "eliab-son-of-jesse-sibling-shimea-son-of-jesse",
+  "fromPersonId": "eliab-son-of-jesse",
+  "toPersonId": "shimea-son-of-jesse",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 2:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named as children of the same parent in the cited passage; no claim about full versus half sibling status."
+}
