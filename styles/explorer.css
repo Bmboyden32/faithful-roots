@@ -1,0 +1,34 @@
+:root { color-scheme: light; }
+:root[data-theme="kingdom-of-judah"],:root[data-theme="olive-and-cedar"],:root[data-theme="dust-to-glory"],:root[data-theme="tabernacle"] { color-scheme:dark; }
+* { box-sizing:border-box; }
+[hidden] {display:none!important;}
+body { margin:0; font-family:system-ui,sans-serif; line-height:1.55; color:var(--color-text,#40382c); background:var(--color-background,#e9dfc8); overflow-wrap:anywhere; }
+.site-header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; padding:1rem max(1rem,calc((100% - 76rem)/2)); background:var(--color-surface,#f7efde); border-bottom:1px solid currentColor; }
+.site-header strong,.site-header span { display:block; }
+.site-header strong,h1,h2,h3 { font-family:Georgia,serif; }
+.site-header nav,.controls { display:flex; align-items:center; flex-wrap:wrap; gap:.65rem; }
+main { max-width:78rem; margin:auto; padding:1rem; }
+h1 { font-size:2rem; line-height:1.2; } h2 {font-size:1.45rem; margin-top:0;} h3 {font-size:1.15rem;}
+.notice { padding:.8rem 1rem; border:1px solid currentColor; border-radius:.5rem; }
+#workspace {display:grid; grid-template-columns:minmax(15rem,1fr) minmax(0,2fr);gap:1rem;align-items:start;}
+.panel {background:var(--color-surface,#f7efde); border:1px solid currentColor; padding:1rem; border-radius:.6rem; min-width:0;}
+.wide {grid-column:1/-1;}
+label {display:block; margin:.7rem 0 .3rem; font-weight:600;}
+input,select,button {font:inherit;color:inherit; background:var(--color-background,#e9dfc8);border:1px solid currentColor;border-radius:.35rem;padding:.55rem .65rem;min-height:2.75rem;max-width:100%;}
+input,select {width:100%;} button {cursor:pointer;} button:disabled {opacity:.65;cursor:default;}
+a {color:inherit;text-decoration:underline;text-underline-offset:.18em;} :focus-visible {outline:3px solid currentColor;outline-offset:3px;}
+.results,.connections,.path-list {list-style:none; padding:0; margin:.5rem 0;}
+.results li,.connections li,.path-list li {border-bottom:1px solid currentColor; padding:.5rem 0;}
+.results button,.person-link {text-align:left; width:100%;background:transparent;}
+.results button[aria-current="true"] {border:3px solid currentColor; font-weight:bold;}
+.record-id {font-size:.86rem;display:block; font-weight:normal;}
+.meta {font-size:.9rem;}
+.controls {justify-content:space-between;}
+.profile ul:not(.connections),#genealogy-body ol {padding-inline-start:1.6rem;}
+#genealogy-body li {margin:.5rem 0;}
+#genealogy-body .person-link {width:auto;}
+#find-path {margin-top:.75rem;}
+footer {max-width:78rem;margin:auto;padding:1rem;}
+.skip {position:absolute;left:1rem;top:-10rem;background:var(--color-surface,#fff);padding:.5rem;z-index:1;} .skip:focus {top:1rem;}
+[data-theme="high-contrast"] .panel,[data-theme="high-contrast"] button {border-width:2px;}
+@media(max-width:760px) {#workspace{grid-template-columns:minmax(0,1fr);} .wide{grid-column:auto;} }

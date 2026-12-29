@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-theme="ancient-scripture">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore the provisional Biblical person records and documented family connections of Faithful Roots.">
+<title>Explore people · Faithful Roots</title>
+<link rel="icon" href="./assets/branding/icons/favicon.ico">
+<script src="./src/theme.js"></script>
+<link rel="stylesheet" href="./styles/themes.css">
+<link rel="stylesheet" href="./styles/explorer.css">
+</head>
+<body>
+<a class="skip" href="#explorer-main">Skip to explorer</a>
+<header class="site-header"><div><strong>Faithful Roots</strong><span>From Dust to Glory</span></div><nav aria-label="Main"><a href="./index.html">Home</a><a href="./index.html#appearance">Appearance</a></nav></header>
+<main id="explorer-main" tabindex="-1">
+<h1>Explore Biblical people</h1>
+<p class="notice">Development preview · Records remain under review. A record may represent a provisional identity, and a documented connection is not necessarily biological. Absence of a connection is not proof of absence.</p>
+<p id="load-status" role="status">Loading the database…</p>
+<div id="workspace" hidden>
+<section aria-labelledby="directory-heading" class="panel directory">
+<h2 id="directory-heading">People directory</h2>
+<label for="query">Search names, aliases, record IDs or Scripture references</label>
+<input type="search" id="query" placeholder="e.g. David, Sarai, Luke 3" autocomplete="off">
+<label for="connection-filter">Connections</label><select id="connection-filter"><option value="all">All records</option><option value="connected">With recorded connections</option><option value="unconnected">Without recorded connections</option></select>
+<p id="result-count" role="status"></p><ul id="results" class="results"></ul>
+<div class="controls"><button id="prev" type="button">Previous</button><span id="page-number"></span><button id="next" type="button">Next</button></div>
+</section>
+<section aria-labelledby="profile-heading" class="panel profile"><h2 id="profile-heading" tabindex="-1">Person profile</h2><div id="profile-body"></div></section>
+<section aria-labelledby="path-heading" class="panel wide"><h2 id="path-heading">Relationship explorer</h2><p>Find a shortest recorded path from the selected person. This may include genealogical, marital or other links; it is not a proof of biological kinship.</p>
+<label for="target">Find a destination by name</label><input id="target" type="search" autocomplete="off"><label for="target-select">Choose the destination record</label><select id="target-select"></select><button id="find-path" type="button">Find recorded path</button><div id="path-output" role="status"></div></section>
+<section aria-labelledby="genealogy-heading" class="panel wide"><h2 id="genealogy-heading">Genealogy accounts</h2><p>Separate ordered research sequences, not certified biological family trees. Matthew and Luke are not merged.</p><label for="genealogy-select">Select an account</label><select id="genealogy-select"></select><div id="genealogy-body"></div></section>
+</div>
+</main><footer>Every name. Every generation. One story. · Faithful Roots 0.1.0 (in development)</footer>
+<script type="module" src="./src/explorer.js"></script>
+</body></html>

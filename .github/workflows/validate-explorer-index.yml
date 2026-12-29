@@ -1,0 +1,24 @@
+name: Validate Explorer Index
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/people/**'
+      - 'data/relationships/**'
+      - 'docs/research/VERIFICATION_PASS3_GENEALOGY_ACCOUNTS.json'
+      - 'app-data/explorer.json'
+      - 'tools/build_explorer_data.py'
+      - '.github/workflows/validate-explorer-index.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Check generated index against repository records
+        run: python tools/build_explorer_data.py --check
