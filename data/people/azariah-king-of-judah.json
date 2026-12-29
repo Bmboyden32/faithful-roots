@@ -1,14 +1,25 @@
 {
   "id": "azariah-king-of-judah",
   "name": "Azariah",
-  "sex": "unknown",
+  "sex": "male",
   "scriptureReferences": [
-    "1 Chronicles 3:12"
+    "1 Chronicles 3:12",
+    "2 Kings 15:1",
+    "2 Kings 15:2",
+    "2 Kings 15:7",
+    "2 Kings 15:32",
+    "2 Chronicles 26:1",
+    "2 Chronicles 26:3",
+    "2 Chronicles 26:23"
   ],
   "sourceIds": [
     "web"
   ],
   "identityCertainty": "unknown",
   "reviewStatus": "in-review",
-  "notes": "Named occurrence is explicit; identity linkage to other records is not resolved. Do not count this as an independently established distinct person."
+  "notes": "Named occurrence is explicit; identity linkage to other records is not resolved. Do not count this as an independently established distinct person. Parallel king accounts support the name Uzziah; the Matthew-specific record uzziah-in-matthew is retained pending a non-destructive genealogy-aware reconciliation.",
+  "aliases": [
+    "Uzziah"
+  ],
+  "disambiguation": "King of Judah, son of Amaziah and father of Jotham; also called Uzziah."
 }
