@@ -1,14 +1,14 @@
 {
   "id": "azarel-ancestor-of-amashsai",
+  "identityCertainty": "unknown",
   "name": "Azarel",
-  "sex": "unknown",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual. Sex classification supported by Nehemiah 11:13 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Nehemiah 11:13"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual."
+  ]
 }

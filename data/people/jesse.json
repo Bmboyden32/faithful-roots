@@ -1,7 +1,8 @@
 {
   "id": "jesse",
+  "identityCertainty": "explicit",
   "name": "Jesse",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Ruth 4:17",
     "Ruth 4:22",
@@ -19,9 +20,9 @@
     "Psalms 72:20",
     "Romans 15:12"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Luke 3:32 (WEB); identity and full record remain under review."
 }

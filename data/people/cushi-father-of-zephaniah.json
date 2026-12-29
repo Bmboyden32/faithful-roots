@@ -1,14 +1,14 @@
 {
   "id": "cushi-father-of-zephaniah",
+  "identityCertainty": "unknown",
   "name": "Cushi",
-  "sex": "unknown",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved. Sex classification supported by Zephaniah 1:1 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Zephaniah 1:1"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+  ]
 }

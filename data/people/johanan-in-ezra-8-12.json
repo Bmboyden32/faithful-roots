@@ -1,14 +1,14 @@
 {
   "id": "johanan-in-ezra-8-12",
+  "identityCertainty": "unknown",
   "name": "Johanan",
-  "sex": "unknown",
+  "notes": "Context-specific named occurrence; cross-passage identity and NKJV verification remain pending. Not a claim of a distinct individual. Sex classification supported by Ezra 8:12 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Ezra 8:12"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Context-specific named occurrence; cross-passage identity and NKJV verification remain pending. Not a claim of a distinct individual."
+  ]
 }

@@ -1,13 +1,14 @@
 {
   "id": "berechiah-father-of-zechariah",
+  "identityCertainty": "explicit",
   "name": "Berechiah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Zechariah 1:1"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Zechariah 1:1 (WEB); identity and full record remain under review."
 }

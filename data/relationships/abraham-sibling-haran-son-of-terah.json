@@ -1,0 +1,15 @@
+{
+  "id": "abraham-sibling-haran-son-of-terah",
+  "fromPersonId": "abraham",
+  "toPersonId": "haran-son-of-terah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 11:26-27"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named as sons of Terah; shared mother is not specified."
+}

@@ -1,13 +1,14 @@
 {
   "id": "hazaiah",
+  "identityCertainty": "explicit",
   "name": "Hazaiah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Nehemiah 11:5"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Nehemiah 11:5 (WEB); identity and full record remain under review."
 }

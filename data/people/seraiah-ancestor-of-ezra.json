@@ -1,13 +1,14 @@
 {
   "id": "seraiah-ancestor-of-ezra",
+  "identityCertainty": "explicit",
   "name": "Seraiah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Ezra 7:1"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Ezra 7:1 (WEB); identity and full record remain under review."
 }

@@ -1,14 +1,15 @@
 {
   "id": "jehu-king-of-israel",
+  "identityCertainty": "explicit",
   "name": "Jehu",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Kings 19:16",
     "2 Kings 9:2"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 1 Kings 19:16 (WEB); identity and full record remain under review."
 }

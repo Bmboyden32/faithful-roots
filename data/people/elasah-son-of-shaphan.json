@@ -1,13 +1,14 @@
 {
   "id": "elasah-son-of-shaphan",
+  "identityCertainty": "explicit",
   "name": "Elasah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 29:3"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Jeremiah 29:3 (WEB); identity and full record remain under review."
 }

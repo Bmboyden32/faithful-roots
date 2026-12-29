@@ -1,16 +1,17 @@
 {
   "id": "abner",
+  "identityCertainty": "explicit",
   "name": "Abner",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Samuel 14:50",
     "1 Chronicles 26:28",
     "1 Kings 2:5",
     "1 Samuel 14:51"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 1 Samuel 14:50 (WEB); identity and full record remain under review."
 }

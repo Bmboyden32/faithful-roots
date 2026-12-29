@@ -1,7 +1,8 @@
 {
   "id": "elijah",
+  "identityCertainty": "explicit",
   "name": "Elijah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Kings 17:1",
     "2 Chronicles 21:12",
@@ -12,9 +13,9 @@
     "Malachi 4:5",
     "Romans 11:2"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by James 5:17 (WEB); identity and full record remain under review."
 }

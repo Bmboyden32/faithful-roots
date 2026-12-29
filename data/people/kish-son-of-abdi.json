@@ -1,14 +1,14 @@
 {
   "id": "kish-son-of-abdi",
+  "identityCertainty": "unknown",
   "name": "Kish",
-  "sex": "unknown",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual. Sex classification supported by 2 Chronicles 29:12 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Chronicles 29:12"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual."
+  ]
 }

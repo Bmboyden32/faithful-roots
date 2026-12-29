@@ -1,14 +1,14 @@
 {
   "id": "amasa-in-2-chronicles-28-12",
+  "identityCertainty": "unknown",
   "name": "Amasa",
-  "sex": "unknown",
+  "notes": "Context-specific named occurrence; cross-passage identity and NKJV verification remain pending. Not a claim of a distinct individual. Sex classification supported by 2 Chronicles 28:12 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Chronicles 28:12"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Context-specific named occurrence; cross-passage identity and NKJV verification remain pending. Not a claim of a distinct individual."
+  ]
 }

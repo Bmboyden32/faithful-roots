@@ -1,14 +1,14 @@
 {
   "id": "eliphelet-son-of-ahasbai",
+  "identityCertainty": "unknown",
   "name": "Eliphelet",
-  "sex": "unknown",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual. Sex classification supported by 2 Samuel 23:34 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Samuel 23:34"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual."
+  ]
 }

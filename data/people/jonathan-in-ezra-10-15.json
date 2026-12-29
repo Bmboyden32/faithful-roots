@@ -1,14 +1,14 @@
 {
   "id": "jonathan-in-ezra-10-15",
+  "identityCertainty": "unknown",
   "name": "Jonathan",
-  "sex": "unknown",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; not a claim of a distinct individual. Sex classification supported by Ezra 10:15 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Ezra 10:15"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; not a claim of a distinct individual."
+  ]
 }

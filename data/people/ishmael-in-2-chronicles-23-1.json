@@ -1,14 +1,14 @@
 {
   "id": "ishmael-in-2-chronicles-23-1",
+  "identityCertainty": "unknown",
   "name": "Ishmael",
-  "sex": "unknown",
+  "notes": "Context-specific named occurrence; cross-passage identity and NKJV verification remain pending. Not a claim of a distinct individual. Sex classification supported by 2 Chronicles 23:1 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Chronicles 23:1"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Context-specific named occurrence; cross-passage identity and NKJV verification remain pending. Not a claim of a distinct individual."
+  ]
 }

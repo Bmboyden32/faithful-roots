@@ -1,14 +1,14 @@
 {
   "id": "hananiah-in-nehemiah-3-30",
+  "identityCertainty": "unknown",
   "name": "Hananiah",
-  "sex": "unknown",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; not a claim of a distinct individual. Sex classification supported by Nehemiah 3:30 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Nehemiah 3:30"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; not a claim of a distinct individual."
+  ]
 }

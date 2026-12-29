@@ -1,14 +1,14 @@
 {
   "id": "jaazaniah-son-of-shaphan",
+  "identityCertainty": "unknown",
   "name": "Jaazaniah",
-  "sex": "unknown",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved. Sex classification supported by Ezekiel 8:11 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Ezekiel 8:11"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+  ]
 }

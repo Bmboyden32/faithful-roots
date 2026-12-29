@@ -1,14 +1,14 @@
 {
   "id": "jeremiah-son-of-habazziniah",
+  "identityCertainty": "unknown",
   "name": "Jeremiah",
-  "sex": "unknown",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved. Sex classification supported by Jeremiah 35:3 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 35:3"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+  ]
 }

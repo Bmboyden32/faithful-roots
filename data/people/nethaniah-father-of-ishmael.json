@@ -1,14 +1,14 @@
 {
   "id": "nethaniah-father-of-ishmael",
+  "identityCertainty": "unknown",
   "name": "Nethaniah",
-  "sex": "unknown",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved. Sex classification supported by Jeremiah 41:1 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 41:1"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+  ]
 }

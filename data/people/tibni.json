@@ -1,13 +1,14 @@
 {
   "id": "tibni",
+  "identityCertainty": "explicit",
   "name": "Tibni",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Kings 16:21"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 1 Kings 16:21 (WEB); identity and full record remain under review."
 }

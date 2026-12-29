@@ -1,16 +1,16 @@
 {
   "id": "elkanah-father-of-samuel",
+  "identityCertainty": "unknown",
   "name": "Elkanah",
-  "sex": "unknown",
+  "notes": "Named occurrence is explicit; identity linkage to other records is not resolved. Do not count this as an independently established distinct person. Sex classification supported by 1 Samuel 1:1 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Samuel 1:1",
     "1 Samuel 1:19",
     "1 Samuel 1:20"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Named occurrence is explicit; identity linkage to other records is not resolved. Do not count this as an independently established distinct person."
+  ]
 }

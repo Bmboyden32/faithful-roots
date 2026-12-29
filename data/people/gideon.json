@@ -1,19 +1,20 @@
 {
+  "aliases": [
+    "Jerub-Baal"
+  ],
   "id": "gideon",
+  "identityCertainty": "explicit",
   "name": "Gideon",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Judges 6:11",
     "Judges 6:32",
     "Judges 8:30",
     "Hebrews 11:32"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review",
-  "aliases": [
-    "Jerub-Baal"
-  ]
+  "notes": "Sex classification supported by Judges 8:30 (WEB); identity and full record remain under review."
 }

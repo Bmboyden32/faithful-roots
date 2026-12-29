@@ -1,14 +1,14 @@
 {
   "id": "hashabiah-in-1-chronicles-27-17",
+  "identityCertainty": "unknown",
   "name": "Hashabiah",
-  "sex": "unknown",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; not a claim of a distinct individual. Sex classification supported by 1 Chronicles 27:17 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 27:17"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; not a claim of a distinct individual."
+  ]
 }

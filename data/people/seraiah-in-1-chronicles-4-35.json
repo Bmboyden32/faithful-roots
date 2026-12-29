@@ -1,14 +1,14 @@
 {
   "id": "seraiah-in-1-chronicles-4-35",
+  "identityCertainty": "unknown",
   "name": "Seraiah",
-  "sex": "unknown",
+  "notes": "Context-specific named occurrence; cross-passage identity and NKJV verification remain pending. Not a claim of a distinct individual. Sex classification supported by 1 Chronicles 4:35 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 4:35"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Context-specific named occurrence; cross-passage identity and NKJV verification remain pending. Not a claim of a distinct individual."
+  ]
 }

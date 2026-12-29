@@ -1,16 +1,17 @@
 {
   "id": "jonah",
+  "identityCertainty": "explicit",
   "name": "Jonah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Kings 14:25",
     "Jonah 1:1",
     "Luke 11:29",
     "Matthew 12:39"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Jonah 1:1 (WEB); identity and full record remain under review."
 }

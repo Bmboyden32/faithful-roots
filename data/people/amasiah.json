@@ -1,13 +1,14 @@
 {
   "id": "amasiah",
+  "identityCertainty": "explicit",
   "name": "Amasiah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Chronicles 17:16"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 2 Chronicles 17:16 (WEB); identity and full record remain under review."
 }

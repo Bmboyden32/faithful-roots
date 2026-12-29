@@ -1,14 +1,15 @@
 {
   "id": "mordecai-of-esther",
+  "identityCertainty": "explicit",
   "name": "Mordecai",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Esther 2:5",
     "Esther 2:7"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Esther 2:5 (WEB); identity and full record remain under review."
 }

@@ -1,14 +1,15 @@
 {
   "id": "hanamel",
+  "identityCertainty": "explicit",
   "name": "Hanamel",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 32:7",
     "Jeremiah 32:12"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Jeremiah 32:7 (WEB); identity and full record remain under review."
 }

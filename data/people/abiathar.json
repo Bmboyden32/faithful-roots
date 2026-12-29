@@ -1,7 +1,8 @@
 {
   "id": "abiathar",
+  "identityCertainty": "explicit",
   "name": "Abiathar",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Samuel 22:20",
     "1 Chronicles 15:11",
@@ -9,9 +10,9 @@
     "1 Samuel 22:21",
     "Mark 2:26"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 1 Samuel 22:20 (WEB); identity and full record remain under review."
 }

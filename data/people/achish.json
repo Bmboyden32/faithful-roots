@@ -1,14 +1,15 @@
 {
   "id": "achish",
+  "identityCertainty": "explicit",
   "name": "Achish",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Samuel 21:10",
     "1 Samuel 27:2"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 1 Samuel 27:2 (WEB); identity and full record remain under review."
 }

@@ -1,14 +1,14 @@
 {
   "id": "gedaliah-son-of-pashhur",
+  "identityCertainty": "unknown",
   "name": "Gedaliah",
-  "sex": "unknown",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved. Sex classification supported by Jeremiah 38:1 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 38:1"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+  ]
 }

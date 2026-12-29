@@ -1,16 +1,18 @@
 {
   "id": "elisha",
+  "identityCertainty": "explicit",
   "name": "Elisha",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Kings 19:16",
     "1 Kings 19:17",
     "2 Kings 2:1",
-    "Luke 4:27"
+    "Luke 4:27",
+    "2 Kings 4:9"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 2 Kings 4:9 (WEB); identity and full record remain under review."
 }

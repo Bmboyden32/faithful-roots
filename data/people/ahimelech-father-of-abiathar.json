@@ -1,13 +1,14 @@
 {
   "id": "ahimelech-father-of-abiathar",
+  "identityCertainty": "explicit",
   "name": "Ahimelech",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Samuel 22:20"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 1 Samuel 22:20 (WEB); identity and full record remain under review."
 }

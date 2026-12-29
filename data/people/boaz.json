@@ -1,7 +1,8 @@
 {
   "id": "boaz",
+  "identityCertainty": "explicit",
   "name": "Boaz",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Ruth 2:1",
     "Ruth 4:13",
@@ -10,9 +11,9 @@
     "Luke 3:32",
     "1 Chronicles 2:11"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Luke 3:32 (WEB); identity and full record remain under review."
 }

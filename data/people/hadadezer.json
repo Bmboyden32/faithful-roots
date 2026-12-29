@@ -1,13 +1,14 @@
 {
   "id": "hadadezer",
+  "identityCertainty": "explicit",
   "name": "Hadadezer",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Samuel 8:3"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 2 Samuel 8:3 (WEB); identity and full record remain under review."
 }

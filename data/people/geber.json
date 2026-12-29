@@ -1,13 +1,14 @@
 {
   "id": "geber",
+  "identityCertainty": "explicit",
   "name": "Geber",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Kings 4:19"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 1 Kings 4:19 (WEB); identity and full record remain under review."
 }

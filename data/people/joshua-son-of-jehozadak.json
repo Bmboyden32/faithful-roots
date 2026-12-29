@@ -1,16 +1,16 @@
 {
   "id": "joshua-son-of-jehozadak",
+  "identityCertainty": "unknown",
   "name": "Joshua",
-  "sex": "unknown",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved. Sex classification supported by Haggai 1:1 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Haggai 1:1",
     "Zechariah 6:11",
     "Zechariah 3:1"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+  ]
 }

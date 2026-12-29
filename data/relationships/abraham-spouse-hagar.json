@@ -1,14 +1,15 @@
 {
-  "id": "abraham-spouse-hagar",
+  "certainty": "explicit",
   "fromPersonId": "abraham",
-  "toPersonId": "hagar",
-  "type": "spouse",
+  "id": "abraham-spouse-hagar",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 16:3"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "hagar",
+  "type": "spouse",
+  "notes": "Genesis 16:3 describes Hagar, Sarai’s servant, being given to Abram as a wife."
 }

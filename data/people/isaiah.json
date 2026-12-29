@@ -1,7 +1,8 @@
 {
   "id": "isaiah",
+  "identityCertainty": "explicit",
   "name": "Isaiah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Kings 19:2",
     "Isaiah 7:3",
@@ -14,9 +15,9 @@
     "Matthew 3:3",
     "Romans 9:27"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Isaiah 1:1 (WEB); identity and full record remain under review."
 }

@@ -1,14 +1,14 @@
 {
   "id": "ebed-in-ezra-8-6",
+  "identityCertainty": "unknown",
   "name": "Ebed",
-  "sex": "unknown",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; not a claim of a distinct individual. Sex classification supported by Ezra 8:6 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Ezra 8:6"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; not a claim of a distinct individual."
+  ]
 }

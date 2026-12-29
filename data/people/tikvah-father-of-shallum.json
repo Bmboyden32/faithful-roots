@@ -1,13 +1,14 @@
 {
   "id": "tikvah-father-of-shallum",
+  "identityCertainty": "explicit",
   "name": "Tikvah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Kings 22:14"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 2 Kings 22:14 (WEB); identity and full record remain under review."
 }

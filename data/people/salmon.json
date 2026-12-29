@@ -1,7 +1,9 @@
 {
   "id": "salmon",
+  "identityCertainty": "unknown",
   "name": "Salmon",
-  "sex": "unknown",
+  "notes": "Named occurrence is explicit; identity linkage to other records is not resolved. Do not count this as an independently established distinct person. Sex classification supported by Luke 3:32 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Ruth 4:20",
     "Ruth 4:21",
@@ -9,10 +11,8 @@
     "Matthew 1:5",
     "Luke 3:32"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Named occurrence is explicit; identity linkage to other records is not resolved. Do not count this as an independently established distinct person."
+  ]
 }

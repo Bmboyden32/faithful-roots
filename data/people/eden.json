@@ -1,14 +1,14 @@
 {
   "id": "eden",
+  "identityCertainty": "unknown",
   "name": "Eden",
-  "sex": "unknown",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending. Sex classification supported by 2 Chronicles 29:12 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Chronicles 29:12"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+  ]
 }

@@ -1,7 +1,8 @@
 {
   "id": "ahikam",
+  "identityCertainty": "explicit",
   "name": "Ahikam",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Kings 22:12",
     "Jeremiah 40:9",
@@ -9,9 +10,9 @@
     "2 Kings 22:14",
     "Jeremiah 26:24"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 2 Chronicles 34:20 (WEB); identity and full record remain under review."
 }

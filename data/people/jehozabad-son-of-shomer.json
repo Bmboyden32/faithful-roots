@@ -1,13 +1,14 @@
 {
   "id": "jehozabad-son-of-shomer",
+  "identityCertainty": "explicit",
   "name": "Jehozabad",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Kings 12:21"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 2 Kings 12:21 (WEB); identity and full record remain under review."
 }

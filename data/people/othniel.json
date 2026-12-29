@@ -1,13 +1,14 @@
 {
   "id": "othniel",
+  "identityCertainty": "explicit",
   "name": "Othniel",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Joshua 15:17"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Joshua 15:17 (WEB); identity and full record remain under review."
 }

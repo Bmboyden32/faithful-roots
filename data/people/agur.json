@@ -1,13 +1,14 @@
 {
   "id": "agur",
+  "identityCertainty": "explicit",
   "name": "Agur",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Proverbs 30:1"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Proverbs 30:1 (WEB); identity and full record remain under review."
 }

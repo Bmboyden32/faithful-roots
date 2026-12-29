@@ -1,14 +1,14 @@
 {
   "id": "imri",
+  "identityCertainty": "unknown",
   "name": "Imri",
-  "sex": "unknown",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity reconciliation and NKJV verification remain pending. Sex classification supported by 1 Chronicles 9:4 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 9:4"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity reconciliation and NKJV verification remain pending."
+  ]
 }

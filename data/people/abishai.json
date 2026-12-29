@@ -1,16 +1,17 @@
 {
   "id": "abishai",
+  "identityCertainty": "explicit",
   "name": "Abishai",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Samuel 26:6",
     "1 Chronicles 2:16",
     "1 Samuel 26:7",
     "2 Samuel 2:18"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 1 Chronicles 2:16 (WEB); identity and full record remain under review."
 }

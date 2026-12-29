@@ -1,13 +1,14 @@
 {
   "id": "bohan",
+  "identityCertainty": "explicit",
   "name": "Bohan",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Joshua 15:6"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Joshua 15:6 (WEB); identity and full record remain under review."
 }

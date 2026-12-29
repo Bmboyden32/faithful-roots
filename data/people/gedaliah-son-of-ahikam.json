@@ -1,15 +1,15 @@
 {
   "id": "gedaliah-son-of-ahikam",
+  "identityCertainty": "unknown",
   "name": "Gedaliah",
-  "sex": "unknown",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved. Sex classification supported by Jeremiah 40:14 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 40:9",
     "Jeremiah 40:14"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+  ]
 }

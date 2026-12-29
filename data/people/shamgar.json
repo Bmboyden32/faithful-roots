@@ -1,13 +1,14 @@
 {
   "id": "shamgar",
+  "identityCertainty": "explicit",
   "name": "Shamgar",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Judges 3:31"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Judges 3:31 (WEB); identity and full record remain under review."
 }

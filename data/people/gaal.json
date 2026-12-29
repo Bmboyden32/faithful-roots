@@ -1,13 +1,14 @@
 {
   "id": "gaal",
+  "identityCertainty": "explicit",
   "name": "Gaal",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Judges 9:26"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Judges 9:26 (WEB); identity and full record remain under review."
 }

@@ -1,13 +1,14 @@
 {
   "id": "micaiah-son-of-imlah",
+  "identityCertainty": "explicit",
   "name": "Micaiah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Kings 22:8"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 1 Kings 22:8 (WEB); identity and full record remain under review."
 }

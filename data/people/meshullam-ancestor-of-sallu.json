@@ -1,14 +1,14 @@
 {
   "id": "meshullam-ancestor-of-sallu",
+  "identityCertainty": "unknown",
   "name": "Meshullam",
-  "sex": "unknown",
+  "notes": "Named occurrence is explicit; identity linkage to other records is not resolved. Do not count this as an independently established distinct person. Sex classification supported by Nehemiah 11:7 (WEB); identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Nehemiah 11:7"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Named occurrence is explicit; identity linkage to other records is not resolved. Do not count this as an independently established distinct person."
+  ]
 }

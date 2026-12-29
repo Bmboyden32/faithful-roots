@@ -1,13 +1,14 @@
 {
   "id": "pelatiah-son-of-benaiah",
+  "identityCertainty": "explicit",
   "name": "Pelatiah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Ezekiel 11:1"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Ezekiel 11:1 (WEB); identity and full record remain under review."
 }

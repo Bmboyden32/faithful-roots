@@ -1,14 +1,15 @@
 {
   "id": "nathan-son-of-david",
+  "identityCertainty": "explicit",
   "name": "Nathan",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Samuel 5:14",
     "Luke 3:31"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Luke 3:31 (WEB); identity and full record remain under review."
 }

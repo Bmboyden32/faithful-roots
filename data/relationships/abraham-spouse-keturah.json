@@ -1,14 +1,16 @@
 {
-  "id": "abraham-spouse-keturah",
+  "certainty": "explicit",
   "fromPersonId": "abraham",
-  "toPersonId": "keturah",
-  "type": "spouse",
+  "id": "abraham-spouse-keturah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
-    "Genesis 25:1"
+    "Genesis 25:1",
+    "1 Chronicles 1:32"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "keturah",
+  "type": "spouse",
+  "notes": "Genesis 25:1 calls Keturah a wife; 1 Chronicles 1:32 calls her Abraham’s concubine. Preserve both descriptions."
 }

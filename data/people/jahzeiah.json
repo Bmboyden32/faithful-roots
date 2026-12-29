@@ -1,13 +1,14 @@
 {
   "id": "jahzeiah",
+  "identityCertainty": "explicit",
   "name": "Jahzeiah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Ezra 10:15"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Ezra 10:15 (WEB); identity and full record remain under review."
 }

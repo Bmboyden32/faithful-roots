@@ -1,13 +1,14 @@
 {
   "id": "delaiah-son-of-shemaiah",
+  "identityCertainty": "explicit",
   "name": "Delaiah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 36:12"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Jeremiah 36:12 (WEB); identity and full record remain under review."
 }

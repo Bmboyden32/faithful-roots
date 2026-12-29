@@ -1,7 +1,8 @@
 {
   "id": "obed-son-of-boaz",
+  "identityCertainty": "explicit",
   "name": "Obed",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Ruth 4:17",
     "Ruth 4:21",
@@ -9,9 +10,9 @@
     "Matthew 1:5",
     "Luke 3:32"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Luke 3:32 (WEB); identity and full record remain under review."
 }

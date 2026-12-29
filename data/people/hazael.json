@@ -1,17 +1,19 @@
 {
   "id": "hazael",
+  "identityCertainty": "explicit",
   "name": "Hazael",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Kings 19:15",
     "1 Kings 19:17",
     "2 Chronicles 22:5",
     "2 Kings 8:8",
-    "Amos 1:4"
+    "Amos 1:4",
+    "2 Kings 8:13"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 2 Kings 8:13 (WEB); identity and full record remain under review."
 }

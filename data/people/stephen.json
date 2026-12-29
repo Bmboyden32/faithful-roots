@@ -1,14 +1,15 @@
 {
   "id": "stephen",
+  "identityCertainty": "explicit",
   "name": "Stephen",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Acts 6:5",
     "Acts 6:8"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Acts 6:5 (WEB); identity and full record remain under review."
 }

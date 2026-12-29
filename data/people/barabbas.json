@@ -1,7 +1,8 @@
 {
   "id": "barabbas",
+  "identityCertainty": "explicit",
   "name": "Barabbas",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Matthew 27:16",
     "John 18:40",
@@ -9,9 +10,9 @@
     "Mark 15:7",
     "Matthew 27:17"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by John 18:40 (WEB); identity and full record remain under review."
 }

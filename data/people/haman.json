@@ -1,15 +1,16 @@
 {
   "id": "haman",
+  "identityCertainty": "explicit",
   "name": "Haman",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Esther 3:1",
     "Esther 5:10",
     "Esther 9:10"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Esther 3:1 (WEB); identity and full record remain under review."
 }

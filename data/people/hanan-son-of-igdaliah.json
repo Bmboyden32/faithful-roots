@@ -1,13 +1,14 @@
 {
   "id": "hanan-son-of-igdaliah",
+  "identityCertainty": "explicit",
   "name": "Hanan",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 35:4"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Jeremiah 35:4 (WEB); identity and full record remain under review."
 }

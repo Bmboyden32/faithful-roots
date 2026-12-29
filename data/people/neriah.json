@@ -1,14 +1,15 @@
 {
   "id": "neriah",
+  "identityCertainty": "explicit",
   "name": "Neriah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 32:12",
     "Jeremiah 51:59"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Jeremiah 32:12 (WEB); identity and full record remain under review."
 }

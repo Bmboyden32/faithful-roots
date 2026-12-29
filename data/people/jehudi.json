@@ -1,13 +1,14 @@
 {
   "id": "jehudi",
+  "identityCertainty": "explicit",
   "name": "Jehudi",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 36:14"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Jeremiah 36:14 (WEB); identity and full record remain under review."
 }

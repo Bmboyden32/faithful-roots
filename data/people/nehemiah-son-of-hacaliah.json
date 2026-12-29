@@ -1,13 +1,14 @@
 {
   "id": "nehemiah-son-of-hacaliah",
+  "identityCertainty": "explicit",
   "name": "Nehemiah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Nehemiah 1:1"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Nehemiah 1:1 (WEB); identity and full record remain under review."
 }

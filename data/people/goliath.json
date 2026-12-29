@@ -1,15 +1,16 @@
 {
   "id": "goliath",
+  "identityCertainty": "explicit",
   "name": "Goliath",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Samuel 17:4",
     "1 Chronicles 20:5",
     "1 Samuel 17:23"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 1 Samuel 17:23 (WEB); identity and full record remain under review."
 }

@@ -1,14 +1,15 @@
 {
   "id": "adriel",
+  "identityCertainty": "explicit",
   "name": "Adriel",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Samuel 18:19",
     "2 Samuel 21:8"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 2 Samuel 21:8 (WEB); identity and full record remain under review."
 }

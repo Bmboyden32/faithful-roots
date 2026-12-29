@@ -1,14 +1,15 @@
 {
   "id": "adonijah-son-of-david",
+  "identityCertainty": "explicit",
   "name": "Adonijah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Samuel 3:4",
     "1 Chronicles 3:2"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by 1 Chronicles 3:2 (WEB); identity and full record remain under review."
 }

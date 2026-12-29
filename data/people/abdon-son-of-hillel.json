@@ -1,13 +1,14 @@
 {
   "id": "abdon-son-of-hillel",
+  "identityCertainty": "explicit",
   "name": "Abdon",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Judges 12:13"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Sex classification supported by Judges 12:13 (WEB); identity and full record remain under review."
 }
