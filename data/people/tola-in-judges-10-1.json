@@ -1,0 +1,14 @@
+{
+  "id": "tola-in-judges-10-1",
+  "name": "Tola",
+  "sex": "unknown",
+  "scriptureReferences": [
+    "Judges 10:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "unknown",
+  "reviewStatus": "in-review",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; not a claim of a distinct individual."
+}

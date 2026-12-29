@@ -1,0 +1,15 @@
+{
+  "id": "imri-in-nehemiah-3-2-parent-unspecified-zaccur-in-nehemiah-3-2",
+  "fromPersonId": "imri-in-nehemiah-3-2",
+  "toPersonId": "zaccur-in-nehemiah-3-2",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

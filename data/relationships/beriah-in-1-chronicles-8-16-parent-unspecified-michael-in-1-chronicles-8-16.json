@@ -1,0 +1,15 @@
+{
+  "id": "beriah-in-1-chronicles-8-16-parent-unspecified-michael-in-1-chronicles-8-16",
+  "fromPersonId": "beriah-in-1-chronicles-8-16",
+  "toPersonId": "michael-in-1-chronicles-8-16",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 8:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

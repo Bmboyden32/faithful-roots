@@ -1,0 +1,15 @@
+{
+  "id": "ishmael-in-2-chronicles-19-11-parent-unspecified-zebadiah-in-2-chronicles-19-11",
+  "fromPersonId": "ishmael-in-2-chronicles-19-11",
+  "toPersonId": "zebadiah-in-2-chronicles-19-11",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Chronicles 19:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

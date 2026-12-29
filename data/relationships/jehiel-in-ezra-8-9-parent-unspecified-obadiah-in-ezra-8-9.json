@@ -1,0 +1,15 @@
+{
+  "id": "jehiel-in-ezra-8-9-parent-unspecified-obadiah-in-ezra-8-9",
+  "fromPersonId": "jehiel-in-ezra-8-9",
+  "toPersonId": "obadiah-in-ezra-8-9",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Ezra 8:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

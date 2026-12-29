@@ -1,0 +1,15 @@
+{
+  "id": "ishi-in-1-chronicles-4-42-parent-unspecified-rephaiah-in-1-chronicles-4-42",
+  "fromPersonId": "ishi-in-1-chronicles-4-42",
+  "toPersonId": "rephaiah-in-1-chronicles-4-42",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:42"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

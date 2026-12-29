@@ -1,0 +1,15 @@
+{
+  "id": "nathan-in-2-samuel-23-36-parent-unspecified-igal-in-2-samuel-23-36",
+  "fromPersonId": "nathan-in-2-samuel-23-36",
+  "toPersonId": "igal-in-2-samuel-23-36",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Samuel 23:36"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

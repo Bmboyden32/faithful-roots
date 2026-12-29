@@ -1,0 +1,15 @@
+{
+  "id": "jonathan-in-ezra-8-6-parent-unspecified-ebed-in-ezra-8-6",
+  "fromPersonId": "jonathan-in-ezra-8-6",
+  "toPersonId": "ebed-in-ezra-8-6",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Ezra 8:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

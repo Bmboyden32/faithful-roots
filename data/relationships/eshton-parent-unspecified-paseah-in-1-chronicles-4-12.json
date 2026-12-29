@@ -1,0 +1,15 @@
+{
+  "id": "eshton-parent-unspecified-paseah-in-1-chronicles-4-12",
+  "fromPersonId": "eshton",
+  "toPersonId": "paseah-in-1-chronicles-4-12",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 4:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

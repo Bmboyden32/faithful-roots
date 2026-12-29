@@ -1,0 +1,15 @@
+{
+  "id": "zichri-in-nehemiah-11-9-parent-unspecified-joel-in-nehemiah-11-9",
+  "fromPersonId": "zichri-in-nehemiah-11-9",
+  "toPersonId": "joel-in-nehemiah-11-9",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 11:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "dodo-in-judges-10-1-genealogical-predecessor-puah-in-judges-10-1",
+  "fromPersonId": "dodo-in-judges-10-1",
+  "toPersonId": "puah-in-judges-10-1",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Judges 10:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named genealogical sequence; immediate biological parentage is not asserted."
+}

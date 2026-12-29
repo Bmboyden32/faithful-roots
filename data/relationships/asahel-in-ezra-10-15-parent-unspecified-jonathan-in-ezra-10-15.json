@@ -1,0 +1,15 @@
+{
+  "id": "asahel-in-ezra-10-15-parent-unspecified-jonathan-in-ezra-10-15",
+  "fromPersonId": "asahel-in-ezra-10-15",
+  "toPersonId": "jonathan-in-ezra-10-15",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Ezra 10:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

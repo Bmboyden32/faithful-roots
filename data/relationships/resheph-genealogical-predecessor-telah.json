@@ -1,0 +1,15 @@
+{
+  "id": "resheph-genealogical-predecessor-telah",
+  "fromPersonId": "resheph",
+  "toPersonId": "telah",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 7:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Adjacent named entries in genealogical sequence, not proof of immediate biological parentage."
+}

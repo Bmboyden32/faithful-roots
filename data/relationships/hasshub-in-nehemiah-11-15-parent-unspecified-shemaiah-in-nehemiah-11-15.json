@@ -1,0 +1,15 @@
+{
+  "id": "hasshub-in-nehemiah-11-15-parent-unspecified-shemaiah-in-nehemiah-11-15",
+  "fromPersonId": "hasshub-in-nehemiah-11-15",
+  "toPersonId": "shemaiah-in-nehemiah-11-15",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 11:15"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

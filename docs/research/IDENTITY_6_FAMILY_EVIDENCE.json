@@ -1,0 +1,601 @@
+{
+  "scope": "Identity 6: additional WEB family evidence and unconnected-person review queue",
+  "provenance": "Reconstructed from prior import ZIPs including Identity 5, not a fresh GitHub checkout. STEP Bible TIPNR, Tyndale House, CC BY, https://github.com/STEPBible/STEPBible-Data; candidate discovery only. WEB research index used for textual review.",
+  "before": {
+    "people": 1926,
+    "relationships": 1261,
+    "books": 66,
+    "referenceOccurrencesChecked": 4030,
+    "unconnectedPeople": 539,
+    "personReviewStatuses": {
+      "in-review": 1926
+    }
+  },
+  "after": {
+    "people": 2001,
+    "relationships": 1313,
+    "books": 66,
+    "referenceOccurrencesChecked": 4157,
+    "unconnectedPeople": 537,
+    "personReviewStatuses": {
+      "in-review": 2001
+    }
+  },
+  "findingCounts": {
+    "shared_name_or_alias": 272
+  },
+  "newPeople": 75,
+  "newRelationships": 52,
+  "previouslyUnconnectedNowLinked": 2,
+  "schemaValidation": "All reconstructed person and relationship records pass supplied JSON schemas. Other schemas not run.",
+  "decisions": [
+    {
+      "relationshipId": "abihail-in-2-chronicles-11-18-parent-unspecified-mahalath-in-2-chronicles-11-18",
+      "reference": [
+        "2 Chronicles 11:18"
+      ],
+      "stepCandidateIds": [
+        "Abihail@2Ch.11.18",
+        "Mahalath@2Ch.11.18"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "jerimoth-in-2-chronicles-11-18-parent-unspecified-mahalath-in-2-chronicles-11-18",
+      "reference": [
+        "2 Chronicles 11:18"
+      ],
+      "stepCandidateIds": [
+        "Jerimoth@2Ch.11.18",
+        "Mahalath@2Ch.11.18"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "oded-in-2-chronicles-15-1-parent-unspecified-azariah-in-2-chronicles-15-1",
+      "reference": [
+        "2 Chronicles 15:1"
+      ],
+      "stepCandidateIds": [
+        "Oded@2Ch.15.1-",
+        "Azariah@2Ch.15.1"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "ishmael-in-2-chronicles-19-11-parent-unspecified-zebadiah-in-2-chronicles-19-11",
+      "reference": [
+        "2 Chronicles 19:11"
+      ],
+      "stepCandidateIds": [
+        "Ishmael@2Ch.19.11",
+        "Zebadiah@2Ch.19.11"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "benaiah-in-2-chronicles-20-14-genealogical-predecessor-zechariah-in-2-chronicles-20-14",
+      "reference": [
+        "2 Chronicles 20:14"
+      ],
+      "stepCandidateIds": [
+        "Benaiah@2Ch.20.14",
+        "Zechariah@2Ch.20.14"
+      ],
+      "reviewNote": "Named genealogical sequence; immediate biological parentage is not asserted."
+    },
+    {
+      "relationshipId": "jeiel-in-2-chronicles-20-14-genealogical-predecessor-benaiah-in-2-chronicles-20-14",
+      "reference": [
+        "2 Chronicles 20:14"
+      ],
+      "stepCandidateIds": [
+        "Jeiel@2Ch.20.14",
+        "Benaiah@2Ch.20.14"
+      ],
+      "reviewNote": "Named genealogical sequence; immediate biological parentage is not asserted."
+    },
+    {
+      "relationshipId": "mattaniah-in-2-chronicles-20-14-genealogical-predecessor-jeiel-in-2-chronicles-20-14",
+      "reference": [
+        "2 Chronicles 20:14"
+      ],
+      "stepCandidateIds": [
+        "Mattaniah@2Ch.20.14",
+        "Jeiel@2Ch.20.14"
+      ],
+      "reviewNote": "Named genealogical sequence; immediate biological parentage is not asserted."
+    },
+    {
+      "relationshipId": "zechariah-in-2-chronicles-20-14-genealogical-predecessor-jahaziel-in-2-chronicles-20-14",
+      "reference": [
+        "2 Chronicles 20:14"
+      ],
+      "stepCandidateIds": [
+        "Zechariah@2Ch.20.14",
+        "Jahaziel@2Ch.20.14"
+      ],
+      "reviewNote": "Named genealogical sequence; immediate biological parentage is not asserted."
+    },
+    {
+      "relationshipId": "adaiah-in-2-chronicles-23-1-parent-unspecified-maaseiah-in-2-chronicles-23-1",
+      "reference": [
+        "2 Chronicles 23:1"
+      ],
+      "stepCandidateIds": [
+        "Adaiah@2Ch.23.1",
+        "Maaseiah@2Ch.23.1"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "dodo-in-judges-10-1-genealogical-predecessor-puah-in-judges-10-1",
+      "reference": [
+        "Judges 10:1"
+      ],
+      "stepCandidateIds": [
+        "Dodo@Jdg.10.1",
+        "Puah@Jdg.10.1"
+      ],
+      "reviewNote": "Named genealogical sequence; immediate biological parentage is not asserted."
+    },
+    {
+      "relationshipId": "puah-in-judges-10-1-genealogical-predecessor-tola-in-judges-10-1",
+      "reference": [
+        "Judges 10:1"
+      ],
+      "stepCandidateIds": [
+        "Puah@Jdg.10.1",
+        "Tola@Jdg.10.1"
+      ],
+      "reviewNote": "Named genealogical sequence; immediate biological parentage is not asserted."
+    },
+    {
+      "relationshipId": "asahel-in-ezra-10-15-parent-unspecified-jonathan-in-ezra-10-15",
+      "reference": [
+        "Ezra 10:15"
+      ],
+      "stepCandidateIds": [
+        "Asahel@Ezr.10.15",
+        "Jonathan@Ezr.10.15"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "binnui-in-ezra-8-33-parent-unspecified-noadiah-in-ezra-8-33",
+      "reference": [
+        "Ezra 8:33"
+      ],
+      "stepCandidateIds": [
+        "Binnui@Ezr.8.33",
+        "Noadiah@Ezr.8.33"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "jonathan-in-ezra-8-6-parent-unspecified-ebed-in-ezra-8-6",
+      "reference": [
+        "Ezra 8:6"
+      ],
+      "stepCandidateIds": [
+        "Jonathan@Ezr.8.6",
+        "Ebed@Ezr.8.6"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "athaliah-in-ezra-8-7-parent-unspecified-jeshaiah-in-ezra-8-7",
+      "reference": [
+        "Ezra 8:7"
+      ],
+      "stepCandidateIds": [
+        "Athaliah@Ezr.8.7",
+        "Jeshaiah@Ezr.8.7"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "michael-in-ezra-8-8-parent-unspecified-zebadiah-in-ezra-8-8",
+      "reference": [
+        "Ezra 8:8"
+      ],
+      "stepCandidateIds": [
+        "Michael@Ezr.8.8",
+        "Zebadiah@Ezr.8.8"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "jehiel-in-ezra-8-9-parent-unspecified-obadiah-in-ezra-8-9",
+      "reference": [
+        "Ezra 8:9"
+      ],
+      "stepCandidateIds": [
+        "Jehiel@Ezr.8.9",
+        "Obadiah@Ezr.8.9"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "nathan-in-2-samuel-23-36-parent-unspecified-igal-in-2-samuel-23-36",
+      "reference": [
+        "2 Samuel 23:36"
+      ],
+      "stepCandidateIds": [
+        "Nathan@2Sa.23.36-1Ch",
+        "Igal@2Sa.23.36"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "maacah-in-1-chronicles-11-43-parent-unspecified-hanan-in-1-chronicles-11-43",
+      "reference": [
+        "1 Chronicles 11:43"
+      ],
+      "stepCandidateIds": [
+        "Maacah@1Ch.11.43",
+        "Hanan@1Ch.11.43"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "jeroham-in-1-chronicles-12-7-parent-unspecified-zebadiah-in-1-chronicles-12-7",
+      "reference": [
+        "1 Chronicles 12:7"
+      ],
+      "stepCandidateIds": [
+        "Jeroham@1Ch.12.7",
+        "Zebadiah@1Ch.12.7"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "maacah-in-1-chronicles-27-16-parent-unspecified-shephatiah-in-1-chronicles-27-16",
+      "reference": [
+        "1 Chronicles 27:16"
+      ],
+      "stepCandidateIds": [
+        "Maacah@1Ch.27.16",
+        "Shephatiah@1Ch.27.16"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "zichri-in-1-chronicles-27-16-parent-unspecified-eliezer-in-1-chronicles-27-16",
+      "reference": [
+        "1 Chronicles 27:16"
+      ],
+      "stepCandidateIds": [
+        "Zichri@1Ch.27.16",
+        "Eliezer@1Ch.27.16"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "kemuel-in-1-chronicles-27-17-parent-unspecified-hashabiah-in-1-chronicles-27-17",
+      "reference": [
+        "1 Chronicles 27:17"
+      ],
+      "stepCandidateIds": [
+        "Kemuel@1Ch.27.17",
+        "Hashabiah@1Ch.27.17"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "pedaiah-in-1-chronicles-27-20-parent-unspecified-joel-in-1-chronicles-27-20",
+      "reference": [
+        "1 Chronicles 27:20"
+      ],
+      "stepCandidateIds": [
+        "Pedaiah@1Ch.27.20",
+        "Joel@1Ch.27.20"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "uzziah-in-1-chronicles-27-25-parent-unspecified-jonathan-in-1-chronicles-27-25",
+      "reference": [
+        "1 Chronicles 27:25"
+      ],
+      "stepCandidateIds": [
+        "Uzziah@1Ch.27.25",
+        "Jonathan@1Ch.27.25"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "ethan-in-1-chronicles-2-8-parent-unspecified-azariah-in-1-chronicles-2-8",
+      "reference": [
+        "1 Chronicles 2:8"
+      ],
+      "stepCandidateIds": [
+        "Ethan@1Ch.2.6-",
+        "Azariah@1Ch.2.8"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "eshton-parent-unspecified-paseah-in-1-chronicles-4-12",
+      "reference": [
+        "1 Chronicles 4:12"
+      ],
+      "stepCandidateIds": [
+        "Eshton@1Ch.4.11-",
+        "Paseah@1Ch.4.12"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "eshton-parent-unspecified-tehinnah-in-1-chronicles-4-12",
+      "reference": [
+        "1 Chronicles 4:12"
+      ],
+      "stepCandidateIds": [
+        "Eshton@1Ch.4.11-",
+        "Tehinnah@1Ch.4.12"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "ishi-in-1-chronicles-4-42-parent-unspecified-neariah-in-1-chronicles-4-42",
+      "reference": [
+        "1 Chronicles 4:42"
+      ],
+      "stepCandidateIds": [
+        "Ishi@1Ch.4.42",
+        "Neariah@1Ch.4.42"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "ishi-in-1-chronicles-4-42-parent-unspecified-pelatiah-in-1-chronicles-4-42",
+      "reference": [
+        "1 Chronicles 4:42"
+      ],
+      "stepCandidateIds": [
+        "Ishi@1Ch.4.42",
+        "Pelatiah@1Ch.4.42"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "ishi-in-1-chronicles-4-42-parent-unspecified-rephaiah-in-1-chronicles-4-42",
+      "reference": [
+        "1 Chronicles 4:42"
+      ],
+      "stepCandidateIds": [
+        "Ishi@1Ch.4.42",
+        "Rephaiah@1Ch.4.42"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "ishi-in-1-chronicles-4-42-parent-unspecified-uzziel-in-1-chronicles-4-42",
+      "reference": [
+        "1 Chronicles 4:42"
+      ],
+      "stepCandidateIds": [
+        "Ishi@1Ch.4.42",
+        "Uzziel@1Ch.4.42"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "michael-in-1-chronicles-5-14-genealogical-predecessor-gilead-in-1-chronicles-5-14",
+      "reference": [
+        "1 Chronicles 5:14"
+      ],
+      "stepCandidateIds": [
+        "Michael@1Ch.5.14",
+        "Gilead@1Ch.5.14"
+      ],
+      "reviewNote": "Named genealogical sequence; immediate biological parentage is not asserted."
+    },
+    {
+      "relationshipId": "shemer-in-1-chronicles-6-46-genealogical-predecessor-bani-in-1-chronicles-6-46",
+      "reference": [
+        "1 Chronicles 6:46"
+      ],
+      "stepCandidateIds": [
+        "Shemer@1Ch.6.46",
+        "Bani@1Ch.6.46"
+      ],
+      "reviewNote": "Named genealogical sequence; immediate biological parentage is not asserted."
+    },
+    {
+      "relationshipId": "beriah-in-1-chronicles-8-16-parent-unspecified-michael-in-1-chronicles-8-16",
+      "reference": [
+        "1 Chronicles 8:16"
+      ],
+      "stepCandidateIds": [
+        "Beriah@1Ch.8.13-",
+        "Michael@1Ch.8.16"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "shimei-in-1-chronicles-8-21-parent-unspecified-adaiah-in-1-chronicles-8-21",
+      "reference": [
+        "1 Chronicles 8:21"
+      ],
+      "stepCandidateIds": [
+        "Shimei@1Ch.8.21",
+        "Adaiah@1Ch.8.21"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "hodesh-parent-unspecified-jobab-in-1-chronicles-8-9",
+      "reference": [
+        "1 Chronicles 8:9"
+      ],
+      "stepCandidateIds": [
+        "Hodesh@1Ch.8.9",
+        "Jobab@1Ch.8.9"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "hodesh-parent-unspecified-mesha-in-1-chronicles-8-9",
+      "reference": [
+        "1 Chronicles 8:9"
+      ],
+      "stepCandidateIds": [
+        "Hodesh@1Ch.8.9",
+        "Mesha@1Ch.8.9"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "omri-in-1-chronicles-9-4-genealogical-predecessor-ammihud-in-1-chronicles-9-4",
+      "reference": [
+        "1 Chronicles 9:4"
+      ],
+      "stepCandidateIds": [
+        "Omri@1Ch.9.4",
+        "Ammihud@1Ch.9.4"
+      ],
+      "reviewNote": "Named genealogical sequence; immediate biological parentage is not asserted."
+    },
+    {
+      "relationshipId": "hasshub-in-nehemiah-11-15-parent-unspecified-shemaiah-in-nehemiah-11-15",
+      "reference": [
+        "Nehemiah 11:15"
+      ],
+      "stepCandidateIds": [
+        "Hasshub@1Ch.9.14-Neh",
+        "Shemaiah@1Ch.9.14-Neh"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "meshezabel-in-nehemiah-11-24-parent-unspecified-pethahiah-in-nehemiah-11-24",
+      "reference": [
+        "Nehemiah 11:24"
+      ],
+      "stepCandidateIds": [
+        "Meshezabel@Neh.11.24",
+        "Pethahiah@Neh.11.24"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "zichri-in-nehemiah-11-9-parent-unspecified-joel-in-nehemiah-11-9",
+      "reference": [
+        "Nehemiah 11:9"
+      ],
+      "stepCandidateIds": [
+        "Zichri@Neh.11.9",
+        "Joel@Neh.11.9"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "rechab-in-nehemiah-3-14-parent-unspecified-malchijah-in-nehemiah-3-14",
+      "reference": [
+        "Nehemiah 3:14"
+      ],
+      "stepCandidateIds": [
+        "Rechab@Neh.3.14",
+        "Malchijah@Neh.3.14"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "jeshua-in-nehemiah-3-19-parent-unspecified-ezer-in-nehemiah-3-19",
+      "reference": [
+        "Nehemiah 3:19"
+      ],
+      "stepCandidateIds": [
+        "Jeshua@Neh.3.19",
+        "Ezer@Neh.3.19"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "imri-in-nehemiah-3-2-parent-unspecified-zaccur-in-nehemiah-3-2",
+      "reference": [
+        "Nehemiah 3:2"
+      ],
+      "stepCandidateIds": [
+        "Imri@Neh.3.2",
+        "Zaccur@Neh.3.2"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "shelemiah-in-nehemiah-3-30-parent-unspecified-hananiah-in-nehemiah-3-30",
+      "reference": [
+        "Nehemiah 3:30"
+      ],
+      "stepCandidateIds": [
+        "Shelemiah@Neh.3.30",
+        "Hananiah@Neh.3.30"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "baana-in-nehemiah-3-4-parent-unspecified-zadok-in-nehemiah-3-4",
+      "reference": [
+        "Nehemiah 3:4"
+      ],
+      "stepCandidateIds": [
+        "Baana@Neh.3.4",
+        "Zadok@Neh.3.4"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "hur-in-nehemiah-3-9-parent-unspecified-rephaiah-in-nehemiah-3-9",
+      "reference": [
+        "Nehemiah 3:9"
+      ],
+      "stepCandidateIds": [
+        "Hur@Neh.3.9",
+        "Rephaiah@Neh.3.9"
+      ],
+      "reviewNote": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+    },
+    {
+      "relationshipId": "ahiezer-in-1-chronicles-12-3-sibling-joash-in-1-chronicles-12-3",
+      "reference": [
+        "1 Chronicles 12:3"
+      ],
+      "stepCandidateIds": null,
+      "reviewNote": "Both are named as sons of Shemaah."
+    },
+    {
+      "relationshipId": "abishur-sibling-nadab-son-of-shammai",
+      "reference": [
+        "1 Chronicles 2:28"
+      ],
+      "stepCandidateIds": null,
+      "reviewNote": "Both named sons of Shammai."
+    },
+    {
+      "relationshipId": "ahimoth-sibling-amasai-son-of-elkanah",
+      "reference": [
+        "1 Chronicles 6:25"
+      ],
+      "stepCandidateIds": null,
+      "reviewNote": "Both named sons of Elkanah; no parental edge between the two."
+    },
+    {
+      "relationshipId": "resheph-genealogical-predecessor-telah",
+      "reference": [
+        "1 Chronicles 7:25"
+      ],
+      "stepCandidateIds": null,
+      "reviewNote": "Adjacent named entries in genealogical sequence, not proof of immediate biological parentage."
+    }
+  ],
+  "deferredSelectedCandidateIndices": [],
+  "limitations": [
+    "No existing data replaced or merged.",
+    "Selected passage review only; not exhaustive or independent Biblical validation.",
+    "New occurrence records are not necessarily distinct individuals; all new records remain in review.",
+    "No inferred links added; genealogy edges do not establish immediate biological parentage.",
+    "Dedicated genealogy schema unavailable in local reconstruction; NKJV and completeness verification pending."
+  ]
+}

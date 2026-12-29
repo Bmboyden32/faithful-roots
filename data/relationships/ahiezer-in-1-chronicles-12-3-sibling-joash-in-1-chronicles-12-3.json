@@ -1,0 +1,15 @@
+{
+  "id": "ahiezer-in-1-chronicles-12-3-sibling-joash-in-1-chronicles-12-3",
+  "fromPersonId": "ahiezer-in-1-chronicles-12-3",
+  "toPersonId": "joash-in-1-chronicles-12-3",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 12:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both are named as sons of Shemaah."
+}

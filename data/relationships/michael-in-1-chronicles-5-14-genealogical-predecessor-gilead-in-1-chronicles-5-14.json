@@ -1,0 +1,15 @@
+{
+  "id": "michael-in-1-chronicles-5-14-genealogical-predecessor-gilead-in-1-chronicles-5-14",
+  "fromPersonId": "michael-in-1-chronicles-5-14",
+  "toPersonId": "gilead-in-1-chronicles-5-14",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 5:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named genealogical sequence; immediate biological parentage is not asserted."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mattaniah-in-2-chronicles-20-14-genealogical-predecessor-jeiel-in-2-chronicles-20-14",
+  "fromPersonId": "mattaniah-in-2-chronicles-20-14",
+  "toPersonId": "jeiel-in-2-chronicles-20-14",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "2 Chronicles 20:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named genealogical sequence; immediate biological parentage is not asserted."
+}

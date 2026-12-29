@@ -1,0 +1,15 @@
+{
+  "id": "ethan-in-1-chronicles-2-8-parent-unspecified-azariah-in-1-chronicles-2-8",
+  "fromPersonId": "ethan-in-1-chronicles-2-8",
+  "toPersonId": "azariah-in-1-chronicles-2-8",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 2:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "shemer-in-1-chronicles-6-46-genealogical-predecessor-bani-in-1-chronicles-6-46",
+  "fromPersonId": "shemer-in-1-chronicles-6-46",
+  "toPersonId": "bani-in-1-chronicles-6-46",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "1 Chronicles 6:46"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named genealogical sequence; immediate biological parentage is not asserted."
+}

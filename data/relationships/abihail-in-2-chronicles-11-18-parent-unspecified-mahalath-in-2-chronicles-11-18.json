@@ -1,0 +1,15 @@
+{
+  "id": "abihail-in-2-chronicles-11-18-parent-unspecified-mahalath-in-2-chronicles-11-18",
+  "fromPersonId": "abihail-in-2-chronicles-11-18",
+  "toPersonId": "mahalath-in-2-chronicles-11-18",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "2 Chronicles 11:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

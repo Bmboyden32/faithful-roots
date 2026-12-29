@@ -1,0 +1,15 @@
+{
+  "id": "uzziah-in-1-chronicles-27-25-parent-unspecified-jonathan-in-1-chronicles-27-25",
+  "fromPersonId": "uzziah-in-1-chronicles-27-25",
+  "toPersonId": "jonathan-in-1-chronicles-27-25",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 27:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

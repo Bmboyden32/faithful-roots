@@ -1,0 +1,15 @@
+{
+  "id": "ahimoth-sibling-amasai-son-of-elkanah",
+  "fromPersonId": "ahimoth",
+  "toPersonId": "amasai-son-of-elkanah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 6:25"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named sons of Elkanah; no parental edge between the two."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "meshezabel-in-nehemiah-11-24-parent-unspecified-pethahiah-in-nehemiah-11-24",
+  "fromPersonId": "meshezabel-in-nehemiah-11-24",
+  "toPersonId": "pethahiah-in-nehemiah-11-24",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 11:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

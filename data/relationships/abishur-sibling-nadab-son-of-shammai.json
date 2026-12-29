@@ -1,0 +1,15 @@
+{
+  "id": "abishur-sibling-nadab-son-of-shammai",
+  "fromPersonId": "abishur",
+  "toPersonId": "nadab-son-of-shammai",
+  "type": "sibling",
+  "scriptureReferences": [
+    "1 Chronicles 2:28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Both named sons of Shammai."
+}

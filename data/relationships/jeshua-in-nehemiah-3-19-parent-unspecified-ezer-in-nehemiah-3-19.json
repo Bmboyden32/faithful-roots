@@ -1,0 +1,15 @@
+{
+  "id": "jeshua-in-nehemiah-3-19-parent-unspecified-ezer-in-nehemiah-3-19",
+  "fromPersonId": "jeshua-in-nehemiah-3-19",
+  "toPersonId": "ezer-in-nehemiah-3-19",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

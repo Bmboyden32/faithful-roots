@@ -1,0 +1,15 @@
+{
+  "id": "zichri-in-1-chronicles-27-16-parent-unspecified-eliezer-in-1-chronicles-27-16",
+  "fromPersonId": "zichri-in-1-chronicles-27-16",
+  "toPersonId": "eliezer-in-1-chronicles-27-16",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 27:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

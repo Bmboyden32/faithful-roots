@@ -1,0 +1,15 @@
+{
+  "id": "shelemiah-in-nehemiah-3-30-parent-unspecified-hananiah-in-nehemiah-3-30",
+  "fromPersonId": "shelemiah-in-nehemiah-3-30",
+  "toPersonId": "hananiah-in-nehemiah-3-30",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

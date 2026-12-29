@@ -1,0 +1,15 @@
+{
+  "id": "puah-in-judges-10-1-genealogical-predecessor-tola-in-judges-10-1",
+  "fromPersonId": "puah-in-judges-10-1",
+  "toPersonId": "tola-in-judges-10-1",
+  "type": "genealogical-predecessor",
+  "scriptureReferences": [
+    "Judges 10:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named genealogical sequence; immediate biological parentage is not asserted."
+}

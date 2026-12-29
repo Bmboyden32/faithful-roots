@@ -1,0 +1,15 @@
+{
+  "id": "shimei-in-1-chronicles-8-21-parent-unspecified-adaiah-in-1-chronicles-8-21",
+  "fromPersonId": "shimei-in-1-chronicles-8-21",
+  "toPersonId": "adaiah-in-1-chronicles-8-21",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 8:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

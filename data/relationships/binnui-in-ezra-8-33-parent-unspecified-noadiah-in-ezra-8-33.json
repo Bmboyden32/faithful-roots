@@ -1,0 +1,15 @@
+{
+  "id": "binnui-in-ezra-8-33-parent-unspecified-noadiah-in-ezra-8-33",
+  "fromPersonId": "binnui-in-ezra-8-33",
+  "toPersonId": "noadiah-in-ezra-8-33",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Ezra 8:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

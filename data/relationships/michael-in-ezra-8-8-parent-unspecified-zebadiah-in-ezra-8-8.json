@@ -1,0 +1,15 @@
+{
+  "id": "michael-in-ezra-8-8-parent-unspecified-zebadiah-in-ezra-8-8",
+  "fromPersonId": "michael-in-ezra-8-8",
+  "toPersonId": "zebadiah-in-ezra-8-8",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Ezra 8:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "baana-in-nehemiah-3-4-parent-unspecified-zadok-in-nehemiah-3-4",
+  "fromPersonId": "baana-in-nehemiah-3-4",
+  "toPersonId": "zadok-in-nehemiah-3-4",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

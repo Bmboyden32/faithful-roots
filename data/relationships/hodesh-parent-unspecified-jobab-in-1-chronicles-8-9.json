@@ -1,0 +1,15 @@
+{
+  "id": "hodesh-parent-unspecified-jobab-in-1-chronicles-8-9",
+  "fromPersonId": "hodesh",
+  "toPersonId": "jobab-in-1-chronicles-8-9",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 8:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

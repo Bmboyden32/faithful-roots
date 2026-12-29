@@ -1,0 +1,15 @@
+{
+  "id": "hodesh-parent-unspecified-mesha-in-1-chronicles-8-9",
+  "fromPersonId": "hodesh",
+  "toPersonId": "mesha-in-1-chronicles-8-9",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "1 Chronicles 8:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

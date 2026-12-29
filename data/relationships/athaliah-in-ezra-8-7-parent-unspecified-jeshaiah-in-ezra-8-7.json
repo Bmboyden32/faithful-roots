@@ -1,0 +1,15 @@
+{
+  "id": "athaliah-in-ezra-8-7-parent-unspecified-jeshaiah-in-ezra-8-7",
+  "fromPersonId": "athaliah-in-ezra-8-7",
+  "toPersonId": "jeshaiah-in-ezra-8-7",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Ezra 8:7"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}

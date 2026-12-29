@@ -1,0 +1,15 @@
+{
+  "id": "rechab-in-nehemiah-3-14-parent-unspecified-malchijah-in-nehemiah-3-14",
+  "fromPersonId": "rechab-in-nehemiah-3-14",
+  "toPersonId": "malchijah-in-nehemiah-3-14",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Nehemiah 3:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+}
