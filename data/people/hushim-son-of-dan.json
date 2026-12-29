@@ -1,0 +1,14 @@
+{
+  "id": "hushim-son-of-dan",
+  "name": "Hushim",
+  "sex": "male",
+  "description": "Child of Dan.",
+  "scriptureReferences": [
+    "Genesis 46:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

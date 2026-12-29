@@ -1,0 +1,14 @@
+{
+  "id": "imnah-son-of-asher",
+  "name": "Imnah",
+  "sex": "male",
+  "description": "Child of Asher.",
+  "scriptureReferences": [
+    "Genesis 46:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

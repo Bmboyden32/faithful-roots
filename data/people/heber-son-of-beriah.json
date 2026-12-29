@@ -1,0 +1,14 @@
+{
+  "id": "heber-son-of-beriah",
+  "name": "Heber",
+  "sex": "male",
+  "description": "Child of Beriah.",
+  "scriptureReferences": [
+    "Genesis 46:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

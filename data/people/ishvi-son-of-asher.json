@@ -1,0 +1,14 @@
+{
+  "id": "ishvi-son-of-asher",
+  "name": "Ishvi",
+  "sex": "male",
+  "description": "Child of Asher.",
+  "scriptureReferences": [
+    "Genesis 46:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

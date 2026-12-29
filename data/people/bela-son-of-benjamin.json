@@ -1,0 +1,14 @@
+{
+  "id": "bela-son-of-benjamin",
+  "name": "Bela",
+  "sex": "male",
+  "description": "Child of Benjamin.",
+  "scriptureReferences": [
+    "Genesis 46:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

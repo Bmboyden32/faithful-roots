@@ -1,0 +1,14 @@
+{
+  "id": "ishvah-sibling-serah",
+  "fromPersonId": "ishvah",
+  "toPersonId": "serah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 46:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

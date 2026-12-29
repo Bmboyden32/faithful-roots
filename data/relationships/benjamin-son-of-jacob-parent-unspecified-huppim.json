@@ -1,0 +1,14 @@
+{
+  "id": "benjamin-son-of-jacob-parent-unspecified-huppim",
+  "fromPersonId": "benjamin-son-of-jacob",
+  "toPersonId": "huppim",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

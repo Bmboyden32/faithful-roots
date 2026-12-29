@@ -1,0 +1,14 @@
+{
+  "id": "issachar-son-of-jacob-parent-unspecified-iob",
+  "fromPersonId": "issachar-son-of-jacob",
+  "toPersonId": "iob",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

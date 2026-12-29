@@ -1,0 +1,14 @@
+{
+  "id": "iob",
+  "name": "Iob",
+  "sex": "male",
+  "description": "Child of Issachar.",
+  "scriptureReferences": [
+    "Genesis 46:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

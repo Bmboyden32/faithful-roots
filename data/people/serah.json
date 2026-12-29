@@ -1,0 +1,14 @@
+{
+  "id": "serah",
+  "name": "Serah",
+  "sex": "female",
+  "description": "Named as sister of the sons of Asher.",
+  "scriptureReferences": [
+    "Genesis 46:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

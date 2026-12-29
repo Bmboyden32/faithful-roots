@@ -1,0 +1,14 @@
+{
+  "id": "asher-parent-unspecified-imnah-son-of-asher",
+  "fromPersonId": "asher",
+  "toPersonId": "imnah-son-of-asher",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

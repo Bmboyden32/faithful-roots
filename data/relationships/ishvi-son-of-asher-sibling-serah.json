@@ -1,0 +1,14 @@
+{
+  "id": "ishvi-son-of-asher-sibling-serah",
+  "fromPersonId": "ishvi-son-of-asher",
+  "toPersonId": "serah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 46:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

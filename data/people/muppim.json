@@ -1,0 +1,14 @@
+{
+  "id": "muppim",
+  "name": "Muppim",
+  "sex": "male",
+  "description": "Child of Benjamin.",
+  "scriptureReferences": [
+    "Genesis 46:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "naphtali-parent-unspecified-jahzeel",
+  "fromPersonId": "naphtali",
+  "toPersonId": "jahzeel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

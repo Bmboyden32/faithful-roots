@@ -1,0 +1,14 @@
+{
+  "id": "jahleel",
+  "name": "Jahleel",
+  "sex": "male",
+  "description": "Child of Zebulun.",
+  "scriptureReferences": [
+    "Genesis 46:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

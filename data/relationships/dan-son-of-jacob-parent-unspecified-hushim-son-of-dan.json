@@ -1,0 +1,14 @@
+{
+  "id": "dan-son-of-jacob-parent-unspecified-hushim-son-of-dan",
+  "fromPersonId": "dan-son-of-jacob",
+  "toPersonId": "hushim-son-of-dan",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

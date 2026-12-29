@@ -1,0 +1,14 @@
+{
+  "id": "naphtali-parent-unspecified-guni-son-of-naphtali",
+  "fromPersonId": "naphtali",
+  "toPersonId": "guni-son-of-naphtali",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

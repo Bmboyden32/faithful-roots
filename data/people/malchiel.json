@@ -1,0 +1,14 @@
+{
+  "id": "malchiel",
+  "name": "Malchiel",
+  "sex": "male",
+  "description": "Child of Beriah.",
+  "scriptureReferences": [
+    "Genesis 46:17"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

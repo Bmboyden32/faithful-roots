@@ -1,0 +1,14 @@
+{
+  "id": "zebulun-parent-unspecified-elon-son-of-zebulun",
+  "fromPersonId": "zebulun",
+  "toPersonId": "elon-son-of-zebulun",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

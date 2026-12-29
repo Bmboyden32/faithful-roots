@@ -1,0 +1,14 @@
+{
+  "id": "gad-son-of-jacob-parent-unspecified-ziphion",
+  "fromPersonId": "gad-son-of-jacob",
+  "toPersonId": "ziphion",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

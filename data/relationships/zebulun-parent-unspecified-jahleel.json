@@ -1,0 +1,14 @@
+{
+  "id": "zebulun-parent-unspecified-jahleel",
+  "fromPersonId": "zebulun",
+  "toPersonId": "jahleel",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "guni-son-of-naphtali",
+  "name": "Guni",
+  "sex": "male",
+  "description": "Child of Naphtali.",
+  "scriptureReferences": [
+    "Genesis 46:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

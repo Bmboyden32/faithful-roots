@@ -1,0 +1,14 @@
+{
+  "id": "gad-son-of-jacob-parent-unspecified-eri",
+  "fromPersonId": "gad-son-of-jacob",
+  "toPersonId": "eri",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

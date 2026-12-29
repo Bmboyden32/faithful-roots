@@ -1,0 +1,14 @@
+{
+  "id": "shillem",
+  "name": "Shillem",
+  "sex": "male",
+  "description": "Child of Naphtali.",
+  "scriptureReferences": [
+    "Genesis 46:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "eri",
+  "name": "Eri",
+  "sex": "male",
+  "description": "Child of Gad.",
+  "scriptureReferences": [
+    "Genesis 46:16"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

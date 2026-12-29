@@ -1,0 +1,14 @@
+{
+  "id": "issachar-son-of-jacob-parent-unspecified-shimron-son-of-issachar",
+  "fromPersonId": "issachar-son-of-jacob",
+  "toPersonId": "shimron-son-of-issachar",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:13"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}
