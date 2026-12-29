@@ -1,14 +1,14 @@
 {
   "id": "eliezer-son-of-becher",
+  "identityCertainty": "unknown",
   "name": "Eliezer",
-  "sex": "unknown",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual. Development 3: classification supported by comparison of KJV, NKJV, ESV, NIV, NLT and CSB at 1 Chronicles 7:8; see SIX_TRANSLATION_REVIEW.json. Identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 7:8"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual."
+  ]
 }

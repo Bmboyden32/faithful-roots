@@ -1,16 +1,17 @@
 {
   "id": "rehoboam",
+  "identityCertainty": "explicit",
   "name": "Rehoboam",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Kings 11:43",
     "1 Chronicles 3:10",
     "Matthew 1:7",
     "2 Chronicles 9:31"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Development 3: classification supported by comparison of KJV, NKJV, ESV, NIV, NLT and CSB at 1 Chronicles 3:10-14; see SIX_TRANSLATION_REVIEW.json. Identity and full record remain under review."
 }

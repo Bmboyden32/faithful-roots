@@ -1,13 +1,14 @@
 {
   "id": "jether-father-of-amasa",
+  "identityCertainty": "explicit",
   "name": "Jether",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 2:17"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Development 3: classification supported by comparison of KJV, NKJV, ESV, NIV, NLT and CSB at 1 Chronicles 2:17; see SIX_TRANSLATION_REVIEW.json. Identity and full record remain under review."
 }

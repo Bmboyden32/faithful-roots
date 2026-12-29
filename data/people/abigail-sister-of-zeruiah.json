@@ -1,15 +1,15 @@
 {
   "id": "abigail-sister-of-zeruiah",
+  "identityCertainty": "unknown",
   "name": "Abigail",
-  "sex": "unknown",
+  "notes": "Named occurrence is explicit; identity linkage to other records is not resolved. Do not count this as an independently established distinct person. Development 3: classification supported by comparison of KJV, NKJV, ESV, NIV, NLT and CSB at 1 Chronicles 2:16; see SIX_TRANSLATION_REVIEW.json. Identity and full record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 2:16",
     "1 Chronicles 2:17"
   ],
+  "sex": "female",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Named occurrence is explicit; identity linkage to other records is not resolved. Do not count this as an independently established distinct person."
+  ]
 }
