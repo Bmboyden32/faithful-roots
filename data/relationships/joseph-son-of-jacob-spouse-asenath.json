@@ -1,0 +1,14 @@
+{
+  "id": "joseph-son-of-jacob-spouse-asenath",
+  "fromPersonId": "joseph-son-of-jacob",
+  "toPersonId": "asenath",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 41:45"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

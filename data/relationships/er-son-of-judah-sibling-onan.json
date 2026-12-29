@@ -1,0 +1,14 @@
+{
+  "id": "er-son-of-judah-sibling-onan",
+  "fromPersonId": "er-son-of-judah",
+  "toPersonId": "onan",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 38:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

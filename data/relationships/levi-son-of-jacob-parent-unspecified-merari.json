@@ -1,0 +1,14 @@
+{
+  "id": "levi-son-of-jacob-parent-unspecified-merari",
+  "fromPersonId": "levi-son-of-jacob",
+  "toPersonId": "merari",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

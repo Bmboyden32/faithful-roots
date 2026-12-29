@@ -1,0 +1,14 @@
+{
+  "id": "jamin-son-of-simeon",
+  "name": "Jamin",
+  "sex": "male",
+  "description": "Child of Simeon.",
+  "scriptureReferences": [
+    "Genesis 46:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

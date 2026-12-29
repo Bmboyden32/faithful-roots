@@ -1,0 +1,14 @@
+{
+  "id": "zohar-son-of-simeon",
+  "name": "Zohar",
+  "sex": "male",
+  "description": "Child of Simeon.",
+  "scriptureReferences": [
+    "Genesis 46:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

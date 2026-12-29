@@ -1,0 +1,14 @@
+{
+  "id": "bedad-parent-unspecified-hadad-king-of-edom",
+  "fromPersonId": "bedad",
+  "toPersonId": "hadad-king-of-edom",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

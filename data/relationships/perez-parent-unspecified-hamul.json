@@ -1,0 +1,14 @@
+{
+  "id": "perez-parent-unspecified-hamul",
+  "fromPersonId": "perez",
+  "toPersonId": "hamul",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

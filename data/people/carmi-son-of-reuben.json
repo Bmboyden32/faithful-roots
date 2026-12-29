@@ -1,0 +1,14 @@
+{
+  "id": "carmi-son-of-reuben",
+  "name": "Carmi",
+  "sex": "male",
+  "description": "Child of Reuben.",
+  "scriptureReferences": [
+    "Genesis 46:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

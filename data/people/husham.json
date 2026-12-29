@@ -1,0 +1,14 @@
+{
+  "id": "husham",
+  "name": "Husham",
+  "sex": "male",
+  "description": "King of Edom.",
+  "scriptureReferences": [
+    "Genesis 36:34"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

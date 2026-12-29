@@ -1,0 +1,14 @@
+{
+  "id": "potiphera-parent-unspecified-asenath",
+  "fromPersonId": "potiphera",
+  "toPersonId": "asenath",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 41:45"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

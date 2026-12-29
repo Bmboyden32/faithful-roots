@@ -1,0 +1,14 @@
+{
+  "id": "potiphar",
+  "name": "Potiphar",
+  "sex": "male",
+  "description": "Egyptian officer of Pharaoh and captain of the guard who bought Joseph.",
+  "scriptureReferences": [
+    "Genesis 39:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

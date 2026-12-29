@@ -1,0 +1,14 @@
+{
+  "id": "shaul-son-of-simeon",
+  "name": "Shaul",
+  "sex": "male",
+  "description": "Child of Simeon.",
+  "scriptureReferences": [
+    "Genesis 46:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

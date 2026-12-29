@@ -1,0 +1,14 @@
+{
+  "id": "shelah-son-of-judah",
+  "name": "Shelah",
+  "sex": "male",
+  "description": "Child of Judah.",
+  "scriptureReferences": [
+    "Genesis 38:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

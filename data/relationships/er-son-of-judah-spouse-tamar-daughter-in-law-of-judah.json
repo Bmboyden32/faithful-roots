@@ -1,0 +1,14 @@
+{
+  "id": "er-son-of-judah-spouse-tamar-daughter-in-law-of-judah",
+  "fromPersonId": "er-son-of-judah",
+  "toPersonId": "tamar-daughter-in-law-of-judah",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 38:6"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

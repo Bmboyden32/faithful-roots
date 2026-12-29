@@ -1,0 +1,15 @@
+{
+  "id": "hirah",
+  "name": "Hirah",
+  "sex": "male",
+  "description": "Adullamite and friend of Judah.",
+  "scriptureReferences": [
+    "Genesis 38:1",
+    "Genesis 38:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

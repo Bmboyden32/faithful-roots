@@ -1,0 +1,15 @@
+{
+  "id": "judah-son-of-jacob-biological-parent-perez",
+  "fromPersonId": "judah-son-of-jacob",
+  "toPersonId": "perez",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 38:18",
+    "Genesis 38:24-30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

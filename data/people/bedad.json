@@ -1,0 +1,15 @@
+{
+  "id": "bedad",
+  "name": "Bedad",
+  "sex": "male",
+  "description": "Named as father of a king of Edom.",
+  "scriptureReferences": [
+    "Genesis 36:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Identity with similarly named people elsewhere is not asserted."
+}

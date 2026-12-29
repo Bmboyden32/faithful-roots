@@ -1,0 +1,14 @@
+{
+  "id": "gershon-son-of-levi",
+  "name": "Gershon",
+  "sex": "male",
+  "description": "Child of Levi.",
+  "scriptureReferences": [
+    "Genesis 46:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

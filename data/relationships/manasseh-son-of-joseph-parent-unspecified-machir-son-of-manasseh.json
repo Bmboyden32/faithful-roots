@@ -1,0 +1,14 @@
+{
+  "id": "manasseh-son-of-joseph-parent-unspecified-machir-son-of-manasseh",
+  "fromPersonId": "manasseh-son-of-joseph",
+  "toPersonId": "machir-son-of-manasseh",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 50:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

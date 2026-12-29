@@ -1,0 +1,14 @@
+{
+  "id": "judah-son-of-jacob-biological-parent-onan",
+  "fromPersonId": "judah-son-of-jacob",
+  "toPersonId": "onan",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 38:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

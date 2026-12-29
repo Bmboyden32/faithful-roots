@@ -1,0 +1,14 @@
+{
+  "id": "ephraim-son-of-joseph",
+  "name": "Ephraim",
+  "sex": "male",
+  "description": "Child of Asenath.",
+  "scriptureReferences": [
+    "Genesis 41:50-52"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

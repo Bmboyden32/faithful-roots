@@ -1,0 +1,14 @@
+{
+  "id": "er-son-of-judah",
+  "name": "Er",
+  "sex": "male",
+  "description": "Child of Judah.",
+  "scriptureReferences": [
+    "Genesis 38:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "manasseh-son-of-joseph",
+  "name": "Manasseh",
+  "sex": "male",
+  "description": "Child of Asenath.",
+  "scriptureReferences": [
+    "Genesis 41:50-51"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "beor-father-of-bela-parent-unspecified-bela-king-of-edom",
+  "fromPersonId": "beor-father-of-bela",
+  "toPersonId": "bela-king-of-edom",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:32"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

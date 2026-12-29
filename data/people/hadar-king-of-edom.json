@@ -1,0 +1,14 @@
+{
+  "id": "hadar-king-of-edom",
+  "name": "Hadar",
+  "sex": "male",
+  "description": "King of Edom.",
+  "scriptureReferences": [
+    "Genesis 36:39"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

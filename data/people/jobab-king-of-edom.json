@@ -1,0 +1,14 @@
+{
+  "id": "jobab-king-of-edom",
+  "name": "Jobab",
+  "sex": "male",
+  "description": "King of Edom.",
+  "scriptureReferences": [
+    "Genesis 36:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

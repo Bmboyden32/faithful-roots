@@ -1,0 +1,15 @@
+{
+  "id": "tamar-daughter-in-law-of-judah",
+  "name": "Tamar",
+  "sex": "female",
+  "description": "Wife of Er and mother of Perez and Zerah.",
+  "scriptureReferences": [
+    "Genesis 38:6",
+    "Genesis 38:24-30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

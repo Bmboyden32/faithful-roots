@@ -1,0 +1,14 @@
+{
+  "id": "simeon-son-of-jacob-parent-unspecified-jachin-son-of-simeon",
+  "fromPersonId": "simeon-son-of-jacob",
+  "toPersonId": "jachin-son-of-simeon",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

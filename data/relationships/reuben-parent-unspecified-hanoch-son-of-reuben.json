@@ -1,0 +1,14 @@
+{
+  "id": "reuben-parent-unspecified-hanoch-son-of-reuben",
+  "fromPersonId": "reuben",
+  "toPersonId": "hanoch-son-of-reuben",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

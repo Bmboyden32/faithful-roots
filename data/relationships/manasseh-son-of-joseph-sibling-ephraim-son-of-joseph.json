@@ -1,0 +1,14 @@
+{
+  "id": "manasseh-son-of-joseph-sibling-ephraim-son-of-joseph",
+  "fromPersonId": "manasseh-son-of-joseph",
+  "toPersonId": "ephraim-son-of-joseph",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 48:19"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

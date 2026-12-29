@@ -1,0 +1,14 @@
+{
+  "id": "perez",
+  "name": "Perez",
+  "sex": "male",
+  "description": "Child of Tamar.",
+  "scriptureReferences": [
+    "Genesis 38:27-29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

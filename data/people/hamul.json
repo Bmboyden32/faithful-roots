@@ -1,0 +1,14 @@
+{
+  "id": "hamul",
+  "name": "Hamul",
+  "sex": "male",
+  "description": "Child of Perez.",
+  "scriptureReferences": [
+    "Genesis 46:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "zerah-of-bozrah-parent-unspecified-jobab-king-of-edom",
+  "fromPersonId": "zerah-of-bozrah",
+  "toPersonId": "jobab-king-of-edom",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:33"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "onan",
+  "name": "Onan",
+  "sex": "male",
+  "description": "Child of Judah.",
+  "scriptureReferences": [
+    "Genesis 38:4"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

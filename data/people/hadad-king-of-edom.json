@@ -1,0 +1,14 @@
+{
+  "id": "hadad-king-of-edom",
+  "name": "Hadad",
+  "sex": "male",
+  "description": "King of Edom.",
+  "scriptureReferences": [
+    "Genesis 36:35"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

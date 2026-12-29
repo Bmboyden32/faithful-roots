@@ -1,0 +1,14 @@
+{
+  "id": "asenath",
+  "name": "Asenath",
+  "sex": "female",
+  "description": "Child of Potiphera.",
+  "scriptureReferences": [
+    "Genesis 41:45"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

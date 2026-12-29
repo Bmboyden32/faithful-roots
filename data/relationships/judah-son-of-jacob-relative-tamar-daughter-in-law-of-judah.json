@@ -1,0 +1,15 @@
+{
+  "id": "judah-son-of-jacob-relative-tamar-daughter-in-law-of-judah",
+  "fromPersonId": "judah-son-of-jacob",
+  "toPersonId": "tamar-daughter-in-law-of-judah",
+  "type": "relative",
+  "scriptureReferences": [
+    "Genesis 38:24"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Daughter-in-law."
+}

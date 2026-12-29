@@ -1,0 +1,14 @@
+{
+  "id": "shua-father-in-law-of-judah",
+  "name": "Shua",
+  "sex": "male",
+  "description": "Canaanite whose unnamed daughter Judah married.",
+  "scriptureReferences": [
+    "Genesis 38:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

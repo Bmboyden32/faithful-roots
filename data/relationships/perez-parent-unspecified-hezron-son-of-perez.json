@@ -1,0 +1,14 @@
+{
+  "id": "perez-parent-unspecified-hezron-son-of-perez",
+  "fromPersonId": "perez",
+  "toPersonId": "hezron-son-of-perez",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:12"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

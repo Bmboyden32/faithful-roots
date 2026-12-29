@@ -1,0 +1,14 @@
+{
+  "id": "potiphera",
+  "name": "Potiphera",
+  "sex": "male",
+  "description": "Priest of On and father of Asenath.",
+  "scriptureReferences": [
+    "Genesis 41:45"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

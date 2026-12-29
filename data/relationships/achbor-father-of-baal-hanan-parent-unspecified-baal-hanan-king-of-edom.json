@@ -1,0 +1,14 @@
+{
+  "id": "achbor-father-of-baal-hanan-parent-unspecified-baal-hanan-king-of-edom",
+  "fromPersonId": "achbor-father-of-baal-hanan",
+  "toPersonId": "baal-hanan-king-of-edom",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

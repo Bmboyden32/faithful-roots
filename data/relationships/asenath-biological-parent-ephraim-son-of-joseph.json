@@ -1,0 +1,14 @@
+{
+  "id": "asenath-biological-parent-ephraim-son-of-joseph",
+  "fromPersonId": "asenath",
+  "toPersonId": "ephraim-son-of-joseph",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 41:50-52"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

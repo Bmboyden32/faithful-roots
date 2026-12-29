@@ -1,0 +1,14 @@
+{
+  "id": "simeon-son-of-jacob-parent-unspecified-ohad",
+  "fromPersonId": "simeon-son-of-jacob",
+  "toPersonId": "ohad",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

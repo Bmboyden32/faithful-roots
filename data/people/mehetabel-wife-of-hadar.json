@@ -1,0 +1,14 @@
+{
+  "id": "mehetabel-wife-of-hadar",
+  "name": "Mehetabel",
+  "sex": "female",
+  "description": "Child of Matred.",
+  "scriptureReferences": [
+    "Genesis 36:39"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

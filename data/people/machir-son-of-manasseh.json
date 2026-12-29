@@ -1,0 +1,14 @@
+{
+  "id": "machir-son-of-manasseh",
+  "name": "Machir",
+  "sex": "male",
+  "description": "Child of Manasseh.",
+  "scriptureReferences": [
+    "Genesis 50:23"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

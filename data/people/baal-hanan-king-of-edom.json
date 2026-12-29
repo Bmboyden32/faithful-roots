@@ -1,0 +1,14 @@
+{
+  "id": "baal-hanan-king-of-edom",
+  "name": "Baal Hanan",
+  "sex": "male",
+  "description": "King of Edom.",
+  "scriptureReferences": [
+    "Genesis 36:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

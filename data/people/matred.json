@@ -1,0 +1,14 @@
+{
+  "id": "matred",
+  "name": "Matred",
+  "sex": "female",
+  "description": "Child of Mezahab.",
+  "scriptureReferences": [
+    "Genesis 36:39"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

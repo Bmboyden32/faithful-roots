@@ -1,0 +1,14 @@
+{
+  "id": "levi-son-of-jacob-parent-unspecified-gershon-son-of-levi",
+  "fromPersonId": "levi-son-of-jacob",
+  "toPersonId": "gershon-son-of-levi",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:11"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

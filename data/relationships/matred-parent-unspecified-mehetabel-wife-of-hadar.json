@@ -1,0 +1,14 @@
+{
+  "id": "matred-parent-unspecified-mehetabel-wife-of-hadar",
+  "fromPersonId": "matred",
+  "toPersonId": "mehetabel-wife-of-hadar",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:39"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

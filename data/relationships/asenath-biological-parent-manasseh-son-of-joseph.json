@@ -1,0 +1,14 @@
+{
+  "id": "asenath-biological-parent-manasseh-son-of-joseph",
+  "fromPersonId": "asenath",
+  "toPersonId": "manasseh-son-of-joseph",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 41:50-51"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "tamar-daughter-in-law-of-judah-biological-parent-perez",
+  "fromPersonId": "tamar-daughter-in-law-of-judah",
+  "toPersonId": "perez",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 38:27-29"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

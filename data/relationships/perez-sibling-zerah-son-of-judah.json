@@ -1,0 +1,14 @@
+{
+  "id": "perez-sibling-zerah-son-of-judah",
+  "fromPersonId": "perez",
+  "toPersonId": "zerah-son-of-judah",
+  "type": "sibling",
+  "scriptureReferences": [
+    "Genesis 38:27-30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

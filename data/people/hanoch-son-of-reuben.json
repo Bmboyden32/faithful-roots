@@ -1,0 +1,14 @@
+{
+  "id": "hanoch-son-of-reuben",
+  "name": "Hanoch",
+  "sex": "male",
+  "description": "Child of Reuben.",
+  "scriptureReferences": [
+    "Genesis 46:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

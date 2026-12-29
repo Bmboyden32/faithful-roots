@@ -1,0 +1,14 @@
+{
+  "id": "joseph-son-of-jacob-biological-parent-ephraim-son-of-joseph",
+  "fromPersonId": "joseph-son-of-jacob",
+  "toPersonId": "ephraim-son-of-joseph",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 41:50-52"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

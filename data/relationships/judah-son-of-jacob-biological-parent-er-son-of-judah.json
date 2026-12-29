@@ -1,0 +1,14 @@
+{
+  "id": "judah-son-of-jacob-biological-parent-er-son-of-judah",
+  "fromPersonId": "judah-son-of-jacob",
+  "toPersonId": "er-son-of-judah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 38:3"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

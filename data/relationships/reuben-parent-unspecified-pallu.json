@@ -1,0 +1,14 @@
+{
+  "id": "reuben-parent-unspecified-pallu",
+  "fromPersonId": "reuben",
+  "toPersonId": "pallu",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 46:9"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

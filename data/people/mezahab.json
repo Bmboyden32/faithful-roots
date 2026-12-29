@@ -1,0 +1,14 @@
+{
+  "id": "mezahab",
+  "name": "Mezahab",
+  "sex": "unknown",
+  "description": "Named as a parent of Matred.",
+  "scriptureReferences": [
+    "Genesis 36:39"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "zerah-son-of-judah",
+  "name": "Zerah",
+  "sex": "male",
+  "description": "Child of Tamar.",
+  "scriptureReferences": [
+    "Genesis 38:27-30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "identityCertainty": "explicit",
+  "reviewStatus": "in-review"
+}

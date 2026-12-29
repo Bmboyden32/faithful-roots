@@ -1,0 +1,14 @@
+{
+  "id": "mezahab-parent-unspecified-matred",
+  "fromPersonId": "mezahab",
+  "toPersonId": "matred",
+  "type": "parent-unspecified",
+  "scriptureReferences": [
+    "Genesis 36:39"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "hadar-king-of-edom-spouse-mehetabel-wife-of-hadar",
+  "fromPersonId": "hadar-king-of-edom",
+  "toPersonId": "mehetabel-wife-of-hadar",
+  "type": "spouse",
+  "scriptureReferences": [
+    "Genesis 36:39"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review"
+}
