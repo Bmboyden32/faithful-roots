@@ -1,14 +1,15 @@
 {
-  "id": "jaroah-parent-unspecified-huri",
+  "certainty": "explicit",
   "fromPersonId": "jaroah",
-  "toPersonId": "huri",
-  "type": "parent-unspecified",
+  "id": "jaroah-parent-unspecified-huri",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 5:14"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "huri",
+  "type": "biological-parent",
+  "notes": "Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate."
 }

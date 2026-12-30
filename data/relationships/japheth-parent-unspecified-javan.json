@@ -2,7 +2,7 @@
   "certainty": "explicit",
   "fromPersonId": "japheth",
   "id": "japheth-parent-unspecified-javan",
-  "notes": "Parentage audit: Table of Nations: named genealogy, but NIV footnotes and NLT allow ancestor/descendant meaning; immediate biological generation not established across translations.",
+  "notes": "Genesis 10 records the named family in context; ordinary named parent-child reading used. The passage also describes peoples and some translations use broader ancestry terminology. Named person occurrence remains under review; no collective or place is identified as this person. Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate.",
   "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 10:2"
@@ -11,5 +11,5 @@
     "web"
   ],
   "toPersonId": "javan",
-  "type": "parent-unspecified"
+  "type": "biological-parent"
 }

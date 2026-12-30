@@ -1,0 +1,1344 @@
+{
+  "baseline": "Development 6 exact packaged index",
+  "counts": {
+    "people": 2004,
+    "relationships": 1433,
+    "beforeTypes": {
+      "ancestor": 18,
+      "biological-parent": 850,
+      "genealogical-predecessor": 212,
+      "sibling": 145,
+      "spouse": 62,
+      "half-sibling": 1,
+      "relative": 15,
+      "parent-unspecified": 121,
+      "other": 8,
+      "adoptive-parent": 1
+    },
+    "afterTypes": {
+      "ancestor": 18,
+      "biological-parent": 941,
+      "genealogical-predecessor": 212,
+      "sibling": 145,
+      "spouse": 62,
+      "half-sibling": 1,
+      "relative": 15,
+      "parent-unspecified": 30,
+      "other": 8,
+      "adoptive-parent": 1
+    },
+    "sex": {
+      "male": 1072,
+      "unknown": 808,
+      "female": 124
+    },
+    "referenceOccurrences": 4717,
+    "changedRelationships": 91,
+    "changedPeople": 39,
+    "remainingUnspecified": 30,
+    "retainedNotesUpdated": 30
+  },
+  "decisions": [
+    {
+      "id": "ahasuerus-father-of-darius-parent-unspecified-darius-the-mede",
+      "references": [
+        "Daniel 9:1"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "ahlai-in-1-chronicles-11-41-parent-unspecified-zabad",
+      "references": [
+        "1 Chronicles 11:41"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "anath-father-of-shamgar-parent-unspecified-shamgar",
+      "references": [
+        "Judges 3:31"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Anath may be a title or name; identity requires investigation."
+    },
+    {
+      "id": "aram-son-of-shem-parent-unspecified-gether",
+      "references": [
+        "Genesis 10:23"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "aram-son-of-shem-parent-unspecified-hul",
+      "references": [
+        "Genesis 10:23"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "aram-son-of-shem-parent-unspecified-mash",
+      "references": [
+        "Genesis 10:23"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "aram-son-of-shem-parent-unspecified-uz-son-of-aram",
+      "references": [
+        "Genesis 10:23"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "becher-father-of-zemirah-parent-unspecified-abijah-son-of-becher",
+      "references": [
+        "1 Chronicles 7:8"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Becher records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "becher-father-of-zemirah-parent-unspecified-alemeth",
+      "references": [
+        "1 Chronicles 7:8"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Becher records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "becher-father-of-zemirah-parent-unspecified-anathoth-son-of-becher",
+      "references": [
+        "1 Chronicles 7:8"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Becher records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "becher-father-of-zemirah-parent-unspecified-eliezer-son-of-becher",
+      "references": [
+        "1 Chronicles 7:8"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Becher records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "becher-father-of-zemirah-parent-unspecified-elioenai-son-of-becher",
+      "references": [
+        "1 Chronicles 7:8"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Becher records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "becher-father-of-zemirah-parent-unspecified-jeremoth-son-of-becher",
+      "references": [
+        "1 Chronicles 7:8"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Becher records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "becher-father-of-zemirah-parent-unspecified-joash-son-of-becher",
+      "references": [
+        "1 Chronicles 7:8"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Becher records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "becher-father-of-zemirah-parent-unspecified-omri-son-of-becher",
+      "references": [
+        "1 Chronicles 7:8"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Becher records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "becher-father-of-zemirah-parent-unspecified-zemirah",
+      "references": [
+        "1 Chronicles 7:8"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Becher records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "becher-son-of-benjamin-parent-unspecified-alemeth",
+      "references": [
+        "1 Chronicles 7:8"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Becher records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "becher-son-of-benjamin-parent-unspecified-zemirah",
+      "references": [
+        "1 Chronicles 7:8"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Becher records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "bela-son-of-benjamin-parent-unspecified-abihud",
+      "references": [
+        "1 Chronicles 8:3-5"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "bela-son-of-benjamin-parent-unspecified-ahoah",
+      "references": [
+        "1 Chronicles 8:3-5"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "bela-son-of-benjamin-parent-unspecified-ard-son-of-bela",
+      "references": [
+        "Numbers 26:40"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Ard/Naaman parallel Benjamin/Bela lists; identity across accounts still needs resolution."
+    },
+    {
+      "id": "bela-son-of-benjamin-parent-unspecified-huram",
+      "references": [
+        "1 Chronicles 8:3-5"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "bela-son-of-benjamin-parent-unspecified-iri",
+      "references": [
+        "1 Chronicles 7:7"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "bela-son-of-benjamin-parent-unspecified-naaman-son-of-bela",
+      "references": [
+        "Numbers 26:40"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Ard/Naaman parallel Benjamin/Bela lists; identity across accounts still needs resolution."
+    },
+    {
+      "id": "bela-son-of-benjamin-parent-unspecified-shephuphan",
+      "references": [
+        "1 Chronicles 8:3-5"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "benjamin-son-of-jacob-parent-unspecified-ard-son-of-benjamin",
+      "references": [
+        "Genesis 46:21"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Ard/Naaman parallel Benjamin/Bela lists; identity across accounts still needs resolution."
+    },
+    {
+      "id": "benjamin-son-of-jacob-parent-unspecified-naaman-son-of-benjamin",
+      "references": [
+        "Genesis 46:21"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Ard/Naaman parallel Benjamin/Bela lists; identity across accounts still needs resolution."
+    },
+    {
+      "id": "canaan-parent-unspecified-heth",
+      "references": [
+        "Genesis 10:15"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "canaan-parent-unspecified-sidon-firstborn-of-canaan",
+      "references": [
+        "Genesis 10:15"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "cush-son-of-ham-parent-unspecified-havilah-son-of-cush",
+      "references": [
+        "Genesis 10:7",
+        "1 Chronicles 1:9"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "cush-son-of-ham-parent-unspecified-nimrod",
+      "references": [
+        "Genesis 10:8-10",
+        "1 Chronicles 1:10"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "cush-son-of-ham-parent-unspecified-raamah",
+      "references": [
+        "Genesis 10:7",
+        "1 Chronicles 1:9"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "cush-son-of-ham-parent-unspecified-sabtah",
+      "references": [
+        "Genesis 10:7",
+        "1 Chronicles 1:9"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "cush-son-of-ham-parent-unspecified-sabteca",
+      "references": [
+        "Genesis 10:7",
+        "1 Chronicles 1:9"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "cush-son-of-ham-parent-unspecified-seba",
+      "references": [
+        "Genesis 10:7",
+        "1 Chronicles 1:9"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "deuel-parent-unspecified-eliasaph-son-of-deuel",
+      "references": [
+        "Numbers 1:14"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Deuel/Reuel parallel names need identity resolution; do not assign two fathers."
+    },
+    {
+      "id": "ephraim-son-of-joseph-parent-unspecified-becher-son-of-ephraim",
+      "references": [
+        "Numbers 26:35"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "ephraim-son-of-joseph-parent-unspecified-shuthelah-son-of-ephraim",
+      "references": [
+        "Numbers 26:35"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "ephraim-son-of-joseph-parent-unspecified-tahan-son-of-ephraim",
+      "references": [
+        "Numbers 26:35"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "eshton-parent-unspecified-paseah-in-1-chronicles-4-12",
+      "references": [
+        "1 Chronicles 4:12"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "eshton-parent-unspecified-tehinnah-in-1-chronicles-4-12",
+      "references": [
+        "1 Chronicles 4:12"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "gilead-son-of-machir-parent-unspecified-asriel-son-of-gilead",
+      "references": [
+        "Numbers 26:30",
+        "Numbers 26:31"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "gilead-son-of-machir-parent-unspecified-helek-son-of-gilead",
+      "references": [
+        "Numbers 26:30"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "gilead-son-of-machir-parent-unspecified-hepher-son-of-gilead",
+      "references": [
+        "Numbers 26:30",
+        "Numbers 26:32"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "gilead-son-of-machir-parent-unspecified-iezer-son-of-gilead",
+      "references": [
+        "Numbers 26:30"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "gilead-son-of-machir-parent-unspecified-shechem-son-of-gilead",
+      "references": [
+        "Numbers 26:30",
+        "Numbers 26:31"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "gilead-son-of-machir-parent-unspecified-shemida-son-of-gilead",
+      "references": [
+        "Numbers 26:30",
+        "Numbers 26:32"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "gomer-son-of-japheth-parent-unspecified-ashkenaz",
+      "references": [
+        "Genesis 10:3"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "gomer-son-of-japheth-parent-unspecified-riphath",
+      "references": [
+        "Genesis 10:3"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "gomer-son-of-japheth-parent-unspecified-togarmah",
+      "references": [
+        "Genesis 10:3"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "ham-parent-unspecified-cush-son-of-ham",
+      "references": [
+        "Genesis 10:6",
+        "1 Chronicles 1:8"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "ham-parent-unspecified-mizraim",
+      "references": [
+        "Genesis 10:6",
+        "1 Chronicles 1:8"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "ham-parent-unspecified-put",
+      "references": [
+        "Genesis 10:6",
+        "1 Chronicles 1:8"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "harum-parent-unspecified-aharhel",
+      "references": [
+        "1 Chronicles 4:8"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "immer-father-of-pashhur-parent-unspecified-pashhur-son-of-immer",
+      "references": [
+        "Jeremiah 20:1"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "jaaziah-parent-unspecified-beno-son-of-jaaziah",
+      "references": [
+        "1 Chronicles 24:26"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Beno is read as a kinship expression in some translations."
+    },
+    {
+      "id": "jakeh-parent-unspecified-agur",
+      "references": [
+        "Proverbs 30:1"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "japheth-parent-unspecified-gomer-son-of-japheth",
+      "references": [
+        "Genesis 10:2"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "japheth-parent-unspecified-javan",
+      "references": [
+        "Genesis 10:2"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "japheth-parent-unspecified-madai",
+      "references": [
+        "Genesis 10:2"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "japheth-parent-unspecified-magog-son-of-japheth",
+      "references": [
+        "Genesis 10:2"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "japheth-parent-unspecified-meshech-son-of-japheth",
+      "references": [
+        "Genesis 10:2"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "japheth-parent-unspecified-tiras",
+      "references": [
+        "Genesis 10:2"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "japheth-parent-unspecified-tubal",
+      "references": [
+        "Genesis 10:2"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "jaroah-parent-unspecified-huri",
+      "references": [
+        "1 Chronicles 5:14"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "javan-parent-unspecified-elishah",
+      "references": [
+        "Genesis 10:4"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "javan-parent-unspecified-tarshish-son-of-javan",
+      "references": [
+        "Genesis 10:4"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "jehoiakim-parent-unspecified-jeconiah-son-of-jehoiakim",
+      "references": [
+        "1 Chronicles 3:15",
+        "1 Chronicles 3:16"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "jehoiakim-parent-unspecified-zedekiah-son-of-jehoiakim",
+      "references": [
+        "1 Chronicles 3:15",
+        "1 Chronicles 3:16"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "joktan-parent-unspecified-abimael",
+      "references": [
+        "Genesis 10:26-29"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "joktan-parent-unspecified-almodad",
+      "references": [
+        "Genesis 10:26-29"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "joktan-parent-unspecified-diklah",
+      "references": [
+        "Genesis 10:26-29"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "joktan-parent-unspecified-hadoram-son-of-joktan",
+      "references": [
+        "Genesis 10:26-29"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "joktan-parent-unspecified-havilah-son-of-joktan",
+      "references": [
+        "Genesis 10:26-29"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "joktan-parent-unspecified-hazarmaveth",
+      "references": [
+        "Genesis 10:26-29"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "joktan-parent-unspecified-jerah",
+      "references": [
+        "Genesis 10:26-29"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "joktan-parent-unspecified-jobab-son-of-joktan",
+      "references": [
+        "Genesis 10:26-29"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "joktan-parent-unspecified-obal",
+      "references": [
+        "Genesis 10:26-29"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "joktan-parent-unspecified-ophir-son-of-joktan",
+      "references": [
+        "Genesis 10:26-29"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "joktan-parent-unspecified-sheba-son-of-joktan",
+      "references": [
+        "Genesis 10:26-29"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "joktan-parent-unspecified-sheleph",
+      "references": [
+        "Genesis 10:26-29"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "joktan-parent-unspecified-uzal",
+      "references": [
+        "Genesis 10:26-29"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "kohath-parent-unspecified-amram-father-of-moses",
+      "references": [
+        "Exodus 6:18",
+        "Numbers 26:58"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Kohath/Amram chronological and identity questions require review; no forced resolution."
+    },
+    {
+      "id": "mahol-parent-unspecified-darda",
+      "references": [
+        "1 Kings 4:31"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Parallel Darda/Dara and Mahol/Zerah identity questions remain."
+    },
+    {
+      "id": "micah-father-of-shamir-parent-unspecified-shamir",
+      "references": [
+        "1 Chronicles 24:24"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "raamah-parent-unspecified-dedan-son-of-raamah",
+      "references": [
+        "Genesis 10:7",
+        "1 Chronicles 1:9"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "raamah-parent-unspecified-sheba-son-of-raamah",
+      "references": [
+        "Genesis 10:7",
+        "1 Chronicles 1:9"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "reuel-father-of-eliasaph-parent-unspecified-eliasaph-son-of-deuel",
+      "references": [
+        "Numbers 2:14"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Deuel/Reuel parallel names need identity resolution; do not assign two fathers."
+    },
+    {
+      "id": "seir-the-horite-parent-unspecified-anah-son-of-seir",
+      "references": [
+        "Genesis 36:20-21"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "seir-the-horite-parent-unspecified-dishan",
+      "references": [
+        "Genesis 36:20-21"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "seir-the-horite-parent-unspecified-dishon-son-of-seir",
+      "references": [
+        "Genesis 36:20-21"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "seir-the-horite-parent-unspecified-ezer-son-of-seir",
+      "references": [
+        "Genesis 36:20-21"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "seir-the-horite-parent-unspecified-lotan",
+      "references": [
+        "Genesis 36:20-21"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "seir-the-horite-parent-unspecified-shobal-son-of-seir",
+      "references": [
+        "Genesis 36:20-21"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "seir-the-horite-parent-unspecified-zibeon-son-of-seir",
+      "references": [
+        "Genesis 36:20-21"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "shealtiel-father-of-zerubbabel-parent-unspecified-zerubbabel-son-of-shealtiel",
+      "references": [
+        "Haggai 1:1"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Shealtiel/Pedaiah accounts need reconciliation."
+    },
+    {
+      "id": "shecaniah-father-of-shemaiah-parent-unspecified-shemaiah-son-of-shecaniah",
+      "references": [
+        "1 Chronicles 3:22"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "shelah-son-of-judah-parent-unspecified-laadah",
+      "references": [
+        "1 Chronicles 4:21"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "shem-parent-unspecified-aram-son-of-shem",
+      "references": [
+        "Genesis 10:22"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "shem-parent-unspecified-asshur-son-of-shem",
+      "references": [
+        "Genesis 10:22"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "shem-parent-unspecified-elam-son-of-shem",
+      "references": [
+        "Genesis 10:22"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "shem-parent-unspecified-lud-son-of-shem",
+      "references": [
+        "Genesis 10:22"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "shemaiah-son-of-shecaniah-parent-unspecified-bariah",
+      "references": [
+        "1 Chronicles 3:22"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "shemaiah-son-of-shecaniah-parent-unspecified-hattush-son-of-shemaiah",
+      "references": [
+        "1 Chronicles 3:22"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "shemaiah-son-of-shecaniah-parent-unspecified-igal-son-of-shemaiah",
+      "references": [
+        "1 Chronicles 3:22"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "shemaiah-son-of-shecaniah-parent-unspecified-neariah-son-of-shemaiah",
+      "references": [
+        "1 Chronicles 3:22"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "shemaiah-son-of-shecaniah-parent-unspecified-shaphat-son-of-shemaiah",
+      "references": [
+        "1 Chronicles 3:22"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "shemida-father-of-likhi-parent-unspecified-ahian-son-of-shemida",
+      "references": [
+        "1 Chronicles 7:19"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Shemida records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "shemida-father-of-likhi-parent-unspecified-aniam",
+      "references": [
+        "1 Chronicles 7:19"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Shemida records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "shemida-father-of-likhi-parent-unspecified-likhi",
+      "references": [
+        "1 Chronicles 7:19"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Shemida records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "shemida-father-of-likhi-parent-unspecified-shechem-son-of-shemida",
+      "references": [
+        "1 Chronicles 7:19"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Shemida records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "shemida-son-of-gilead-parent-unspecified-aniam",
+      "references": [
+        "1 Chronicles 7:19"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Shemida records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "shemida-son-of-gilead-parent-unspecified-likhi",
+      "references": [
+        "1 Chronicles 7:19"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Competing Shemida records have overlapping children; resolve parent identity before biological classification."
+    },
+    {
+      "id": "sheshan-parent-unspecified-ahlai-child-of-sheshan",
+      "references": [
+        "1 Chronicles 2:31"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Ahlai and Sheshan: compare 1 Chronicles 2:31 with 2:34; sex and identity unresolved."
+    },
+    {
+      "id": "shomer-parent-of-jehozabad-parent-unspecified-jehozabad-son-of-shomer",
+      "references": [
+        "2 Kings 12:21"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "shuthelah-son-of-ephraim-parent-unspecified-eran",
+      "references": [
+        "Numbers 26:36"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "tola-son-of-issachar-parent-unspecified-ibsam",
+      "references": [
+        "1 Chronicles 7:2"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "tola-son-of-issachar-parent-unspecified-jahmai",
+      "references": [
+        "1 Chronicles 7:2"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "tola-son-of-issachar-parent-unspecified-jeriel",
+      "references": [
+        "1 Chronicles 7:2"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "zephaniah-father-of-hen-parent-unspecified-hen-son-of-zephaniah",
+      "references": [
+        "Zechariah 6:14"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "biological-parent",
+      "reason": "Ordinary named parent-child wording in the cited passage; no specific contrary immediate-parent evidence identified in this review."
+    },
+    {
+      "id": "zerah-son-of-judah-parent-unspecified-calcol",
+      "references": [
+        "1 Chronicles 2:6"
+      ],
+      "priorType": "parent-unspecified",
+      "decision": "retain",
+      "reason": "Calcol/Mahol parallel names need reconciliation."
+    }
+  ],
+  "sexChanges": [
+    "ahasuerus-father-of-darius",
+    "immer-father-of-pashhur",
+    "jehoiakim",
+    "jeconiah-son-of-jehoiakim",
+    "zedekiah-son-of-jehoiakim",
+    "micah-father-of-shamir",
+    "shamir",
+    "shecaniah-father-of-shemaiah",
+    "shemaiah-son-of-shecaniah",
+    "bariah",
+    "hattush-son-of-shemaiah",
+    "igal-son-of-shemaiah",
+    "neariah-son-of-shemaiah",
+    "shaphat-son-of-shemaiah",
+    "ashhur",
+    "berodach-baladan",
+    "david",
+    "eliashib-son-of-joiakim",
+    "ephlal",
+    "gilead-in-judges-11-1",
+    "hakkoz",
+    "jahath-son-of-reaiah",
+    "jeshua-father-of-joiakim",
+    "joah",
+    "joiakim",
+    "kenaz-father-of-othniel",
+    "lahmi",
+    "maacah-in-1-chronicles-7-16",
+    "meonothai",
+    "moza-in-1-chronicles-8-37",
+    "pashhur-son-of-malchijah",
+    "raham",
+    "ram-son-of-hezron",
+    "seraiah-son-of-neriah",
+    "shema-father-of-raham",
+    "sismai",
+    "tehinnah-in-1-chronicles-4-12",
+    "zabad-in-1-chronicles-2-37",
+    "zachariah-son-of-barachiah"
+  ],
+  "limitations": "All 121 remaining unspecified links reviewed using their WEB citations; Genesis 10 comparison includes six translations, not all 1433 records in all six. No identity merges. Collective names absent from person records not added. Other records remain under review. Additional sex review is a narrow explicit-role screen of unknown records with WEB citations, not a completed six-translation review of every person.",
+  "additionalSexEvidence": [
+    {
+      "id": "ashhur",
+      "sex": "male",
+      "reference": "1 Chronicles 2:24",
+      "role": "father"
+    },
+    {
+      "id": "berodach-baladan",
+      "sex": "male",
+      "reference": "2 Kings 20:12",
+      "role": "son"
+    },
+    {
+      "id": "david",
+      "sex": "male",
+      "reference": "1 Samuel 17:12",
+      "role": "son"
+    },
+    {
+      "id": "eliashib-son-of-joiakim",
+      "sex": "male",
+      "reference": "Nehemiah 12:10",
+      "role": "father"
+    },
+    {
+      "id": "ephlal",
+      "sex": "male",
+      "reference": "1 Chronicles 2:37",
+      "role": "father"
+    },
+    {
+      "id": "gilead-in-judges-11-1",
+      "sex": "male",
+      "reference": "Judges 11:1",
+      "role": "father"
+    },
+    {
+      "id": "hakkoz",
+      "sex": "male",
+      "reference": "1 Chronicles 4:8",
+      "role": "father"
+    },
+    {
+      "id": "jahath-son-of-reaiah",
+      "sex": "male",
+      "reference": "1 Chronicles 4:2",
+      "role": "father"
+    },
+    {
+      "id": "jeshua-father-of-joiakim",
+      "sex": "male",
+      "reference": "Nehemiah 12:10",
+      "role": "father"
+    },
+    {
+      "id": "joah",
+      "sex": "male",
+      "reference": "2 Chronicles 29:12",
+      "role": "son"
+    },
+    {
+      "id": "joiakim",
+      "sex": "male",
+      "reference": "Nehemiah 12:10",
+      "role": "father"
+    },
+    {
+      "id": "kenaz-father-of-othniel",
+      "sex": "male",
+      "reference": "Joshua 15:17",
+      "role": "brother"
+    },
+    {
+      "id": "lahmi",
+      "sex": "male",
+      "reference": "1 Chronicles 20:5",
+      "role": "brother"
+    },
+    {
+      "id": "maacah-in-1-chronicles-7-16",
+      "sex": "female",
+      "reference": "1 Chronicles 7:16",
+      "role": "wife"
+    },
+    {
+      "id": "meonothai",
+      "sex": "male",
+      "reference": "1 Chronicles 4:14",
+      "role": "father"
+    },
+    {
+      "id": "moza-in-1-chronicles-8-37",
+      "sex": "male",
+      "reference": "1 Chronicles 8:37",
+      "role": "father"
+    },
+    {
+      "id": "pashhur-son-of-malchijah",
+      "sex": "male",
+      "reference": "Jeremiah 21:1",
+      "role": "son"
+    },
+    {
+      "id": "raham",
+      "sex": "male",
+      "reference": "1 Chronicles 2:44",
+      "role": "father"
+    },
+    {
+      "id": "ram-son-of-hezron",
+      "sex": "male",
+      "reference": "Ruth 4:19",
+      "role": "father"
+    },
+    {
+      "id": "seraiah-son-of-neriah",
+      "sex": "male",
+      "reference": "Jeremiah 51:59",
+      "role": "son"
+    },
+    {
+      "id": "shema-father-of-raham",
+      "sex": "male",
+      "reference": "1 Chronicles 2:44",
+      "role": "father"
+    },
+    {
+      "id": "sismai",
+      "sex": "male",
+      "reference": "1 Chronicles 2:40",
+      "role": "father"
+    },
+    {
+      "id": "tehinnah-in-1-chronicles-4-12",
+      "sex": "male",
+      "reference": "1 Chronicles 4:12",
+      "role": "father"
+    },
+    {
+      "id": "zabad-in-1-chronicles-2-37",
+      "sex": "male",
+      "reference": "1 Chronicles 2:37",
+      "role": "father"
+    },
+    {
+      "id": "zachariah-son-of-barachiah",
+      "sex": "male",
+      "reference": "Matthew 23:35",
+      "role": "son"
+    }
+  ]
+}

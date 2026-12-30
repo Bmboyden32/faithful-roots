@@ -1,14 +1,15 @@
 {
-  "id": "sheshan-parent-unspecified-ahlai-child-of-sheshan",
+  "certainty": "explicit",
   "fromPersonId": "sheshan",
-  "toPersonId": "ahlai-child-of-sheshan",
-  "type": "parent-unspecified",
+  "id": "sheshan-parent-unspecified-ahlai-child-of-sheshan",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 2:31"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "ahlai-child-of-sheshan",
+  "type": "parent-unspecified",
+  "notes": "Development 7 review: Ahlai and Sheshan: compare 1 Chronicles 2:31 with 2:34; sex and identity unresolved."
 }

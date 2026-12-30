@@ -1,14 +1,15 @@
 {
-  "id": "becher-son-of-benjamin-parent-unspecified-alemeth",
+  "certainty": "explicit",
   "fromPersonId": "becher-son-of-benjamin",
-  "toPersonId": "alemeth",
-  "type": "parent-unspecified",
+  "id": "becher-son-of-benjamin-parent-unspecified-alemeth",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 7:8"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "alemeth",
+  "type": "parent-unspecified",
+  "notes": "Development 7 review: Competing Becher records have overlapping children; resolve parent identity before biological classification."
 }

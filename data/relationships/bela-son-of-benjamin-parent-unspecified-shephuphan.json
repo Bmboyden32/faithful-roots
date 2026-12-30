@@ -1,14 +1,15 @@
 {
-  "id": "bela-son-of-benjamin-parent-unspecified-shephuphan",
+  "certainty": "explicit",
   "fromPersonId": "bela-son-of-benjamin",
-  "toPersonId": "shephuphan",
-  "type": "parent-unspecified",
+  "id": "bela-son-of-benjamin-parent-unspecified-shephuphan",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 8:3-5"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "shephuphan",
+  "type": "biological-parent",
+  "notes": "Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate."
 }

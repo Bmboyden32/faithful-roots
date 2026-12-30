@@ -1,14 +1,15 @@
 {
-  "id": "seir-the-horite-parent-unspecified-lotan",
+  "certainty": "explicit",
   "fromPersonId": "seir-the-horite",
-  "toPersonId": "lotan",
-  "type": "parent-unspecified",
+  "id": "seir-the-horite-parent-unspecified-lotan",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 36:20-21"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "lotan",
+  "type": "biological-parent",
+  "notes": "Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate."
 }

@@ -1,14 +1,15 @@
 {
-  "id": "shemaiah-son-of-shecaniah-parent-unspecified-hattush-son-of-shemaiah",
+  "certainty": "explicit",
   "fromPersonId": "shemaiah-son-of-shecaniah",
-  "toPersonId": "hattush-son-of-shemaiah",
-  "type": "parent-unspecified",
+  "id": "shemaiah-son-of-shecaniah-parent-unspecified-hattush-son-of-shemaiah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 3:22"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "hattush-son-of-shemaiah",
+  "type": "biological-parent",
+  "notes": "Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate."
 }

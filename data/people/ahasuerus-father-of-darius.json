@@ -1,14 +1,14 @@
 {
   "id": "ahasuerus-father-of-darius",
+  "identityCertainty": "unknown",
   "name": "Ahasuerus",
-  "sex": "unknown",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved. Development 7: masculine family role in Daniel 9:1.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Daniel 9:1"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+  ]
 }

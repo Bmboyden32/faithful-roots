@@ -1,13 +1,14 @@
 {
   "id": "bariah",
+  "identityCertainty": "explicit",
   "name": "Bariah",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 3:22"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Development 7: masculine family role in 1 Chronicles 3:22."
 }

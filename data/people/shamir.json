@@ -1,13 +1,14 @@
 {
   "id": "shamir",
+  "identityCertainty": "explicit",
   "name": "Shamir",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 24:24"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Development 7: masculine family role in 1 Chronicles 24:24."
 }

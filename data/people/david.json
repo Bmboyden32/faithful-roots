@@ -1,7 +1,8 @@
 {
   "id": "david",
+  "identityCertainty": "explicit",
   "name": "David",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Ruth 4:17",
     "1 Samuel 25:42",
@@ -39,11 +40,12 @@
     "Revelation 3:7",
     "Romans 1:3",
     "Song of Solomon 4:4",
-    "Zechariah 12:7"
+    "Zechariah 12:7",
+    "1 Samuel 17:12"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Development 7: son designation in 1 Samuel 17:12 supports sex classification; identity review remains separate."
 }

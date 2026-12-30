@@ -1,14 +1,15 @@
 {
   "id": "zedekiah-son-of-jehoiakim",
+  "identityCertainty": "unknown",
   "name": "Zedekiah",
-  "sex": "unknown",
+  "notes": "Named occurrence is explicit; identity linkage to other records is not resolved. Do not count this as an independently established distinct person. 1 Chronicles 3:15 lists the Zedekiah in Josiah’s family; this record represents the entry in 3:16. Development 7: masculine family role in 1 Chronicles 3:15, 1 Chronicles 3:16.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
-    "1 Chronicles 3:16"
+    "1 Chronicles 3:16",
+    "1 Chronicles 3:15"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Named occurrence is explicit; identity linkage to other records is not resolved. Do not count this as an independently established distinct person. 1 Chronicles 3:15 lists the Zedekiah in Josiah’s family; this record represents the entry in 3:16."
+  ]
 }

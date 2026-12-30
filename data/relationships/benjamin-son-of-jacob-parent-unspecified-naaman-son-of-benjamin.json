@@ -1,14 +1,15 @@
 {
-  "id": "benjamin-son-of-jacob-parent-unspecified-naaman-son-of-benjamin",
+  "certainty": "explicit",
   "fromPersonId": "benjamin-son-of-jacob",
-  "toPersonId": "naaman-son-of-benjamin",
-  "type": "parent-unspecified",
+  "id": "benjamin-son-of-jacob-parent-unspecified-naaman-son-of-benjamin",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 46:21"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "naaman-son-of-benjamin",
+  "type": "parent-unspecified",
+  "notes": "Development 7 review: Ard/Naaman parallel Benjamin/Bela lists; identity across accounts still needs resolution."
 }

@@ -1,15 +1,15 @@
 {
-  "id": "bela-son-of-benjamin-parent-unspecified-ard-son-of-bela",
+  "certainty": "explicit",
   "fromPersonId": "bela-son-of-benjamin",
-  "toPersonId": "ard-son-of-bela",
-  "type": "parent-unspecified",
+  "id": "bela-son-of-benjamin-parent-unspecified-ard-son-of-bela",
+  "notes": "Identity linkage with the same name in Genesis 46:21 is unresolved. Development 7 review: Ard/Naaman parallel Benjamin/Bela lists; identity across accounts still needs resolution.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Numbers 26:40"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Identity linkage with the same name in Genesis 46:21 is unresolved."
+  "toPersonId": "ard-son-of-bela",
+  "type": "parent-unspecified"
 }

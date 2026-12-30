@@ -1,14 +1,15 @@
 {
-  "id": "tola-son-of-issachar-parent-unspecified-jeriel",
+  "certainty": "explicit",
   "fromPersonId": "tola-son-of-issachar",
-  "toPersonId": "jeriel",
-  "type": "parent-unspecified",
+  "id": "tola-son-of-issachar-parent-unspecified-jeriel",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 7:2"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "jeriel",
+  "type": "biological-parent",
+  "notes": "Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate."
 }

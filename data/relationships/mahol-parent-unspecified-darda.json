@@ -1,15 +1,15 @@
 {
-  "id": "mahol-parent-unspecified-darda",
+  "certainty": "explicit",
   "fromPersonId": "mahol",
-  "toPersonId": "darda",
-  "type": "parent-unspecified",
+  "id": "mahol-parent-unspecified-darda",
+  "notes": "Darda is included among the sons of Mahol. Development 7 review: Parallel Darda/Dara and Mahol/Zerah identity questions remain.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Kings 4:31"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Darda is included among the sons of Mahol."
+  "toPersonId": "darda",
+  "type": "parent-unspecified"
 }

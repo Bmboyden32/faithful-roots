@@ -1,14 +1,15 @@
 {
-  "id": "immer-father-of-pashhur-parent-unspecified-pashhur-son-of-immer",
+  "certainty": "explicit",
   "fromPersonId": "immer-father-of-pashhur",
-  "toPersonId": "pashhur-son-of-immer",
-  "type": "parent-unspecified",
+  "id": "immer-father-of-pashhur-parent-unspecified-pashhur-son-of-immer",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 20:1"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "pashhur-son-of-immer",
+  "type": "biological-parent",
+  "notes": "Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate."
 }

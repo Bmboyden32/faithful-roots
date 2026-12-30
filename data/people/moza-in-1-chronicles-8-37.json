@@ -1,14 +1,14 @@
 {
   "id": "moza-in-1-chronicles-8-37",
+  "identityCertainty": "unknown",
   "name": "Moza",
-  "sex": "unknown",
+  "notes": "Context-specific named occurrence; cross-passage identity and NKJV verification remain pending. Not a claim of a distinct individual. Development 7: father designation in 1 Chronicles 8:37 supports sex classification; identity review remains separate.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 8:37"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Context-specific named occurrence; cross-passage identity and NKJV verification remain pending. Not a claim of a distinct individual."
+  ]
 }

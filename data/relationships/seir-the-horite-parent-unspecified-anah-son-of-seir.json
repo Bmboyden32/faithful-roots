@@ -1,14 +1,15 @@
 {
-  "id": "seir-the-horite-parent-unspecified-anah-son-of-seir",
+  "certainty": "explicit",
   "fromPersonId": "seir-the-horite",
-  "toPersonId": "anah-son-of-seir",
-  "type": "parent-unspecified",
+  "id": "seir-the-horite-parent-unspecified-anah-son-of-seir",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 36:20-21"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "anah-son-of-seir",
+  "type": "biological-parent",
+  "notes": "Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate."
 }

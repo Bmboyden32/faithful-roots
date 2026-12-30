@@ -1,14 +1,14 @@
 {
   "id": "joah",
+  "identityCertainty": "unknown",
   "name": "Joah",
-  "sex": "unknown",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending. Development 7: son designation in 2 Chronicles 29:12 supports sex classification; identity review remains separate.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Chronicles 29:12"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+  ]
 }

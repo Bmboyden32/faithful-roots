@@ -1,13 +1,14 @@
 {
   "id": "eliashib-son-of-joiakim",
+  "identityCertainty": "explicit",
   "name": "Eliashib",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Nehemiah 12:10"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Development 7: father designation in Nehemiah 12:10 supports sex classification; identity review remains separate."
 }

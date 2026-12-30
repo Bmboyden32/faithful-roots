@@ -1,14 +1,15 @@
 {
-  "id": "jakeh-parent-unspecified-agur",
+  "certainty": "explicit",
   "fromPersonId": "jakeh",
-  "toPersonId": "agur",
-  "type": "parent-unspecified",
+  "id": "jakeh-parent-unspecified-agur",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Proverbs 30:1"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "agur",
+  "type": "biological-parent",
+  "notes": "Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate."
 }

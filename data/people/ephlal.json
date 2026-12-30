@@ -1,13 +1,14 @@
 {
   "id": "ephlal",
+  "identityCertainty": "explicit",
   "name": "Ephlal",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 2:37"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Development 7: father designation in 1 Chronicles 2:37 supports sex classification; identity review remains separate."
 }

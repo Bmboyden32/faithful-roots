@@ -1,13 +1,14 @@
 {
   "id": "sismai",
+  "identityCertainty": "explicit",
   "name": "Sismai",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 2:40"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Development 7: father designation in 1 Chronicles 2:40 supports sex classification; identity review remains separate."
 }

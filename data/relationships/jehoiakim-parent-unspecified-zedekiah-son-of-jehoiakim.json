@@ -1,8 +1,9 @@
 {
-  "id": "jehoiakim-parent-unspecified-zedekiah-son-of-jehoiakim",
+  "certainty": "explicit",
   "fromPersonId": "jehoiakim",
-  "toPersonId": "zedekiah-son-of-jehoiakim",
-  "type": "parent-unspecified",
+  "id": "jehoiakim-parent-unspecified-zedekiah-son-of-jehoiakim",
+  "notes": "1 Chronicles 3:16 names Jehoiakim’s son Zedekiah; this record is kept distinct from the Zedekiah of 3:15. Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 3:15",
     "1 Chronicles 3:16"
@@ -10,7 +11,6 @@
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "1 Chronicles 3:15 identifies Jehoiakim in Josiah’s family and separately names Zedekiah. The relationship in this record is based on 3:16, not the Zedekiah in 3:15; immediate biological parentage is not asserted."
+  "toPersonId": "zedekiah-son-of-jehoiakim",
+  "type": "biological-parent"
 }

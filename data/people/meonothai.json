@@ -1,14 +1,14 @@
 {
   "id": "meonothai",
+  "identityCertainty": "unknown",
   "name": "Meonothai",
-  "sex": "unknown",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity reconciliation and NKJV verification remain pending. Development 7: father designation in 1 Chronicles 4:14 supports sex classification; identity review remains separate.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 4:14"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity reconciliation and NKJV verification remain pending."
+  ]
 }

@@ -1,8 +1,8 @@
 {
-  "id": "gilead-son-of-machir-parent-unspecified-shemida-son-of-gilead",
+  "certainty": "explicit",
   "fromPersonId": "gilead-son-of-machir",
-  "toPersonId": "shemida-son-of-gilead",
-  "type": "parent-unspecified",
+  "id": "gilead-son-of-machir-parent-unspecified-shemida-son-of-gilead",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Numbers 26:30",
     "Numbers 26:32"
@@ -10,6 +10,7 @@
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "shemida-son-of-gilead",
+  "type": "biological-parent",
+  "notes": "Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate."
 }

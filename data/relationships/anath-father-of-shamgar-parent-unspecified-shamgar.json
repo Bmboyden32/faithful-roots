@@ -1,14 +1,15 @@
 {
-  "id": "anath-father-of-shamgar-parent-unspecified-shamgar",
+  "certainty": "explicit",
   "fromPersonId": "anath-father-of-shamgar",
-  "toPersonId": "shamgar",
-  "type": "parent-unspecified",
+  "id": "anath-father-of-shamgar-parent-unspecified-shamgar",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Judges 3:31"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "shamgar",
+  "type": "parent-unspecified",
+  "notes": "Development 7 review: Anath may be a title or name; identity requires investigation."
 }

@@ -1,14 +1,15 @@
 {
-  "id": "shemida-son-of-gilead-parent-unspecified-aniam",
+  "certainty": "explicit",
   "fromPersonId": "shemida-son-of-gilead",
-  "toPersonId": "aniam",
-  "type": "parent-unspecified",
+  "id": "shemida-son-of-gilead-parent-unspecified-aniam",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 7:19"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "aniam",
+  "type": "parent-unspecified",
+  "notes": "Development 7 review: Competing Shemida records have overlapping children; resolve parent identity before biological classification."
 }

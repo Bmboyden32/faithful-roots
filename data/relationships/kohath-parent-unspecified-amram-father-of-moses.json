@@ -1,8 +1,8 @@
 {
-  "id": "kohath-parent-unspecified-amram-father-of-moses",
+  "certainty": "explicit",
   "fromPersonId": "kohath",
-  "toPersonId": "amram-father-of-moses",
-  "type": "parent-unspecified",
+  "id": "kohath-parent-unspecified-amram-father-of-moses",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Exodus 6:18",
     "Numbers 26:58"
@@ -10,6 +10,7 @@
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "amram-father-of-moses",
+  "type": "parent-unspecified",
+  "notes": "Development 7 review: Kohath/Amram chronological and identity questions require review; no forced resolution."
 }

@@ -1,15 +1,15 @@
 {
-  "id": "eshton-parent-unspecified-tehinnah-in-1-chronicles-4-12",
+  "certainty": "explicit",
   "fromPersonId": "eshton",
-  "toPersonId": "tehinnah-in-1-chronicles-4-12",
-  "type": "parent-unspecified",
+  "id": "eshton-parent-unspecified-tehinnah-in-1-chronicles-4-12",
+  "notes": "Named parental relationship in cited WEB passage; Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 4:12"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+  "toPersonId": "tehinnah-in-1-chronicles-4-12",
+  "type": "biological-parent"
 }

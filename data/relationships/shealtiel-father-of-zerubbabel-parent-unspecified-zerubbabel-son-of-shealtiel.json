@@ -1,14 +1,15 @@
 {
-  "id": "shealtiel-father-of-zerubbabel-parent-unspecified-zerubbabel-son-of-shealtiel",
+  "certainty": "explicit",
   "fromPersonId": "shealtiel-father-of-zerubbabel",
-  "toPersonId": "zerubbabel-son-of-shealtiel",
-  "type": "parent-unspecified",
+  "id": "shealtiel-father-of-zerubbabel-parent-unspecified-zerubbabel-son-of-shealtiel",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Haggai 1:1"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "zerubbabel-son-of-shealtiel",
+  "type": "parent-unspecified",
+  "notes": "Development 7 review: Shealtiel/Pedaiah accounts need reconciliation."
 }

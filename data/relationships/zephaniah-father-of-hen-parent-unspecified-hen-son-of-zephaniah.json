@@ -1,14 +1,15 @@
 {
-  "id": "zephaniah-father-of-hen-parent-unspecified-hen-son-of-zephaniah",
+  "certainty": "explicit",
   "fromPersonId": "zephaniah-father-of-hen",
-  "toPersonId": "hen-son-of-zephaniah",
-  "type": "parent-unspecified",
+  "id": "zephaniah-father-of-hen-parent-unspecified-hen-son-of-zephaniah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Zechariah 6:14"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "hen-son-of-zephaniah",
+  "type": "biological-parent",
+  "notes": "Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate."
 }

@@ -1,15 +1,15 @@
 {
-  "id": "reuel-father-of-eliasaph-parent-unspecified-eliasaph-son-of-deuel",
+  "certainty": "explicit",
   "fromPersonId": "reuel-father-of-eliasaph",
-  "toPersonId": "eliasaph-son-of-deuel",
-  "type": "parent-unspecified",
+  "id": "reuel-father-of-eliasaph-parent-unspecified-eliasaph-son-of-deuel",
+  "notes": "The parallel list in Numbers 1:14 names Deuel. Identity linkage unresolved. Development 7 review: Deuel/Reuel parallel names need identity resolution; do not assign two fathers.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Numbers 2:14"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "The parallel list in Numbers 1:14 names Deuel. Identity linkage unresolved."
+  "toPersonId": "eliasaph-son-of-deuel",
+  "type": "parent-unspecified"
 }

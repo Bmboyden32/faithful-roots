@@ -1,14 +1,14 @@
 {
   "id": "zachariah-son-of-barachiah",
+  "identityCertainty": "unknown",
   "name": "Zachariah",
-  "sex": "unknown",
+  "notes": "Named occurrence is explicit; identity linkage to other mentions remains unresolved. Development 7: son designation in Matthew 23:35 supports sex classification; identity review remains separate.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Matthew 23:35"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Named occurrence is explicit; identity linkage to other mentions remains unresolved."
+  ]
 }

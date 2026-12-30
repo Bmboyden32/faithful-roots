@@ -1,15 +1,15 @@
 {
-  "id": "ahlai-in-1-chronicles-11-41-parent-unspecified-zabad",
+  "certainty": "explicit",
   "fromPersonId": "ahlai-in-1-chronicles-11-41",
-  "toPersonId": "zabad",
-  "type": "parent-unspecified",
+  "id": "ahlai-in-1-chronicles-11-41-parent-unspecified-zabad",
+  "notes": "Named relationship in the cited passage. Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 11:41"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+  "toPersonId": "zabad",
+  "type": "biological-parent"
 }

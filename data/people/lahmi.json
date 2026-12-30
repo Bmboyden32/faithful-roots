@@ -1,14 +1,14 @@
 {
   "id": "lahmi",
+  "identityCertainty": "unknown",
   "name": "Lahmi",
-  "sex": "unknown",
+  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending. Development 7: brother designation in 1 Chronicles 20:5 supports sex classification; identity review remains separate.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 20:5"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Named occurrence in the cited WEB passage. Cross-passage identity and NKJV verification remain pending."
+  ]
 }

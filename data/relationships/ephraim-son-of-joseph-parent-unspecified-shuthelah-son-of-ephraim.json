@@ -1,14 +1,15 @@
 {
-  "id": "ephraim-son-of-joseph-parent-unspecified-shuthelah-son-of-ephraim",
+  "certainty": "explicit",
   "fromPersonId": "ephraim-son-of-joseph",
-  "toPersonId": "shuthelah-son-of-ephraim",
-  "type": "parent-unspecified",
+  "id": "ephraim-son-of-joseph-parent-unspecified-shuthelah-son-of-ephraim",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Numbers 26:35"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "shuthelah-son-of-ephraim",
+  "type": "biological-parent",
+  "notes": "Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate."
 }

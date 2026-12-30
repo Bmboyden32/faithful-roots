@@ -1,15 +1,15 @@
 {
-  "id": "jaaziah-parent-unspecified-beno-son-of-jaaziah",
+  "certainty": "explicit",
   "fromPersonId": "jaaziah",
-  "toPersonId": "beno-son-of-jaaziah",
-  "type": "parent-unspecified",
+  "id": "jaaziah-parent-unspecified-beno-son-of-jaaziah",
+  "notes": "Named as son in WEB; parallel wording and textual interpretation remain for review. Development 7 review: Beno is read as a kinship expression in some translations.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 24:26"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Named as son in WEB; parallel wording and textual interpretation remain for review."
+  "toPersonId": "beno-son-of-jaaziah",
+  "type": "parent-unspecified"
 }

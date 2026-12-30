@@ -1,14 +1,14 @@
 {
   "id": "seraiah-son-of-neriah",
+  "identityCertainty": "unknown",
   "name": "Seraiah",
-  "sex": "unknown",
+  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved. Development 7: son designation in Jeremiah 51:59 supports sex classification; identity review remains separate.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 51:59"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Explicit named occurrence; identity linkage to other mentions remains unresolved."
+  ]
 }

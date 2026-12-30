@@ -1,14 +1,15 @@
 {
-  "id": "becher-father-of-zemirah-parent-unspecified-eliezer-son-of-becher",
+  "certainty": "explicit",
   "fromPersonId": "becher-father-of-zemirah",
-  "toPersonId": "eliezer-son-of-becher",
-  "type": "parent-unspecified",
+  "id": "becher-father-of-zemirah-parent-unspecified-eliezer-son-of-becher",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 7:8"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "eliezer-son-of-becher",
+  "type": "parent-unspecified",
+  "notes": "Development 7 review: Competing Becher records have overlapping children; resolve parent identity before biological classification."
 }

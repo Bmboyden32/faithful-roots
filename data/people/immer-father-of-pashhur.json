@@ -1,13 +1,14 @@
 {
   "id": "immer-father-of-pashhur",
+  "identityCertainty": "explicit",
   "name": "Immer",
-  "sex": "unknown",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 20:1"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "notes": "Development 7: masculine family role in Jeremiah 20:1."
 }

@@ -1,14 +1,15 @@
 {
-  "id": "zerah-son-of-judah-parent-unspecified-calcol",
+  "certainty": "explicit",
   "fromPersonId": "zerah-son-of-judah",
-  "toPersonId": "calcol",
-  "type": "parent-unspecified",
+  "id": "zerah-son-of-judah-parent-unspecified-calcol",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 2:6"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "calcol",
+  "type": "parent-unspecified",
+  "notes": "Development 7 review: Calcol/Mahol parallel names need reconciliation."
 }

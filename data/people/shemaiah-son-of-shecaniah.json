@@ -1,14 +1,14 @@
 {
   "id": "shemaiah-son-of-shecaniah",
+  "identityCertainty": "unknown",
   "name": "Shemaiah",
-  "sex": "unknown",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual. Development 7: masculine family role in 1 Chronicles 3:22.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 3:22"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual."
+  ]
 }

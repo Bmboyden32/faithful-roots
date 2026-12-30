@@ -1,14 +1,15 @@
 {
-  "id": "shelah-son-of-judah-parent-unspecified-laadah",
+  "certainty": "explicit",
   "fromPersonId": "shelah-son-of-judah",
-  "toPersonId": "laadah",
-  "type": "parent-unspecified",
+  "id": "shelah-son-of-judah-parent-unspecified-laadah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 4:21"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "laadah",
+  "type": "biological-parent",
+  "notes": "Development 7: ordinary named parent-child wording in cited Scripture supports biological classification; review status remains separate."
 }
