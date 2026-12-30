@@ -1,0 +1,15 @@
+{
+  "id": "shaharaim-biological-parent-mesha-in-1-chronicles-8-9",
+  "fromPersonId": "shaharaim",
+  "toPersonId": "mesha-in-1-chronicles-8-9",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "1 Chronicles 8:8-10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parentage audit: direct named family relationship supported by the cited WEB passage; any separate genealogy-account connection is retained independently."
+}

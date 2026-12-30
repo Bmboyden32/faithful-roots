@@ -1,14 +1,15 @@
 {
-  "id": "perez-parent-unspecified-hezron-son-of-perez",
+  "certainty": "explicit",
   "fromPersonId": "perez",
-  "toPersonId": "hezron-son-of-perez",
-  "type": "parent-unspecified",
+  "id": "perez-parent-unspecified-hezron-son-of-perez",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 46:12"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "hezron-son-of-perez",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

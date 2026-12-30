@@ -1,0 +1,16 @@
+{
+  "id": "jehoshaphat-king-of-judah-biological-parent-joram-king-of-judah",
+  "fromPersonId": "jehoshaphat-king-of-judah",
+  "toPersonId": "joram-king-of-judah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Kings 8:16",
+    "1 Kings 22:50"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parentage audit: direct named family relationship supported by the cited WEB passage; any separate genealogy-account connection is retained independently."
+}

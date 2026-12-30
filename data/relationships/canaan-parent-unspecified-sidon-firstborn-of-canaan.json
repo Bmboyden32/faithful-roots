@@ -1,15 +1,15 @@
 {
-  "id": "canaan-parent-unspecified-sidon-firstborn-of-canaan",
+  "certainty": "explicit",
   "fromPersonId": "canaan",
-  "toPersonId": "sidon-firstborn-of-canaan",
-  "type": "parent-unspecified",
+  "id": "canaan-parent-unspecified-sidon-firstborn-of-canaan",
+  "notes": "Parentage audit: Table of Nations: named genealogy, but NIV footnotes and NLT allow ancestor/descendant meaning; immediate biological generation not established across translations.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 10:15"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+  "toPersonId": "sidon-firstborn-of-canaan",
+  "type": "parent-unspecified"
 }

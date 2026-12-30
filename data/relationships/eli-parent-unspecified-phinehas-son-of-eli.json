@@ -1,14 +1,15 @@
 {
-  "id": "eli-parent-unspecified-phinehas-son-of-eli",
+  "certainty": "explicit",
   "fromPersonId": "eli",
-  "toPersonId": "phinehas-son-of-eli",
-  "type": "parent-unspecified",
+  "id": "eli-parent-unspecified-phinehas-son-of-eli",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Samuel 1:3"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "phinehas-son-of-eli",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

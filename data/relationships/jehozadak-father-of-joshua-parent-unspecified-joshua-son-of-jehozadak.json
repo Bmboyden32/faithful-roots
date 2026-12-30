@@ -1,14 +1,15 @@
 {
-  "id": "jehozadak-father-of-joshua-parent-unspecified-joshua-son-of-jehozadak",
+  "certainty": "explicit",
   "fromPersonId": "jehozadak-father-of-joshua",
-  "toPersonId": "joshua-son-of-jehozadak",
-  "type": "parent-unspecified",
+  "id": "jehozadak-father-of-joshua-parent-unspecified-joshua-son-of-jehozadak",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Haggai 1:1"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "joshua-son-of-jehozadak",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

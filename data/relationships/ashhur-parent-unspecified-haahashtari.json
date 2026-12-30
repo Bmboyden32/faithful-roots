@@ -1,8 +1,8 @@
 {
-  "id": "ashhur-parent-unspecified-haahashtari",
+  "certainty": "explicit",
   "fromPersonId": "ashhur",
-  "toPersonId": "haahashtari",
-  "type": "parent-unspecified",
+  "id": "ashhur-parent-unspecified-haahashtari",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 4:5",
     "1 Chronicles 4:6"
@@ -10,6 +10,7 @@
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "haahashtari",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

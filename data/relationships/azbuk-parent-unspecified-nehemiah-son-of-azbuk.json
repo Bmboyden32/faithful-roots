@@ -1,14 +1,15 @@
 {
-  "id": "azbuk-parent-unspecified-nehemiah-son-of-azbuk",
+  "certainty": "explicit",
   "fromPersonId": "azbuk",
-  "toPersonId": "nehemiah-son-of-azbuk",
-  "type": "parent-unspecified",
+  "id": "azbuk-parent-unspecified-nehemiah-son-of-azbuk",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Nehemiah 3:16"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "nehemiah-son-of-azbuk",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

@@ -1,14 +1,15 @@
 {
-  "id": "remaliah-parent-unspecified-pekah",
+  "certainty": "explicit",
   "fromPersonId": "remaliah",
-  "toPersonId": "pekah",
-  "type": "parent-unspecified",
+  "id": "remaliah-parent-unspecified-pekah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Kings 15:25"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "pekah",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

@@ -1,14 +1,15 @@
 {
-  "id": "maaseiah-father-of-zephaniah-parent-unspecified-zephaniah-son-of-maaseiah",
+  "certainty": "explicit",
   "fromPersonId": "maaseiah-father-of-zephaniah",
-  "toPersonId": "zephaniah-son-of-maaseiah",
-  "type": "parent-unspecified",
+  "id": "maaseiah-father-of-zephaniah-parent-unspecified-zephaniah-son-of-maaseiah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 21:1"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "zephaniah-son-of-maaseiah",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

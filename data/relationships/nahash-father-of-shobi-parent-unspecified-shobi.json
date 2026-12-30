@@ -1,14 +1,15 @@
 {
-  "id": "nahash-father-of-shobi-parent-unspecified-shobi",
+  "certainty": "explicit",
   "fromPersonId": "nahash-father-of-shobi",
-  "toPersonId": "shobi",
-  "type": "parent-unspecified",
+  "id": "nahash-father-of-shobi-parent-unspecified-shobi",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Samuel 17:27"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "shobi",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

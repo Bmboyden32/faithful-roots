@@ -1,15 +1,15 @@
 {
-  "id": "tikvah-in-ezra-10-15-parent-unspecified-jahzeiah",
+  "certainty": "explicit",
   "fromPersonId": "tikvah-in-ezra-10-15",
-  "toPersonId": "jahzeiah",
-  "type": "parent-unspecified",
+  "id": "tikvah-in-ezra-10-15-parent-unspecified-jahzeiah",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Ezra 10:15"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+  "toPersonId": "jahzeiah",
+  "type": "biological-parent"
 }

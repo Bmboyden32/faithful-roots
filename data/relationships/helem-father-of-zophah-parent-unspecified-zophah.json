@@ -1,14 +1,15 @@
 {
-  "id": "helem-father-of-zophah-parent-unspecified-zophah",
+  "certainty": "explicit",
   "fromPersonId": "helem-father-of-zophah",
-  "toPersonId": "zophah",
-  "type": "parent-unspecified",
+  "id": "helem-father-of-zophah-parent-unspecified-zophah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 7:35"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "zophah",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

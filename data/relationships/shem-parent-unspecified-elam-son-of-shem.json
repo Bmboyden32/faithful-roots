@@ -1,15 +1,15 @@
 {
-  "id": "shem-parent-unspecified-elam-son-of-shem",
+  "certainty": "explicit",
   "fromPersonId": "shem",
-  "toPersonId": "elam-son-of-shem",
-  "type": "parent-unspecified",
+  "id": "shem-parent-unspecified-elam-son-of-shem",
+  "notes": "Parentage audit: Table of Nations: named genealogy, but NIV footnotes and NLT allow ancestor/descendant meaning; immediate biological generation not established across translations.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 10:22"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+  "toPersonId": "elam-son-of-shem",
+  "type": "parent-unspecified"
 }

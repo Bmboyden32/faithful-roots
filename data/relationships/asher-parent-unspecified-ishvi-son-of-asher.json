@@ -1,14 +1,15 @@
 {
-  "id": "asher-parent-unspecified-ishvi-son-of-asher",
+  "certainty": "explicit",
   "fromPersonId": "asher",
-  "toPersonId": "ishvi-son-of-asher",
-  "type": "parent-unspecified",
+  "id": "asher-parent-unspecified-ishvi-son-of-asher",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 46:17"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "ishvi-son-of-asher",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

@@ -1,15 +1,15 @@
 {
-  "id": "bani-in-nehemiah-3-17-parent-unspecified-rehum",
+  "certainty": "explicit",
   "fromPersonId": "bani-in-nehemiah-3-17",
-  "toPersonId": "rehum",
-  "type": "parent-unspecified",
+  "id": "bani-in-nehemiah-3-17-parent-unspecified-rehum",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Nehemiah 3:17"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+  "toPersonId": "rehum",
+  "type": "biological-parent"
 }

@@ -1,15 +1,15 @@
 {
-  "id": "shelemiah-in-nehemiah-3-30-parent-unspecified-hananiah-in-nehemiah-3-30",
+  "certainty": "explicit",
   "fromPersonId": "shelemiah-in-nehemiah-3-30",
-  "toPersonId": "hananiah-in-nehemiah-3-30",
-  "type": "parent-unspecified",
+  "id": "shelemiah-in-nehemiah-3-30-parent-unspecified-hananiah-in-nehemiah-3-30",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Nehemiah 3:30"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+  "toPersonId": "hananiah-in-nehemiah-3-30",
+  "type": "biological-parent"
 }

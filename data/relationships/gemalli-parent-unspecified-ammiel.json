@@ -1,14 +1,15 @@
 {
-  "id": "gemalli-parent-unspecified-ammiel",
+  "certainty": "explicit",
   "fromPersonId": "gemalli",
-  "toPersonId": "ammiel",
-  "type": "parent-unspecified",
+  "id": "gemalli-parent-unspecified-ammiel",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Numbers 13:12"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "ammiel",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

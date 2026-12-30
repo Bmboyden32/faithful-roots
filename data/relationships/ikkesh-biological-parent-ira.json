@@ -1,0 +1,16 @@
+{
+  "id": "ikkesh-biological-parent-ira",
+  "fromPersonId": "ikkesh",
+  "toPersonId": "ira",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Samuel 23:26",
+    "1 Chronicles 11:28"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parentage audit: direct named family relationship supported by the cited WEB passage; any separate genealogy-account connection is retained independently."
+}

@@ -1,14 +1,15 @@
 {
-  "id": "igdaliah-parent-unspecified-hanan-son-of-igdaliah",
+  "certainty": "explicit",
   "fromPersonId": "igdaliah",
-  "toPersonId": "hanan-son-of-igdaliah",
-  "type": "parent-unspecified",
+  "id": "igdaliah-parent-unspecified-hanan-son-of-igdaliah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 35:4"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "hanan-son-of-igdaliah",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

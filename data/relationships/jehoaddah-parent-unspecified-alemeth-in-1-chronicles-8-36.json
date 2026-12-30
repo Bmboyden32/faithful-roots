@@ -1,15 +1,15 @@
 {
-  "id": "jehoaddah-parent-unspecified-alemeth-in-1-chronicles-8-36",
+  "certainty": "explicit",
   "fromPersonId": "jehoaddah",
-  "toPersonId": "alemeth-in-1-chronicles-8-36",
-  "type": "parent-unspecified",
+  "id": "jehoaddah-parent-unspecified-alemeth-in-1-chronicles-8-36",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 8:36"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+  "toPersonId": "alemeth-in-1-chronicles-8-36",
+  "type": "biological-parent"
 }

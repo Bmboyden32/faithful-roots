@@ -1,8 +1,8 @@
 {
-  "id": "bethuel-father-of-rebekah-parent-unspecified-rebekah",
+  "certainty": "explicit",
   "fromPersonId": "bethuel-father-of-rebekah",
-  "toPersonId": "rebekah",
-  "type": "parent-unspecified",
+  "id": "bethuel-father-of-rebekah-parent-unspecified-rebekah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 22:23",
     "Genesis 24:24"
@@ -10,6 +10,7 @@
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "rebekah",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

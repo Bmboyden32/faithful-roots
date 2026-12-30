@@ -1,14 +1,15 @@
 {
-  "id": "ammishaddai-parent-unspecified-ahiezer",
+  "certainty": "explicit",
   "fromPersonId": "ammishaddai",
-  "toPersonId": "ahiezer",
-  "type": "parent-unspecified",
+  "id": "ammishaddai-parent-unspecified-ahiezer",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Numbers 1:12"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "ahiezer",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

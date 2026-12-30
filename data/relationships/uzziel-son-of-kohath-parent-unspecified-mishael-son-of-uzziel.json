@@ -1,14 +1,15 @@
 {
-  "id": "uzziel-son-of-kohath-parent-unspecified-mishael-son-of-uzziel",
+  "certainty": "explicit",
   "fromPersonId": "uzziel-son-of-kohath",
-  "toPersonId": "mishael-son-of-uzziel",
-  "type": "parent-unspecified",
+  "id": "uzziel-son-of-kohath-parent-unspecified-mishael-son-of-uzziel",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Exodus 6:22"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "mishael-son-of-uzziel",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

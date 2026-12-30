@@ -1,15 +1,15 @@
 {
-  "id": "hasshub-in-nehemiah-11-15-parent-unspecified-shemaiah-in-nehemiah-11-15",
+  "certainty": "explicit",
   "fromPersonId": "hasshub-in-nehemiah-11-15",
-  "toPersonId": "shemaiah-in-nehemiah-11-15",
-  "type": "parent-unspecified",
+  "id": "hasshub-in-nehemiah-11-15-parent-unspecified-shemaiah-in-nehemiah-11-15",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Nehemiah 11:15"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Named parental relationship in cited WEB passage; immediate biological parentage not asserted."
+  "toPersonId": "shemaiah-in-nehemiah-11-15",
+  "type": "biological-parent"
 }

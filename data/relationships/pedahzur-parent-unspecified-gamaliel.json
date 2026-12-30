@@ -1,14 +1,15 @@
 {
-  "id": "pedahzur-parent-unspecified-gamaliel",
+  "certainty": "explicit",
   "fromPersonId": "pedahzur",
-  "toPersonId": "gamaliel",
-  "type": "parent-unspecified",
+  "id": "pedahzur-parent-unspecified-gamaliel",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Numbers 1:10"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "gamaliel",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

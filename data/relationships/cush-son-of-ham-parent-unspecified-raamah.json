@@ -1,15 +1,16 @@
 {
-  "id": "cush-son-of-ham-parent-unspecified-raamah",
+  "certainty": "explicit",
   "fromPersonId": "cush-son-of-ham",
-  "toPersonId": "raamah",
-  "type": "parent-unspecified",
+  "id": "cush-son-of-ham-parent-unspecified-raamah",
+  "notes": "Parentage audit: Table of Nations: named genealogy, but NIV footnotes and NLT allow ancestor/descendant meaning; immediate biological generation not established across translations.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
-    "Genesis 10:7"
+    "Genesis 10:7",
+    "1 Chronicles 1:9"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+  "toPersonId": "raamah",
+  "type": "parent-unspecified"
 }

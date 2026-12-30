@@ -1,14 +1,15 @@
 {
-  "id": "korah-son-of-izhar-parent-unspecified-assir-son-of-korah",
+  "certainty": "explicit",
   "fromPersonId": "korah-son-of-izhar",
-  "toPersonId": "assir-son-of-korah",
-  "type": "parent-unspecified",
+  "id": "korah-son-of-izhar-parent-unspecified-assir-son-of-korah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Exodus 6:24"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "assir-son-of-korah",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

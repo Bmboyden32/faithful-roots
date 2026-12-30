@@ -1,0 +1,16 @@
+{
+  "id": "salmon-biological-parent-boaz",
+  "fromPersonId": "salmon",
+  "toPersonId": "boaz",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Matthew 1:5",
+    "Ruth 4:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parentage audit: direct named family relationship supported by the cited WEB passage; any separate genealogy-account connection is retained independently."
+}

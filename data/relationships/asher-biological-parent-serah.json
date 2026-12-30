@@ -1,0 +1,16 @@
+{
+  "id": "asher-biological-parent-serah",
+  "fromPersonId": "asher",
+  "toPersonId": "serah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 46:17",
+    "1 Chronicles 7:30"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parentage audit: direct named family relationship supported by the cited WEB passage; any separate genealogy-account connection is retained independently."
+}

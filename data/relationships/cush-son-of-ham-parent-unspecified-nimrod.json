@@ -1,15 +1,16 @@
 {
-  "id": "cush-son-of-ham-parent-unspecified-nimrod",
+  "certainty": "explicit",
   "fromPersonId": "cush-son-of-ham",
-  "toPersonId": "nimrod",
-  "type": "parent-unspecified",
+  "id": "cush-son-of-ham-parent-unspecified-nimrod",
+  "notes": "Parentage audit: Table of Nations: named genealogy, but NIV footnotes and NLT allow ancestor/descendant meaning; immediate biological generation not established across translations.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
-    "Genesis 10:8-10"
+    "Genesis 10:8-10",
+    "1 Chronicles 1:10"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+  "toPersonId": "nimrod",
+  "type": "parent-unspecified"
 }

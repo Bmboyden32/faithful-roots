@@ -1,14 +1,15 @@
 {
-  "id": "bilhan-son-of-jediael-parent-unspecified-ehud-son-of-bilhan",
+  "certainty": "explicit",
   "fromPersonId": "bilhan-son-of-jediael",
-  "toPersonId": "ehud-son-of-bilhan",
-  "type": "parent-unspecified",
+  "id": "bilhan-son-of-jediael-parent-unspecified-ehud-son-of-bilhan",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 7:10"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "ehud-son-of-bilhan",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

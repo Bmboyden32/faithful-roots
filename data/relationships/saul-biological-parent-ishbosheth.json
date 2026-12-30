@@ -1,0 +1,16 @@
+{
+  "id": "saul-biological-parent-ishbosheth",
+  "fromPersonId": "saul",
+  "toPersonId": "ishbosheth",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Samuel 2:8",
+    "2 Samuel 4:8"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parentage audit: direct named family relationship supported by the cited WEB passage; any separate genealogy-account connection is retained independently."
+}

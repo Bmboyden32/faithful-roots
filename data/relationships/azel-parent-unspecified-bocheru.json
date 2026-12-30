@@ -1,14 +1,15 @@
 {
-  "id": "azel-parent-unspecified-bocheru",
+  "certainty": "explicit",
   "fromPersonId": "azel",
-  "toPersonId": "bocheru",
-  "type": "parent-unspecified",
+  "id": "azel-parent-unspecified-bocheru",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 8:38"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "bocheru",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

@@ -1,14 +1,15 @@
 {
-  "id": "shaphan-the-scribe-parent-unspecified-gemariah-son-of-shaphan",
+  "certainty": "explicit",
   "fromPersonId": "shaphan-the-scribe",
-  "toPersonId": "gemariah-son-of-shaphan",
-  "type": "parent-unspecified",
+  "id": "shaphan-the-scribe-parent-unspecified-gemariah-son-of-shaphan",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 36:10"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "gemariah-son-of-shaphan",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

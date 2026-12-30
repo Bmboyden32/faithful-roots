@@ -1,0 +1,15 @@
+{
+  "id": "bethuel-father-of-rebekah-biological-parent-laban-brother-of-rebekah",
+  "fromPersonId": "bethuel-father-of-rebekah",
+  "toPersonId": "laban-brother-of-rebekah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "Genesis 28:5"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parentage audit: direct named family relationship supported by the cited WEB passage; any separate genealogy-account connection is retained independently."
+}

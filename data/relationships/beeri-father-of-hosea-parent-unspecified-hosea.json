@@ -1,14 +1,15 @@
 {
-  "id": "beeri-father-of-hosea-parent-unspecified-hosea",
+  "certainty": "explicit",
   "fromPersonId": "beeri-father-of-hosea",
-  "toPersonId": "hosea",
-  "type": "parent-unspecified",
+  "id": "beeri-father-of-hosea-parent-unspecified-hosea",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Hosea 1:1"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "hosea",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

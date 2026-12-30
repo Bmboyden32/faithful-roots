@@ -1,14 +1,15 @@
 {
-  "id": "onam-son-of-jerahmeel-parent-unspecified-jada",
+  "certainty": "explicit",
   "fromPersonId": "onam-son-of-jerahmeel",
-  "toPersonId": "jada",
-  "type": "parent-unspecified",
+  "id": "onam-son-of-jerahmeel-parent-unspecified-jada",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 2:28"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "jada",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

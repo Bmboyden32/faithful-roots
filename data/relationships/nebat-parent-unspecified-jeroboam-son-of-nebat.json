@@ -1,14 +1,15 @@
 {
-  "id": "nebat-parent-unspecified-jeroboam-son-of-nebat",
+  "certainty": "explicit",
   "fromPersonId": "nebat",
-  "toPersonId": "jeroboam-son-of-nebat",
-  "type": "parent-unspecified",
+  "id": "nebat-parent-unspecified-jeroboam-son-of-nebat",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Kings 11:26"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "jeroboam-son-of-nebat",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

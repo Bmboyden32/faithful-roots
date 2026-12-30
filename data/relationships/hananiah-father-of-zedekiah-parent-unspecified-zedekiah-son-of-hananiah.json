@@ -1,14 +1,15 @@
 {
-  "id": "hananiah-father-of-zedekiah-parent-unspecified-zedekiah-son-of-hananiah",
+  "certainty": "explicit",
   "fromPersonId": "hananiah-father-of-zedekiah",
-  "toPersonId": "zedekiah-son-of-hananiah",
-  "type": "parent-unspecified",
+  "id": "hananiah-father-of-zedekiah-parent-unspecified-zedekiah-son-of-hananiah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 36:12"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "zedekiah-son-of-hananiah",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

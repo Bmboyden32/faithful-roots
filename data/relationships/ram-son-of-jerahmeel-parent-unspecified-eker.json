@@ -1,14 +1,15 @@
 {
-  "id": "ram-son-of-jerahmeel-parent-unspecified-eker",
+  "certainty": "explicit",
   "fromPersonId": "ram-son-of-jerahmeel",
-  "toPersonId": "eker",
-  "type": "parent-unspecified",
+  "id": "ram-son-of-jerahmeel-parent-unspecified-eker",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 2:27"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "eker",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

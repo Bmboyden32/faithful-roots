@@ -1,0 +1,16 @@
+{
+  "id": "abijah-son-of-rehoboam-biological-parent-asa-king-of-judah",
+  "fromPersonId": "abijah-son-of-rehoboam",
+  "toPersonId": "asa-king-of-judah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "1 Kings 15:8",
+    "1 Chronicles 3:10"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parentage audit: direct named family relationship supported by the cited WEB passage; any separate genealogy-account connection is retained independently."
+}

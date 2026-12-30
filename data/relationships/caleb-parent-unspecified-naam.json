@@ -1,14 +1,15 @@
 {
-  "id": "caleb-parent-unspecified-naam",
+  "certainty": "explicit",
   "fromPersonId": "caleb",
-  "toPersonId": "naam",
-  "type": "parent-unspecified",
+  "id": "caleb-parent-unspecified-naam",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 4:15"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "naam",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

@@ -1,14 +1,15 @@
 {
-  "id": "abda-father-of-adoniram-parent-unspecified-adoniram-son-of-abda",
+  "certainty": "explicit",
   "fromPersonId": "abda-father-of-adoniram",
-  "toPersonId": "adoniram-son-of-abda",
-  "type": "parent-unspecified",
+  "id": "abda-father-of-adoniram-parent-unspecified-adoniram-son-of-abda",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Kings 4:6"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "adoniram-son-of-abda",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

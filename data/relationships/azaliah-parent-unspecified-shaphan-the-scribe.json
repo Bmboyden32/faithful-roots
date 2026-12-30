@@ -1,14 +1,15 @@
 {
-  "id": "azaliah-parent-unspecified-shaphan-the-scribe",
+  "certainty": "explicit",
   "fromPersonId": "azaliah",
-  "toPersonId": "shaphan-the-scribe",
-  "type": "parent-unspecified",
+  "id": "azaliah-parent-unspecified-shaphan-the-scribe",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Kings 22:3"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "shaphan-the-scribe",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

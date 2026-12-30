@@ -1,8 +1,8 @@
 {
-  "id": "hosea-parent-unspecified-jezreel-son-of-gomer",
+  "certainty": "explicit",
   "fromPersonId": "hosea",
-  "toPersonId": "jezreel-son-of-gomer",
-  "type": "parent-unspecified",
+  "id": "hosea-parent-unspecified-jezreel-son-of-gomer",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Hosea 1:2",
     "Hosea 1:3",
@@ -11,6 +11,7 @@
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "jezreel-son-of-gomer",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

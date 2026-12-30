@@ -1,14 +1,15 @@
 {
-  "id": "ezrah-parent-unspecified-mered",
+  "certainty": "explicit",
   "fromPersonId": "ezrah",
-  "toPersonId": "mered",
-  "type": "parent-unspecified",
+  "id": "ezrah-parent-unspecified-mered",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 4:17"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "mered",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

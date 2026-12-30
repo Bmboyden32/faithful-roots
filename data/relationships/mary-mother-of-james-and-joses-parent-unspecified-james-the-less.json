@@ -1,14 +1,15 @@
 {
-  "id": "mary-mother-of-james-and-joses-parent-unspecified-james-the-less",
+  "certainty": "explicit",
   "fromPersonId": "mary-mother-of-james-and-joses",
-  "toPersonId": "james-the-less",
-  "type": "parent-unspecified",
+  "id": "mary-mother-of-james-and-joses-parent-unspecified-james-the-less",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Mark 15:40"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "james-the-less",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

@@ -1,0 +1,15 @@
+{
+  "id": "manasseh-king-of-judah-biological-parent-amon-king-of-judah",
+  "fromPersonId": "manasseh-king-of-judah",
+  "toPersonId": "amon-king-of-judah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Kings 21:18"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parentage audit: direct named family relationship supported by the cited WEB passage; any separate genealogy-account connection is retained independently."
+}

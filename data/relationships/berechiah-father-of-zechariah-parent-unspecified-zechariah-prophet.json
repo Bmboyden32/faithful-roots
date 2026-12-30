@@ -1,14 +1,15 @@
 {
-  "id": "berechiah-father-of-zechariah-parent-unspecified-zechariah-prophet",
+  "certainty": "explicit",
   "fromPersonId": "berechiah-father-of-zechariah",
-  "toPersonId": "zechariah-prophet",
-  "type": "parent-unspecified",
+  "id": "berechiah-father-of-zechariah-parent-unspecified-zechariah-prophet",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Zechariah 1:1"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "zechariah-prophet",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

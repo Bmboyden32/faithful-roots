@@ -1,15 +1,16 @@
 {
-  "id": "ham-parent-unspecified-put",
+  "certainty": "explicit",
   "fromPersonId": "ham",
-  "toPersonId": "put",
-  "type": "parent-unspecified",
+  "id": "ham-parent-unspecified-put",
+  "notes": "Parentage audit: Table of Nations: named genealogy, but NIV footnotes and NLT allow ancestor/descendant meaning; immediate biological generation not established across translations.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
-    "Genesis 10:6"
+    "Genesis 10:6",
+    "1 Chronicles 1:8"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+  "toPersonId": "put",
+  "type": "parent-unspecified"
 }

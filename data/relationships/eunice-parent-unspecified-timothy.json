@@ -1,8 +1,8 @@
 {
-  "id": "eunice-parent-unspecified-timothy",
+  "certainty": "explicit",
   "fromPersonId": "eunice",
-  "toPersonId": "timothy",
-  "type": "parent-unspecified",
+  "id": "eunice-parent-unspecified-timothy",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Timothy 1:2",
     "2 Timothy 1:5"
@@ -10,6 +10,7 @@
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "timothy",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

@@ -1,14 +1,15 @@
 {
-  "id": "shedeur-parent-unspecified-elizur",
+  "certainty": "explicit",
   "fromPersonId": "shedeur",
-  "toPersonId": "elizur",
-  "type": "parent-unspecified",
+  "id": "shedeur-parent-unspecified-elizur",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Numbers 1:5"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "elizur",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

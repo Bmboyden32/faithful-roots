@@ -1,8 +1,8 @@
 {
-  "id": "uri-father-of-bezalel-parent-unspecified-bezalel-son-of-uri",
+  "certainty": "explicit",
   "fromPersonId": "uri-father-of-bezalel",
-  "toPersonId": "bezalel-son-of-uri",
-  "type": "parent-unspecified",
+  "id": "uri-father-of-bezalel-parent-unspecified-bezalel-son-of-uri",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Exodus 31:2",
     "Exodus 35:30",
@@ -11,6 +11,7 @@
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "bezalel-son-of-uri",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

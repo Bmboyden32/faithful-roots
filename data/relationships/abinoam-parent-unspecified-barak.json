@@ -1,14 +1,15 @@
 {
-  "id": "abinoam-parent-unspecified-barak",
+  "certainty": "explicit",
   "fromPersonId": "abinoam",
-  "toPersonId": "barak",
-  "type": "parent-unspecified",
+  "id": "abinoam-parent-unspecified-barak",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Judges 4:6"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "barak",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

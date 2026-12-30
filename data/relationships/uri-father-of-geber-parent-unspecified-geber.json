@@ -1,14 +1,15 @@
 {
-  "id": "uri-father-of-geber-parent-unspecified-geber",
+  "certainty": "explicit",
   "fromPersonId": "uri-father-of-geber",
-  "toPersonId": "geber",
-  "type": "parent-unspecified",
+  "id": "uri-father-of-geber-parent-unspecified-geber",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Kings 4:19"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "geber",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

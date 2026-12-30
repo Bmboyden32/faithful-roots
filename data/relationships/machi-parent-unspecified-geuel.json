@@ -1,14 +1,15 @@
 {
-  "id": "machi-parent-unspecified-geuel",
+  "certainty": "explicit",
   "fromPersonId": "machi",
-  "toPersonId": "geuel",
-  "type": "parent-unspecified",
+  "id": "machi-parent-unspecified-geuel",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Numbers 13:15"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "geuel",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

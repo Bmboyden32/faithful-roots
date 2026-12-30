@@ -1,14 +1,15 @@
 {
-  "id": "jonah-father-of-peter-parent-unspecified-peter",
+  "certainty": "explicit",
   "fromPersonId": "jonah-father-of-peter",
-  "toPersonId": "peter",
-  "type": "parent-unspecified",
+  "id": "jonah-father-of-peter-parent-unspecified-peter",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "John 1:42"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "peter",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

@@ -1,15 +1,15 @@
 {
-  "id": "shemaah-parent-unspecified-joash-in-1-chronicles-12-3",
+  "certainty": "explicit",
   "fromPersonId": "shemaah",
-  "toPersonId": "joash-in-1-chronicles-12-3",
-  "type": "parent-unspecified",
+  "id": "shemaah-parent-unspecified-joash-in-1-chronicles-12-3",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 12:3"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Named relationship in the cited passage. Immediate biological parentage is not asserted."
+  "toPersonId": "joash-in-1-chronicles-12-3",
+  "type": "biological-parent"
 }

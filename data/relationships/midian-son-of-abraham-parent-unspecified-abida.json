@@ -1,14 +1,15 @@
 {
-  "id": "midian-son-of-abraham-parent-unspecified-abida",
+  "certainty": "explicit",
   "fromPersonId": "midian-son-of-abraham",
-  "toPersonId": "abida",
-  "type": "parent-unspecified",
+  "id": "midian-son-of-abraham-parent-unspecified-abida",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 25:4"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "abida",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

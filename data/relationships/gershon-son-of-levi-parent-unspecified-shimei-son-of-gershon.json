@@ -1,14 +1,15 @@
 {
-  "id": "gershon-son-of-levi-parent-unspecified-shimei-son-of-gershon",
+  "certainty": "explicit",
   "fromPersonId": "gershon-son-of-levi",
-  "toPersonId": "shimei-son-of-gershon",
-  "type": "parent-unspecified",
+  "id": "gershon-son-of-levi-parent-unspecified-shimei-son-of-gershon",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Exodus 6:17"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "shimei-son-of-gershon",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

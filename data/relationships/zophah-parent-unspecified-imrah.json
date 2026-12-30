@@ -1,14 +1,15 @@
 {
-  "id": "zophah-parent-unspecified-imrah",
+  "certainty": "explicit",
   "fromPersonId": "zophah",
-  "toPersonId": "imrah",
-  "type": "parent-unspecified",
+  "id": "zophah-parent-unspecified-imrah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 7:36-37"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "imrah",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

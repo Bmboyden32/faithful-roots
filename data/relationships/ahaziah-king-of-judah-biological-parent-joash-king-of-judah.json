@@ -1,0 +1,15 @@
+{
+  "id": "ahaziah-king-of-judah-biological-parent-joash-king-of-judah",
+  "fromPersonId": "ahaziah-king-of-judah",
+  "toPersonId": "joash-king-of-judah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Kings 11:2"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parentage audit: direct named family relationship supported by the cited WEB passage; any separate genealogy-account connection is retained independently."
+}

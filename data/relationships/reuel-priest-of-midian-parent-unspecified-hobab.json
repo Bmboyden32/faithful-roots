@@ -1,15 +1,15 @@
 {
-  "id": "reuel-priest-of-midian-parent-unspecified-hobab",
+  "certainty": "explicit",
   "fromPersonId": "reuel-priest-of-midian",
-  "toPersonId": "hobab",
-  "type": "parent-unspecified",
+  "id": "reuel-priest-of-midian-parent-unspecified-hobab",
+  "notes": "Reuel named as the Midianite in the passage; relationship to Jethro remains unresolved. Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Numbers 10:29"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Reuel named as the Midianite in the passage; relationship to Jethro remains unresolved."
+  "toPersonId": "hobab",
+  "type": "biological-parent"
 }

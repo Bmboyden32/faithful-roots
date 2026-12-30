@@ -1,14 +1,15 @@
 {
-  "id": "boaz-parent-unspecified-obed-son-of-boaz",
+  "certainty": "explicit",
   "fromPersonId": "boaz",
-  "toPersonId": "obed-son-of-boaz",
-  "type": "parent-unspecified",
+  "id": "boaz-parent-unspecified-obed-son-of-boaz",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Ruth 4:21"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "obed-son-of-boaz",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

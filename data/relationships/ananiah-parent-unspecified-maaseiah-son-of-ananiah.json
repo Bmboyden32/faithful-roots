@@ -1,14 +1,15 @@
 {
-  "id": "ananiah-parent-unspecified-maaseiah-son-of-ananiah",
+  "certainty": "explicit",
   "fromPersonId": "ananiah",
-  "toPersonId": "maaseiah-son-of-ananiah",
-  "type": "parent-unspecified",
+  "id": "ananiah-parent-unspecified-maaseiah-son-of-ananiah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Nehemiah 3:23"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "maaseiah-son-of-ananiah",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

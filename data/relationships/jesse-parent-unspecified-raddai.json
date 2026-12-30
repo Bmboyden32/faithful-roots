@@ -1,8 +1,8 @@
 {
-  "id": "jesse-parent-unspecified-raddai",
+  "certainty": "explicit",
   "fromPersonId": "jesse",
-  "toPersonId": "raddai",
-  "type": "parent-unspecified",
+  "id": "jesse-parent-unspecified-raddai",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 2:13",
     "1 Chronicles 2:14",
@@ -11,6 +11,7 @@
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "raddai",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

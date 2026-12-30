@@ -1,0 +1,15 @@
+{
+  "id": "hezekiah-king-of-judah-biological-parent-manasseh-king-of-judah",
+  "fromPersonId": "hezekiah-king-of-judah",
+  "toPersonId": "manasseh-king-of-judah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Kings 20:21"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parentage audit: direct named family relationship supported by the cited WEB passage; any separate genealogy-account connection is retained independently."
+}

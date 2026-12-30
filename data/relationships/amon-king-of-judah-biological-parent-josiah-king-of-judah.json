@@ -1,0 +1,15 @@
+{
+  "id": "amon-king-of-judah-biological-parent-josiah-king-of-judah",
+  "fromPersonId": "amon-king-of-judah",
+  "toPersonId": "josiah-king-of-judah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Kings 21:24-26"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parentage audit: direct named family relationship supported by the cited WEB passage; any separate genealogy-account connection is retained independently."
+}

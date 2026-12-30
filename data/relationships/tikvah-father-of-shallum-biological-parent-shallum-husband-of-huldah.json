@@ -1,0 +1,15 @@
+{
+  "id": "tikvah-father-of-shallum-biological-parent-shallum-husband-of-huldah",
+  "fromPersonId": "tikvah-father-of-shallum",
+  "toPersonId": "shallum-husband-of-huldah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Kings 22:14"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parentage audit: direct named family relationship supported by the cited WEB passage; any separate genealogy-account connection is retained independently."
+}

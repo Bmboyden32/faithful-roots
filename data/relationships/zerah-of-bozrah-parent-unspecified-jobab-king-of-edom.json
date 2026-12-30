@@ -1,14 +1,15 @@
 {
-  "id": "zerah-of-bozrah-parent-unspecified-jobab-king-of-edom",
+  "certainty": "explicit",
   "fromPersonId": "zerah-of-bozrah",
-  "toPersonId": "jobab-king-of-edom",
-  "type": "parent-unspecified",
+  "id": "zerah-of-bozrah-parent-unspecified-jobab-king-of-edom",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 36:33"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "jobab-king-of-edom",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

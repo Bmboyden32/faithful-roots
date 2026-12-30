@@ -1,14 +1,15 @@
 {
-  "id": "meshelemiah-parent-unspecified-jathniel",
+  "certainty": "explicit",
   "fromPersonId": "meshelemiah",
-  "toPersonId": "jathniel",
-  "type": "parent-unspecified",
+  "id": "meshelemiah-parent-unspecified-jathniel",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 26:2"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "jathniel",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

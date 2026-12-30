@@ -1,14 +1,15 @@
 {
-  "id": "saul-parent-unspecified-ishvi-son-of-saul",
+  "certainty": "explicit",
   "fromPersonId": "saul",
-  "toPersonId": "ishvi-son-of-saul",
-  "type": "parent-unspecified",
+  "id": "saul-parent-unspecified-ishvi-son-of-saul",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Samuel 14:49"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "ishvi-son-of-saul",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

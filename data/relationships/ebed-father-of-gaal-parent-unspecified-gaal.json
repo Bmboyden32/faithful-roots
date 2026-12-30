@@ -1,14 +1,15 @@
 {
-  "id": "ebed-father-of-gaal-parent-unspecified-gaal",
+  "certainty": "explicit",
   "fromPersonId": "ebed-father-of-gaal",
-  "toPersonId": "gaal",
-  "type": "parent-unspecified",
+  "id": "ebed-father-of-gaal-parent-unspecified-gaal",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Judges 9:26"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "gaal",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

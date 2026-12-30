@@ -1,14 +1,15 @@
 {
-  "id": "manasseh-son-of-joseph-parent-unspecified-machir-son-of-manasseh",
+  "certainty": "explicit",
   "fromPersonId": "manasseh-son-of-joseph",
-  "toPersonId": "machir-son-of-manasseh",
-  "type": "parent-unspecified",
+  "id": "manasseh-son-of-joseph-parent-unspecified-machir-son-of-manasseh",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 50:23"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "machir-son-of-manasseh",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

@@ -1,14 +1,15 @@
 {
-  "id": "eliphaz-son-of-esau-parent-unspecified-gatam",
+  "certainty": "explicit",
   "fromPersonId": "eliphaz-son-of-esau",
-  "toPersonId": "gatam",
-  "type": "parent-unspecified",
+  "id": "eliphaz-son-of-esau-parent-unspecified-gatam",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 36:11"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "gatam",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

@@ -1,14 +1,15 @@
 {
-  "id": "jeberechiah-parent-unspecified-zechariah-son-of-jeberechiah",
+  "certainty": "explicit",
   "fromPersonId": "jeberechiah",
-  "toPersonId": "zechariah-son-of-jeberechiah",
-  "type": "parent-unspecified",
+  "id": "jeberechiah-parent-unspecified-zechariah-son-of-jeberechiah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Isaiah 8:2"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "zechariah-son-of-jeberechiah",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

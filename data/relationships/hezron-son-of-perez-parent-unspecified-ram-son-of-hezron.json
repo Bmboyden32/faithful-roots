@@ -1,14 +1,15 @@
 {
-  "id": "hezron-son-of-perez-parent-unspecified-ram-son-of-hezron",
+  "certainty": "explicit",
   "fromPersonId": "hezron-son-of-perez",
-  "toPersonId": "ram-son-of-hezron",
-  "type": "parent-unspecified",
+  "id": "hezron-son-of-perez-parent-unspecified-ram-son-of-hezron",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 2:9"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "ram-son-of-hezron",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

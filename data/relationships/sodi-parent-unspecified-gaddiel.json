@@ -1,14 +1,15 @@
 {
-  "id": "sodi-parent-unspecified-gaddiel",
+  "certainty": "explicit",
   "fromPersonId": "sodi",
-  "toPersonId": "gaddiel",
-  "type": "parent-unspecified",
+  "id": "sodi-parent-unspecified-gaddiel",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Numbers 13:10"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "gaddiel",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

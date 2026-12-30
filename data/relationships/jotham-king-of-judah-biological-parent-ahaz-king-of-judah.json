@@ -1,0 +1,15 @@
+{
+  "id": "jotham-king-of-judah-biological-parent-ahaz-king-of-judah",
+  "fromPersonId": "jotham-king-of-judah",
+  "toPersonId": "ahaz-king-of-judah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Kings 15:38"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parentage audit: direct named family relationship supported by the cited WEB passage; any separate genealogy-account connection is retained independently."
+}

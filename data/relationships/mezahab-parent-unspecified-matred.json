@@ -1,14 +1,15 @@
 {
-  "id": "mezahab-parent-unspecified-matred",
+  "certainty": "explicit",
   "fromPersonId": "mezahab",
-  "toPersonId": "matred",
-  "type": "parent-unspecified",
+  "id": "mezahab-parent-unspecified-matred",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 36:39"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "matred",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

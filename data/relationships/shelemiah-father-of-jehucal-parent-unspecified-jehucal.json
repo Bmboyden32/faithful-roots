@@ -1,14 +1,15 @@
 {
-  "id": "shelemiah-father-of-jehucal-parent-unspecified-jehucal",
+  "certainty": "explicit",
   "fromPersonId": "shelemiah-father-of-jehucal",
-  "toPersonId": "jehucal",
-  "type": "parent-unspecified",
+  "id": "shelemiah-father-of-jehucal-parent-unspecified-jehucal",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Jeremiah 37:3"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "jehucal",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

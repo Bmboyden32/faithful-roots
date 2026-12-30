@@ -1,14 +1,15 @@
 {
-  "id": "shiphtan-parent-unspecified-kemuel-son-of-shiphtan",
+  "certainty": "explicit",
   "fromPersonId": "shiphtan",
-  "toPersonId": "kemuel-son-of-shiphtan",
-  "type": "parent-unspecified",
+  "id": "shiphtan-parent-unspecified-kemuel-son-of-shiphtan",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Numbers 34:24"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "kemuel-son-of-shiphtan",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

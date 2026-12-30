@@ -1,14 +1,15 @@
 {
-  "id": "azzur-father-of-jaazaniah-parent-unspecified-jaazaniah-son-of-azzur",
+  "certainty": "explicit",
   "fromPersonId": "azzur-father-of-jaazaniah",
-  "toPersonId": "jaazaniah-son-of-azzur",
-  "type": "parent-unspecified",
+  "id": "azzur-father-of-jaazaniah-parent-unspecified-jaazaniah-son-of-azzur",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Ezekiel 11:1"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "jaazaniah-son-of-azzur",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

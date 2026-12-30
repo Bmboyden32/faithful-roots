@@ -1,0 +1,15 @@
+{
+  "id": "joash-king-of-judah-biological-parent-amaziah-king-of-judah",
+  "fromPersonId": "joash-king-of-judah",
+  "toPersonId": "amaziah-king-of-judah",
+  "type": "biological-parent",
+  "scriptureReferences": [
+    "2 Kings 14:1"
+  ],
+  "sourceIds": [
+    "web"
+  ],
+  "certainty": "explicit",
+  "reviewStatus": "in-review",
+  "notes": "Parentage audit: direct named family relationship supported by the cited WEB passage; any separate genealogy-account connection is retained independently."
+}

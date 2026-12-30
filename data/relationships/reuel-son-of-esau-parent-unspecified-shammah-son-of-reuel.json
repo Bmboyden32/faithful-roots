@@ -1,14 +1,15 @@
 {
-  "id": "reuel-son-of-esau-parent-unspecified-shammah-son-of-reuel",
+  "certainty": "explicit",
   "fromPersonId": "reuel-son-of-esau",
-  "toPersonId": "shammah-son-of-reuel",
-  "type": "parent-unspecified",
+  "id": "reuel-son-of-esau-parent-unspecified-shammah-son-of-reuel",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 36:13"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "shammah-son-of-reuel",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }

@@ -1,14 +1,15 @@
 {
-  "id": "joah-parent-unspecified-eden",
+  "certainty": "explicit",
   "fromPersonId": "joah",
-  "toPersonId": "eden",
-  "type": "parent-unspecified",
+  "id": "joah-parent-unspecified-eden",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "2 Chronicles 29:12"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "eden",
+  "type": "biological-parent",
+  "notes": "Parentage audit: direct named parent-child wording in the cited passage; classified as biological in its ordinary family context. Identity and wider record remain under review."
 }
