@@ -1,15 +1,16 @@
 {
-  "id": "iscah",
-  "name": "Iscah",
-  "sex": "unknown",
   "description": "Child of Haran.",
+  "disambiguation": "Child of Haran.",
+  "id": "iscah",
+  "identityCertainty": "explicit",
+  "name": "Iscah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 11:29"
   ],
+  "sex": "female",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review",
-  "disambiguation": "Child of Haran."
+  "notes": "Sex classification supported by Genesis 11:29 in KJV, NKJV, ESV, NIV, NLT and CSB; cross-passage identity remains under review."
 }

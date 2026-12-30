@@ -1,14 +1,15 @@
 {
-  "id": "naphtali-parent-unspecified-guni-son-of-naphtali",
+  "certainty": "explicit",
   "fromPersonId": "naphtali",
-  "toPersonId": "guni-son-of-naphtali",
-  "type": "parent-unspecified",
+  "id": "naphtali-parent-unspecified-guni-son-of-naphtali",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 46:24"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "guni-son-of-naphtali",
+  "type": "biological-parent",
+  "notes": "Development 5 contextual review: All six editions identify this named occurrence as a son of Naphtali. Immediate parent-child relationship supported in this family narrative. Record remains under review; stable legacy ID retained."
 }

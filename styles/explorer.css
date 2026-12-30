@@ -22,3 +22,25 @@ dialog{max-width:min(92vw,40rem);max-height:85dvh;overflow:auto;color:var(--expl
 /* Keep the canvas comfortably below the controls; long graphs scroll independently. */
 #tree-panel .section-head p{margin-bottom:.4rem}#tree-panel .tree-tools{margin-block:.45rem}#tree-panel #tree-status{font-size:.85rem;margin:.35rem 0 .6rem}
 #tree-canvas .ft4-person.ft4-muted{background:color-mix(in srgb,var(--expl-surface) 48%,var(--expl-bg));border-color:color-mix(in srgb,var(--expl-text) 52%,var(--expl-bg));color:color-mix(in srgb,var(--expl-text) 80%,var(--expl-bg))}:root[data-theme="high-contrast"] #tree-canvas .ft4-person.ft4-muted{color:#000;background:#fff;border:1px dashed #000}
+/* Development 5: distinct relationship patterns and theme-aware colors, not color alone. */
+:root{--ft5-spouse:#79509a;--ft5-sibling:#376e91;--ft5-extended:#996019;--ft5-affinity:#387a69;--ft5-care:#a34e7d;--ft5-genealogy:#6a5ba3}
+:root[data-theme="kingdom-of-judah"],:root[data-theme="olive-and-cedar"],:root[data-theme="dust-to-glory"],:root[data-theme="tabernacle"]{--ft5-spouse:#d0a8f1;--ft5-sibling:#88c5f0;--ft5-extended:#efbc76;--ft5-affinity:#8bd8c4;--ft5-care:#f1a9ce;--ft5-genealogy:#bfb0ff;--ft-red:#fa7777}
+:root[data-theme="high-contrast"]{--ft5-spouse:#000;--ft5-sibling:#000;--ft5-extended:#000;--ft5-affinity:#000;--ft5-care:#000;--ft5-genealogy:#000;--ft-red:#000}
+.ft4-scene .ft-edge.ft5-spouse,.ft-key.spouse{stroke:var(--ft5-spouse);border-color:var(--ft5-spouse);stroke-dasharray:9 4}
+.ft4-scene .ft-edge.ft5-sibling,.ft-key.sibling{stroke:var(--ft5-sibling);border-color:var(--ft5-sibling);stroke-dasharray:2 4}
+.ft4-scene .ft-edge.ft5-extended,.ft-key.extended{stroke:var(--ft5-extended);border-color:var(--ft5-extended);stroke-dasharray:9 3 2 3;border-top-style:dashed}
+.ft4-scene .ft-edge.ft5-affinity,.ft-key.affinity{stroke:var(--ft5-affinity);border-color:var(--ft5-affinity);stroke-dasharray:4 2 1 2;border-top-style:double}
+.ft4-scene .ft-edge.ft5-care,.ft-key.care{stroke:var(--ft5-care);border-color:var(--ft5-care);stroke-dasharray:12 4 2 4;border-top-style:double}
+.ft4-scene .ft-edge.ft5-genealogy,.ft-key.genealogy{stroke:var(--ft5-genealogy);border-color:var(--ft5-genealogy);stroke-dasharray:12 5;border-top-style:dashed}
+.ft4-scene .ft-edge.ft5-uncertain,.ft4-scene .ft-edge.ft5-other{stroke-dasharray:5 5}.ft4-scene .ft-edge.ft5-incident{stroke-width:3;opacity:1}.ft4-scene .ft-edge.ft-highlight{stroke:var(--ft-red,#b32726);stroke-width:3.5}
+.ft5-role[data-kind="extended"]{font-weight:600}.ft5-role{display:block;max-width:100%;overflow-wrap:anywhere}.ft4-list-person .ft5-role{font-size:.69rem}.ft4-scene .ft4-person:focus-visible{outline:3px solid var(--expl-text);outline-offset:3px}
+/* Colored relationship words are redundant with written role names and line patterns. */
+.ft4-person:not(.ft-selected) .ft5-role-part[data-kind="spouse"]{color:var(--ft5-spouse)}
+.ft4-person:not(.ft-selected) .ft5-role-part[data-kind="sibling"]{color:var(--ft5-sibling)}
+.ft4-person:not(.ft-selected) .ft5-role-part[data-kind="extended"]{color:var(--ft5-extended)}
+.ft4-person:not(.ft-selected) .ft5-role-part[data-kind="affinity"]{color:var(--ft5-affinity)}
+.ft4-person:not(.ft-selected) .ft5-role-part[data-kind="care"]{color:var(--ft5-care)}
+.ft4-person:not(.ft-selected) .ft5-role-part[data-kind="genealogy"]{color:var(--ft5-genealogy)}
+.ft4-list-person .ft5-role{line-height:1.05}.ft-key.care,.ft-key.affinity{border-top-width:4px}.ft-key.extended,.ft-key.genealogy{border-top-width:3px}
+/* Pointer events must hit the stable card, even when its role text changes between clicks. */
+.ft4-person>*{pointer-events:none}.ft4-person .ft5-role-part{pointer-events:none}

@@ -1,6 +1,6 @@
 {
   "title": "Faithful Roots — six-translation classification review worklist",
-  "baseline": "Development 3 index and worklist; Development 4 targeted 1 Chronicles 7:10,19 comparisons. No live checkout comparison.",
+  "baseline": "Development 4 overlay; Development 5 contextual parentage and classification review. No live checkout comparison.",
   "purpose": "All person records included, with local WEB reference-location screening and explicit six-translation passage comparisons where actually performed. Translation agreement is not full identity or coverage verification.",
   "translations": [
     "KJV",
@@ -15,26 +15,19 @@
     "personRecords": 2004,
     "currentSexCounts": {
       "male": 1034,
-      "unknown": 848,
-      "female": 122
+      "unknown": 847,
+      "female": 123
     },
-    "changedClassificationsThisBatch": 8,
-    "sixTranslationPassageComparisonRecords": 49,
+    "changedClassificationsThisBatch": 1,
+    "sixTranslationPassageComparisonRecords": 83,
     "translationCheckSlots": 12024,
-    "translationCheckSlotsWithInitialPassageReviewed": 294,
-    "pendingSlots": 11730,
+    "translationCheckSlotsWithInitialPassageReviewed": 498,
+    "pendingSlots": 11526,
     "fullyVerifiedPersonRecords": 0,
     "localWEBReferenceLocationsPresent": 2929,
     "localWEBReferenceLocationsScreened": 2930,
     "changedPersonIds": [
-      "ahian-son-of-shemida",
-      "benjamin-son-of-bilhan",
-      "bilhan-son-of-jediael",
-      "chenaanah-son-of-bilhan",
-      "ehud-son-of-bilhan",
-      "jeush-son-of-bilhan",
-      "shechem-son-of-shemida",
-      "tarshish-son-of-bilhan"
+      "iscah"
     ]
   },
   "records": [
@@ -18137,7 +18130,7 @@
     {
       "personId": "iscah",
       "name": "Iscah",
-      "currentSex": "unknown",
+      "currentSex": "female",
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -18146,32 +18139,44 @@
       "previousScreenDecision": "pending-context-review",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A29&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:29",
+          "finding": "All six editions identify the named occurrence as a daughter of Haran.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.29"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A29&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:29",
+          "finding": "All six editions identify the named occurrence as a daughter of Haran.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.29"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A29&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:29",
+          "finding": "All six editions identify the named occurrence as a daughter of Haran.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.29"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A29&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:29",
+          "finding": "All six editions identify the named occurrence as a daughter of Haran.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.29"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A29&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:29",
+          "finding": "All six editions identify the named occurrence as a daughter of Haran.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.29"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A29&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:29",
+          "finding": "All six editions identify the named occurrence as a daughter of Haran.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.29"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -49129,32 +49134,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -49374,32 +49391,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -54261,32 +54290,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -58498,32 +58539,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -59307,32 +59360,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -59978,32 +60043,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -61282,32 +61359,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -61782,32 +61871,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -62126,32 +62227,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -62965,32 +63078,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -64626,32 +64751,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -66180,32 +66317,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar. Iob/Job/Yob/Jashub is the corresponding name in this verse; no cross-passage identity merge.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar. Iob/Job/Yob/Jashub is the corresponding name in this verse; no cross-passage identity merge.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar. Iob/Job/Yob/Jashub is the corresponding name in this verse; no cross-passage identity merge.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar. Iob/Job/Yob/Jashub is the corresponding name in this verse; no cross-passage identity merge.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar. Iob/Job/Yob/Jashub is the corresponding name in this verse; no cross-passage identity merge.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar. Iob/Job/Yob/Jashub is the corresponding name in this verse; no cross-passage identity merge.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -67825,32 +67974,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -68132,32 +68293,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -68226,32 +68399,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -68872,32 +69057,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -70411,32 +70608,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -71918,32 +72127,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -75434,32 +75655,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -76431,32 +76664,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A27&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:27",
+          "finding": "All six editions identify Haran as Lot’s father in the immediate family narrative.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.27"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A27&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:27",
+          "finding": "All six editions identify Haran as Lot’s father in the immediate family narrative.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.27"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A27&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:27",
+          "finding": "All six editions identify Haran as Lot’s father in the immediate family narrative.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.27"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A27&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:27",
+          "finding": "All six editions identify Haran as Lot’s father in the immediate family narrative.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.27"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A27&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:27",
+          "finding": "All six editions identify Haran as Lot’s father in the immediate family narrative.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.27"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A27&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:27",
+          "finding": "All six editions identify Haran as Lot’s father in the immediate family narrative.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.27"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -79636,32 +79881,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A11&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:11",
+          "finding": "All six editions identify this named occurrence as a son of Levi.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.11"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -80700,32 +80957,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A29&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:29",
+          "finding": "All six editions identify the named occurrence as a daughter of Haran.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.29"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A29&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:29",
+          "finding": "All six editions identify the named occurrence as a daughter of Haran.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.29"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A29&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:29",
+          "finding": "All six editions identify the named occurrence as a daughter of Haran.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.29"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A29&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:29",
+          "finding": "All six editions identify the named occurrence as a daughter of Haran.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.29"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A29&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:29",
+          "finding": "All six editions identify the named occurrence as a daughter of Haran.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.29"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2011%3A29&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 11:29",
+          "finding": "All six editions identify the named occurrence as a daughter of Haran.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.11.29"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -83732,32 +84001,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -84457,32 +84738,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A9&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:9",
+          "finding": "All six editions identify this named occurrence as a son of Reuben.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.9"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -86649,32 +86942,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -88932,32 +89237,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A14&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:14",
+          "finding": "All six editions identify this named occurrence as a son of Zebulun.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.14"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -90021,32 +90338,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -91758,32 +92087,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A24&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:24",
+          "finding": "All six editions identify this named occurrence as a son of Naphtali.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.24"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -92040,32 +92381,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -92562,32 +92915,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -95328,32 +95693,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A13&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:13",
+          "finding": "All six editions identify this named occurrence as a son of Issachar.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.13"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -98803,32 +99180,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad. Ziphion/Zephon is the corresponding name in this verse; no cross-passage identity merge.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad. Ziphion/Zephon is the corresponding name in this verse; no cross-passage identity merge.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad. Ziphion/Zephon is the corresponding name in this verse; no cross-passage identity merge.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad. Ziphion/Zephon is the corresponding name in this verse; no cross-passage identity merge.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad. Ziphion/Zephon is the corresponding name in this verse; no cross-passage identity merge.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A16&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:16",
+          "finding": "All six editions identify this named occurrence as a son of Gad. Ziphion/Zephon is the corresponding name in this verse; no cross-passage identity merge.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.16"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {
@@ -99068,32 +99457,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Genesis%2046%3A10&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "Genesis 46:10",
+          "finding": "All six editions identify this named occurrence as a son of Simeon.",
+          "sourceUrl": "https://www.bible.com/bible/compare/GEN.46.10"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "explicit",
       "webReferenceScreen": [
         {

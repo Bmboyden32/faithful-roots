@@ -1,14 +1,15 @@
 {
-  "id": "issachar-son-of-jacob-parent-unspecified-iob",
+  "certainty": "explicit",
   "fromPersonId": "issachar-son-of-jacob",
-  "toPersonId": "iob",
-  "type": "parent-unspecified",
+  "id": "issachar-son-of-jacob-parent-unspecified-iob",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 46:13"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "iob",
+  "type": "biological-parent",
+  "notes": "Development 5 contextual review: All six editions identify this named occurrence as a son of Issachar. Iob/Job/Yob/Jashub is the corresponding name in this verse; no cross-passage identity merge. Immediate parent-child relationship supported in this family narrative. Record remains under review; stable legacy ID retained."
 }

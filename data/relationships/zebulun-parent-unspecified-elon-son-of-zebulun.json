@@ -1,14 +1,15 @@
 {
-  "id": "zebulun-parent-unspecified-elon-son-of-zebulun",
+  "certainty": "explicit",
   "fromPersonId": "zebulun",
-  "toPersonId": "elon-son-of-zebulun",
-  "type": "parent-unspecified",
+  "id": "zebulun-parent-unspecified-elon-son-of-zebulun",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 46:14"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "elon-son-of-zebulun",
+  "type": "biological-parent",
+  "notes": "Development 5 contextual review: All six editions identify this named occurrence as a son of Zebulun. Immediate parent-child relationship supported in this family narrative. Record remains under review; stable legacy ID retained."
 }

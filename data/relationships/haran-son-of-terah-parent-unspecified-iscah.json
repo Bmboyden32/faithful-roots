@@ -1,15 +1,15 @@
 {
-  "id": "haran-son-of-terah-parent-unspecified-iscah",
+  "certainty": "explicit",
   "fromPersonId": "haran-son-of-terah",
-  "toPersonId": "iscah",
-  "type": "parent-unspecified",
+  "id": "haran-son-of-terah-parent-unspecified-iscah",
+  "notes": "Development 5 contextual review: All six editions identify the named occurrence as a daughter of Haran. Immediate parent-child relationship supported in this family narrative. Record remains under review; stable legacy ID retained.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 11:29"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review",
-  "notes": "Parent/child designation as recorded; biological mechanism not independently specified."
+  "toPersonId": "iscah",
+  "type": "biological-parent"
 }

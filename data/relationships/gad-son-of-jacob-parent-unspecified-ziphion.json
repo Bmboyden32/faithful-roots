@@ -1,14 +1,15 @@
 {
-  "id": "gad-son-of-jacob-parent-unspecified-ziphion",
+  "certainty": "explicit",
   "fromPersonId": "gad-son-of-jacob",
-  "toPersonId": "ziphion",
-  "type": "parent-unspecified",
+  "id": "gad-son-of-jacob-parent-unspecified-ziphion",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 46:16"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "ziphion",
+  "type": "biological-parent",
+  "notes": "Development 5 contextual review: All six editions identify this named occurrence as a son of Gad. Ziphion/Zephon is the corresponding name in this verse; no cross-passage identity merge. Immediate parent-child relationship supported in this family narrative. Record remains under review; stable legacy ID retained."
 }

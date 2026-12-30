@@ -1,14 +1,15 @@
 {
-  "id": "reuben-parent-unspecified-carmi-son-of-reuben",
+  "certainty": "explicit",
   "fromPersonId": "reuben",
-  "toPersonId": "carmi-son-of-reuben",
-  "type": "parent-unspecified",
+  "id": "reuben-parent-unspecified-carmi-son-of-reuben",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 46:9"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "carmi-son-of-reuben",
+  "type": "biological-parent",
+  "notes": "Development 5 contextual review: All six editions identify this named occurrence as a son of Reuben. Immediate parent-child relationship supported in this family narrative. Record remains under review; stable legacy ID retained."
 }

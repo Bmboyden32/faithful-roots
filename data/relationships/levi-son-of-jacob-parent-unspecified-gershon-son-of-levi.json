@@ -1,14 +1,15 @@
 {
-  "id": "levi-son-of-jacob-parent-unspecified-gershon-son-of-levi",
+  "certainty": "explicit",
   "fromPersonId": "levi-son-of-jacob",
-  "toPersonId": "gershon-son-of-levi",
-  "type": "parent-unspecified",
+  "id": "levi-son-of-jacob-parent-unspecified-gershon-son-of-levi",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 46:11"
   ],
   "sourceIds": [
     "web"
   ],
-  "certainty": "explicit",
-  "reviewStatus": "in-review"
+  "toPersonId": "gershon-son-of-levi",
+  "type": "biological-parent",
+  "notes": "Development 5 contextual review: All six editions identify this named occurrence as a son of Levi. Immediate parent-child relationship supported in this family narrative. Record remains under review; stable legacy ID retained."
 }
