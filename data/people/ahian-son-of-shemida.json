@@ -1,14 +1,14 @@
 {
   "id": "ahian-son-of-shemida",
+  "identityCertainty": "unknown",
   "name": "Ahian",
-  "sex": "unknown",
+  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual. Sex classification supported by the son designation in 1 Chronicles 7:19, compared in KJV, NKJV, ESV, NIV, NLT and CSB. Cross-passage identity and full record review remain pending.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 7:19"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Context-specific named occurrence. Cross-passage identity and NKJV verification remain pending; this does not establish a distinct individual."
+  ]
 }

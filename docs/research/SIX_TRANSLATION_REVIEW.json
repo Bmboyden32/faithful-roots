@@ -1,6 +1,6 @@
 {
   "title": "Faithful Roots — six-translation classification review worklist",
-  "baseline": "Development 2 supplied explorer.json (2,004 records); Development 3 targeted corrections; no live checkout comparison.",
+  "baseline": "Development 3 index and worklist; Development 4 targeted 1 Chronicles 7:10,19 comparisons. No live checkout comparison.",
   "purpose": "All person records included, with local WEB reference-location screening and explicit six-translation passage comparisons where actually performed. Translation agreement is not full identity or coverage verification.",
   "translations": [
     "KJV",
@@ -14,45 +14,27 @@
   "summary": {
     "personRecords": 2004,
     "currentSexCounts": {
-      "male": 1026,
-      "unknown": 856,
+      "male": 1034,
+      "unknown": 848,
       "female": 122
     },
-    "changedClassificationsThisBatch": 26,
-    "sixTranslationPassageComparisonRecords": 37,
+    "changedClassificationsThisBatch": 8,
+    "sixTranslationPassageComparisonRecords": 49,
     "translationCheckSlots": 12024,
-    "translationCheckSlotsWithInitialPassageReviewed": 222,
-    "pendingSlots": 11802,
+    "translationCheckSlotsWithInitialPassageReviewed": 294,
+    "pendingSlots": 11730,
     "fullyVerifiedPersonRecords": 0,
     "localWEBReferenceLocationsPresent": 2929,
     "localWEBReferenceLocationsScreened": 2930,
     "changedPersonIds": [
-      "abigail-sister-of-zeruiah",
-      "asahel-son-of-zeruiah",
-      "jether-father-of-amasa",
-      "amasa-son-of-abigail",
-      "abijah-son-of-becher",
-      "anathoth-son-of-becher",
-      "eliezer-son-of-becher",
-      "elioenai-son-of-becher",
-      "jeremoth-son-of-becher",
-      "joash-son-of-becher",
-      "omri-son-of-becher",
-      "becher-father-of-zemirah",
-      "abijah-son-of-rehoboam",
-      "ahaz-king-of-judah",
-      "ahaziah-king-of-judah",
-      "amaziah-king-of-judah",
-      "amon-king-of-judah",
-      "asa-king-of-judah",
-      "hezekiah-king-of-judah",
-      "jehoshaphat-king-of-judah",
-      "joash-king-of-judah",
-      "joram-king-of-judah",
-      "josiah-king-of-judah",
-      "jotham-king-of-judah",
-      "manasseh-king-of-judah",
-      "rehoboam"
+      "ahian-son-of-shemida",
+      "benjamin-son-of-bilhan",
+      "bilhan-son-of-jediael",
+      "chenaanah-son-of-bilhan",
+      "ehud-son-of-bilhan",
+      "jeush-son-of-bilhan",
+      "shechem-son-of-shemida",
+      "tarshish-son-of-bilhan"
     ]
   },
   "records": [
@@ -1811,7 +1793,7 @@
     {
       "personId": "ahian-son-of-shemida",
       "name": "Ahian",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -1820,32 +1802,44 @@
       "previousScreenDecision": "pending-context-review",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "unknown",
       "webReferenceScreen": [
         {
@@ -6969,7 +6963,7 @@
     {
       "personId": "benjamin-son-of-bilhan",
       "name": "Benjamin",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -6978,32 +6972,44 @@
       "previousScreenDecision": "pending-context-review",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "unknown",
       "webReferenceScreen": [
         {
@@ -7580,7 +7586,7 @@
     {
       "personId": "bilhan-son-of-jediael",
       "name": "Bilhan",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -7589,32 +7595,44 @@
       "previousScreenDecision": "pending-context-review",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Jediael.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Jediael.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Jediael.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Jediael.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Jediael.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Jediael.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "unknown",
       "webReferenceScreen": [
         {
@@ -8426,7 +8444,7 @@
     {
       "personId": "chenaanah-son-of-bilhan",
       "name": "Chenaanah",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -8435,32 +8453,44 @@
       "previousScreenDecision": "pending-context-review",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan. The name is rendered Kenaanah.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan. The name is rendered Kenaanah.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "unknown",
       "webReferenceScreen": [
         {
@@ -10407,7 +10437,7 @@
     {
       "personId": "ehud-son-of-bilhan",
       "name": "Ehud",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -10416,32 +10446,44 @@
       "previousScreenDecision": "pending-context-review",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "unknown",
       "webReferenceScreen": [
         {
@@ -22313,7 +22355,7 @@
     {
       "personId": "jeush-son-of-bilhan",
       "name": "Jeush",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -22322,32 +22364,44 @@
       "previousScreenDecision": "pending-context-review",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "unknown",
       "webReferenceScreen": [
         {
@@ -36107,7 +36161,7 @@
     {
       "personId": "shechem-son-of-shemida",
       "name": "Shechem",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -36116,32 +36170,44 @@
       "previousScreenDecision": "pending-context-review",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "unknown",
       "webReferenceScreen": [
         {
@@ -38759,7 +38825,7 @@
     {
       "personId": "tarshish-son-of-bilhan",
       "name": "Tarshish",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -38768,32 +38834,44 @@
       "previousScreenDecision": "pending-context-review",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan. The name is rendered Tharshish.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan. The name is rendered Tharshish.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "unknown",
       "webReferenceScreen": [
         {
@@ -46361,32 +46439,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "unknown",
       "webReferenceScreen": [
         {
@@ -48376,32 +48466,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "unknown",
       "webReferenceScreen": [
         {
@@ -76171,32 +76273,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:19",
+          "finding": "The named occurrence is listed as a son of Shemida.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.19"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "unknown",
       "webReferenceScreen": [
         {
@@ -98192,32 +98306,44 @@
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=KJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NKJV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=ESV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NIV"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=NLT"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         },
         "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A10&version=CSB"
+          "status": "evidence-reviewed",
+          "reference": "1 Chronicles 7:10",
+          "finding": "The named occurrence is listed as a son of Bilhan.",
+          "sourceUrl": "https://www.bible.com/bible/compare/1CH.7.10"
         }
       },
       "identityReview": "pending",
-      "sexReview": "pending",
+      "sexReview": "initial-six-translation-passage-evidence-reviewed",
       "currentIdentityCertainty": "unknown",
       "webReferenceScreen": [
         {
