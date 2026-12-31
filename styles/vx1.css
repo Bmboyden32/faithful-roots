@@ -1,0 +1,134 @@
+/* VX.1 — shared design tokens. Retains all nine approved palette IDs. */
+[data-theme="ancient-scripture"] {color-scheme:light;--color-accent:#78623E;--color-background:#E9DFC8;--color-surface:#F7EFDE;--color-panel:#D5C5A5;--color-text:#40382C;--color-on-accent:#FFFFFF;}
+[data-theme="garden-of-eden"] {color-scheme:light;--color-accent:#42684A;--color-background:#E4EBDD;--color-surface:#F3F5ED;--color-panel:#CBD9C2;--color-text:#293E2C;--color-on-accent:#FFFFFF;}
+[data-theme="jerusalem"] {color-scheme:light;--color-accent:#A06446;--color-background:#E8DDCF;--color-surface:#F8F1E6;--color-panel:#D9C5AD;--color-text:#48382E;--color-on-accent:#FFFFFF;}
+[data-theme="dead-sea-scrolls"] {color-scheme:light;--color-accent:#5E7C7F;--color-background:#E4D8C7;--color-surface:#F5EEE3;--color-panel:#CDBBA0;--color-text:#372E27;--color-on-accent:#FFFDF8;}
+[data-theme="kingdom-of-judah"] {color-scheme:dark;--color-accent:#C7A568;--color-background:#25202F;--color-surface:#352C40;--color-panel:#493A50;--color-text:#F0E5CE;--color-on-accent:#25202F;}
+[data-theme="olive-and-cedar"] {color-scheme:dark;--color-accent:#B6A078;--color-background:#192820;--color-surface:#27392D;--color-panel:#384B3D;--color-text:#E9E4D5;--color-on-accent:#192820;}
+[data-theme="dust-to-glory"] {color-scheme:dark;--color-accent:#D4B47C;--color-background:#211C16;--color-surface:#342B21;--color-panel:#493B2C;--color-text:#F5E9D2;--color-on-accent:#211C16;}
+[data-theme="tabernacle"] {color-scheme:dark;--color-accent:#D4B36A;--color-background:#17253F;--color-surface:#292B46;--color-panel:#493451;--color-text:#F4ECD9;--color-on-accent:#17253F;}
+[data-theme="illuminated-manuscript"] {color-scheme:dark;--color-accent:#C9A34E;--color-background:#14264D;--color-surface:#243B63;--color-panel:#192E50;--color-text:#F5ECD8;--color-on-accent:#14264D;}
+[data-theme="stars-of-abraham"] {color-scheme:dark;--color-accent:#EAC675;--color-background:#070E20;--color-surface:#172743;--color-panel:#111D36;--color-text:#EDF2FA;--color-on-accent:#070E20;}
+[data-theme="high-contrast"] {color-scheme:light;--color-accent:#000000;--color-background:#FFFFFF;--color-surface:#FFFFFF;--color-panel:#FFFFFF;--color-text:#000000;--color-on-accent:#FFFFFF;}
+
+/* Theme tokens are also scoped to miniature previews; no page reflow on theme changes. */
+:root,[data-theme] {
+  --expl-bg:var(--color-background);--expl-surface:var(--color-surface);--expl-text:var(--color-text);
+  --expl-accent:var(--color-accent);--expl-on:var(--color-on-accent);
+  --expl-line:color-mix(in srgb,var(--color-text) 40%,var(--color-surface));
+  --vx-header:var(--color-surface);--vx-canvas:var(--color-background);
+  --vx-control:var(--color-background);--vx-ink:var(--color-text);
+  --vx-card:var(--color-surface);--vx-card-ink:var(--color-text);--vx-card-border:color-mix(in srgb,var(--color-text) 65%,var(--color-surface));
+  --vx-selected:var(--color-accent);--vx-selected-ink:var(--color-on-accent);
+  --vx-gold:#96703B;--vx-gold-inner:#F2D99A;--vx-art:none;--vx-header-art:none;
+  --vx-card-material:linear-gradient(165deg,color-mix(in srgb,var(--vx-card) 95%,white),var(--vx-card) 65%,color-mix(in srgb,var(--vx-card) 94%,black));
+  --vx-shadow:0 3px 8px #0002;--vx-panel-shadow:0 4px 18px #00000010;--vx-glow:0 0 12px #a9895033;
+  --vx-title-font:'EB Garamond',Georgia,'Times New Roman',serif;--vx-ui-font:Roboto,system-ui,'Segoe UI',sans-serif;
+  --vx-motion:220ms;--vx-emphasis:0 0 0 2px color-mix(in srgb,var(--vx-gold) 32%,transparent);
+}
+:root[data-theme="dead-sea-scrolls"],[data-theme="dead-sea-scrolls"] {--expl-accent:#49696C}
+[data-theme="illuminated-manuscript"] {
+  --vx-header:#192E50;--vx-canvas:#0D1933;--vx-control:#14264D;--vx-card:#F5EACF;--vx-card-ink:#342719;--vx-card-border:#92743C;
+  --vx-selected:#20375B;--vx-selected-ink:#FFF0C9;--vx-gold:#F1D58A;--vx-gold-inner:#C9A34E;
+  --vx-card-material:linear-gradient(145deg,#FFF4D8,#F5EACF 54%,#E7D7B3);--vx-art:radial-gradient(ellipse at 48% 0%,#243b635e,transparent 66%),linear-gradient(130deg,#14264D,#0D1933);
+  --vx-header-art:linear-gradient(100deg,#192E50,#243B63 48%,#192E50);--expl-line:#8F805F;
+}
+[data-theme="stars-of-abraham"] {
+  --vx-header:#111D36;--vx-canvas:#070E20;--vx-control:#101B35;--vx-card:#263750;--vx-card-ink:#EDF2FA;--vx-card-border:#8697B2;
+  --vx-selected:#30486B;--vx-selected-ink:#EDF2FA;--vx-gold:#F5D88B;--vx-gold-inner:#D6AA56;
+  --vx-art:url('../assets/visuals/stars-of-abraham.svg');--vx-header-art:linear-gradient(105deg,#111D36,#172743,#111D36);--expl-line:#657A99;
+}
+:root:is([data-theme="kingdom-of-judah"],[data-theme="olive-and-cedar"],[data-theme="dust-to-glory"],[data-theme="tabernacle"],[data-theme="illuminated-manuscript"],[data-theme="stars-of-abraham"]) {
+  --vx-gold:#F1D58A;--vx-gold-inner:#C9A34E;--vx-shadow:0 3px 9px #0005;--vx-panel-shadow:0 6px 22px #0003;
+  --ft5-spouse:#d0a8f1;--ft5-sibling:#88c5f0;--ft5-extended:#efbc76;--ft5-affinity:#8bd8c4;--ft5-care:#f1a9ce;--ft5-genealogy:#bfb0ff;--ft-red:#ff9990;
+}
+:root:is([data-theme="illuminated-manuscript"],[data-theme="stars-of-abraham"]) .ft-scene{--ft-red:#ff9990}
+:root[data-theme="stars-of-abraham"]{--vx-gold:#F5D88B;--vx-gold-inner:#D6AA56}
+:root[data-theme="illuminated-manuscript"] .ft4-person:not(.ft-selected) .ft5-role-part{color:#564325}
+:root[data-theme="illuminated-manuscript"] .ft4-person:not(.ft-selected) .ft5-role-part[data-kind="spouse"]{color:#634278}
+:root[data-theme="illuminated-manuscript"] .ft4-person:not(.ft-selected) .ft5-role-part[data-kind="sibling"]{color:#285B78}
+:root[data-theme="illuminated-manuscript"] .ft4-person:not(.ft-selected) .ft5-role-part[data-kind="genealogy"]{color:#57438E}
+:root[data-font="system"],[data-font="system"]{--vx-title-font:system-ui,'Segoe UI',sans-serif;--vx-ui-font:system-ui,'Segoe UI',sans-serif}
+:root[data-font="accessible"],[data-font="accessible"]{--vx-title-font:'Atkinson Hyperlegible',Arial,sans-serif;--vx-ui-font:'Atkinson Hyperlegible',Arial,sans-serif}
+:root[data-effects="off"],[data-effects="off"]{--vx-motion:0ms;--vx-emphasis:none;--vx-glow:none}
+:root[data-effects="subtle"],[data-effects="subtle"]{--vx-motion:140ms;--vx-emphasis:0 0 0 1px var(--vx-gold);--vx-glow:none}
+:root[data-effects="immersive"],[data-effects="immersive"]{--vx-motion:360ms;--vx-emphasis:0 0 0 2px var(--vx-gold);--vx-glow:0 0 16px #d6aa5655}
+@media(prefers-reduced-motion:reduce){:root,[data-theme]{--vx-motion:0ms!important;--vx-emphasis:none!important;--vx-glow:none!important}}
+
+/* Global surface system: home, people, genealogy, Scripture, route explorer, tree, controls. */
+body{font-family:var(--vx-ui-font);background-color:var(--expl-bg);background-image:var(--vx-art);background-position:center top;background-size:cover;background-repeat:no-repeat;background-attachment:fixed;color:var(--expl-text);min-height:100dvh}
+h1,h2,h3,.brand strong,.home-subtitle,.vx-preview-heading{font-family:var(--vx-title-font)}
+.brand strong{font-size:1.45rem;letter-spacing:.005em}.brand small{font-size:.78rem;letter-spacing:.035em}
+.eyebrow{letter-spacing:.15em;color:var(--expl-text)}
+.site-header{background-color:var(--vx-header);background-image:var(--vx-header-art);box-shadow:0 2px 12px #0002;border-bottom:1px solid var(--expl-line)}
+.site-header nav a[aria-current]{background:var(--vx-control);outline-color:var(--vx-gold)}
+/* Keep the existing approved light-cross artwork fixed across normal themes. */
+:root{--expl-logo:url('../assets/branding/logos/faithful-roots-light.svg')}
+:root:is([data-theme="kingdom-of-judah"],[data-theme="olive-and-cedar"],[data-theme="dust-to-glory"],[data-theme="tabernacle"],[data-theme="illuminated-manuscript"],[data-theme="stars-of-abraham"]){--expl-logo:url('../assets/branding/logos/faithful-roots-light.svg')}
+.logo,.home-hero .hero-logo{background-color:#F7EFDE;border-radius:.24rem;background-origin:content-box;padding:.13rem}
+.panel,dialog{background:var(--expl-surface);border-color:var(--expl-line);box-shadow:var(--vx-panel-shadow)}
+.notice{background:var(--expl-surface)}
+.home-hero{border-color:var(--vx-gold);box-shadow:var(--vx-panel-shadow),inset 0 0 0 3px color-mix(in srgb,var(--vx-gold) 18%,transparent);position:relative}
+.home-hero:before,.home-hero:after{content:"";position:absolute;width:2rem;height:2rem;border:1px solid var(--vx-gold);pointer-events:none;opacity:.7}
+.home-hero:before{top:.55rem;left:.55rem;border-right:0;border-bottom:0}.home-hero:after{bottom:.55rem;right:.55rem;border-left:0;border-top:0}
+.home-hero h1{letter-spacing:-.02em}.home-card strong{color:var(--expl-text)}
+input,select,button{background:var(--vx-control);border-color:var(--expl-line)}
+button:not(:disabled),.home-action,.home-card{transition:box-shadow var(--vx-motion),background-color var(--vx-motion),border-color var(--vx-motion)}
+.primary,[data-theme="dead-sea-scrolls"] .primary{background:var(--expl-accent);color:var(--expl-on)}
+.relative-card,.path-list li,.person-suggestion,.genealogy-list li{border-color:var(--expl-line)}
+.person-suggestions,.relative-card{background:var(--expl-surface)}
+.person-suggestion:hover,.person-suggestion[aria-selected=true],.person-link[aria-current=true]{background:var(--vx-control)}
+#scripture-content{font-family:var(--vx-title-font);font-size:1.08rem;line-height:1.65}
+footer{border-top:1px solid var(--expl-line);background:var(--vx-header);max-width:none;text-align:center}
+#tree-viewport,.route-scroll{background-color:var(--vx-canvas);background-image:var(--vx-art);background-size:cover;background-position:center;background-repeat:no-repeat;border-color:var(--expl-line)}
+/* Actual selected card silhouette, not an arch over a rectangle. Dimensions and hitbox layout stay fixed. */
+#tree-canvas .ft4-person,.route-person,.vx-preview-node{
+  background:var(--vx-card-material);color:var(--vx-card-ink);border:1px solid var(--vx-card-border);border-radius:6px;box-shadow:var(--vx-shadow);
+  transition:border-radius var(--vx-motion),background-color var(--vx-motion),box-shadow var(--vx-motion),border-color var(--vx-motion);
+}
+#tree-canvas .ft4-person.ft4-muted{background:var(--vx-card-material);color:var(--vx-card-ink);border-color:var(--vx-card-border)}
+#tree-canvas .ft4-person.ft4-related{border-color:var(--vx-card-border)}
+#tree-canvas .ft4-person strong,.route-person strong{font-family:var(--vx-title-font);font-size:1rem;font-weight:700;line-height:1.06}
+#tree-canvas .ft4-person small,.route-person small{font-family:var(--vx-ui-font);line-height:1.13}
+#tree-canvas .ft4-person.ft-selected,.route-person[aria-pressed="true"],.vx-preview-node.vx-preview-selected{
+  background:var(--vx-selected)!important;color:var(--vx-selected-ink)!important;border:2px solid var(--vx-gold)!important;
+  border-radius:50% 50% 6px 6px / 28% 28% 6px 6px;
+  box-shadow:inset 0 0 0 1px var(--vx-gold-inner),var(--vx-shadow),var(--vx-glow);padding-top:.55rem;
+}
+#tree-canvas .ft4-person:hover{border-width:1px}
+@media(hover:hover) and (pointer:fine){
+  #tree-viewport:not(.ft4-dragging):not(.dragging) .ft4-person:not(.ft-selected):hover,.route-scroll:not(.ft4-dragging) .route-person:not([aria-pressed="true"]):hover{box-shadow:var(--vx-shadow),var(--vx-emphasis);border-color:var(--vx-gold)}
+  .home-card:hover,button:not(:disabled):hover{box-shadow:var(--vx-emphasis)}
+}
+/* Bright semantic lines remain separate from the decorative gold card border. */
+.ft4-scene .ft-edge.ft4-muted-edge{opacity:.55}
+.ft4-scene .ft-edge.ft-highlight{opacity:1;stroke-width:3.5}
+/* Appearance gallery, fully keyboard accessible native buttons/selects. */
+#explorer-appearance{width:min(94vw,48rem);max-width:48rem}
+.vx-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10.5rem),1fr));gap:.55rem;margin:.7rem 0 1rem}
+.vx-theme-tile{display:flex;flex-direction:column;align-items:stretch;text-align:left;gap:.3rem;padding:.4rem;background:var(--expl-surface);color:var(--expl-text);min-width:0}
+.vx-theme-tile[aria-pressed="true"]{outline:2px solid currentColor;outline-offset:-2px;border-color:currentColor}
+.vx-theme-tile strong{font-size:.88rem}.vx-theme-tile small{font-size:.73rem;line-height:1.25}
+.vx-swatch{display:block;height:3.7rem;background-color:var(--expl-bg);background-image:var(--vx-art);background-size:cover;border:1px solid var(--expl-line);border-radius:.3rem;overflow:hidden}
+.vx-swatch-bar{display:block;height:.6rem;background:var(--vx-header);border-bottom:1px solid var(--vx-gold)}
+.vx-swatch-tree{height:2.9rem;display:grid;grid-template-columns:repeat(2,1fr);gap:.25rem .4rem;padding:.25rem 20%;position:relative;justify-items:center}
+.vx-swatch-tree:before{content:"";position:absolute;top:1.1rem;left:32%;width:36%;height:.5rem;border:1px solid var(--vx-gold);border-bottom:0;pointer-events:none}
+.vx-swatch-node{width:95%;height:.7rem;border:1px solid var(--vx-card-border);background:var(--vx-card);border-radius:2px;z-index:1}
+.vx-swatch-node:first-child{grid-column:1/-1;width:45%;background:var(--vx-selected);border-color:var(--vx-gold);border-radius:50% 50% 2px 2px / 35% 35% 2px 2px}
+.expl-preview{background-color:var(--expl-bg);background-image:var(--vx-art);background-size:cover;color:var(--expl-text);font-family:var(--vx-ui-font);border-color:var(--expl-line)}
+.vx-preview-heading{font-size:1.6em}.vx-preview-tree{display:flex;align-items:center;flex-direction:column;margin:.6rem 0 1rem;gap:0}
+.vx-preview-node{display:flex;flex-direction:column;justify-content:center;align-items:center;width:9em;min-height:3.2em;font-family:var(--vx-title-font);font-weight:700;font-size:1em;padding:.4em;text-align:center}
+.vx-preview-node small{font-family:var(--vx-ui-font);font-weight:400;font-size:.68em}.vx-preview-line{display:block;height:1rem;width:2px;background:#b32726}
+.expl-preview:is([data-theme="illuminated-manuscript"],[data-theme="stars-of-abraham"],[data-theme="dust-to-glory"],[data-theme="tabernacle"],[data-theme="olive-and-cedar"],[data-theme="kingdom-of-judah"]) .vx-preview-line{background:#ff9990}
+.preview-accent{background:var(--expl-accent);color:var(--expl-on)}
+.vx-setting-note{font-size:.82rem}
+@media(max-width:700px){body{background-attachment:scroll}.site-header{padding:.6rem .8rem;gap:.35rem}.brand strong{font-size:1.25rem}.logo{width:2.65rem;height:3rem}.vx-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.vx-theme-tile{padding:.35rem}.vx-swatch{height:3.4rem}#explorer-appearance{padding:1rem}}
+/* Monochrome always wins; no gradient, glow or decorative transition. */
+[data-theme="high-contrast"]{--vx-art:none;--vx-header-art:none;--vx-card-material:none;--vx-card:#fff;--vx-card-ink:#000;--vx-card-border:#000;--vx-selected:#000;--vx-selected-ink:#fff;--vx-gold:#000;--vx-gold-inner:#fff;--vx-shadow:none;--vx-panel-shadow:none;--vx-glow:none;--vx-motion:0ms;--vx-emphasis:none;--expl-line:#000}
+:root[data-theme="high-contrast"]{--expl-logo:url('../assets/branding/logos/faithful-roots-high-contrast.svg')}
+:root[data-theme="high-contrast"] :is(body,.logo,.hero-logo,.panel,dialog,.notice,.ft4-person:not(.ft-selected),.route-person:not([aria-pressed="true"])){background-color:#fff;color:#000;box-shadow:none}
+:root[data-theme="high-contrast"] #tree-canvas .ft4-person.ft-selected,:root[data-theme="high-contrast"] .route-person[aria-pressed="true"]{background:#000!important;color:#fff!important;border:3px double #fff!important;border-radius:50% 50% 6px 6px / 28% 28% 6px 6px;outline:1px solid #000;box-shadow:none}
+[data-theme="high-contrast"] .vx-preview-node{background:#fff;color:#000;box-shadow:none}[data-theme="high-contrast"] .vx-preview-line{background:#000}
+:root[data-theme="high-contrast"] .home-hero:before,:root[data-theme="high-contrast"] .home-hero:after{display:none}
+/* Keep the existing dark semantic line legend and scene in agreement. */
+:root:is([data-theme="kingdom-of-judah"],[data-theme="olive-and-cedar"],[data-theme="dust-to-glory"],[data-theme="tabernacle"]){--ft-red:#ff7770}

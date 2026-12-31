@@ -1,10 +1,38 @@
-// Uses the same preference key as the homepage; no navigation or tree redraw.
-const KEY='faithful-roots:appearance';
-const themes=[['system','Follow device'],['ancient-scripture','Ancient Scripture'],['garden-of-eden','Garden of Eden'],['jerusalem','Jerusalem'],['dead-sea-scrolls','Dead Sea Scrolls'],['kingdom-of-judah','Kingdom of Judah'],['olive-and-cedar','Olive & Cedar'],['dust-to-glory','Dust to Glory'],['tabernacle','The Tabernacle'],['high-contrast','High Contrast']];
-const sizes=[90,100,112.5,125,150];
-const media=matchMedia('(prefers-color-scheme: dark)');
-function get(){try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&themes.some(t=>t[0]===x.theme)&&sizes.includes(Number(x.textSize)))return {theme:x.theme,textSize:Number(x.textSize)};}catch{}return {theme:'system',textSize:100};}
-function resolve(t){return t==='system'?(media.matches?'dust-to-glory':'ancient-scripture'):t;}
-function paint(p){const root=document.documentElement;root.dataset.theme=resolve(p.theme);root.style.fontSize=`${p.textSize}%`;const meta=document.querySelector('meta[name=theme-color]');if(meta)meta.content=getComputedStyle(root).getPropertyValue('--color-background').trim();}
-export function initSettings(){const dialog=document.getElementById('explorer-appearance'),select=document.getElementById('expl-theme'),size=document.getElementById('expl-size'),preview=document.getElementById('expl-preview'),message=document.getElementById('expl-appearance-status');let saved=get(),committed=false;const fill=p=>{select.value=p.theme;size.value=String(p.textSize);update();};function update(){preview.dataset.theme=resolve(select.value);preview.style.fontSize=`${size.value}%`;}
- for(const [v,n] of themes)select.add(new Option(n,v));for(const n of sizes)size.add(new Option(`${n}%`,String(n)));document.getElementById('appearance-open').onclick=()=>{saved=get();committed=false;fill(saved);message.textContent='';dialog.showModal();};select.onchange=size.onchange=update;document.getElementById('expl-reset').onclick=()=>fill({theme:'system',textSize:100});document.getElementById('expl-cancel').onclick=()=>dialog.close();document.getElementById('expl-appearance-form').onsubmit=e=>{e.preventDefault();const p={theme:select.value,textSize:Number(size.value)};try{localStorage.setItem(KEY,JSON.stringify(p));}catch{message.textContent='Your browser blocked saving. Settings have not been applied.';return;}paint(p);committed=true;dialog.close();window.dispatchEvent(new CustomEvent('faithful-roots:appearance-changed',{detail:p}));};dialog.addEventListener('close',()=>{if(!committed)fill(saved);});media.addEventListener('change',()=>{const p=get();if(p.theme==='system')paint(p);});}
+/* VX.1: shared gallery, isolated preview, explicit Apply/Cancel. */
+export function initSettings(){
+  const A=window.FaithfulAppearance, $=id=>document.getElementById(id);
+  const dialog=$('explorer-appearance'), select=$('expl-theme'), size=$('expl-size'), preview=$('expl-preview'), message=$('expl-appearance-status'), form=$('expl-appearance-form');
+  if(!A || !dialog || dialog.dataset.vxReady) return;
+  dialog.dataset.vxReady='true';
+  const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e;};
+  const gallery=el('div','vx-gallery'); gallery.setAttribute('aria-label','Theme gallery');
+  select.after(gallery);
+  const buttons=[];
+  for(const [id,name,desc] of A.themes){
+    select.add(new Option(name,id));
+    const b=el('button','vx-theme-tile');b.type='button';b.dataset.choice=id;b.setAttribute('aria-pressed','false');
+    const sample=el('span','vx-swatch');sample.dataset.theme=A.resolve(id);sample.setAttribute('aria-hidden','true');
+    const bar=el('span','vx-swatch-bar'),tree=el('span','vx-swatch-tree');
+    tree.append(el('span','vx-swatch-node'),el('span','vx-swatch-node'),el('span','vx-swatch-node'));sample.append(bar,tree);
+    b.append(sample,el('strong','',name),el('small','',desc));
+    b.onclick=()=>{select.value=id;update();}; gallery.append(b);buttons.push(b);
+  }
+  for(const n of A.sizes)size.add(new Option(n+'%',String(n)));
+  function field(id,title,options){const l=el('label','',title);l.htmlFor=id;const s=el('select');s.id=id;for(const [v,n] of options)s.add(new Option(n,v));preview.before(l,s);return s;}
+  const font=field('vx-font','Typography',[['heritage','Heritage serif & sans-serif'],['system','System fonts'],['accessible','Readable sans-serif']]);
+  const effects=field('vx-effects','Interactive effects',[['off','Off — instant changes'],['subtle','Subtle'],['balanced','Balanced (recommended)'],['immersive','Immersive']]);
+  effects.after(el('p','muted vx-setting-note','VX.1 includes card shape transitions and gentle hover/selection emphasis. Traveling lineage and radiant exploration effects are planned for VX.2. Device reduced-motion preferences always take priority.'));
+  preview.replaceChildren(el('strong','vx-preview-heading','Faithful Roots'),el('p','','Every name. Every generation. One story.'));
+  const graph=el('div','vx-preview-tree');const sample1=el('span','vx-preview-node vx-preview-selected','Noah');sample1.append(el('small','','Selected person'));const sample2=el('span','vx-preview-node','Shem');sample2.append(el('small','','Son'));graph.append(sample1,el('span','vx-preview-line'),sample2);preview.append(graph,el('span','preview-accent','Sample action'));
+  function values(){return {theme:select.value,textSize:Number(size.value),font:font.value,effects:effects.value};}
+  function update(){const p=values();A.paint(p,preview);preview.style.fontSize=p.textSize+'%';for(const b of buttons){b.setAttribute('aria-pressed',String(b.dataset.choice===p.theme));if(b.dataset.choice==='system')b.firstChild.dataset.theme=A.resolve('system');}message.textContent='Preview: '+A.themes.find(t=>t[0]===A.resolve(p.theme))[1]+'. Apply to use across the website.';}
+  function fill(p){select.value=p.theme;size.value=String(p.textSize);font.value=p.font;effects.value=p.effects;update();}
+  $('appearance-open').onclick=()=>{fill(A.get());dialog.showModal();};
+  for(const field of [select,size,font,effects])field.onchange=update;
+  $('expl-reset').onclick=()=>fill(A.defaults);
+  $('expl-cancel').onclick=()=>dialog.close();
+  form.onsubmit=e=>{e.preventDefault();try{A.apply(values());dialog.close();}catch(_){message.textContent='Your browser blocked saving. Settings have not been applied.';}};
+  dialog.addEventListener('close',()=>{fill(A.get());$('appearance-open').focus();});
+  A.media.addEventListener('change',()=>{if(dialog.open)update();});
+  fill(A.get());
+}
