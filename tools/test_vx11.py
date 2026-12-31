@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""VX.1.1 optional local Chromium regression. External web font requests are stubbed; only CSS font assignments are verified. pip install playwright; python -m playwright install chromium.
+Uses actual page markup, scripts, CSS and data in an isolated fixture. Storage and fetch
+are simulated; live HTTP navigation and physical gestures are not verified.
+Set CHROMIUM_EXECUTABLE for installed Chromium; VX_SCREENSHOTS for optional screenshots.
+"""
+import base64,json,os,re
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+R=Path(__file__).resolve().parents[1]; OUT=os.getenv('VX_SCREENSHOTS'); KEY='faithful-roots:appearance'
+if OUT:Path(OUT).mkdir(parents=True,exist_ok=True)
+data=json.loads((R/'app-data/explorer.json').read_text())
+css='\n'.join((R/'styles'/f).read_text() for f in ['themes.css','explorer.css','vx1.css','vx11.css'])
+def inline_asset(m):
+    path=(R/'styles'/m.group(1)).resolve()
+    if not path.is_file():return m.group(0)
+    return 'url("data:image/svg+xml;base64,'+base64.b64encode(path.read_bytes()).decode()+'")' if path.suffix=='.svg' else m.group(0)
+css=re.sub(r"url\(['\"]?(\.\./[^)'\"]+)['\"]?\)",inline_asset,css)
+star=base64.b64encode((R/'assets/visuals/stars-of-abraham.svg').read_bytes()).decode()
+# Preserve module scope when bundling the actual exported functions.
+def module(file,names):
+    src=(R/'src'/file).read_text();src=re.sub(r'^import .*?;\n','',src,flags=re.M).replace('export ','').replace('import.meta.url','"https://fixture.test/src/file.js"');return 'const {'+','.join(names)+'}=(()=>{'+src+'\nreturn {'+','.join(names)+'};})();\n'
+settings=module('explorer-settings.js',['initSettings']); theme=(R/'src/theme.js').read_text()
+code=''.join(module(f,n) for f,n in [('canvas-gestures.js',['attachCanvasGestures']),('family-layout.js',['layoutFamilies']),('kinship.js',['createKinship']),('family-tree.js',['createFamilyTree']),('scripture-preview.js',['scriptureLink','initScripture'])])+settings
+code+=re.sub(r'^import .*?;\n','',(R/'src/explorer.js').read_text(),flags=re.M).replace('import.meta.url','"https://fixture.test/src/explorer.js"')
+fetch_data={'app-data/explorer.json':data,'app-data/scripture-books.json':json.loads((R/'app-data/scripture-books.json').read_text()),'data/scripture/web/GEN.json':json.loads((R/'data/scripture/web/GEN.json').read_text())}
+with sync_playwright() as w:
+    b=w.chromium.launch(executable_path=os.getenv('CHROMIUM_EXECUTABLE') or None,headless=True,args=['--no-sandbox']);c=b.new_context(viewport={'width':1600,'height':1000},color_scheme='light');p=c.new_page();p.set_default_timeout(6000);p.set_default_navigation_timeout(6000);errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
+    def mount(page='explore',person='adam',view='tree',stored=None):
+        p.goto('about:blank',wait_until='domcontentloaded');p.evaluate('(u)=>history.replaceState(null,"",u)', 'about:blank?person='+person+'#'+view)
+        html=re.sub(r'<script[^>]*>.*?</script>','',(R/('index.html' if page=='home' else 'explore.html')).read_text(),flags=re.S);html=re.sub(r'<link[^>]*>','',html);html=html.replace('</head>','<style>'+css+'</style></head>');p.set_content(html,wait_until='domcontentloaded')
+        p.evaluate('(data)=>{const m=new Map(Object.entries(data));Object.defineProperty(window,"localStorage",{configurable:true,value:{getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,String(v)),removeItem:k=>m.delete(k)}})}',stored or {})
+        p.evaluate('(data)=>window.fetch=async(u)=>{const k=new URL(u).pathname.slice(1);return new Response(JSON.stringify(data[k]),{status:data[k]?200:404,headers:{"Content-Type":"application/json"}})}',fetch_data)
+        p.route('https://fonts.googleapis.com/**',lambda route:route.fulfill(status=200,content_type='text/css',body=''));p.add_script_tag(content=theme);p.add_script_tag(content=settings+'initSettings();' if page=='home' else code)
+        if page!='home':p.wait_for_function("document.querySelector('#load-status')?.textContent.includes('2,003')")
+    def saved():return p.evaluate('({"faithful-roots:appearance":localStorage.getItem("faithful-roots:appearance")})')
+    def current():return p.locator('html').get_attribute('data-theme')
+    def style(sel,prop):return p.locator(sel).first.evaluate('(e,p)=>getComputedStyle(e).getPropertyValue(p)',prop)
+    def snap(name):
+        if OUT:p.screenshot(path=str(Path(OUT)/f'{name}.png'),animations='disabled')
+    def select_theme(t,apply=True):
+        p.locator('#appearance-open').click();p.select_option('#expl-theme',t);assert p.locator('#expl-preview').get_attribute('data-theme')==t
+        if apply:p.locator('#expl-appearance-form button[type=submit]').click()
+    def coords():return p.locator('.ft4-person').evaluate_all('(a)=>Object.fromEntries(a.map(e=>[e.dataset.person,[e.style.left,e.style.top,e.style.width,e.style.height]]))')
+    def paths():return p.locator('svg.ft-lines path').evaluate_all('(a)=>Object.fromEntries(a.map(e=>[e.dataset.edge,e.getAttribute("d")]))')
+    mount(stored={KEY:json.dumps({'theme':'high-contrast','textSize':100})});assert current()=='ancient-scripture'
+    before=coords();path=paths();fontset=set();uiset=set();matset=set()
+    ids=p.locator('#expl-theme option').evaluate_all('(a)=>a.map(e=>e.value).filter(v=>v!=="system")');assert len(ids)==10
+    for t in ids:
+        p.evaluate('(t)=>FaithfulAppearance.apply({theme:t,font:"heritage",textSize:100,effects:"off"})',t)
+        assert current()==t and coords()==before and paths()==path
+        fontset.add(style('h1','font-family'));uiset.add(style('body','font-family'));matset.add(style('.ft4-person:not(.ft-selected)','background-image'))
+        assert style('.ft-selected','border-top-left-radius').startswith('50%')
+        assert style('svg.ft-lines path.ft-highlight','stroke') in ('rgb(179, 39, 38)','rgb(255, 119, 112)','rgb(255, 153, 144)')
+        print('PASS '+t,flush=True)
+    assert len(fontset)==len(uiset)==len(matset)==10
+    p.evaluate('()=>FaithfulAppearance.apply({theme:"illuminated-manuscript",font:"heritage",textSize:100,effects:"off"})');snap('manuscript-tree')
+    p.locator('.ft4-person[data-person="eve"]').evaluate('(e)=>e.click()');assert coords()==before and paths()==path
+    assert not errors,errors;print('PASS 10 distinct font assignments and materials, fixed geometry, stationary selection, no JS errors',flush=True);b.close()
