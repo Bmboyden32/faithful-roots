@@ -2,6 +2,7 @@
   "certainty": "explicit",
   "fromPersonId": "shemida-son-of-gilead",
   "id": "shemida-son-of-gilead-parent-unspecified-likhi",
+  "notes": "1 Chronicles 7:19 explicitly identifies this son of Shemida. The Shemida occurrence is reconciled with the Manasseh/Gilead family of Numbers 26:29–32; cross-passage identity is inferred, review ongoing.",
   "reviewStatus": "in-review",
   "scriptureReferences": [
     "1 Chronicles 7:19"
@@ -10,6 +11,5 @@
     "web"
   ],
   "toPersonId": "likhi",
-  "type": "parent-unspecified",
-  "notes": "Development 7 review: Competing Shemida records have overlapping children; resolve parent identity before biological classification."
+  "type": "biological-parent"
 }

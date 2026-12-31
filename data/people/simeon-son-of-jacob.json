@@ -1,14 +1,15 @@
 {
-  "id": "simeon-son-of-jacob",
-  "name": "Simeon",
-  "sex": "male",
   "description": "Child of Jacob and Leah.",
+  "id": "simeon-son-of-jacob",
+  "identityCertainty": "explicit",
+  "name": "Simeon",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 29:33"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "disambiguation": "Son of Jacob and Leah."
 }

@@ -1,17 +1,18 @@
 {
-  "id": "simeon-called-niger",
-  "name": "Simeon",
-  "sex": "male",
-  "scriptureReferences": [
-    "Acts 13:1"
-  ],
-  "sourceIds": [
-    "web"
-  ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
   "aliases": [
     "Niger"
   ],
-  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+  "id": "simeon-called-niger",
+  "identityCertainty": "unknown",
+  "name": "Simeon",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved.",
+  "reviewStatus": "in-review",
+  "scriptureReferences": [
+    "Acts 13:1"
+  ],
+  "sex": "male",
+  "sourceIds": [
+    "web"
+  ],
+  "disambiguation": "Called Niger; prophet or teacher at Antioch (Acts 13:1)."
 }

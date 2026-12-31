@@ -1,7 +1,12 @@
 {
+  "aliases": [
+    "Christ"
+  ],
   "id": "jesus-christ",
+  "identityCertainty": "unknown",
   "name": "Jesus",
-  "sex": "male",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Matthew 1:16",
     "Matthew 1:21",
@@ -38,13 +43,9 @@
     "Philippians 1:1",
     "Titus 1:1"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "aliases": [
-    "Christ"
-  ],
-  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+  "disambiguation": "Jesus Christ — the Messiah; Son of God (Matthew 1:1; Luke 1:35)."
 }

@@ -48,6 +48,17 @@ def build(root):
         for ids in mentions.values():
             if any(i not in people for i in ids):
                 raise ValueError('Unresolved supplemental genealogy entry')
+    collective_ids = set()
+    for entry in research.get('namedCollectiveEntries', []):
+        cid = entry.get('id')
+        if not cid or cid in collective_ids or cid in people:
+            raise ValueError(f'Invalid or duplicate collective entry: {cid}')
+        if entry.get('parentPersonId') not in people or not entry.get('name') or not entry.get('scriptureReferences'):
+            raise ValueError(f'Unresolved collective entry: {cid}')
+        collective_ids.add(cid)
+    for old, canonical in research.get('personRedirects', {}).items():
+        if old in people or canonical not in people or old == canonical:
+            raise ValueError(f'Invalid retired person redirect: {old} -> {canonical}')
     payload = {'formatVersion': 1, 'people': list(people.values()), 'relationships': list(relationships.values()), 'genealogyResearch': research}
     return (json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(',', ':')) + '\n').encode('utf-8')
 

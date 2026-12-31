@@ -1,14 +1,15 @@
 {
   "id": "simeon-in-temple",
+  "identityCertainty": "unknown",
   "name": "Simeon",
-  "sex": "male",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Luke 2:25"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+  "disambiguation": "The man who blessed Jesus at the temple (Luke 2:25–35)."
 }

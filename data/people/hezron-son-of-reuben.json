@@ -1,14 +1,15 @@
 {
-  "id": "hezron-son-of-reuben",
-  "name": "Hezron",
-  "sex": "male",
   "description": "Child of Reuben.",
+  "id": "hezron-son-of-reuben",
+  "identityCertainty": "explicit",
+  "name": "Hezron",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 46:9"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "disambiguation": "Son of Reuben."
 }

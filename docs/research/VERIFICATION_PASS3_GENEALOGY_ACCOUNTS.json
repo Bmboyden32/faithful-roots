@@ -1,2680 +1,2677 @@
 {
-  "status": "structured research; not application-schema genealogy records",
-  "source": "Supplied WEB index; selected NKJV cross-check via Bible Gateway; no NKJV verse text stored.",
   "accounts": [
     {
       "accountId": "matthew-1",
-      "passage": "Matthew 1:1-17",
       "direction": "ancestor-to-descendant",
       "entries": [
         {
-          "position": 1,
+          "namedReferences": [
+            "Matthew 1:2"
+          ],
           "personId": "abraham",
-          "webName": "Abraham",
-          "namedReferences": [
-            "Matthew 1:2"
-          ]
+          "position": 1,
+          "webName": "Abraham"
         },
         {
-          "position": 2,
+          "namedReferences": [
+            "Matthew 1:2"
+          ],
           "personId": "isaac",
-          "webName": "Isaac",
-          "namedReferences": [
-            "Matthew 1:2"
-          ]
+          "position": 2,
+          "webName": "Isaac"
         },
         {
-          "position": 3,
+          "namedReferences": [
+            "Matthew 1:2"
+          ],
           "personId": "jacob",
-          "webName": "Jacob",
-          "namedReferences": [
-            "Matthew 1:2"
-          ]
+          "position": 3,
+          "webName": "Jacob"
         },
         {
-          "position": 4,
-          "personId": "judah-son-of-jacob",
-          "webName": "Judah",
           "namedReferences": [
             "Matthew 1:2",
             "Matthew 1:3"
-          ]
+          ],
+          "personId": "judah-son-of-jacob",
+          "position": 4,
+          "webName": "Judah"
         },
         {
-          "position": 5,
+          "namedReferences": [
+            "Matthew 1:3"
+          ],
           "personId": "perez",
-          "webName": "Perez",
-          "namedReferences": [
-            "Matthew 1:3"
-          ]
+          "position": 5,
+          "webName": "Perez"
         },
         {
-          "position": 6,
+          "namedReferences": [
+            "Matthew 1:3"
+          ],
           "personId": "hezron-son-of-perez",
-          "webName": "Hezron",
-          "namedReferences": [
-            "Matthew 1:3"
-          ]
+          "position": 6,
+          "webName": "Hezron"
         },
         {
-          "position": 7,
-          "personId": "ram-son-of-hezron",
-          "webName": "Ram",
           "namedReferences": [
             "Matthew 1:3",
             "Matthew 1:4"
-          ]
+          ],
+          "personId": "ram-son-of-hezron",
+          "position": 7,
+          "webName": "Ram"
         },
         {
-          "position": 8,
+          "namedReferences": [
+            "Matthew 1:4"
+          ],
           "personId": "amminadab-father-of-elisheba",
-          "webName": "Amminadab",
-          "namedReferences": [
-            "Matthew 1:4"
-          ]
+          "position": 8,
+          "webName": "Amminadab"
         },
         {
-          "position": 9,
+          "namedReferences": [
+            "Matthew 1:4"
+          ],
           "personId": "nahshon",
-          "webName": "Nahshon",
-          "namedReferences": [
-            "Matthew 1:4"
-          ]
+          "position": 9,
+          "webName": "Nahshon"
         },
         {
-          "position": 10,
-          "personId": "salmon",
-          "webName": "Salmon",
           "namedReferences": [
             "Matthew 1:4",
             "Matthew 1:5"
-          ]
+          ],
+          "personId": "salmon",
+          "position": 10,
+          "webName": "Salmon"
         },
         {
-          "position": 11,
+          "namedReferences": [
+            "Matthew 1:5"
+          ],
           "personId": "boaz",
-          "webName": "Boaz",
-          "namedReferences": [
-            "Matthew 1:5"
-          ]
+          "position": 11,
+          "webName": "Boaz"
         },
         {
-          "position": 12,
+          "namedReferences": [
+            "Matthew 1:5"
+          ],
           "personId": "obed-son-of-boaz",
-          "webName": "Obed",
-          "namedReferences": [
-            "Matthew 1:5"
-          ]
+          "position": 12,
+          "webName": "Obed"
         },
         {
-          "position": 13,
-          "personId": "jesse",
-          "webName": "Jesse",
           "namedReferences": [
             "Matthew 1:5",
             "Matthew 1:6"
-          ]
+          ],
+          "personId": "jesse",
+          "position": 13,
+          "webName": "Jesse"
         },
         {
-          "position": 14,
-          "personId": "david",
-          "webName": "David",
           "namedReferences": [
             "Matthew 1:6"
-          ]
+          ],
+          "personId": "david",
+          "position": 14,
+          "webName": "David"
         },
         {
-          "position": 15,
-          "personId": "solomon",
-          "webName": "Solomon",
           "namedReferences": [
             "Matthew 1:6",
             "Matthew 1:7"
-          ]
+          ],
+          "personId": "solomon",
+          "position": 15,
+          "webName": "Solomon"
         },
         {
-          "position": 16,
+          "namedReferences": [
+            "Matthew 1:7"
+          ],
           "personId": "rehoboam",
-          "webName": "Rehoboam",
-          "namedReferences": [
-            "Matthew 1:7"
-          ]
+          "position": 16,
+          "webName": "Rehoboam"
         },
         {
-          "position": 17,
+          "namedReferences": [
+            "Matthew 1:7"
+          ],
           "personId": "abijah-son-of-rehoboam",
-          "webName": "Abijah",
-          "namedReferences": [
-            "Matthew 1:7"
-          ]
+          "position": 17,
+          "webName": "Abijah"
         },
         {
-          "position": 18,
-          "personId": "asa-king-of-judah",
-          "webName": "Asa",
           "namedReferences": [
             "Matthew 1:7",
             "Matthew 1:8"
-          ]
+          ],
+          "personId": "asa-king-of-judah",
+          "position": 18,
+          "webName": "Asa"
         },
         {
-          "position": 19,
+          "namedReferences": [
+            "Matthew 1:8"
+          ],
           "personId": "jehoshaphat-king-of-judah",
-          "webName": "Jehoshaphat",
-          "namedReferences": [
-            "Matthew 1:8"
-          ]
+          "position": 19,
+          "webName": "Jehoshaphat"
         },
         {
-          "position": 20,
+          "namedReferences": [
+            "Matthew 1:8"
+          ],
           "personId": "joram-king-of-judah",
-          "webName": "Joram",
-          "namedReferences": [
-            "Matthew 1:8"
-          ]
+          "position": 20,
+          "webName": "Joram"
         },
         {
-          "position": 21,
-          "personId": "uzziah-in-matthew",
-          "webName": "Uzziah",
           "namedReferences": [
             "Matthew 1:8",
             "Matthew 1:9"
-          ]
+          ],
+          "personId": "uzziah-in-matthew",
+          "position": 21,
+          "webName": "Uzziah"
         },
         {
-          "position": 22,
+          "namedReferences": [
+            "Matthew 1:9"
+          ],
           "personId": "jotham-king-of-judah",
-          "webName": "Jotham",
-          "namedReferences": [
-            "Matthew 1:9"
-          ]
+          "position": 22,
+          "webName": "Jotham"
         },
         {
-          "position": 23,
+          "namedReferences": [
+            "Matthew 1:9"
+          ],
           "personId": "ahaz-king-of-judah",
-          "webName": "Ahaz",
-          "namedReferences": [
-            "Matthew 1:9"
-          ]
+          "position": 23,
+          "webName": "Ahaz"
         },
         {
-          "position": 24,
-          "personId": "hezekiah-king-of-judah",
-          "webName": "Hezekiah",
           "namedReferences": [
             "Matthew 1:9",
             "Matthew 1:10"
-          ]
+          ],
+          "personId": "hezekiah-king-of-judah",
+          "position": 24,
+          "webName": "Hezekiah"
         },
         {
-          "position": 25,
+          "namedReferences": [
+            "Matthew 1:10"
+          ],
           "personId": "manasseh-king-of-judah",
-          "webName": "Manasseh",
-          "namedReferences": [
-            "Matthew 1:10"
-          ]
+          "position": 25,
+          "webName": "Manasseh"
         },
         {
-          "position": 26,
+          "namedReferences": [
+            "Matthew 1:10"
+          ],
           "personId": "amon-king-of-judah",
-          "webName": "Amon",
-          "namedReferences": [
-            "Matthew 1:10"
-          ]
+          "position": 26,
+          "webName": "Amon"
         },
         {
-          "position": 27,
-          "personId": "josiah-king-of-judah",
-          "webName": "Josiah",
           "namedReferences": [
             "Matthew 1:10",
             "Matthew 1:11"
-          ]
+          ],
+          "personId": "josiah-king-of-judah",
+          "position": 27,
+          "webName": "Josiah"
         },
         {
-          "position": 28,
-          "personId": "jechoniah-in-matthew",
-          "webName": "Jechoniah",
           "namedReferences": [
             "Matthew 1:11",
             "Matthew 1:12"
-          ]
+          ],
+          "personId": "jechoniah-in-matthew",
+          "position": 28,
+          "webName": "Jechoniah"
         },
         {
-          "position": 29,
-          "personId": "shealtiel-in-matthew",
-          "webName": "Shealtiel",
           "namedReferences": [
             "Matthew 1:12"
-          ]
+          ],
+          "personId": "shealtiel-in-matthew",
+          "position": 29,
+          "webName": "Shealtiel"
         },
         {
-          "position": 30,
-          "personId": "zerubbabel-in-matthew",
-          "webName": "Zerubbabel",
           "namedReferences": [
             "Matthew 1:12",
             "Matthew 1:13"
-          ]
+          ],
+          "personId": "zerubbabel-in-matthew",
+          "position": 30,
+          "webName": "Zerubbabel"
         },
         {
-          "position": 31,
+          "namedReferences": [
+            "Matthew 1:13"
+          ],
           "personId": "abiud",
-          "webName": "Abiud",
-          "namedReferences": [
-            "Matthew 1:13"
-          ]
+          "position": 31,
+          "webName": "Abiud"
         },
         {
-          "position": 32,
+          "namedReferences": [
+            "Matthew 1:13"
+          ],
           "personId": "eliakim-in-matthew",
-          "webName": "Eliakim",
-          "namedReferences": [
-            "Matthew 1:13"
-          ]
+          "position": 32,
+          "webName": "Eliakim"
         },
         {
-          "position": 33,
-          "personId": "azor",
-          "webName": "Azor",
           "namedReferences": [
             "Matthew 1:13",
             "Matthew 1:14"
-          ]
+          ],
+          "personId": "azor",
+          "position": 33,
+          "webName": "Azor"
         },
         {
-          "position": 34,
+          "namedReferences": [
+            "Matthew 1:14"
+          ],
           "personId": "zadok-in-matthew",
-          "webName": "Zadok",
-          "namedReferences": [
-            "Matthew 1:14"
-          ]
+          "position": 34,
+          "webName": "Zadok"
         },
         {
-          "position": 35,
+          "namedReferences": [
+            "Matthew 1:14"
+          ],
           "personId": "achim",
-          "webName": "Achim",
-          "namedReferences": [
-            "Matthew 1:14"
-          ]
+          "position": 35,
+          "webName": "Achim"
         },
         {
-          "position": 36,
-          "personId": "eliud",
-          "webName": "Eliud",
           "namedReferences": [
             "Matthew 1:14",
             "Matthew 1:15"
-          ]
+          ],
+          "personId": "eliud",
+          "position": 36,
+          "webName": "Eliud"
         },
         {
-          "position": 37,
+          "namedReferences": [
+            "Matthew 1:15"
+          ],
           "personId": "eleazar-in-matthew",
-          "webName": "Eleazar",
-          "namedReferences": [
-            "Matthew 1:15"
-          ]
+          "position": 37,
+          "webName": "Eleazar"
         },
         {
-          "position": 38,
+          "namedReferences": [
+            "Matthew 1:15"
+          ],
           "personId": "matthan",
-          "webName": "Matthan",
-          "namedReferences": [
-            "Matthew 1:15"
-          ]
+          "position": 38,
+          "webName": "Matthan"
         },
         {
-          "position": 39,
-          "personId": "jacob-father-of-joseph",
-          "webName": "Jacob",
           "namedReferences": [
             "Matthew 1:15",
             "Matthew 1:16"
-          ]
+          ],
+          "personId": "jacob-father-of-joseph",
+          "position": 39,
+          "webName": "Jacob"
         },
         {
-          "position": 40,
-          "personId": "joseph-husband-of-mary",
-          "webName": "Joseph",
           "namedReferences": [
             "Matthew 1:16"
-          ]
+          ],
+          "personId": "joseph-husband-of-mary",
+          "position": 40,
+          "webName": "Joseph"
         }
       ],
       "links": [
         {
-          "fromPersonId": "abraham",
-          "toPersonId": "isaac",
           "evidence": "Matthew 1:2",
           "existingRelationshipId": "abraham-genealogical-predecessor-isaac",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "abraham",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "isaac"
         },
         {
-          "fromPersonId": "isaac",
-          "toPersonId": "jacob",
           "evidence": "Matthew 1:2",
           "existingRelationshipId": "isaac-genealogical-predecessor-jacob",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "isaac",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "jacob"
         },
         {
-          "fromPersonId": "jacob",
-          "toPersonId": "judah-son-of-jacob",
           "evidence": "Matthew 1:2",
           "existingRelationshipId": "jacob-genealogical-predecessor-judah-son-of-jacob",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "jacob",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "judah-son-of-jacob"
         },
         {
-          "fromPersonId": "judah-son-of-jacob",
-          "toPersonId": "perez",
           "evidence": "Matthew 1:3",
           "existingRelationshipId": "judah-son-of-jacob-genealogical-predecessor-perez",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "judah-son-of-jacob",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "perez"
         },
         {
-          "fromPersonId": "perez",
-          "toPersonId": "hezron-son-of-perez",
           "evidence": "Matthew 1:3",
           "existingRelationshipId": "perez-genealogical-predecessor-hezron-son-of-perez",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "perez",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "hezron-son-of-perez"
         },
         {
-          "fromPersonId": "hezron-son-of-perez",
-          "toPersonId": "ram-son-of-hezron",
           "evidence": "Matthew 1:3",
           "existingRelationshipId": "hezron-son-of-perez-genealogical-predecessor-ram-son-of-hezron",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "hezron-son-of-perez",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "ram-son-of-hezron"
         },
         {
-          "fromPersonId": "ram-son-of-hezron",
-          "toPersonId": "amminadab-father-of-elisheba",
           "evidence": "Matthew 1:4",
           "existingRelationshipId": "ram-son-of-hezron-genealogical-predecessor-amminadab-father-of-elisheba",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "ram-son-of-hezron",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "amminadab-father-of-elisheba"
         },
         {
-          "fromPersonId": "amminadab-father-of-elisheba",
-          "toPersonId": "nahshon",
           "evidence": "Matthew 1:4",
           "existingRelationshipId": "amminadab-father-of-elisheba-genealogical-predecessor-nahshon",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "amminadab-father-of-elisheba",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "nahshon"
         },
         {
-          "fromPersonId": "nahshon",
-          "toPersonId": "salmon",
           "evidence": "Matthew 1:4",
           "existingRelationshipId": "nahshon-genealogical-predecessor-salmon",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "nahshon",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "salmon"
         },
         {
-          "fromPersonId": "salmon",
-          "toPersonId": "boaz",
           "evidence": "Matthew 1:5",
           "existingRelationshipId": "salmon-genealogical-predecessor-boaz",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "salmon",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "boaz"
         },
         {
-          "fromPersonId": "boaz",
-          "toPersonId": "obed-son-of-boaz",
           "evidence": "Matthew 1:5",
           "existingRelationshipId": "boaz-genealogical-predecessor-obed-son-of-boaz",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "boaz",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "obed-son-of-boaz"
         },
         {
-          "fromPersonId": "obed-son-of-boaz",
-          "toPersonId": "jesse",
           "evidence": "Matthew 1:5",
           "existingRelationshipId": "obed-son-of-boaz-genealogical-predecessor-jesse",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "obed-son-of-boaz",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "jesse"
         },
         {
-          "fromPersonId": "jesse",
-          "toPersonId": "david",
           "evidence": "Matthew 1:6",
           "existingRelationshipId": "jesse-genealogical-predecessor-david",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "jesse",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "david"
         },
         {
-          "fromPersonId": "david",
-          "toPersonId": "solomon",
           "evidence": "Matthew 1:6",
           "existingRelationshipId": "david-genealogical-predecessor-solomon",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "david",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "solomon"
         },
         {
-          "fromPersonId": "solomon",
-          "toPersonId": "rehoboam",
           "evidence": "Matthew 1:7",
           "existingRelationshipId": "solomon-genealogical-predecessor-rehoboam",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "solomon",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "rehoboam"
         },
         {
-          "fromPersonId": "rehoboam",
-          "toPersonId": "abijah-son-of-rehoboam",
           "evidence": "Matthew 1:7",
           "existingRelationshipId": "rehoboam-genealogical-predecessor-abijah-son-of-rehoboam",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "rehoboam",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "abijah-son-of-rehoboam"
         },
         {
-          "fromPersonId": "abijah-son-of-rehoboam",
-          "toPersonId": "asa-king-of-judah",
           "evidence": "Matthew 1:7",
           "existingRelationshipId": "abijah-son-of-rehoboam-genealogical-predecessor-asa-king-of-judah",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "abijah-son-of-rehoboam",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "asa-king-of-judah"
         },
         {
-          "fromPersonId": "asa-king-of-judah",
-          "toPersonId": "jehoshaphat-king-of-judah",
           "evidence": "Matthew 1:8",
           "existingRelationshipId": "asa-king-of-judah-genealogical-predecessor-jehoshaphat-king-of-judah",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "asa-king-of-judah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "jehoshaphat-king-of-judah"
         },
         {
-          "fromPersonId": "jehoshaphat-king-of-judah",
-          "toPersonId": "joram-king-of-judah",
           "evidence": "Matthew 1:8",
           "existingRelationshipId": "jehoshaphat-king-of-judah-genealogical-predecessor-joram-king-of-judah",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "jehoshaphat-king-of-judah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "joram-king-of-judah"
         },
         {
-          "fromPersonId": "joram-king-of-judah",
-          "toPersonId": "uzziah-in-matthew",
           "evidence": "Matthew 1:8",
           "existingRelationshipId": "joram-king-of-judah-genealogical-predecessor-uzziah-in-matthew",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "joram-king-of-judah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "uzziah-in-matthew"
         },
         {
-          "fromPersonId": "uzziah-in-matthew",
-          "toPersonId": "jotham-king-of-judah",
           "evidence": "Matthew 1:9",
           "existingRelationshipId": "uzziah-in-matthew-genealogical-predecessor-jotham-king-of-judah",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "uzziah-in-matthew",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "jotham-king-of-judah"
         },
         {
-          "fromPersonId": "jotham-king-of-judah",
-          "toPersonId": "ahaz-king-of-judah",
           "evidence": "Matthew 1:9",
           "existingRelationshipId": "jotham-king-of-judah-genealogical-predecessor-ahaz-king-of-judah",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "jotham-king-of-judah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "ahaz-king-of-judah"
         },
         {
-          "fromPersonId": "ahaz-king-of-judah",
-          "toPersonId": "hezekiah-king-of-judah",
           "evidence": "Matthew 1:9",
           "existingRelationshipId": "ahaz-king-of-judah-genealogical-predecessor-hezekiah-king-of-judah",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "ahaz-king-of-judah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "hezekiah-king-of-judah"
         },
         {
-          "fromPersonId": "hezekiah-king-of-judah",
-          "toPersonId": "manasseh-king-of-judah",
           "evidence": "Matthew 1:10",
           "existingRelationshipId": "hezekiah-king-of-judah-genealogical-predecessor-manasseh-king-of-judah",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "hezekiah-king-of-judah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "manasseh-king-of-judah"
         },
         {
-          "fromPersonId": "manasseh-king-of-judah",
-          "toPersonId": "amon-king-of-judah",
           "evidence": "Matthew 1:10",
           "existingRelationshipId": "manasseh-king-of-judah-genealogical-predecessor-amon-king-of-judah",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "manasseh-king-of-judah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "amon-king-of-judah"
         },
         {
-          "fromPersonId": "amon-king-of-judah",
-          "toPersonId": "josiah-king-of-judah",
           "evidence": "Matthew 1:10",
           "existingRelationshipId": "amon-king-of-judah-genealogical-predecessor-josiah-king-of-judah",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "amon-king-of-judah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "josiah-king-of-judah"
         },
         {
-          "fromPersonId": "josiah-king-of-judah",
-          "toPersonId": "jechoniah-in-matthew",
           "evidence": "Matthew 1:11",
           "existingRelationshipId": "josiah-king-of-judah-genealogical-predecessor-jechoniah-in-matthew",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "josiah-king-of-judah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "jechoniah-in-matthew"
         },
         {
-          "fromPersonId": "jechoniah-in-matthew",
-          "toPersonId": "shealtiel-in-matthew",
           "evidence": "Matthew 1:12",
           "existingRelationshipId": "jechoniah-in-matthew-genealogical-predecessor-shealtiel-in-matthew",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "jechoniah-in-matthew",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "shealtiel-in-matthew"
         },
         {
-          "fromPersonId": "shealtiel-in-matthew",
-          "toPersonId": "zerubbabel-in-matthew",
           "evidence": "Matthew 1:12",
           "existingRelationshipId": "shealtiel-in-matthew-genealogical-predecessor-zerubbabel-in-matthew",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "shealtiel-in-matthew",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "zerubbabel-in-matthew"
         },
         {
-          "fromPersonId": "zerubbabel-in-matthew",
-          "toPersonId": "abiud",
           "evidence": "Matthew 1:13",
           "existingRelationshipId": "zerubbabel-in-matthew-genealogical-predecessor-abiud",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "zerubbabel-in-matthew",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "abiud"
         },
         {
-          "fromPersonId": "abiud",
-          "toPersonId": "eliakim-in-matthew",
           "evidence": "Matthew 1:13",
           "existingRelationshipId": "abiud-genealogical-predecessor-eliakim-in-matthew",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "abiud",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "eliakim-in-matthew"
         },
         {
-          "fromPersonId": "eliakim-in-matthew",
-          "toPersonId": "azor",
           "evidence": "Matthew 1:13",
           "existingRelationshipId": "eliakim-in-matthew-genealogical-predecessor-azor",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "eliakim-in-matthew",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "azor"
         },
         {
-          "fromPersonId": "azor",
-          "toPersonId": "zadok-in-matthew",
           "evidence": "Matthew 1:14",
           "existingRelationshipId": "azor-genealogical-predecessor-zadok-in-matthew",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "azor",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "zadok-in-matthew"
         },
         {
-          "fromPersonId": "zadok-in-matthew",
-          "toPersonId": "achim",
           "evidence": "Matthew 1:14",
           "existingRelationshipId": "zadok-in-matthew-genealogical-predecessor-achim",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "zadok-in-matthew",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "achim"
         },
         {
-          "fromPersonId": "achim",
-          "toPersonId": "eliud",
           "evidence": "Matthew 1:14",
           "existingRelationshipId": "achim-genealogical-predecessor-eliud",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "achim",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "eliud"
         },
         {
-          "fromPersonId": "eliud",
-          "toPersonId": "eleazar-in-matthew",
           "evidence": "Matthew 1:15",
           "existingRelationshipId": "eliud-genealogical-predecessor-eleazar-in-matthew",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "eliud",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "eleazar-in-matthew"
         },
         {
-          "fromPersonId": "eleazar-in-matthew",
-          "toPersonId": "matthan",
           "evidence": "Matthew 1:15",
           "existingRelationshipId": "eleazar-in-matthew-genealogical-predecessor-matthan",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "eleazar-in-matthew",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "matthan"
         },
         {
-          "fromPersonId": "matthan",
-          "toPersonId": "jacob-father-of-joseph",
           "evidence": "Matthew 1:15",
           "existingRelationshipId": "matthan-genealogical-predecessor-jacob-father-of-joseph",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "matthan",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "jacob-father-of-joseph"
         },
         {
-          "fromPersonId": "jacob-father-of-joseph",
-          "toPersonId": "joseph-husband-of-mary",
           "evidence": "Matthew 1:16",
           "existingRelationshipId": "jacob-father-of-joseph-genealogical-predecessor-joseph-husband-of-mary",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "jacob-father-of-joseph",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "joseph-husband-of-mary"
         }
       ],
-      "reviewStatus": "in-review",
-      "notes": "Main named ancestral sequence through Joseph; Jesus is born of Mary in v16. Neither Joseph-to-Jesus biological paternity nor immediate biological descent through all listed generations is asserted. Matthew 1:17 describes its own grouping. Named collateral entries are documented separately."
+      "notes": "Main named ancestral sequence through Joseph; Jesus is born of Mary in v16. Neither Joseph-to-Jesus biological paternity nor immediate biological descent through all listed generations is asserted. Matthew 1:17 describes its own grouping. Named collateral entries are documented separately.",
+      "passage": "Matthew 1:1-17",
+      "reviewStatus": "in-review"
     },
     {
       "accountId": "luke-3",
-      "passage": "Luke 3:23-38",
       "direction": "descendant-to-ancestor",
       "entries": [
         {
-          "position": 1,
+          "namedReferences": [
+            "Luke 3:23"
+          ],
           "personId": "jesus-christ",
-          "webName": "Jesus",
-          "namedReferences": [
-            "Luke 3:23"
-          ]
+          "position": 1,
+          "webName": "Jesus"
         },
         {
-          "position": 2,
+          "namedReferences": [
+            "Luke 3:23"
+          ],
           "personId": "joseph-husband-of-mary",
-          "webName": "Joseph",
-          "namedReferences": [
-            "Luke 3:23"
-          ]
+          "position": 2,
+          "webName": "Joseph"
         },
         {
-          "position": 3,
+          "namedReferences": [
+            "Luke 3:23"
+          ],
           "personId": "heli",
-          "webName": "Heli",
-          "namedReferences": [
-            "Luke 3:23"
-          ]
+          "position": 3,
+          "webName": "Heli"
         },
         {
-          "position": 4,
+          "namedReferences": [
+            "Luke 3:24"
+          ],
           "personId": "matthat-luke-3-24",
-          "webName": "Matthat",
-          "namedReferences": [
-            "Luke 3:24"
-          ]
+          "position": 4,
+          "webName": "Matthat"
         },
         {
-          "position": 5,
+          "namedReferences": [
+            "Luke 3:24"
+          ],
           "personId": "levi-luke-3-24",
-          "webName": "Levi",
-          "namedReferences": [
-            "Luke 3:24"
-          ]
+          "position": 5,
+          "webName": "Levi"
         },
         {
-          "position": 6,
+          "namedReferences": [
+            "Luke 3:24"
+          ],
           "personId": "melchi-luke-3-24",
-          "webName": "Melchi",
-          "namedReferences": [
-            "Luke 3:24"
-          ]
+          "position": 6,
+          "webName": "Melchi"
         },
         {
-          "position": 7,
+          "namedReferences": [
+            "Luke 3:24"
+          ],
           "personId": "jannai",
-          "webName": "Jannai",
-          "namedReferences": [
-            "Luke 3:24"
-          ]
+          "position": 7,
+          "webName": "Jannai"
         },
         {
-          "position": 8,
+          "namedReferences": [
+            "Luke 3:24"
+          ],
           "personId": "joseph-luke-3-24",
-          "webName": "Joseph",
-          "namedReferences": [
-            "Luke 3:24"
-          ]
+          "position": 8,
+          "webName": "Joseph"
         },
         {
-          "position": 9,
+          "namedReferences": [
+            "Luke 3:25"
+          ],
           "personId": "mattathias-luke-3-25",
-          "webName": "Mattathias",
-          "namedReferences": [
-            "Luke 3:25"
-          ]
+          "position": 9,
+          "webName": "Mattathias"
         },
         {
-          "position": 10,
+          "namedReferences": [
+            "Luke 3:25"
+          ],
           "personId": "amos-luke-3-25",
-          "webName": "Amos",
-          "namedReferences": [
-            "Luke 3:25"
-          ]
+          "position": 10,
+          "webName": "Amos"
         },
         {
-          "position": 11,
+          "namedReferences": [
+            "Luke 3:25"
+          ],
           "personId": "nahum-luke-3-25",
-          "webName": "Nahum",
-          "namedReferences": [
-            "Luke 3:25"
-          ]
+          "position": 11,
+          "webName": "Nahum"
         },
         {
-          "position": 12,
+          "namedReferences": [
+            "Luke 3:25"
+          ],
           "personId": "esli",
-          "webName": "Esli",
-          "namedReferences": [
-            "Luke 3:25"
-          ]
+          "position": 12,
+          "webName": "Esli"
         },
         {
-          "position": 13,
+          "namedReferences": [
+            "Luke 3:25"
+          ],
           "personId": "naggai",
-          "webName": "Naggai",
-          "namedReferences": [
-            "Luke 3:25"
-          ]
+          "position": 13,
+          "webName": "Naggai"
         },
         {
-          "position": 14,
+          "namedReferences": [
+            "Luke 3:26"
+          ],
           "personId": "maath",
-          "webName": "Maath",
-          "namedReferences": [
-            "Luke 3:26"
-          ]
+          "position": 14,
+          "webName": "Maath"
         },
         {
-          "position": 15,
+          "namedReferences": [
+            "Luke 3:26"
+          ],
           "personId": "mattathias-luke-3-26",
-          "webName": "Mattathias",
-          "namedReferences": [
-            "Luke 3:26"
-          ]
+          "position": 15,
+          "webName": "Mattathias"
         },
         {
-          "position": 16,
+          "namedReferences": [
+            "Luke 3:26"
+          ],
           "personId": "semein",
-          "webName": "Semein",
-          "namedReferences": [
-            "Luke 3:26"
-          ]
+          "position": 16,
+          "webName": "Semein"
         },
         {
-          "position": 17,
+          "namedReferences": [
+            "Luke 3:26"
+          ],
           "personId": "joseph-luke-3-26",
-          "webName": "Joseph",
-          "namedReferences": [
-            "Luke 3:26"
-          ]
+          "position": 17,
+          "webName": "Joseph"
         },
         {
-          "position": 18,
+          "namedReferences": [
+            "Luke 3:26"
+          ],
           "personId": "judah-luke-3-26",
-          "webName": "Judah",
-          "namedReferences": [
-            "Luke 3:26"
-          ]
+          "position": 18,
+          "webName": "Judah"
         },
         {
-          "position": 19,
+          "namedReferences": [
+            "Luke 3:27"
+          ],
           "personId": "joanan",
-          "webName": "Joanan",
-          "namedReferences": [
-            "Luke 3:27"
-          ]
+          "position": 19,
+          "webName": "Joanan"
         },
         {
-          "position": 20,
+          "namedReferences": [
+            "Luke 3:27"
+          ],
           "personId": "rhesa",
-          "webName": "Rhesa",
-          "namedReferences": [
-            "Luke 3:27"
-          ]
+          "position": 20,
+          "webName": "Rhesa"
         },
         {
-          "position": 21,
+          "namedReferences": [
+            "Luke 3:27"
+          ],
           "personId": "zerubbabel-in-luke",
-          "webName": "Zerubbabel",
-          "namedReferences": [
-            "Luke 3:27"
-          ]
+          "position": 21,
+          "webName": "Zerubbabel"
         },
         {
-          "position": 22,
+          "namedReferences": [
+            "Luke 3:27"
+          ],
           "personId": "shealtiel-in-luke",
-          "webName": "Shealtiel",
-          "namedReferences": [
-            "Luke 3:27"
-          ]
+          "position": 22,
+          "webName": "Shealtiel"
         },
         {
-          "position": 23,
+          "namedReferences": [
+            "Luke 3:27"
+          ],
           "personId": "neri",
-          "webName": "Neri",
-          "namedReferences": [
-            "Luke 3:27"
-          ]
+          "position": 23,
+          "webName": "Neri"
         },
         {
-          "position": 24,
+          "namedReferences": [
+            "Luke 3:28"
+          ],
           "personId": "melchi-luke-3-28",
-          "webName": "Melchi",
-          "namedReferences": [
-            "Luke 3:28"
-          ]
+          "position": 24,
+          "webName": "Melchi"
         },
         {
-          "position": 25,
+          "namedReferences": [
+            "Luke 3:28"
+          ],
           "personId": "addi",
-          "webName": "Addi",
-          "namedReferences": [
-            "Luke 3:28"
-          ]
+          "position": 25,
+          "webName": "Addi"
         },
         {
-          "position": 26,
+          "namedReferences": [
+            "Luke 3:28"
+          ],
           "personId": "cosam",
-          "webName": "Cosam",
-          "namedReferences": [
-            "Luke 3:28"
-          ]
+          "position": 26,
+          "webName": "Cosam"
         },
         {
-          "position": 27,
+          "namedReferences": [
+            "Luke 3:28"
+          ],
           "personId": "elmodam",
-          "webName": "Elmodam",
-          "namedReferences": [
-            "Luke 3:28"
-          ]
+          "position": 27,
+          "webName": "Elmodam"
         },
         {
-          "position": 28,
+          "namedReferences": [
+            "Luke 3:28"
+          ],
           "personId": "er-in-luke",
-          "webName": "Er",
-          "namedReferences": [
-            "Luke 3:28"
-          ]
+          "position": 28,
+          "webName": "Er"
         },
         {
-          "position": 29,
+          "namedReferences": [
+            "Luke 3:29"
+          ],
           "personId": "jose-in-luke",
-          "webName": "Jose",
-          "namedReferences": [
-            "Luke 3:29"
-          ]
+          "position": 29,
+          "webName": "Jose"
         },
         {
-          "position": 30,
+          "namedReferences": [
+            "Luke 3:29"
+          ],
           "personId": "eliezer-in-luke",
-          "webName": "Eliezer",
-          "namedReferences": [
-            "Luke 3:29"
-          ]
+          "position": 30,
+          "webName": "Eliezer"
         },
         {
-          "position": 31,
+          "namedReferences": [
+            "Luke 3:29"
+          ],
           "personId": "jorim",
-          "webName": "Jorim",
-          "namedReferences": [
-            "Luke 3:29"
-          ]
+          "position": 31,
+          "webName": "Jorim"
         },
         {
-          "position": 32,
+          "namedReferences": [
+            "Luke 3:29"
+          ],
           "personId": "matthat-luke-3-29",
-          "webName": "Matthat",
-          "namedReferences": [
-            "Luke 3:29"
-          ]
+          "position": 32,
+          "webName": "Matthat"
         },
         {
-          "position": 33,
+          "namedReferences": [
+            "Luke 3:29"
+          ],
           "personId": "levi-luke-3-29",
-          "webName": "Levi",
-          "namedReferences": [
-            "Luke 3:29"
-          ]
+          "position": 33,
+          "webName": "Levi"
         },
         {
-          "position": 34,
+          "namedReferences": [
+            "Luke 3:30"
+          ],
           "personId": "simeon-in-luke-genealogy",
-          "webName": "Simeon",
-          "namedReferences": [
-            "Luke 3:30"
-          ]
+          "position": 34,
+          "webName": "Simeon"
         },
         {
-          "position": 35,
+          "namedReferences": [
+            "Luke 3:30"
+          ],
           "personId": "judah-luke-3-30",
-          "webName": "Judah",
-          "namedReferences": [
-            "Luke 3:30"
-          ]
+          "position": 35,
+          "webName": "Judah"
         },
         {
-          "position": 36,
+          "namedReferences": [
+            "Luke 3:30"
+          ],
           "personId": "joseph-luke-3-30",
-          "webName": "Joseph",
-          "namedReferences": [
-            "Luke 3:30"
-          ]
+          "position": 36,
+          "webName": "Joseph"
         },
         {
-          "position": 37,
+          "namedReferences": [
+            "Luke 3:30"
+          ],
           "personId": "jonan",
-          "webName": "Jonan",
-          "namedReferences": [
-            "Luke 3:30"
-          ]
+          "position": 37,
+          "webName": "Jonan"
         },
         {
-          "position": 38,
+          "namedReferences": [
+            "Luke 3:30"
+          ],
           "personId": "eliakim-in-luke",
-          "webName": "Eliakim",
-          "namedReferences": [
-            "Luke 3:30"
-          ]
+          "position": 38,
+          "webName": "Eliakim"
         },
         {
-          "position": 39,
+          "namedReferences": [
+            "Luke 3:31"
+          ],
           "personId": "melea",
-          "webName": "Melea",
-          "namedReferences": [
-            "Luke 3:31"
-          ]
+          "position": 39,
+          "webName": "Melea"
         },
         {
-          "position": 40,
+          "namedReferences": [
+            "Luke 3:31"
+          ],
           "personId": "menan",
-          "webName": "Menan",
-          "namedReferences": [
-            "Luke 3:31"
-          ]
+          "position": 40,
+          "webName": "Menan"
         },
         {
-          "position": 41,
+          "namedReferences": [
+            "Luke 3:31"
+          ],
           "personId": "mattatha",
-          "webName": "Mattatha",
-          "namedReferences": [
-            "Luke 3:31"
-          ]
+          "position": 41,
+          "webName": "Mattatha"
         },
         {
-          "position": 42,
+          "namedReferences": [
+            "Luke 3:31"
+          ],
           "personId": "nathan-son-of-david",
-          "webName": "Nathan",
-          "namedReferences": [
-            "Luke 3:31"
-          ]
+          "position": 42,
+          "webName": "Nathan"
         },
         {
-          "position": 43,
+          "namedReferences": [
+            "Luke 3:31"
+          ],
           "personId": "david",
-          "webName": "David",
-          "namedReferences": [
-            "Luke 3:31"
-          ]
+          "position": 43,
+          "webName": "David"
         },
         {
-          "position": 44,
+          "namedReferences": [
+            "Luke 3:32"
+          ],
           "personId": "jesse",
-          "webName": "Jesse",
-          "namedReferences": [
-            "Luke 3:32"
-          ]
+          "position": 44,
+          "webName": "Jesse"
         },
         {
-          "position": 45,
+          "namedReferences": [
+            "Luke 3:32"
+          ],
           "personId": "obed-son-of-boaz",
-          "webName": "Obed",
-          "namedReferences": [
-            "Luke 3:32"
-          ]
+          "position": 45,
+          "webName": "Obed"
         },
         {
-          "position": 46,
+          "namedReferences": [
+            "Luke 3:32"
+          ],
           "personId": "boaz",
-          "webName": "Boaz",
-          "namedReferences": [
-            "Luke 3:32"
-          ]
+          "position": 46,
+          "webName": "Boaz"
         },
         {
-          "position": 47,
+          "namedReferences": [
+            "Luke 3:32"
+          ],
           "personId": "salmon",
-          "webName": "Salmon",
-          "namedReferences": [
-            "Luke 3:32"
-          ]
+          "position": 47,
+          "webName": "Salmon"
         },
         {
-          "position": 48,
+          "namedReferences": [
+            "Luke 3:32"
+          ],
           "personId": "nahshon",
-          "webName": "Nahshon",
-          "namedReferences": [
-            "Luke 3:32"
-          ]
+          "position": 48,
+          "webName": "Nahshon"
         },
         {
-          "position": 49,
+          "namedReferences": [
+            "Luke 3:33"
+          ],
           "personId": "amminadab-father-of-elisheba",
-          "webName": "Amminadab",
-          "namedReferences": [
-            "Luke 3:33"
-          ]
+          "position": 49,
+          "webName": "Amminadab"
         },
         {
-          "position": 50,
+          "namedReferences": [
+            "Luke 3:33"
+          ],
           "personId": "aram-in-luke",
-          "webName": "Aram",
-          "namedReferences": [
-            "Luke 3:33"
-          ]
+          "position": 50,
+          "webName": "Aram"
         },
         {
-          "position": 51,
+          "namedReferences": [
+            "Luke 3:33"
+          ],
           "personId": "hezron-son-of-perez",
-          "webName": "Hezron",
-          "namedReferences": [
-            "Luke 3:33"
-          ]
+          "position": 51,
+          "webName": "Hezron"
         },
         {
-          "position": 52,
+          "namedReferences": [
+            "Luke 3:33"
+          ],
           "personId": "perez",
-          "webName": "Perez",
-          "namedReferences": [
-            "Luke 3:33"
-          ]
+          "position": 52,
+          "webName": "Perez"
         },
         {
-          "position": 53,
+          "namedReferences": [
+            "Luke 3:33"
+          ],
           "personId": "judah-son-of-jacob",
-          "webName": "Judah",
-          "namedReferences": [
-            "Luke 3:33"
-          ]
+          "position": 53,
+          "webName": "Judah"
         },
         {
-          "position": 54,
+          "namedReferences": [
+            "Luke 3:34"
+          ],
           "personId": "jacob",
-          "webName": "Jacob",
-          "namedReferences": [
-            "Luke 3:34"
-          ]
+          "position": 54,
+          "webName": "Jacob"
         },
         {
-          "position": 55,
+          "namedReferences": [
+            "Luke 3:34"
+          ],
           "personId": "isaac",
-          "webName": "Isaac",
-          "namedReferences": [
-            "Luke 3:34"
-          ]
+          "position": 55,
+          "webName": "Isaac"
         },
         {
-          "position": 56,
+          "namedReferences": [
+            "Luke 3:34"
+          ],
           "personId": "abraham",
-          "webName": "Abraham",
-          "namedReferences": [
-            "Luke 3:34"
-          ]
+          "position": 56,
+          "webName": "Abraham"
         },
         {
-          "position": 57,
+          "namedReferences": [
+            "Luke 3:34"
+          ],
           "personId": "terah",
-          "webName": "Terah",
-          "namedReferences": [
-            "Luke 3:34"
-          ]
+          "position": 57,
+          "webName": "Terah"
         },
         {
-          "position": 58,
+          "namedReferences": [
+            "Luke 3:34"
+          ],
           "personId": "nahor-father-of-terah",
-          "webName": "Nahor",
-          "namedReferences": [
-            "Luke 3:34"
-          ]
+          "position": 58,
+          "webName": "Nahor"
         },
         {
-          "position": 59,
+          "namedReferences": [
+            "Luke 3:35"
+          ],
           "personId": "serug",
-          "webName": "Serug",
-          "namedReferences": [
-            "Luke 3:35"
-          ]
+          "position": 59,
+          "webName": "Serug"
         },
         {
-          "position": 60,
+          "namedReferences": [
+            "Luke 3:35"
+          ],
           "personId": "reu",
-          "webName": "Reu",
-          "namedReferences": [
-            "Luke 3:35"
-          ]
+          "position": 60,
+          "webName": "Reu"
         },
         {
-          "position": 61,
+          "namedReferences": [
+            "Luke 3:35"
+          ],
           "personId": "peleg",
-          "webName": "Peleg",
-          "namedReferences": [
-            "Luke 3:35"
-          ]
+          "position": 61,
+          "webName": "Peleg"
         },
         {
-          "position": 62,
+          "namedReferences": [
+            "Luke 3:35"
+          ],
           "personId": "eber-son-of-shelah",
-          "webName": "Eber",
-          "namedReferences": [
-            "Luke 3:35"
-          ]
+          "position": 62,
+          "webName": "Eber"
         },
         {
-          "position": 63,
+          "namedReferences": [
+            "Luke 3:35"
+          ],
           "personId": "shelah-son-of-arpachshad",
-          "webName": "Shelah",
-          "namedReferences": [
-            "Luke 3:35"
-          ]
+          "position": 63,
+          "webName": "Shelah"
         },
         {
-          "position": 64,
+          "namedReferences": [
+            "Luke 3:36"
+          ],
           "personId": "cainan-luke-3-36",
-          "webName": "Cainan",
-          "namedReferences": [
-            "Luke 3:36"
-          ]
+          "position": 64,
+          "webName": "Cainan"
         },
         {
-          "position": 65,
+          "namedReferences": [
+            "Luke 3:36"
+          ],
           "personId": "arphaxad-in-luke",
-          "webName": "Arphaxad",
-          "namedReferences": [
-            "Luke 3:36"
-          ]
+          "position": 65,
+          "webName": "Arphaxad"
         },
         {
-          "position": 66,
+          "namedReferences": [
+            "Luke 3:36"
+          ],
           "personId": "shem",
-          "webName": "Shem",
-          "namedReferences": [
-            "Luke 3:36"
-          ]
+          "position": 66,
+          "webName": "Shem"
         },
         {
-          "position": 67,
+          "namedReferences": [
+            "Luke 3:36"
+          ],
           "personId": "noah",
-          "webName": "Noah",
-          "namedReferences": [
-            "Luke 3:36"
-          ]
+          "position": 67,
+          "webName": "Noah"
         },
         {
-          "position": 68,
+          "namedReferences": [
+            "Luke 3:36"
+          ],
           "personId": "lamech-father-of-noah",
-          "webName": "Lamech",
-          "namedReferences": [
-            "Luke 3:36"
-          ]
+          "position": 68,
+          "webName": "Lamech"
         },
         {
-          "position": 69,
+          "namedReferences": [
+            "Luke 3:37"
+          ],
           "personId": "methuselah",
-          "webName": "Methuselah",
-          "namedReferences": [
-            "Luke 3:37"
-          ]
+          "position": 69,
+          "webName": "Methuselah"
         },
         {
-          "position": 70,
+          "namedReferences": [
+            "Luke 3:37"
+          ],
           "personId": "enoch-son-of-jared",
-          "webName": "Enoch",
-          "namedReferences": [
-            "Luke 3:37"
-          ]
+          "position": 70,
+          "webName": "Enoch"
         },
         {
-          "position": 71,
+          "namedReferences": [
+            "Luke 3:37"
+          ],
           "personId": "jared",
-          "webName": "Jared",
-          "namedReferences": [
-            "Luke 3:37"
-          ]
+          "position": 71,
+          "webName": "Jared"
         },
         {
-          "position": 72,
+          "namedReferences": [
+            "Luke 3:37"
+          ],
           "personId": "mahalaleel-in-luke",
-          "webName": "Mahalaleel",
-          "namedReferences": [
-            "Luke 3:37"
-          ]
+          "position": 72,
+          "webName": "Mahalaleel"
         },
         {
-          "position": 73,
+          "namedReferences": [
+            "Luke 3:37"
+          ],
           "personId": "cainan-luke-3-37",
-          "webName": "Cainan",
-          "namedReferences": [
-            "Luke 3:37"
-          ]
+          "position": 73,
+          "webName": "Cainan"
         },
         {
-          "position": 74,
+          "namedReferences": [
+            "Luke 3:38"
+          ],
           "personId": "enos-in-luke",
-          "webName": "Enos",
-          "namedReferences": [
-            "Luke 3:38"
-          ]
+          "position": 74,
+          "webName": "Enos"
         },
         {
-          "position": 75,
+          "namedReferences": [
+            "Luke 3:38"
+          ],
           "personId": "seth",
-          "webName": "Seth",
-          "namedReferences": [
-            "Luke 3:38"
-          ]
+          "position": 75,
+          "webName": "Seth"
         },
         {
-          "position": 76,
-          "personId": "adam",
-          "webName": "Adam",
           "namedReferences": [
             "Luke 3:38"
-          ]
+          ],
+          "personId": "adam",
+          "position": 76,
+          "webName": "Adam"
         }
       ],
       "links": [
         {
-          "fromPersonId": "joseph-husband-of-mary",
-          "toPersonId": "jesus-christ",
           "evidence": "Luke 3:23",
           "existingRelationshipId": "joseph-husband-of-mary-genealogical-predecessor-jesus-christ",
           "existingType": "genealogical-predecessor",
-          "interpretation": "qualified textual genealogy"
+          "fromPersonId": "joseph-husband-of-mary",
+          "interpretation": "qualified textual genealogy",
+          "toPersonId": "jesus-christ"
         },
         {
-          "fromPersonId": "heli",
-          "toPersonId": "joseph-husband-of-mary",
           "evidence": "Luke 3:23",
           "existingRelationshipId": "heli-genealogical-predecessor-joseph-husband-of-mary",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "heli",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "joseph-husband-of-mary"
         },
         {
-          "fromPersonId": "matthat-luke-3-24",
-          "toPersonId": "heli",
           "evidence": "Luke 3:23-24",
           "existingRelationshipId": "matthat-luke-3-24-genealogical-predecessor-heli",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "matthat-luke-3-24",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "heli"
         },
         {
-          "fromPersonId": "levi-luke-3-24",
-          "toPersonId": "matthat-luke-3-24",
           "evidence": "Luke 3:24",
           "existingRelationshipId": "levi-luke-3-24-genealogical-predecessor-matthat-luke-3-24",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "levi-luke-3-24",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "matthat-luke-3-24"
         },
         {
-          "fromPersonId": "melchi-luke-3-24",
-          "toPersonId": "levi-luke-3-24",
           "evidence": "Luke 3:24",
           "existingRelationshipId": "melchi-luke-3-24-genealogical-predecessor-levi-luke-3-24",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "melchi-luke-3-24",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "levi-luke-3-24"
         },
         {
-          "fromPersonId": "jannai",
-          "toPersonId": "melchi-luke-3-24",
           "evidence": "Luke 3:24",
           "existingRelationshipId": "jannai-genealogical-predecessor-melchi-luke-3-24",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "jannai",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "melchi-luke-3-24"
         },
         {
-          "fromPersonId": "joseph-luke-3-24",
-          "toPersonId": "jannai",
           "evidence": "Luke 3:24",
           "existingRelationshipId": "joseph-luke-3-24-genealogical-predecessor-jannai",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "joseph-luke-3-24",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "jannai"
         },
         {
-          "fromPersonId": "mattathias-luke-3-25",
-          "toPersonId": "joseph-luke-3-24",
           "evidence": "Luke 3:24-25",
           "existingRelationshipId": "mattathias-luke-3-25-genealogical-predecessor-joseph-luke-3-24",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "mattathias-luke-3-25",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "joseph-luke-3-24"
         },
         {
-          "fromPersonId": "amos-luke-3-25",
-          "toPersonId": "mattathias-luke-3-25",
           "evidence": "Luke 3:25",
           "existingRelationshipId": "amos-luke-3-25-genealogical-predecessor-mattathias-luke-3-25",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "amos-luke-3-25",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "mattathias-luke-3-25"
         },
         {
-          "fromPersonId": "nahum-luke-3-25",
-          "toPersonId": "amos-luke-3-25",
           "evidence": "Luke 3:25",
           "existingRelationshipId": "nahum-luke-3-25-genealogical-predecessor-amos-luke-3-25",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "nahum-luke-3-25",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "amos-luke-3-25"
         },
         {
-          "fromPersonId": "esli",
-          "toPersonId": "nahum-luke-3-25",
           "evidence": "Luke 3:25",
           "existingRelationshipId": "esli-genealogical-predecessor-nahum-luke-3-25",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "esli",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "nahum-luke-3-25"
         },
         {
-          "fromPersonId": "naggai",
-          "toPersonId": "esli",
           "evidence": "Luke 3:25",
           "existingRelationshipId": "naggai-genealogical-predecessor-esli",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "naggai",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "esli"
         },
         {
-          "fromPersonId": "maath",
-          "toPersonId": "naggai",
           "evidence": "Luke 3:25-26",
           "existingRelationshipId": "maath-genealogical-predecessor-naggai",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "maath",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "naggai"
         },
         {
-          "fromPersonId": "mattathias-luke-3-26",
-          "toPersonId": "maath",
           "evidence": "Luke 3:26",
           "existingRelationshipId": "mattathias-luke-3-26-genealogical-predecessor-maath",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "mattathias-luke-3-26",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "maath"
         },
         {
-          "fromPersonId": "semein",
-          "toPersonId": "mattathias-luke-3-26",
           "evidence": "Luke 3:26",
           "existingRelationshipId": "semein-genealogical-predecessor-mattathias-luke-3-26",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "semein",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "mattathias-luke-3-26"
         },
         {
-          "fromPersonId": "joseph-luke-3-26",
-          "toPersonId": "semein",
           "evidence": "Luke 3:26",
           "existingRelationshipId": "joseph-luke-3-26-genealogical-predecessor-semein",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "joseph-luke-3-26",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "semein"
         },
         {
-          "fromPersonId": "judah-luke-3-26",
-          "toPersonId": "joseph-luke-3-26",
           "evidence": "Luke 3:26",
           "existingRelationshipId": "judah-luke-3-26-genealogical-predecessor-joseph-luke-3-26",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "judah-luke-3-26",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "joseph-luke-3-26"
         },
         {
-          "fromPersonId": "joanan",
-          "toPersonId": "judah-luke-3-26",
           "evidence": "Luke 3:26-27",
           "existingRelationshipId": "joanan-genealogical-predecessor-judah-luke-3-26",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "joanan",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "judah-luke-3-26"
         },
         {
-          "fromPersonId": "rhesa",
-          "toPersonId": "joanan",
           "evidence": "Luke 3:27",
           "existingRelationshipId": "rhesa-genealogical-predecessor-joanan",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "rhesa",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "joanan"
         },
         {
-          "fromPersonId": "zerubbabel-in-luke",
-          "toPersonId": "rhesa",
           "evidence": "Luke 3:27",
           "existingRelationshipId": "zerubbabel-in-luke-genealogical-predecessor-rhesa",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "zerubbabel-in-luke",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "rhesa"
         },
         {
-          "fromPersonId": "shealtiel-in-luke",
-          "toPersonId": "zerubbabel-in-luke",
           "evidence": "Luke 3:27",
           "existingRelationshipId": "shealtiel-in-luke-genealogical-predecessor-zerubbabel-in-luke",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "shealtiel-in-luke",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "zerubbabel-in-luke"
         },
         {
-          "fromPersonId": "neri",
-          "toPersonId": "shealtiel-in-luke",
           "evidence": "Luke 3:27",
           "existingRelationshipId": "neri-genealogical-predecessor-shealtiel-in-luke",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "neri",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "shealtiel-in-luke"
         },
         {
-          "fromPersonId": "melchi-luke-3-28",
-          "toPersonId": "neri",
           "evidence": "Luke 3:27-28",
           "existingRelationshipId": "melchi-luke-3-28-genealogical-predecessor-neri",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "melchi-luke-3-28",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "neri"
         },
         {
-          "fromPersonId": "addi",
-          "toPersonId": "melchi-luke-3-28",
           "evidence": "Luke 3:28",
           "existingRelationshipId": "addi-genealogical-predecessor-melchi-luke-3-28",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "addi",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "melchi-luke-3-28"
         },
         {
-          "fromPersonId": "cosam",
-          "toPersonId": "addi",
           "evidence": "Luke 3:28",
           "existingRelationshipId": "cosam-genealogical-predecessor-addi",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "cosam",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "addi"
         },
         {
-          "fromPersonId": "elmodam",
-          "toPersonId": "cosam",
           "evidence": "Luke 3:28",
           "existingRelationshipId": "elmodam-genealogical-predecessor-cosam",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "elmodam",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "cosam"
         },
         {
-          "fromPersonId": "er-in-luke",
-          "toPersonId": "elmodam",
           "evidence": "Luke 3:28",
           "existingRelationshipId": "er-in-luke-genealogical-predecessor-elmodam",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "er-in-luke",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "elmodam"
         },
         {
-          "fromPersonId": "jose-in-luke",
-          "toPersonId": "er-in-luke",
           "evidence": "Luke 3:28-29",
           "existingRelationshipId": "jose-in-luke-genealogical-predecessor-er-in-luke",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "jose-in-luke",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "er-in-luke"
         },
         {
-          "fromPersonId": "eliezer-in-luke",
-          "toPersonId": "jose-in-luke",
           "evidence": "Luke 3:29",
           "existingRelationshipId": "eliezer-in-luke-genealogical-predecessor-jose-in-luke",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "eliezer-in-luke",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "jose-in-luke"
         },
         {
-          "fromPersonId": "jorim",
-          "toPersonId": "eliezer-in-luke",
           "evidence": "Luke 3:29",
           "existingRelationshipId": "jorim-genealogical-predecessor-eliezer-in-luke",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "jorim",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "eliezer-in-luke"
         },
         {
-          "fromPersonId": "matthat-luke-3-29",
-          "toPersonId": "jorim",
           "evidence": "Luke 3:29",
           "existingRelationshipId": "matthat-luke-3-29-genealogical-predecessor-jorim",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "matthat-luke-3-29",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "jorim"
         },
         {
-          "fromPersonId": "levi-luke-3-29",
-          "toPersonId": "matthat-luke-3-29",
           "evidence": "Luke 3:29",
           "existingRelationshipId": "levi-luke-3-29-genealogical-predecessor-matthat-luke-3-29",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "levi-luke-3-29",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "matthat-luke-3-29"
         },
         {
-          "fromPersonId": "simeon-in-luke-genealogy",
-          "toPersonId": "levi-luke-3-29",
           "evidence": "Luke 3:29-30",
           "existingRelationshipId": "simeon-in-luke-genealogy-genealogical-predecessor-levi-luke-3-29",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "simeon-in-luke-genealogy",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "levi-luke-3-29"
         },
         {
-          "fromPersonId": "judah-luke-3-30",
-          "toPersonId": "simeon-in-luke-genealogy",
           "evidence": "Luke 3:30",
           "existingRelationshipId": "judah-luke-3-30-genealogical-predecessor-simeon-in-luke-genealogy",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "judah-luke-3-30",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "simeon-in-luke-genealogy"
         },
         {
-          "fromPersonId": "joseph-luke-3-30",
-          "toPersonId": "judah-luke-3-30",
           "evidence": "Luke 3:30",
           "existingRelationshipId": "joseph-luke-3-30-genealogical-predecessor-judah-luke-3-30",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "joseph-luke-3-30",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "judah-luke-3-30"
         },
         {
-          "fromPersonId": "jonan",
-          "toPersonId": "joseph-luke-3-30",
           "evidence": "Luke 3:30",
           "existingRelationshipId": "jonan-genealogical-predecessor-joseph-luke-3-30",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "jonan",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "joseph-luke-3-30"
         },
         {
-          "fromPersonId": "eliakim-in-luke",
-          "toPersonId": "jonan",
           "evidence": "Luke 3:30",
           "existingRelationshipId": "eliakim-in-luke-genealogical-predecessor-jonan",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "eliakim-in-luke",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "jonan"
         },
         {
-          "fromPersonId": "melea",
-          "toPersonId": "eliakim-in-luke",
           "evidence": "Luke 3:30-31",
           "existingRelationshipId": "melea-genealogical-predecessor-eliakim-in-luke",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "melea",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "eliakim-in-luke"
         },
         {
-          "fromPersonId": "menan",
-          "toPersonId": "melea",
           "evidence": "Luke 3:31",
           "existingRelationshipId": "menan-genealogical-predecessor-melea",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "menan",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "melea"
         },
         {
-          "fromPersonId": "mattatha",
-          "toPersonId": "menan",
           "evidence": "Luke 3:31",
           "existingRelationshipId": "mattatha-genealogical-predecessor-menan",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "mattatha",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "menan"
         },
         {
-          "fromPersonId": "nathan-son-of-david",
-          "toPersonId": "mattatha",
           "evidence": "Luke 3:31",
           "existingRelationshipId": "nathan-son-of-david-genealogical-predecessor-mattatha",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "nathan-son-of-david",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "mattatha"
         },
         {
-          "fromPersonId": "david",
-          "toPersonId": "nathan-son-of-david",
           "evidence": "Luke 3:31",
           "existingRelationshipId": "david-genealogical-predecessor-nathan-son-of-david",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "david",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "nathan-son-of-david"
         },
         {
-          "fromPersonId": "jesse",
-          "toPersonId": "david",
           "evidence": "Luke 3:31-32",
           "existingRelationshipId": "jesse-genealogical-predecessor-david",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "jesse",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "david"
         },
         {
-          "fromPersonId": "obed-son-of-boaz",
-          "toPersonId": "jesse",
           "evidence": "Luke 3:32",
           "existingRelationshipId": "obed-son-of-boaz-genealogical-predecessor-jesse",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "obed-son-of-boaz",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "jesse"
         },
         {
-          "fromPersonId": "boaz",
-          "toPersonId": "obed-son-of-boaz",
           "evidence": "Luke 3:32",
           "existingRelationshipId": "boaz-genealogical-predecessor-obed-son-of-boaz",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "boaz",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "obed-son-of-boaz"
         },
         {
-          "fromPersonId": "salmon",
-          "toPersonId": "boaz",
           "evidence": "Luke 3:32",
           "existingRelationshipId": "salmon-genealogical-predecessor-boaz",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "salmon",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "boaz"
         },
         {
-          "fromPersonId": "nahshon",
-          "toPersonId": "salmon",
           "evidence": "Luke 3:32",
           "existingRelationshipId": "nahshon-genealogical-predecessor-salmon",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "nahshon",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "salmon"
         },
         {
-          "fromPersonId": "amminadab-father-of-elisheba",
-          "toPersonId": "nahshon",
           "evidence": "Luke 3:32-33",
           "existingRelationshipId": "amminadab-father-of-elisheba-genealogical-predecessor-nahshon",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "amminadab-father-of-elisheba",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "nahshon"
         },
         {
-          "fromPersonId": "aram-in-luke",
-          "toPersonId": "amminadab-father-of-elisheba",
           "evidence": "Luke 3:33",
           "existingRelationshipId": "aram-in-luke-genealogical-predecessor-amminadab-father-of-elisheba",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "aram-in-luke",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "amminadab-father-of-elisheba"
         },
         {
-          "fromPersonId": "hezron-son-of-perez",
-          "toPersonId": "aram-in-luke",
           "evidence": "Luke 3:33",
           "existingRelationshipId": "hezron-son-of-perez-genealogical-predecessor-aram-in-luke",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "hezron-son-of-perez",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "aram-in-luke"
         },
         {
-          "fromPersonId": "perez",
-          "toPersonId": "hezron-son-of-perez",
           "evidence": "Luke 3:33",
           "existingRelationshipId": "perez-genealogical-predecessor-hezron-son-of-perez",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "perez",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "hezron-son-of-perez"
         },
         {
-          "fromPersonId": "judah-son-of-jacob",
-          "toPersonId": "perez",
           "evidence": "Luke 3:33",
           "existingRelationshipId": "judah-son-of-jacob-genealogical-predecessor-perez",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "judah-son-of-jacob",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "perez"
         },
         {
-          "fromPersonId": "jacob",
-          "toPersonId": "judah-son-of-jacob",
           "evidence": "Luke 3:33-34",
           "existingRelationshipId": "jacob-genealogical-predecessor-judah-son-of-jacob",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "jacob",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "judah-son-of-jacob"
         },
         {
-          "fromPersonId": "isaac",
-          "toPersonId": "jacob",
           "evidence": "Luke 3:34",
           "existingRelationshipId": "isaac-genealogical-predecessor-jacob",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "isaac",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "jacob"
         },
         {
-          "fromPersonId": "abraham",
-          "toPersonId": "isaac",
           "evidence": "Luke 3:34",
           "existingRelationshipId": "abraham-genealogical-predecessor-isaac",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "abraham",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "isaac"
         },
         {
-          "fromPersonId": "terah",
-          "toPersonId": "abraham",
           "evidence": "Luke 3:34",
           "existingRelationshipId": "terah-genealogical-predecessor-abraham",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "terah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "abraham"
         },
         {
-          "fromPersonId": "nahor-father-of-terah",
-          "toPersonId": "terah",
           "evidence": "Luke 3:34",
           "existingRelationshipId": "nahor-father-of-terah-genealogical-predecessor-terah",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "nahor-father-of-terah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "terah"
         },
         {
-          "fromPersonId": "serug",
-          "toPersonId": "nahor-father-of-terah",
           "evidence": "Luke 3:34-35",
           "existingRelationshipId": "serug-genealogical-predecessor-nahor-father-of-terah",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "serug",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "nahor-father-of-terah"
         },
         {
-          "fromPersonId": "reu",
-          "toPersonId": "serug",
           "evidence": "Luke 3:35",
           "existingRelationshipId": "reu-genealogical-predecessor-serug",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "reu",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "serug"
         },
         {
-          "fromPersonId": "peleg",
-          "toPersonId": "reu",
           "evidence": "Luke 3:35",
           "existingRelationshipId": "peleg-genealogical-predecessor-reu",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "peleg",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "reu"
         },
         {
-          "fromPersonId": "eber-son-of-shelah",
-          "toPersonId": "peleg",
           "evidence": "Luke 3:35",
           "existingRelationshipId": "eber-son-of-shelah-genealogical-predecessor-peleg",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "eber-son-of-shelah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "peleg"
         },
         {
-          "fromPersonId": "shelah-son-of-arpachshad",
-          "toPersonId": "eber-son-of-shelah",
           "evidence": "Luke 3:35",
           "existingRelationshipId": "shelah-son-of-arpachshad-genealogical-predecessor-eber-son-of-shelah",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "shelah-son-of-arpachshad",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "eber-son-of-shelah"
         },
         {
-          "fromPersonId": "cainan-luke-3-36",
-          "toPersonId": "shelah-son-of-arpachshad",
           "evidence": "Luke 3:35-36",
           "existingRelationshipId": "cainan-luke-3-36-genealogical-predecessor-shelah-son-of-arpachshad",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "cainan-luke-3-36",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "shelah-son-of-arpachshad"
         },
         {
-          "fromPersonId": "arphaxad-in-luke",
-          "toPersonId": "cainan-luke-3-36",
           "evidence": "Luke 3:36",
           "existingRelationshipId": "arphaxad-in-luke-genealogical-predecessor-cainan-luke-3-36",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "arphaxad-in-luke",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "cainan-luke-3-36"
         },
         {
-          "fromPersonId": "shem",
-          "toPersonId": "arphaxad-in-luke",
           "evidence": "Luke 3:36",
           "existingRelationshipId": "shem-genealogical-predecessor-arphaxad-in-luke",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "shem",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "arphaxad-in-luke"
         },
         {
-          "fromPersonId": "noah",
-          "toPersonId": "shem",
           "evidence": "Luke 3:36",
           "existingRelationshipId": "noah-genealogical-predecessor-shem",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "noah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "shem"
         },
         {
-          "fromPersonId": "lamech-father-of-noah",
-          "toPersonId": "noah",
           "evidence": "Luke 3:36",
           "existingRelationshipId": "lamech-father-of-noah-genealogical-predecessor-noah",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "lamech-father-of-noah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "noah"
         },
         {
-          "fromPersonId": "methuselah",
-          "toPersonId": "lamech-father-of-noah",
           "evidence": "Luke 3:36-37",
           "existingRelationshipId": "methuselah-genealogical-predecessor-lamech-father-of-noah",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "methuselah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "lamech-father-of-noah"
         },
         {
-          "fromPersonId": "enoch-son-of-jared",
-          "toPersonId": "methuselah",
           "evidence": "Luke 3:37",
           "existingRelationshipId": "enoch-son-of-jared-genealogical-predecessor-methuselah",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "enoch-son-of-jared",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "methuselah"
         },
         {
-          "fromPersonId": "jared",
-          "toPersonId": "enoch-son-of-jared",
           "evidence": "Luke 3:37",
           "existingRelationshipId": "jared-genealogical-predecessor-enoch-son-of-jared",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "jared",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "enoch-son-of-jared"
         },
         {
-          "fromPersonId": "mahalaleel-in-luke",
-          "toPersonId": "jared",
           "evidence": "Luke 3:37",
           "existingRelationshipId": "mahalaleel-in-luke-genealogical-predecessor-jared",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "mahalaleel-in-luke",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "jared"
         },
         {
-          "fromPersonId": "cainan-luke-3-37",
-          "toPersonId": "mahalaleel-in-luke",
           "evidence": "Luke 3:37",
           "existingRelationshipId": "cainan-luke-3-37-genealogical-predecessor-mahalaleel-in-luke",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "cainan-luke-3-37",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "mahalaleel-in-luke"
         },
         {
-          "fromPersonId": "enos-in-luke",
-          "toPersonId": "cainan-luke-3-37",
           "evidence": "Luke 3:37-38",
           "existingRelationshipId": "enos-in-luke-genealogical-predecessor-cainan-luke-3-37",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "enos-in-luke",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "cainan-luke-3-37"
         },
         {
-          "fromPersonId": "seth",
-          "toPersonId": "enos-in-luke",
           "evidence": "Luke 3:38",
           "existingRelationshipId": "seth-genealogical-predecessor-enos-in-luke",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "seth",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "enos-in-luke"
         },
         {
-          "fromPersonId": "adam",
-          "toPersonId": "seth",
           "evidence": "Luke 3:38",
           "existingRelationshipId": "adam-genealogical-predecessor-seth",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "adam",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "seth"
         }
       ],
-      "reviewStatus": "in-review",
-      "notes": "Joseph relation qualified in v23. Adam and God are distinguished in v38; God is not a human person record. This account is not expressly identified as Mary’s genealogy."
+      "notes": "Joseph relation qualified in v23. Adam and God are distinguished in v38; God is not a human person record. This account is not expressly identified as Mary’s genealogy.",
+      "passage": "Luke 3:23-38",
+      "reviewStatus": "in-review"
     },
     {
       "accountId": "genesis-5",
-      "passage": "Genesis 5:1-32",
       "direction": "ancestor-to-descendant",
       "entries": [
         {
-          "position": 1,
-          "personId": "adam",
-          "webName": "Adam",
           "namedReferences": [
             "Genesis 5:3"
-          ]
+          ],
+          "personId": "adam",
+          "position": 1,
+          "webName": "Adam"
         },
         {
-          "position": 2,
-          "personId": "seth",
-          "webName": "Seth",
           "namedReferences": [
             "Genesis 5:3",
             "Genesis 5:6"
-          ]
+          ],
+          "personId": "seth",
+          "position": 2,
+          "webName": "Seth"
         },
         {
-          "position": 3,
-          "personId": "enosh",
-          "webName": "Enosh",
           "namedReferences": [
             "Genesis 5:6",
             "Genesis 5:9"
-          ]
+          ],
+          "personId": "enosh",
+          "position": 3,
+          "webName": "Enosh"
         },
         {
-          "position": 4,
-          "personId": "kenan",
-          "webName": "Kenan",
           "namedReferences": [
             "Genesis 5:9",
             "Genesis 5:12"
-          ]
+          ],
+          "personId": "kenan",
+          "position": 4,
+          "webName": "Kenan"
         },
         {
-          "position": 5,
-          "personId": "mahalalel",
-          "webName": "Mahalalel",
           "namedReferences": [
             "Genesis 5:12",
             "Genesis 5:15"
-          ]
+          ],
+          "personId": "mahalalel",
+          "position": 5,
+          "webName": "Mahalalel"
         },
         {
-          "position": 6,
-          "personId": "jared",
-          "webName": "Jared",
           "namedReferences": [
             "Genesis 5:15",
             "Genesis 5:18"
-          ]
+          ],
+          "personId": "jared",
+          "position": 6,
+          "webName": "Jared"
         },
         {
-          "position": 7,
-          "personId": "enoch-son-of-jared",
-          "webName": "Enoch",
           "namedReferences": [
             "Genesis 5:18",
             "Genesis 5:21"
-          ]
+          ],
+          "personId": "enoch-son-of-jared",
+          "position": 7,
+          "webName": "Enoch"
         },
         {
-          "position": 8,
-          "personId": "methuselah",
-          "webName": "Methuselah",
           "namedReferences": [
             "Genesis 5:21",
             "Genesis 5:25"
-          ]
+          ],
+          "personId": "methuselah",
+          "position": 8,
+          "webName": "Methuselah"
         },
         {
-          "position": 9,
-          "personId": "lamech-father-of-noah",
-          "webName": "Lamech",
           "namedReferences": [
             "Genesis 5:25"
-          ]
+          ],
+          "personId": "lamech-father-of-noah",
+          "position": 9,
+          "webName": "Lamech"
         },
         {
-          "position": 10,
-          "personId": "noah",
-          "webName": "Noah",
           "namedReferences": [
             "Genesis 5:29"
-          ]
+          ],
+          "personId": "noah",
+          "position": 10,
+          "webName": "Noah"
         }
       ],
       "links": [
         {
-          "fromPersonId": "adam",
-          "toPersonId": "seth",
           "evidence": "Genesis 5:3",
           "existingRelationshipId": "adam-biological-parent-seth",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "adam",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "seth"
         },
         {
-          "fromPersonId": "seth",
-          "toPersonId": "enosh",
           "evidence": "Genesis 5:6",
           "existingRelationshipId": "seth-biological-parent-enosh",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "seth",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "enosh"
         },
         {
-          "fromPersonId": "enosh",
-          "toPersonId": "kenan",
           "evidence": "Genesis 5:9",
           "existingRelationshipId": "enosh-biological-parent-kenan",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "enosh",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "kenan"
         },
         {
-          "fromPersonId": "kenan",
-          "toPersonId": "mahalalel",
           "evidence": "Genesis 5:12",
           "existingRelationshipId": "kenan-biological-parent-mahalalel",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "kenan",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "mahalalel"
         },
         {
-          "fromPersonId": "mahalalel",
-          "toPersonId": "jared",
           "evidence": "Genesis 5:15",
           "existingRelationshipId": "mahalalel-biological-parent-jared",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "mahalalel",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "jared"
         },
         {
-          "fromPersonId": "jared",
-          "toPersonId": "enoch-son-of-jared",
           "evidence": "Genesis 5:18",
           "existingRelationshipId": "jared-biological-parent-enoch-son-of-jared",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "jared",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "enoch-son-of-jared"
         },
         {
-          "fromPersonId": "enoch-son-of-jared",
-          "toPersonId": "methuselah",
           "evidence": "Genesis 5:21",
           "existingRelationshipId": "enoch-son-of-jared-biological-parent-methuselah",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "enoch-son-of-jared",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "methuselah"
         },
         {
-          "fromPersonId": "methuselah",
-          "toPersonId": "lamech-father-of-noah",
           "evidence": "Genesis 5:25",
           "existingRelationshipId": "methuselah-biological-parent-lamech-father-of-noah",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "methuselah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "lamech-father-of-noah"
         },
         {
-          "fromPersonId": "lamech-father-of-noah",
-          "toPersonId": "noah",
           "evidence": "Genesis 5:28-29",
           "existingRelationshipId": "lamech-father-of-noah-biological-parent-noah",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "lamech-father-of-noah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "noah"
         }
       ],
-      "reviewStatus": "in-review",
-      "notes": "Main Adam-to-Noah sequence; Noah’s three sons separately listed at 5:32."
+      "notes": "Main Adam-to-Noah sequence; Noah’s three sons separately listed at 5:32.",
+      "passage": "Genesis 5:1-32",
+      "reviewStatus": "in-review"
     },
     {
       "accountId": "genesis-11",
-      "passage": "Genesis 11:10-26",
       "direction": "ancestor-to-descendant",
       "entries": [
         {
-          "position": 1,
-          "personId": "shem",
-          "webName": "Shem",
           "namedReferences": [
             "Genesis 11:10"
-          ]
+          ],
+          "personId": "shem",
+          "position": 1,
+          "webName": "Shem"
         },
         {
-          "position": 2,
-          "personId": "arpachshad",
-          "webName": "Arpachshad",
           "namedReferences": [
             "Genesis 11:10",
             "Genesis 11:12"
-          ]
+          ],
+          "personId": "arpachshad",
+          "position": 2,
+          "webName": "Arpachshad"
         },
         {
-          "position": 3,
-          "personId": "shelah-son-of-arpachshad",
-          "webName": "Shelah",
           "namedReferences": [
             "Genesis 11:12",
             "Genesis 11:14"
-          ]
+          ],
+          "personId": "shelah-son-of-arpachshad",
+          "position": 3,
+          "webName": "Shelah"
         },
         {
-          "position": 4,
-          "personId": "eber-son-of-shelah",
-          "webName": "Eber",
           "namedReferences": [
             "Genesis 11:14",
             "Genesis 11:16"
-          ]
+          ],
+          "personId": "eber-son-of-shelah",
+          "position": 4,
+          "webName": "Eber"
         },
         {
-          "position": 5,
-          "personId": "peleg",
-          "webName": "Peleg",
           "namedReferences": [
             "Genesis 11:16",
             "Genesis 11:18"
-          ]
+          ],
+          "personId": "peleg",
+          "position": 5,
+          "webName": "Peleg"
         },
         {
-          "position": 6,
-          "personId": "reu",
-          "webName": "Reu",
           "namedReferences": [
             "Genesis 11:18",
             "Genesis 11:20"
-          ]
+          ],
+          "personId": "reu",
+          "position": 6,
+          "webName": "Reu"
         },
         {
-          "position": 7,
-          "personId": "serug",
-          "webName": "Serug",
           "namedReferences": [
             "Genesis 11:20",
             "Genesis 11:22"
-          ]
+          ],
+          "personId": "serug",
+          "position": 7,
+          "webName": "Serug"
         },
         {
-          "position": 8,
-          "personId": "nahor-father-of-terah",
-          "webName": "Nahor",
           "namedReferences": [
             "Genesis 11:22",
             "Genesis 11:24"
-          ]
+          ],
+          "personId": "nahor-father-of-terah",
+          "position": 8,
+          "webName": "Nahor"
         },
         {
-          "position": 9,
-          "personId": "terah",
-          "webName": "Terah",
           "namedReferences": [
             "Genesis 11:24",
             "Genesis 11:26"
-          ]
+          ],
+          "personId": "terah",
+          "position": 9,
+          "webName": "Terah"
         },
         {
-          "position": 10,
-          "personId": "abraham",
-          "webName": "Abraham",
           "namedReferences": [
             "Genesis 11:26"
-          ]
+          ],
+          "personId": "abraham",
+          "position": 10,
+          "webName": "Abraham"
         }
       ],
       "links": [
         {
-          "fromPersonId": "shem",
-          "toPersonId": "arpachshad",
           "evidence": "Genesis 11:10",
           "existingRelationshipId": "shem-biological-parent-arpachshad",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "shem",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "arpachshad"
         },
         {
-          "fromPersonId": "arpachshad",
-          "toPersonId": "shelah-son-of-arpachshad",
           "evidence": "Genesis 11:12",
           "existingRelationshipId": "arpachshad-biological-parent-shelah-son-of-arpachshad",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "arpachshad",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "shelah-son-of-arpachshad"
         },
         {
-          "fromPersonId": "shelah-son-of-arpachshad",
-          "toPersonId": "eber-son-of-shelah",
           "evidence": "Genesis 11:14",
           "existingRelationshipId": "shelah-son-of-arpachshad-biological-parent-eber-son-of-shelah",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "shelah-son-of-arpachshad",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "eber-son-of-shelah"
         },
         {
-          "fromPersonId": "eber-son-of-shelah",
-          "toPersonId": "peleg",
           "evidence": "Genesis 11:16",
           "existingRelationshipId": "eber-son-of-shelah-biological-parent-peleg",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "eber-son-of-shelah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "peleg"
         },
         {
-          "fromPersonId": "peleg",
-          "toPersonId": "reu",
           "evidence": "Genesis 11:18",
           "existingRelationshipId": "peleg-biological-parent-reu",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "peleg",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "reu"
         },
         {
-          "fromPersonId": "reu",
-          "toPersonId": "serug",
           "evidence": "Genesis 11:20",
           "existingRelationshipId": "reu-biological-parent-serug",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "reu",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "serug"
         },
         {
-          "fromPersonId": "serug",
-          "toPersonId": "nahor-father-of-terah",
           "evidence": "Genesis 11:22",
           "existingRelationshipId": "serug-biological-parent-nahor-father-of-terah",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "serug",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "nahor-father-of-terah"
         },
         {
-          "fromPersonId": "nahor-father-of-terah",
-          "toPersonId": "terah",
           "evidence": "Genesis 11:24",
           "existingRelationshipId": "nahor-father-of-terah-biological-parent-terah",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "nahor-father-of-terah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "terah"
         },
         {
-          "fromPersonId": "terah",
-          "toPersonId": "abraham",
           "evidence": "Genesis 11:26",
           "existingRelationshipId": "terah-biological-parent-abraham",
           "existingType": "biological-parent",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "terah",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "abraham"
         }
       ],
-      "reviewStatus": "in-review",
-      "notes": "Shem-to-Abram main sequence; Nahor and Haran also named at 11:26. No attempt to harmonize Luke’s extra Cainan entry."
+      "notes": "Shem-to-Abram main sequence; Nahor and Haran also named at 11:26. No attempt to harmonize Luke’s extra Cainan entry.",
+      "passage": "Genesis 11:10-26",
+      "reviewStatus": "in-review"
     },
     {
       "accountId": "ruth-4",
-      "passage": "Ruth 4:18-22",
       "direction": "ancestor-to-descendant",
       "entries": [
         {
-          "position": 1,
-          "personId": "perez",
-          "webName": "Perez",
           "namedReferences": [
             "Ruth 4:18"
-          ]
+          ],
+          "personId": "perez",
+          "position": 1,
+          "webName": "Perez"
         },
         {
-          "position": 2,
-          "personId": "hezron-son-of-perez",
-          "webName": "Hezron",
           "namedReferences": [
             "Ruth 4:18",
             "Ruth 4:19"
-          ]
+          ],
+          "personId": "hezron-son-of-perez",
+          "position": 2,
+          "webName": "Hezron"
         },
         {
-          "position": 3,
-          "personId": "ram-son-of-hezron",
-          "webName": "Ram",
           "namedReferences": [
             "Ruth 4:19"
-          ]
+          ],
+          "personId": "ram-son-of-hezron",
+          "position": 3,
+          "webName": "Ram"
         },
         {
-          "position": 4,
-          "personId": "amminadab-father-of-elisheba",
-          "webName": "Amminadab",
           "namedReferences": [
             "Ruth 4:19",
             "Ruth 4:20"
-          ]
+          ],
+          "personId": "amminadab-father-of-elisheba",
+          "position": 4,
+          "webName": "Amminadab"
         },
         {
-          "position": 5,
-          "personId": "nahshon",
-          "webName": "Nahshon",
           "namedReferences": [
             "Ruth 4:20"
-          ]
+          ],
+          "personId": "nahshon",
+          "position": 5,
+          "webName": "Nahshon"
         },
         {
-          "position": 6,
-          "personId": "salmon",
-          "webName": "Salmon",
           "namedReferences": [
             "Ruth 4:20",
             "Ruth 4:21"
-          ]
+          ],
+          "personId": "salmon",
+          "position": 6,
+          "webName": "Salmon"
         },
         {
-          "position": 7,
-          "personId": "boaz",
-          "webName": "Boaz",
           "namedReferences": [
             "Ruth 4:21"
-          ]
+          ],
+          "personId": "boaz",
+          "position": 7,
+          "webName": "Boaz"
         },
         {
-          "position": 8,
-          "personId": "obed-son-of-boaz",
-          "webName": "Obed",
           "namedReferences": [
             "Ruth 4:21",
             "Ruth 4:22"
-          ]
+          ],
+          "personId": "obed-son-of-boaz",
+          "position": 8,
+          "webName": "Obed"
         },
         {
-          "position": 9,
+          "namedReferences": [
+            "Ruth 4:22"
+          ],
           "personId": "jesse",
-          "webName": "Jesse",
-          "namedReferences": [
-            "Ruth 4:22"
-          ]
+          "position": 9,
+          "webName": "Jesse"
         },
         {
-          "position": 10,
-          "personId": "david",
-          "webName": "David",
           "namedReferences": [
             "Ruth 4:22"
-          ]
+          ],
+          "personId": "david",
+          "position": 10,
+          "webName": "David"
         }
       ],
       "links": [
         {
-          "fromPersonId": "perez",
-          "toPersonId": "hezron-son-of-perez",
           "evidence": "Ruth 4:18",
           "existingRelationshipId": "perez-genealogical-predecessor-hezron-son-of-perez",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "perez",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "hezron-son-of-perez"
         },
         {
-          "fromPersonId": "hezron-son-of-perez",
-          "toPersonId": "ram-son-of-hezron",
           "evidence": "Ruth 4:19",
           "existingRelationshipId": "hezron-son-of-perez-genealogical-predecessor-ram-son-of-hezron",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "hezron-son-of-perez",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "ram-son-of-hezron"
         },
         {
-          "fromPersonId": "ram-son-of-hezron",
-          "toPersonId": "amminadab-father-of-elisheba",
           "evidence": "Ruth 4:19",
           "existingRelationshipId": "ram-son-of-hezron-genealogical-predecessor-amminadab-father-of-elisheba",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "ram-son-of-hezron",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "amminadab-father-of-elisheba"
         },
         {
-          "fromPersonId": "amminadab-father-of-elisheba",
-          "toPersonId": "nahshon",
           "evidence": "Ruth 4:20",
           "existingRelationshipId": "amminadab-father-of-elisheba-genealogical-predecessor-nahshon",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "amminadab-father-of-elisheba",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "nahshon"
         },
         {
-          "fromPersonId": "nahshon",
-          "toPersonId": "salmon",
           "evidence": "Ruth 4:20",
           "existingRelationshipId": "nahshon-genealogical-predecessor-salmon",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "nahshon",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "salmon"
         },
         {
-          "fromPersonId": "salmon",
-          "toPersonId": "boaz",
           "evidence": "Ruth 4:21",
           "existingRelationshipId": "salmon-genealogical-predecessor-boaz",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "salmon",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "boaz"
         },
         {
-          "fromPersonId": "boaz",
-          "toPersonId": "obed-son-of-boaz",
           "evidence": "Ruth 4:21",
           "existingRelationshipId": "boaz-parent-unspecified-obed-son-of-boaz",
           "existingType": "parent-unspecified",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "boaz",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "obed-son-of-boaz"
         },
         {
-          "fromPersonId": "obed-son-of-boaz",
-          "toPersonId": "jesse",
           "evidence": "Ruth 4:22",
           "existingRelationshipId": "obed-son-of-boaz-genealogical-predecessor-jesse",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "obed-son-of-boaz",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "jesse"
         },
         {
-          "fromPersonId": "jesse",
-          "toPersonId": "david",
           "evidence": "Ruth 4:22",
           "existingRelationshipId": "jesse-genealogical-predecessor-david",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "jesse",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "david"
         }
       ],
-      "reviewStatus": "in-review",
-      "notes": "Perez-to-David named sequence; not an independent proof that no intervening generations exist."
+      "notes": "Perez-to-David named sequence; not an independent proof that no intervening generations exist.",
+      "passage": "Ruth 4:18-22",
+      "reviewStatus": "in-review"
     },
     {
       "accountId": "ezra-7",
-      "passage": "Ezra 7:1-5",
       "direction": "descendant-to-ancestor",
       "entries": [
         {
-          "position": 1,
+          "namedReferences": [
+            "Ezra 7:1"
+          ],
           "personId": "ezra-the-scribe",
-          "webName": "Ezra",
-          "namedReferences": [
-            "Ezra 7:1"
-          ]
+          "position": 1,
+          "webName": "Ezra"
         },
         {
-          "position": 2,
+          "namedReferences": [
+            "Ezra 7:1"
+          ],
           "personId": "seraiah-ancestor-of-ezra",
-          "webName": "Seraiah",
-          "namedReferences": [
-            "Ezra 7:1"
-          ]
+          "position": 2,
+          "webName": "Seraiah"
         },
         {
-          "position": 3,
+          "namedReferences": [
+            "Ezra 7:1"
+          ],
           "personId": "azariah-later-ancestor-of-ezra",
-          "webName": "Azariah",
-          "namedReferences": [
-            "Ezra 7:1"
-          ]
+          "position": 3,
+          "webName": "Azariah"
         },
         {
-          "position": 4,
+          "namedReferences": [
+            "Ezra 7:1"
+          ],
           "personId": "hilkiah-ancestor-of-ezra",
-          "webName": "Hilkiah",
-          "namedReferences": [
-            "Ezra 7:1"
-          ]
+          "position": 4,
+          "webName": "Hilkiah"
         },
         {
-          "position": 5,
+          "namedReferences": [
+            "Ezra 7:2"
+          ],
           "personId": "shallum-ancestor-of-ezra",
-          "webName": "Shallum",
-          "namedReferences": [
-            "Ezra 7:2"
-          ]
+          "position": 5,
+          "webName": "Shallum"
         },
         {
-          "position": 6,
+          "namedReferences": [
+            "Ezra 7:2"
+          ],
           "personId": "zadok-ancestor-of-ezra",
-          "webName": "Zadok",
-          "namedReferences": [
-            "Ezra 7:2"
-          ]
+          "position": 6,
+          "webName": "Zadok"
         },
         {
-          "position": 7,
+          "namedReferences": [
+            "Ezra 7:2"
+          ],
           "personId": "ahitub-ancestor-of-ezra",
-          "webName": "Ahitub",
-          "namedReferences": [
-            "Ezra 7:2"
-          ]
+          "position": 7,
+          "webName": "Ahitub"
         },
         {
-          "position": 8,
+          "namedReferences": [
+            "Ezra 7:3"
+          ],
           "personId": "amariah-ancestor-of-ezra",
-          "webName": "Amariah",
-          "namedReferences": [
-            "Ezra 7:3"
-          ]
+          "position": 8,
+          "webName": "Amariah"
         },
         {
-          "position": 9,
+          "namedReferences": [
+            "Ezra 7:3"
+          ],
           "personId": "azariah-earlier-ancestor-of-ezra",
-          "webName": "Azariah",
-          "namedReferences": [
-            "Ezra 7:3"
-          ]
+          "position": 9,
+          "webName": "Azariah"
         },
         {
-          "position": 10,
+          "namedReferences": [
+            "Ezra 7:3"
+          ],
           "personId": "meraioth-ancestor-of-ezra",
-          "webName": "Meraioth",
-          "namedReferences": [
-            "Ezra 7:3"
-          ]
+          "position": 10,
+          "webName": "Meraioth"
         },
         {
-          "position": 11,
+          "namedReferences": [
+            "Ezra 7:4"
+          ],
           "personId": "zerahiah-ancestor-of-ezra",
-          "webName": "Zerahiah",
-          "namedReferences": [
-            "Ezra 7:4"
-          ]
+          "position": 11,
+          "webName": "Zerahiah"
         },
         {
-          "position": 12,
+          "namedReferences": [
+            "Ezra 7:4"
+          ],
           "personId": "uzzi-ancestor-of-ezra",
-          "webName": "Uzzi",
-          "namedReferences": [
-            "Ezra 7:4"
-          ]
+          "position": 12,
+          "webName": "Uzzi"
         },
         {
-          "position": 13,
+          "namedReferences": [
+            "Ezra 7:4"
+          ],
           "personId": "bukki-ancestor-of-ezra",
-          "webName": "Bukki",
-          "namedReferences": [
-            "Ezra 7:4"
-          ]
+          "position": 13,
+          "webName": "Bukki"
         },
         {
-          "position": 14,
+          "namedReferences": [
+            "Ezra 7:5"
+          ],
           "personId": "abishua-ancestor-of-ezra",
-          "webName": "Abishua",
-          "namedReferences": [
-            "Ezra 7:5"
-          ]
+          "position": 14,
+          "webName": "Abishua"
         },
         {
-          "position": 15,
+          "namedReferences": [
+            "Ezra 7:5"
+          ],
           "personId": "phinehas-son-of-eleazar",
-          "webName": "Phinehas",
-          "namedReferences": [
-            "Ezra 7:5"
-          ]
+          "position": 15,
+          "webName": "Phinehas"
         },
         {
-          "position": 16,
+          "namedReferences": [
+            "Ezra 7:5"
+          ],
           "personId": "eleazar-son-of-aaron",
-          "webName": "Eleazar",
-          "namedReferences": [
-            "Ezra 7:5"
-          ]
+          "position": 16,
+          "webName": "Eleazar"
         },
         {
-          "position": 17,
-          "personId": "aaron",
-          "webName": "Aaron",
           "namedReferences": [
             "Ezra 7:5"
-          ]
+          ],
+          "personId": "aaron",
+          "position": 17,
+          "webName": "Aaron"
         }
       ],
       "links": [
         {
-          "fromPersonId": "seraiah-ancestor-of-ezra",
-          "toPersonId": "ezra-the-scribe",
           "evidence": "Ezra 7:1",
           "existingRelationshipId": "seraiah-ancestor-of-ezra-genealogical-predecessor-ezra-the-scribe",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "seraiah-ancestor-of-ezra",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "ezra-the-scribe"
         },
         {
-          "fromPersonId": "azariah-later-ancestor-of-ezra",
-          "toPersonId": "seraiah-ancestor-of-ezra",
           "evidence": "Ezra 7:1",
           "existingRelationshipId": "azariah-later-ancestor-of-ezra-genealogical-predecessor-seraiah-ancestor-of-ezra",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "azariah-later-ancestor-of-ezra",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "seraiah-ancestor-of-ezra"
         },
         {
-          "fromPersonId": "hilkiah-ancestor-of-ezra",
-          "toPersonId": "azariah-later-ancestor-of-ezra",
           "evidence": "Ezra 7:1",
           "existingRelationshipId": "hilkiah-ancestor-of-ezra-genealogical-predecessor-azariah-later-ancestor-of-ezra",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "hilkiah-ancestor-of-ezra",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "azariah-later-ancestor-of-ezra"
         },
         {
-          "fromPersonId": "shallum-ancestor-of-ezra",
-          "toPersonId": "hilkiah-ancestor-of-ezra",
           "evidence": "Ezra 7:1-2",
           "existingRelationshipId": "shallum-ancestor-of-ezra-genealogical-predecessor-hilkiah-ancestor-of-ezra",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "shallum-ancestor-of-ezra",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "hilkiah-ancestor-of-ezra"
         },
         {
-          "fromPersonId": "zadok-ancestor-of-ezra",
-          "toPersonId": "shallum-ancestor-of-ezra",
           "evidence": "Ezra 7:2",
           "existingRelationshipId": "zadok-ancestor-of-ezra-genealogical-predecessor-shallum-ancestor-of-ezra",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "zadok-ancestor-of-ezra",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "shallum-ancestor-of-ezra"
         },
         {
-          "fromPersonId": "ahitub-ancestor-of-ezra",
-          "toPersonId": "zadok-ancestor-of-ezra",
           "evidence": "Ezra 7:2",
           "existingRelationshipId": "ahitub-ancestor-of-ezra-genealogical-predecessor-zadok-ancestor-of-ezra",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "ahitub-ancestor-of-ezra",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "zadok-ancestor-of-ezra"
         },
         {
-          "fromPersonId": "amariah-ancestor-of-ezra",
-          "toPersonId": "ahitub-ancestor-of-ezra",
           "evidence": "Ezra 7:2-3",
           "existingRelationshipId": "amariah-ancestor-of-ezra-genealogical-predecessor-ahitub-ancestor-of-ezra",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "amariah-ancestor-of-ezra",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "ahitub-ancestor-of-ezra"
         },
         {
-          "fromPersonId": "azariah-earlier-ancestor-of-ezra",
-          "toPersonId": "amariah-ancestor-of-ezra",
           "evidence": "Ezra 7:3",
           "existingRelationshipId": "azariah-earlier-ancestor-of-ezra-genealogical-predecessor-amariah-ancestor-of-ezra",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "azariah-earlier-ancestor-of-ezra",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "amariah-ancestor-of-ezra"
         },
         {
-          "fromPersonId": "meraioth-ancestor-of-ezra",
-          "toPersonId": "azariah-earlier-ancestor-of-ezra",
           "evidence": "Ezra 7:3",
           "existingRelationshipId": "meraioth-ancestor-of-ezra-genealogical-predecessor-azariah-earlier-ancestor-of-ezra",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "meraioth-ancestor-of-ezra",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "azariah-earlier-ancestor-of-ezra"
         },
         {
-          "fromPersonId": "zerahiah-ancestor-of-ezra",
-          "toPersonId": "meraioth-ancestor-of-ezra",
           "evidence": "Ezra 7:3-4",
           "existingRelationshipId": "zerahiah-ancestor-of-ezra-genealogical-predecessor-meraioth-ancestor-of-ezra",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "zerahiah-ancestor-of-ezra",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "meraioth-ancestor-of-ezra"
         },
         {
-          "fromPersonId": "uzzi-ancestor-of-ezra",
-          "toPersonId": "zerahiah-ancestor-of-ezra",
           "evidence": "Ezra 7:4",
           "existingRelationshipId": "uzzi-ancestor-of-ezra-genealogical-predecessor-zerahiah-ancestor-of-ezra",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "uzzi-ancestor-of-ezra",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "zerahiah-ancestor-of-ezra"
         },
         {
-          "fromPersonId": "bukki-ancestor-of-ezra",
-          "toPersonId": "uzzi-ancestor-of-ezra",
           "evidence": "Ezra 7:4",
           "existingRelationshipId": "bukki-ancestor-of-ezra-genealogical-predecessor-uzzi-ancestor-of-ezra",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "bukki-ancestor-of-ezra",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "uzzi-ancestor-of-ezra"
         },
         {
-          "fromPersonId": "abishua-ancestor-of-ezra",
-          "toPersonId": "bukki-ancestor-of-ezra",
           "evidence": "Ezra 7:4-5",
           "existingRelationshipId": "abishua-ancestor-of-ezra-genealogical-predecessor-bukki-ancestor-of-ezra",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "abishua-ancestor-of-ezra",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "bukki-ancestor-of-ezra"
         },
         {
-          "fromPersonId": "phinehas-son-of-eleazar",
-          "toPersonId": "abishua-ancestor-of-ezra",
           "evidence": "Ezra 7:5",
           "existingRelationshipId": "phinehas-son-of-eleazar-genealogical-predecessor-abishua-ancestor-of-ezra",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "phinehas-son-of-eleazar",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "abishua-ancestor-of-ezra"
         },
         {
-          "fromPersonId": "eleazar-son-of-aaron",
-          "toPersonId": "phinehas-son-of-eleazar",
           "evidence": "Ezra 7:5",
           "existingRelationshipId": "eleazar-son-of-aaron-genealogical-predecessor-phinehas-son-of-eleazar",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "eleazar-son-of-aaron",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "phinehas-son-of-eleazar"
         },
         {
-          "fromPersonId": "aaron",
-          "toPersonId": "eleazar-son-of-aaron",
           "evidence": "Ezra 7:5",
           "existingRelationshipId": "aaron-genealogical-predecessor-eleazar-son-of-aaron",
           "existingType": "genealogical-predecessor",
-          "interpretation": "adjacent in this account; no additional biological claim"
+          "fromPersonId": "aaron",
+          "interpretation": "adjacent in this account; no additional biological claim",
+          "toPersonId": "eleazar-son-of-aaron"
         }
       ],
-      "reviewStatus": "in-review",
-      "notes": "Ezra-to-Aaron sequence, preserving possible genealogical gaps. Artaxerxes is the reigning king, not a member of this line."
+      "notes": "Ezra-to-Aaron sequence, preserving possible genealogical gaps. Artaxerxes is the reigning king, not a member of this line.",
+      "passage": "Ezra 7:1-5",
+      "reviewStatus": "in-review"
     }
   ],
+  "nkJVReferenceSources": [
+    "https://www.biblegateway.com/passage/?search=Matthew+1%3A1-17%2CLuke+3%3A23-38&version=NKJV",
+    "https://www.biblegateway.com/passage/?search=Matthew+1%3A1-17%2CGenesis+5%3A3-32%2CGenesis+11%3A10-26%2CRuth+4%3A18-22%2C1+Chronicles+1%3A1-4%2C1+Chronicles+1%3A24-28%2C1+Chronicles+2%3A1-15&version=NKJV%3BKJV%3BNIV",
+    "https://www.biblegateway.com/passage/?search=Ezra+7%3A1-Ezra+7%3A5&version=NIV%3BNKJV"
+  ],
+  "source": "Supplied WEB index; selected NKJV cross-check via Bible Gateway; no NKJV verse text stored.",
+  "status": "structured research; not application-schema genealogy records",
   "supplementalMentions": {
-    "matthew-1": {
-      "Matthew 1:3": [
-        "tamar-daughter-in-law-of-judah",
-        "zerah-son-of-judah"
-      ],
-      "Matthew 1:5": [
-        "rahab-in-matthew",
-        "ruth"
-      ],
-      "Matthew 1:16": [
-        "mary-mother-of-jesus",
-        "jesus-christ"
+    "genesis-11": {
+      "Genesis 11:26": [
+        "nahor-son-of-terah",
+        "haran-son-of-terah"
       ]
     },
     "genesis-5": {
@@ -2684,16 +2681,242 @@
         "japheth"
       ]
     },
-    "genesis-11": {
-      "Genesis 11:26": [
-        "nahor-son-of-terah",
-        "haran-son-of-terah"
+    "matthew-1": {
+      "Matthew 1:16": [
+        "mary-mother-of-jesus",
+        "jesus-christ"
+      ],
+      "Matthew 1:3": [
+        "tamar-daughter-in-law-of-judah",
+        "zerah-son-of-judah"
+      ],
+      "Matthew 1:5": [
+        "rahab-in-matthew",
+        "ruth"
       ]
     }
   },
-  "nkJVReferenceSources": [
-    "https://www.biblegateway.com/passage/?search=Matthew+1%3A1-17%2CLuke+3%3A23-38&version=NKJV",
-    "https://www.biblegateway.com/passage/?search=Matthew+1%3A1-17%2CGenesis+5%3A3-32%2CGenesis+11%3A10-26%2CRuth+4%3A18-22%2C1+Chronicles+1%3A1-4%2C1+Chronicles+1%3A24-28%2C1+Chronicles+2%3A1-15&version=NKJV%3BKJV%3BNIV",
-    "https://www.biblegateway.com/passage/?search=Ezra+7%3A1-Ezra+7%3A5&version=NIV%3BNKJV"
-  ]
+  "namedCollectiveEntries": [
+    {
+      "id": "kittim",
+      "name": "Kittim",
+      "aliases": [],
+      "parentPersonId": "javan",
+      "scriptureReferences": [
+        "Genesis 10:4",
+        "1 Chronicles 1:7"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "dodanim",
+      "name": "Dodanim",
+      "aliases": [
+        "Rodanim"
+      ],
+      "parentPersonId": "javan",
+      "scriptureReferences": [
+        "Genesis 10:4",
+        "1 Chronicles 1:7"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "ludim",
+      "name": "Ludim",
+      "aliases": [],
+      "parentPersonId": "mizraim",
+      "scriptureReferences": [
+        "Genesis 10:13-14",
+        "1 Chronicles 1:11-12"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "anamim",
+      "name": "Anamim",
+      "aliases": [],
+      "parentPersonId": "mizraim",
+      "scriptureReferences": [
+        "Genesis 10:13-14",
+        "1 Chronicles 1:11-12"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "lehabim",
+      "name": "Lehabim",
+      "aliases": [],
+      "parentPersonId": "mizraim",
+      "scriptureReferences": [
+        "Genesis 10:13-14",
+        "1 Chronicles 1:11-12"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "naphtuhim",
+      "name": "Naphtuhim",
+      "aliases": [],
+      "parentPersonId": "mizraim",
+      "scriptureReferences": [
+        "Genesis 10:13-14",
+        "1 Chronicles 1:11-12"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "pathrusim",
+      "name": "Pathrusim",
+      "aliases": [],
+      "parentPersonId": "mizraim",
+      "scriptureReferences": [
+        "Genesis 10:13-14",
+        "1 Chronicles 1:11-12"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "casluhim",
+      "name": "Casluhim",
+      "aliases": [],
+      "parentPersonId": "mizraim",
+      "scriptureReferences": [
+        "Genesis 10:13-14",
+        "1 Chronicles 1:11-12"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "caphtorim",
+      "name": "Caphtorim",
+      "aliases": [],
+      "parentPersonId": "mizraim",
+      "scriptureReferences": [
+        "Genesis 10:13-14",
+        "1 Chronicles 1:11-12"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "jebusites",
+      "name": "Jebusites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "amorites",
+      "name": "Amorites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "girgashites",
+      "name": "Girgashites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "hivites",
+      "name": "Hivites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "arkites",
+      "name": "Arkites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "sinites",
+      "name": "Sinites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "arvadites",
+      "name": "Arvadites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "zemarites",
+      "name": "Zemarites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "hamathites",
+      "name": "Hamathites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    }
+  ],
+  "personRedirects": {
+    "shemida-father-of-likhi": "shemida-son-of-gilead"
+  }
 }

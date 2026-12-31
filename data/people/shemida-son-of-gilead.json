@@ -1,14 +1,22 @@
 {
-  "id": "shemida-son-of-gilead",
-  "name": "Shemida",
-  "sex": "male",
   "description": "Named among the sons of Gilead.",
+  "id": "shemida-son-of-gilead",
+  "identityCertainty": "inferred",
+  "name": "Shemida",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
-    "Numbers 26:32"
+    "Numbers 26:32",
+    "1 Chronicles 7:19",
+    "Numbers 26:29-32",
+    "1 Chronicles 7:14-19"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "aliases": [
+    "Shemidah"
+  ],
+  "disambiguation": "Son of Gilead; father of Ahian, Shechem, Likhi and Aniam.",
+  "notes": "Development 9: reconciled the provisional father-of-Likhi occurrence with the son of Gilead. Both passages concern Manasseh’s line through Machir and Gilead; the shared children in prior records are duplicate evidence, not two fathers. Cross-passage identity is inferred; 1 Chronicles 7:19 explicitly names the four sons. Full review remains pending."
 }

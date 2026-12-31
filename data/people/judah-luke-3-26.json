@@ -1,14 +1,15 @@
 {
   "id": "judah-luke-3-26",
+  "identityCertainty": "unknown",
   "name": "Judah",
-  "sex": "male",
+  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved.",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Luke 3:26"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "unknown",
-  "reviewStatus": "in-review",
-  "notes": "Explicit named occurrence; identity linkage to other records remains unresolved."
+  "disambiguation": "Judah in Luke’s genealogy, Luke 3:26."
 }

@@ -1,0 +1,2387 @@
+{
+  "method": "Automated inventory of all normalized shared names/aliases and competing parent records. Not a manual identity verification; no additional automatic merges.",
+  "resolved": [
+    {
+      "old": "shemida-father-of-likhi",
+      "canonical": "shemida-son-of-gilead",
+      "evidence": [
+        "Numbers 1:6"
+      ]
+    }
+  ],
+  "sharedNameGroups": [
+    {
+      "nameKey": "abiezer",
+      "records": [
+        "abiezer",
+        "abiezer-in-1-chronicles-7-18"
+      ]
+    },
+    {
+      "nameKey": "abigail",
+      "records": [
+        "abigail-sister-of-zeruiah",
+        "abigail-wife-of-nabal"
+      ]
+    },
+    {
+      "nameKey": "abihail",
+      "records": [
+        "abihail-father-of-zuriel",
+        "abihail-in-1-chronicles-5-14",
+        "abihail-in-2-chronicles-11-18",
+        "abihail-wife-of-abishur"
+      ]
+    },
+    {
+      "nameKey": "abijah",
+      "records": [
+        "abijah-son-of-becher",
+        "abijah-son-of-rehoboam"
+      ]
+    },
+    {
+      "nameKey": "abimelech",
+      "records": [
+        "abimelech-king-of-gerar",
+        "abimelech-son-of-gideon"
+      ]
+    },
+    {
+      "nameKey": "abiram",
+      "records": [
+        "abiram",
+        "abiram-son-of-hiel"
+      ]
+    },
+    {
+      "nameKey": "achbor",
+      "records": [
+        "achbor-father-of-baal-hanan",
+        "achbor-father-of-elnathan"
+      ]
+    },
+    {
+      "nameKey": "adah",
+      "records": [
+        "adah-daughter-of-elon",
+        "adah-wife-of-lamech"
+      ]
+    },
+    {
+      "nameKey": "adaiah",
+      "records": [
+        "adaiah-father-of-jedidah",
+        "adaiah-in-1-chronicles-8-21",
+        "adaiah-in-2-chronicles-23-1",
+        "adaiah-in-nehemiah-11-5"
+      ]
+    },
+    {
+      "nameKey": "adiel",
+      "records": [
+        "adiel",
+        "adiel-ancestor-of-maasai"
+      ]
+    },
+    {
+      "nameKey": "ahab",
+      "records": [
+        "ahab-king-of-israel",
+        "ahab-son-of-kolaiah"
+      ]
+    },
+    {
+      "nameKey": "ahasuerus",
+      "records": [
+        "ahasuerus-father-of-darius",
+        "ahasuerus-of-esther",
+        "ahasuerus-of-ezra-4"
+      ]
+    },
+    {
+      "nameKey": "ahaz",
+      "records": [
+        "ahaz-king-of-judah",
+        "ahaz-son-of-micah"
+      ]
+    },
+    {
+      "nameKey": "ahi",
+      "records": [
+        "ahi-son-of-abdiel",
+        "ahi-son-of-shemer"
+      ]
+    },
+    {
+      "nameKey": "ahiezer",
+      "records": [
+        "ahiezer",
+        "ahiezer-in-1-chronicles-12-3"
+      ]
+    },
+    {
+      "nameKey": "ahinoam",
+      "records": [
+        "ahinoam-jezreelitess",
+        "ahinoam-wife-of-saul"
+      ]
+    },
+    {
+      "nameKey": "ahitub",
+      "records": [
+        "ahitub-ancestor-of-abiathar",
+        "ahitub-ancestor-of-ezra"
+      ]
+    },
+    {
+      "nameKey": "ahlai",
+      "records": [
+        "ahlai-child-of-sheshan",
+        "ahlai-in-1-chronicles-11-41"
+      ]
+    },
+    {
+      "nameKey": "aiah",
+      "records": [
+        "aiah-father-of-rizpah",
+        "aiah-son-of-zibeon"
+      ]
+    },
+    {
+      "nameKey": "akkub",
+      "records": [
+        "akkub",
+        "akkub-son-of-elioenai"
+      ]
+    },
+    {
+      "nameKey": "alemeth",
+      "records": [
+        "alemeth",
+        "alemeth-in-1-chronicles-8-36"
+      ]
+    },
+    {
+      "nameKey": "alexander",
+      "records": [
+        "alexander-coppersmith",
+        "alexander-in-1-timothy",
+        "alexander-in-acts",
+        "alexander-in-acts-4",
+        "alexander-son-of-simon"
+      ]
+    },
+    {
+      "nameKey": "alphaeus",
+      "records": [
+        "alphaeus-father-of-james",
+        "alphaeus-father-of-levi"
+      ]
+    },
+    {
+      "nameKey": "amariah",
+      "records": [
+        "amariah-ancestor-of-ezra",
+        "amariah-ancestor-of-zephaniah"
+      ]
+    },
+    {
+      "nameKey": "amasa",
+      "records": [
+        "amasa-in-2-chronicles-28-12",
+        "amasa-son-of-abigail"
+      ]
+    },
+    {
+      "nameKey": "amasai",
+      "records": [
+        "amasai",
+        "amasai-son-of-elkanah"
+      ]
+    },
+    {
+      "nameKey": "amaziah",
+      "records": [
+        "amaziah-in-1-chronicles-4-34",
+        "amaziah-king-of-judah",
+        "amaziah-priest-of-bethel"
+      ]
+    },
+    {
+      "nameKey": "ammihud",
+      "records": [
+        "ammihud-father-of-elishama",
+        "ammihud-father-of-pedahel",
+        "ammihud-father-of-shemuel",
+        "ammihud-in-1-chronicles-9-4"
+      ]
+    },
+    {
+      "nameKey": "amnon",
+      "records": [
+        "amnon-in-1-chronicles-4-20",
+        "amnon-son-of-david"
+      ]
+    },
+    {
+      "nameKey": "amos",
+      "records": [
+        "amos-luke-3-25",
+        "amos-prophet"
+      ]
+    },
+    {
+      "nameKey": "amzi",
+      "records": [
+        "amzi",
+        "amzi-in-nehemiah-11-12"
+      ]
+    },
+    {
+      "nameKey": "anah",
+      "records": [
+        "anah-child-of-zibeon",
+        "anah-son-of-seir"
+      ]
+    },
+    {
+      "nameKey": "ananias",
+      "records": [
+        "ananias-disciple-in-damascus",
+        "ananias-high-priest",
+        "ananias-husband-of-sapphira"
+      ]
+    },
+    {
+      "nameKey": "aram",
+      "records": [
+        "aram-in-luke",
+        "aram-son-of-kemuel",
+        "aram-son-of-shem",
+        "aram-son-of-shemer"
+      ]
+    },
+    {
+      "nameKey": "ard",
+      "records": [
+        "ard-son-of-bela",
+        "ard-son-of-benjamin"
+      ]
+    },
+    {
+      "nameKey": "arioch",
+      "records": [
+        "arioch-captain-of-babylon",
+        "arioch-king-of-ellasar"
+      ]
+    },
+    {
+      "nameKey": "asahel",
+      "records": [
+        "asahel-in-ezra-10-15",
+        "asahel-son-of-zeruiah"
+      ]
+    },
+    {
+      "nameKey": "azariah",
+      "records": [
+        "azariah-abednego",
+        "azariah-earlier-ancestor-of-ezra",
+        "azariah-in-1-chronicles-2-8",
+        "azariah-in-2-chronicles-15-1",
+        "azariah-king-of-judah",
+        "azariah-later-ancestor-of-ezra",
+        "azariah-son-of-maaseiah",
+        "azariah-son-of-nathan"
+      ]
+    },
+    {
+      "nameKey": "azmaveth",
+      "records": [
+        "azmaveth",
+        "azmaveth-in-1-chronicles-8-36",
+        "azmaveth-son-of-adiel"
+      ]
+    },
+    {
+      "nameKey": "azrikam",
+      "records": [
+        "azrikam",
+        "azrikam-son-of-azel"
+      ]
+    },
+    {
+      "nameKey": "azubah",
+      "records": [
+        "azubah-mother-of-jehoshaphat",
+        "azubah-wife-of-caleb"
+      ]
+    },
+    {
+      "nameKey": "azzur",
+      "records": [
+        "azzur-father-of-hananiah",
+        "azzur-father-of-jaazaniah"
+      ]
+    },
+    {
+      "nameKey": "baanah",
+      "records": [
+        "baanah-in-2-samuel-23-29",
+        "baanah-son-of-rimmon"
+      ]
+    },
+    {
+      "nameKey": "bani",
+      "records": [
+        "bani-in-1-chronicles-6-46",
+        "bani-in-1-chronicles-9-4",
+        "bani-in-nehemiah-3-17"
+      ]
+    },
+    {
+      "nameKey": "barsabbas",
+      "records": [
+        "joseph-barsabbas",
+        "judas-barsabbas"
+      ]
+    },
+    {
+      "nameKey": "basemath",
+      "records": [
+        "basemath-daughter-of-elon",
+        "basemath-daughter-of-ishmael"
+      ]
+    },
+    {
+      "nameKey": "becher",
+      "records": [
+        "becher-father-of-zemirah",
+        "becher-son-of-benjamin",
+        "becher-son-of-ephraim"
+      ]
+    },
+    {
+      "nameKey": "beeri",
+      "records": [
+        "beeri-father-of-hosea",
+        "beeri-father-of-judith"
+      ]
+    },
+    {
+      "nameKey": "bela",
+      "records": [
+        "bela-king-of-edom",
+        "bela-son-of-benjamin"
+      ]
+    },
+    {
+      "nameKey": "benaiah",
+      "records": [
+        "benaiah-father-of-pelatiah",
+        "benaiah-in-2-chronicles-20-14"
+      ]
+    },
+    {
+      "nameKey": "benjamin",
+      "records": [
+        "benjamin-son-of-bilhan",
+        "benjamin-son-of-jacob"
+      ]
+    },
+    {
+      "nameKey": "beor",
+      "records": [
+        "beor-father-of-balaam",
+        "beor-father-of-bela"
+      ]
+    },
+    {
+      "nameKey": "berechiah",
+      "records": [
+        "berechiah-father-of-zechariah",
+        "berechiah-in-2-chronicles-28-12",
+        "berechiah-in-nehemiah-3-4"
+      ]
+    },
+    {
+      "nameKey": "beriah",
+      "records": [
+        "beriah-in-1-chronicles-8-16",
+        "beriah-son-of-asher"
+      ]
+    },
+    {
+      "nameKey": "bilhan",
+      "records": [
+        "bilhan-son-of-ezer",
+        "bilhan-son-of-jediael"
+      ]
+    },
+    {
+      "nameKey": "binnui",
+      "records": [
+        "binnui",
+        "binnui-in-ezra-8-33"
+      ]
+    },
+    {
+      "nameKey": "bukki",
+      "records": [
+        "bukki",
+        "bukki-ancestor-of-ezra"
+      ]
+    },
+    {
+      "nameKey": "buz",
+      "records": [
+        "buz-in-1-chronicles-5-14",
+        "buz-son-of-nahor"
+      ]
+    },
+    {
+      "nameKey": "cainan",
+      "records": [
+        "cainan-luke-3-36",
+        "cainan-luke-3-37"
+      ]
+    },
+    {
+      "nameKey": "caleb",
+      "records": [
+        "caleb",
+        "caleb-son-of-hezron"
+      ]
+    },
+    {
+      "nameKey": "carmi",
+      "records": [
+        "carmi-father-of-achan",
+        "carmi-son-of-reuben"
+      ]
+    },
+    {
+      "nameKey": "chelub",
+      "records": [
+        "chelub",
+        "chelub-in-1-chronicles-27-26"
+      ]
+    },
+    {
+      "nameKey": "cush",
+      "records": [
+        "cush-son-of-ham",
+        "cush-the-benjamite"
+      ]
+    },
+    {
+      "nameKey": "cushi",
+      "records": [
+        "cushi-ancestor-of-jehudi",
+        "cushi-father-of-zephaniah"
+      ]
+    },
+    {
+      "nameKey": "daniel",
+      "records": [
+        "daniel-mentioned-by-ezekiel",
+        "daniel-prophet"
+      ]
+    },
+    {
+      "nameKey": "darius",
+      "records": [
+        "darius-king-in-haggai",
+        "darius-the-mede"
+      ]
+    },
+    {
+      "nameKey": "deborah",
+      "records": [
+        "deborah-nurse-of-rebekah",
+        "deborah-prophetess"
+      ]
+    },
+    {
+      "nameKey": "dedan",
+      "records": [
+        "dedan-son-of-jokshan",
+        "dedan-son-of-raamah"
+      ]
+    },
+    {
+      "nameKey": "delaiah",
+      "records": [
+        "delaiah-son-of-elioenai",
+        "delaiah-son-of-shemaiah"
+      ]
+    },
+    {
+      "nameKey": "demetrius",
+      "records": [
+        "demetrius-in-3-john",
+        "demetrius-silversmith"
+      ]
+    },
+    {
+      "nameKey": "dishon",
+      "records": [
+        "dishon-child-of-anah",
+        "dishon-son-of-seir"
+      ]
+    },
+    {
+      "nameKey": "dodo",
+      "records": [
+        "dodo-in-1-chronicles-11-26",
+        "dodo-in-judges-10-1"
+      ]
+    },
+    {
+      "nameKey": "ebed",
+      "records": [
+        "ebed-father-of-gaal",
+        "ebed-in-ezra-8-6"
+      ]
+    },
+    {
+      "nameKey": "eleazar",
+      "records": [
+        "eleazar-in-matthew",
+        "eleazar-son-of-aaron"
+      ]
+    },
+    {
+      "nameKey": "eliab",
+      "records": [
+        "eliab-son-of-helon",
+        "eliab-son-of-jesse",
+        "eliab-son-of-pallu"
+      ]
+    },
+    {
+      "nameKey": "eliakim",
+      "records": [
+        "eliakim-in-luke",
+        "eliakim-in-matthew",
+        "jehoiakim"
+      ]
+    },
+    {
+      "nameKey": "eliasaph",
+      "records": [
+        "eliasaph-son-of-deuel",
+        "eliasaph-son-of-lael"
+      ]
+    },
+    {
+      "nameKey": "eliashib",
+      "records": [
+        "eliashib-son-of-elioenai",
+        "eliashib-son-of-joiakim"
+      ]
+    },
+    {
+      "nameKey": "eliezer",
+      "records": [
+        "eliezer-in-1-chronicles-27-16",
+        "eliezer-in-luke",
+        "eliezer-of-damascus",
+        "eliezer-son-of-becher",
+        "eliezer-son-of-dodavahu",
+        "eliezer-son-of-moses"
+      ]
+    },
+    {
+      "nameKey": "elihu",
+      "records": [
+        "elihu-ancestor-of-samuel",
+        "elihu-son-of-barachel"
+      ]
+    },
+    {
+      "nameKey": "elioenai",
+      "records": [
+        "elioenai",
+        "elioenai-father-of-anani",
+        "elioenai-son-of-becher"
+      ]
+    },
+    {
+      "nameKey": "eliphaz",
+      "records": [
+        "eliphaz-son-of-esau",
+        "eliphaz-the-temanite"
+      ]
+    },
+    {
+      "nameKey": "elishama",
+      "records": [
+        "elishama",
+        "elishama-ancestor-of-ishmael",
+        "elishama-in-1-chronicles-2-41",
+        "elishama-scribe-jeremiah"
+      ]
+    },
+    {
+      "nameKey": "elizaphan",
+      "records": [
+        "elizaphan-son-of-parnach",
+        "elizaphan-son-of-uzziel"
+      ]
+    },
+    {
+      "nameKey": "elkanah",
+      "records": [
+        "elkanah-father-of-ahimoth",
+        "elkanah-father-of-samuel",
+        "elkanah-son-of-korah"
+      ]
+    },
+    {
+      "nameKey": "elnathan",
+      "records": [
+        "elnathan-father-of-nehushta",
+        "elnathan-son-of-achbor"
+      ]
+    },
+    {
+      "nameKey": "elon",
+      "records": [
+        "elon-son-of-zebulun",
+        "elon-the-hittite"
+      ]
+    },
+    {
+      "nameKey": "elzabad",
+      "records": [
+        "elzabad",
+        "elzabad-son-of-shemaiah"
+      ]
+    },
+    {
+      "nameKey": "enoch",
+      "records": [
+        "enoch-son-of-cain",
+        "enoch-son-of-jared"
+      ]
+    },
+    {
+      "nameKey": "epher",
+      "records": [
+        "epher-in-1-chronicles-4-17",
+        "epher-son-of-midian"
+      ]
+    },
+    {
+      "nameKey": "er",
+      "records": [
+        "er-in-luke",
+        "er-son-of-judah"
+      ]
+    },
+    {
+      "nameKey": "erastus",
+      "records": [
+        "erastus-city-treasurer",
+        "erastus-in-acts",
+        "erastus-in-corinth"
+      ]
+    },
+    {
+      "nameKey": "ezer",
+      "records": [
+        "ezer-in-nehemiah-3-19",
+        "ezer-son-of-seir"
+      ]
+    },
+    {
+      "nameKey": "gaius",
+      "records": [
+        "gaius-host-of-paul",
+        "gaius-in-1-corinthians",
+        "gaius-in-3-john",
+        "gaius-of-derbe",
+        "gaius-of-macedonia"
+      ]
+    },
+    {
+      "nameKey": "gamaliel",
+      "records": [
+        "gamaliel",
+        "gamaliel-in-acts"
+      ]
+    },
+    {
+      "nameKey": "gedaliah",
+      "records": [
+        "gedaliah-ancestor-of-zephaniah",
+        "gedaliah-son-of-ahikam",
+        "gedaliah-son-of-pashhur"
+      ]
+    },
+    {
+      "nameKey": "gemariah",
+      "records": [
+        "gemariah-son-of-hilkiah",
+        "gemariah-son-of-shaphan"
+      ]
+    },
+    {
+      "nameKey": "gilead",
+      "records": [
+        "gilead-in-1-chronicles-5-14",
+        "gilead-in-judges-11-1",
+        "gilead-son-of-machir"
+      ]
+    },
+    {
+      "nameKey": "gomer",
+      "records": [
+        "gomer-son-of-japheth",
+        "gomer-wife-of-hosea"
+      ]
+    },
+    {
+      "nameKey": "guni",
+      "records": [
+        "guni-ancestor-of-ahi",
+        "guni-son-of-naphtali"
+      ]
+    },
+    {
+      "nameKey": "hadad",
+      "records": [
+        "hadad-king-of-edom",
+        "hadad-son-of-ishmael"
+      ]
+    },
+    {
+      "nameKey": "hanan",
+      "records": [
+        "hanan-in-1-chronicles-11-43",
+        "hanan-son-of-azel",
+        "hanan-son-of-igdaliah"
+      ]
+    },
+    {
+      "nameKey": "hananiah",
+      "records": [
+        "hananiah-ancestor-of-irijah",
+        "hananiah-father-of-zedekiah",
+        "hananiah-in-nehemiah-3-30",
+        "hananiah-shadrach",
+        "hananiah-son-of-azzur"
+      ]
+    },
+    {
+      "nameKey": "hanoch",
+      "records": [
+        "hanoch-son-of-midian",
+        "hanoch-son-of-reuben"
+      ]
+    },
+    {
+      "nameKey": "hashabiah",
+      "records": [
+        "hashabiah",
+        "hashabiah-in-1-chronicles-27-17",
+        "hashabiah-in-nehemiah-11-15"
+      ]
+    },
+    {
+      "nameKey": "hasshub",
+      "records": [
+        "hasshub",
+        "hasshub-in-nehemiah-11-15"
+      ]
+    },
+    {
+      "nameKey": "hattush",
+      "records": [
+        "hattush",
+        "hattush-in-nehemiah-3-10",
+        "hattush-son-of-shemaiah"
+      ]
+    },
+    {
+      "nameKey": "havilah",
+      "records": [
+        "havilah-son-of-cush",
+        "havilah-son-of-joktan"
+      ]
+    },
+    {
+      "nameKey": "heber",
+      "records": [
+        "heber-kenite",
+        "heber-son-of-beriah"
+      ]
+    },
+    {
+      "nameKey": "helem",
+      "records": [
+        "helem-father-of-zophah",
+        "helem-of-zechariah"
+      ]
+    },
+    {
+      "nameKey": "heman",
+      "records": [
+        "heman-musician",
+        "heman-son-of-lotan"
+      ]
+    },
+    {
+      "nameKey": "hepher",
+      "records": [
+        "hepher-son-of-ashhur",
+        "hepher-son-of-gilead"
+      ]
+    },
+    {
+      "nameKey": "herod",
+      "records": [
+        "herod-in-acts-12",
+        "herod-king-of-judea",
+        "herod-tetrarch-of-galilee"
+      ]
+    },
+    {
+      "nameKey": "hezekiah",
+      "records": [
+        "hezekiah-ancestor-of-zephaniah",
+        "hezekiah-king-of-judah"
+      ]
+    },
+    {
+      "nameKey": "hezron",
+      "records": [
+        "hezron-son-of-perez",
+        "hezron-son-of-reuben"
+      ]
+    },
+    {
+      "nameKey": "hilkiah",
+      "records": [
+        "hilkiah-ancestor-of-ezra",
+        "hilkiah-father-of-gemariah",
+        "hilkiah-father-of-jeremiah"
+      ]
+    },
+    {
+      "nameKey": "hori",
+      "records": [
+        "hori-father-of-shaphat",
+        "hori-son-of-lotan"
+      ]
+    },
+    {
+      "nameKey": "hoshea",
+      "records": [
+        "hoshea-in-1-chronicles-27-20",
+        "hoshea-king-of-israel",
+        "joshua-son-of-nun"
+      ]
+    },
+    {
+      "nameKey": "hotham",
+      "records": [
+        "hotham",
+        "hotham-the-aroerite"
+      ]
+    },
+    {
+      "nameKey": "hur",
+      "records": [
+        "hur-companion-of-moses",
+        "hur-father-of-uri",
+        "hur-in-nehemiah-3-9",
+        "hur-king-of-midian"
+      ]
+    },
+    {
+      "nameKey": "iddo",
+      "records": [
+        "iddo-ancestor-of-zechariah",
+        "iddo-father-of-ahinadab"
+      ]
+    },
+    {
+      "nameKey": "igal",
+      "records": [
+        "igal",
+        "igal-in-2-samuel-23-36",
+        "igal-son-of-shemaiah"
+      ]
+    },
+    {
+      "nameKey": "immer",
+      "records": [
+        "immer-father-of-pashhur",
+        "immer-in-1-chronicles-9-12"
+      ]
+    },
+    {
+      "nameKey": "imri",
+      "records": [
+        "imri",
+        "imri-in-nehemiah-3-2"
+      ]
+    },
+    {
+      "nameKey": "ishi",
+      "records": [
+        "ishi-father-of-zoheth",
+        "ishi-in-1-chronicles-4-42",
+        "ishi-son-of-appaim"
+      ]
+    },
+    {
+      "nameKey": "ishmael",
+      "records": [
+        "ishmael-in-2-chronicles-19-11",
+        "ishmael-in-2-chronicles-23-1",
+        "ishmael-son-of-abraham",
+        "ishmael-son-of-azel",
+        "ishmael-son-of-nethaniah"
+      ]
+    },
+    {
+      "nameKey": "ishvi",
+      "records": [
+        "ishvi-son-of-asher",
+        "ishvi-son-of-saul"
+      ]
+    },
+    {
+      "nameKey": "jaazaniah",
+      "records": [
+        "jaazaniah-son-of-azzur",
+        "jaazaniah-son-of-jeremiah",
+        "jaazaniah-son-of-shaphan"
+      ]
+    },
+    {
+      "nameKey": "jacob",
+      "records": [
+        "jacob",
+        "jacob-father-of-joseph"
+      ]
+    },
+    {
+      "nameKey": "jahaziel",
+      "records": [
+        "jahaziel",
+        "jahaziel-in-2-chronicles-20-14"
+      ]
+    },
+    {
+      "nameKey": "jair",
+      "records": [
+        "jair-ancestor-of-mordecai",
+        "jair-son-of-manasseh"
+      ]
+    },
+    {
+      "nameKey": "james",
+      "records": [
+        "james-author-of-epistle",
+        "james-brother-of-jesus",
+        "james-brother-of-jude",
+        "james-son-of-alphaeus",
+        "james-son-of-zebedee",
+        "james-the-less"
+      ]
+    },
+    {
+      "nameKey": "jamin",
+      "records": [
+        "jamin-in-1-chronicles-2-27",
+        "jamin-son-of-simeon"
+      ]
+    },
+    {
+      "nameKey": "japhia",
+      "records": [
+        "japhia-king-of-lachish",
+        "japhia-son-of-david"
+      ]
+    },
+    {
+      "nameKey": "jason",
+      "records": [
+        "jason-in-romans",
+        "jason-of-thessalonica"
+      ]
+    },
+    {
+      "nameKey": "jedaiah",
+      "records": [
+        "jedaiah-in-1-chronicles-4-37",
+        "jedaiah-in-nehemiah-3-10",
+        "jedaiah-of-zechariah"
+      ]
+    },
+    {
+      "nameKey": "jediael",
+      "records": [
+        "jediael-father-of-bilhan",
+        "jediael-son-of-meshelemiah"
+      ]
+    },
+    {
+      "nameKey": "jeduthun",
+      "records": [
+        "jeduthun",
+        "jeduthun-in-nehemiah-11-17"
+      ]
+    },
+    {
+      "nameKey": "jehiel",
+      "records": [
+        "jehiel-in-1-chronicles-27-32",
+        "jehiel-in-ezra-8-9",
+        "jehiel-son-of-ladan"
+      ]
+    },
+    {
+      "nameKey": "jehoshaphat",
+      "records": [
+        "jehoshaphat-in-1-kings-4-17",
+        "jehoshaphat-king-of-judah",
+        "jehoshaphat-son-of-ahilud"
+      ]
+    },
+    {
+      "nameKey": "jehu",
+      "records": [
+        "jehu-in-1-chronicles-4-35",
+        "jehu-king-of-israel"
+      ]
+    },
+    {
+      "nameKey": "jeiel",
+      "records": [
+        "jeiel",
+        "jeiel-in-2-chronicles-20-14"
+      ]
+    },
+    {
+      "nameKey": "jerahmeel",
+      "records": [
+        "jerahmeel-kings-son",
+        "jerahmeel-son-of-hezron"
+      ]
+    },
+    {
+      "nameKey": "jeremiah",
+      "records": [
+        "jeremiah-father-of-hamutal",
+        "jeremiah-prophet",
+        "jeremiah-son-of-habazziniah"
+      ]
+    },
+    {
+      "nameKey": "jeroham",
+      "records": [
+        "jeroham-ancestor-of-samuel",
+        "jeroham-in-1-chronicles-12-7",
+        "jeroham-in-1-chronicles-9-8",
+        "jeroham-in-nehemiah-11-12"
+      ]
+    },
+    {
+      "nameKey": "jeshua",
+      "records": [
+        "jeshua-father-of-joiakim",
+        "jeshua-in-nehemiah-3-19",
+        "jeshua-son-of-azaniah"
+      ]
+    },
+    {
+      "nameKey": "jesus",
+      "records": [
+        "jesus-called-justus",
+        "jesus-christ"
+      ]
+    },
+    {
+      "nameKey": "jether",
+      "records": [
+        "jether-father-of-amasa",
+        "jether-in-1-chronicles-4-17"
+      ]
+    },
+    {
+      "nameKey": "jeush",
+      "records": [
+        "jeush-son-of-bilhan",
+        "jeush-son-of-esau"
+      ]
+    },
+    {
+      "nameKey": "jezaniah",
+      "records": [
+        "jezaniah-son-of-hoshaiah",
+        "jezaniah-the-maacathite-son"
+      ]
+    },
+    {
+      "nameKey": "joah",
+      "records": [
+        "joah",
+        "joah-in-2-chronicles-34-8"
+      ]
+    },
+    {
+      "nameKey": "joash",
+      "records": [
+        "joash-father-of-gideon",
+        "joash-in-1-chronicles-12-3",
+        "joash-king-of-judah",
+        "joash-son-of-becher"
+      ]
+    },
+    {
+      "nameKey": "jobab",
+      "records": [
+        "jobab-in-1-chronicles-8-9",
+        "jobab-king-of-edom",
+        "jobab-son-of-joktan"
+      ]
+    },
+    {
+      "nameKey": "joel",
+      "records": [
+        "joel-in-1-chronicles-27-20",
+        "joel-in-1-chronicles-7-3",
+        "joel-in-nehemiah-11-9",
+        "joel-son-of-ladan",
+        "joel-son-of-pethuel"
+      ]
+    },
+    {
+      "nameKey": "johanan",
+      "records": [
+        "johanan-in-ezra-8-12",
+        "johanan-son-of-elioenai",
+        "johanan-son-of-josiah",
+        "johanan-son-of-kareah"
+      ]
+    },
+    {
+      "nameKey": "john",
+      "records": [
+        "john-in-acts-4",
+        "john-in-revelation",
+        "john-mark",
+        "john-son-of-zebedee",
+        "john-the-baptist"
+      ]
+    },
+    {
+      "nameKey": "jonah",
+      "records": [
+        "jonah",
+        "jonah-father-of-peter"
+      ]
+    },
+    {
+      "nameKey": "jonathan",
+      "records": [
+        "jonathan-father-of-zaza",
+        "jonathan-in-1-chronicles-27-25",
+        "jonathan-in-ezra-10-15",
+        "jonathan-in-ezra-8-6",
+        "jonathan-scribe-jeremiah",
+        "jonathan-son-of-kareah",
+        "jonathan-son-of-saul"
+      ]
+    },
+    {
+      "nameKey": "joseph",
+      "records": [
+        "joseph-barsabbas",
+        "joseph-father-of-igal",
+        "joseph-husband-of-mary",
+        "joseph-luke-3-24",
+        "joseph-luke-3-26",
+        "joseph-luke-3-30",
+        "joseph-of-arimathea",
+        "joseph-son-of-jacob"
+      ]
+    },
+    {
+      "nameKey": "joses",
+      "records": [
+        "barnabas",
+        "joses-brother-of-jesus",
+        "joses-son-of-mary"
+      ]
+    },
+    {
+      "nameKey": "joshua",
+      "records": [
+        "joshua-son-of-jehozadak",
+        "joshua-son-of-nun"
+      ]
+    },
+    {
+      "nameKey": "josiah",
+      "records": [
+        "josiah-king-of-judah",
+        "josiah-son-of-zephaniah"
+      ]
+    },
+    {
+      "nameKey": "jotham",
+      "records": [
+        "jotham-king-of-judah",
+        "jotham-son-of-gideon"
+      ]
+    },
+    {
+      "nameKey": "judah",
+      "records": [
+        "judah-luke-3-26",
+        "judah-luke-3-30",
+        "judah-of-damascus",
+        "judah-son-of-jacob"
+      ]
+    },
+    {
+      "nameKey": "judas",
+      "records": [
+        "judas-barsabbas",
+        "judas-brother-of-jesus",
+        "judas-iscariot",
+        "judas-not-iscariot",
+        "judas-of-galilee",
+        "judas-of-james"
+      ]
+    },
+    {
+      "nameKey": "justus",
+      "records": [
+        "jesus-called-justus",
+        "joseph-barsabbas",
+        "justus-in-corinth"
+      ]
+    },
+    {
+      "nameKey": "kemuel",
+      "records": [
+        "kemuel-in-1-chronicles-27-17",
+        "kemuel-son-of-nahor",
+        "kemuel-son-of-shiphtan"
+      ]
+    },
+    {
+      "nameKey": "kenaz",
+      "records": [
+        "kenaz-father-of-othniel",
+        "kenaz-son-of-eliphaz"
+      ]
+    },
+    {
+      "nameKey": "kish",
+      "records": [
+        "kish-ancestor-of-mordecai",
+        "kish-father-of-saul",
+        "kish-son-of-abdi"
+      ]
+    },
+    {
+      "nameKey": "korah",
+      "records": [
+        "korah-son-of-esau",
+        "korah-son-of-izhar"
+      ]
+    },
+    {
+      "nameKey": "ladan",
+      "records": [
+        "ladan",
+        "ladan-father-of-zetham"
+      ]
+    },
+    {
+      "nameKey": "lamech",
+      "records": [
+        "lamech-father-of-noah",
+        "lamech-son-of-methushael"
+      ]
+    },
+    {
+      "nameKey": "levi",
+      "records": [
+        "levi-luke-3-24",
+        "levi-luke-3-29",
+        "levi-son-of-alphaeus",
+        "levi-son-of-jacob"
+      ]
+    },
+    {
+      "nameKey": "lucius",
+      "records": [
+        "lucius-in-romans",
+        "lucius-of-cyrene"
+      ]
+    },
+    {
+      "nameKey": "maacah",
+      "records": [
+        "maacah-child-of-nahor",
+        "maacah-in-1-chronicles-11-43",
+        "maacah-in-1-chronicles-2-48",
+        "maacah-in-1-chronicles-27-16",
+        "maacah-in-1-chronicles-7-16",
+        "maacah-mother-of-absalom"
+      ]
+    },
+    {
+      "nameKey": "maaseiah",
+      "records": [
+        "maaseiah-father-of-zedekiah",
+        "maaseiah-father-of-zephaniah",
+        "maaseiah-in-2-chronicles-23-1",
+        "maaseiah-son-of-ananiah",
+        "maaseiah-son-of-shallum"
+      ]
+    },
+    {
+      "nameKey": "mahalath",
+      "records": [
+        "mahalath-daughter-of-ishmael",
+        "mahalath-in-2-chronicles-11-18"
+      ]
+    },
+    {
+      "nameKey": "mahlah",
+      "records": [
+        "mahlah-daughter-of-zelophehad",
+        "mahlah-in-1-chronicles-7-18"
+      ]
+    },
+    {
+      "nameKey": "malchijah",
+      "records": [
+        "malchijah-father-of-pashhur",
+        "malchijah-in-1-chronicles-6-40",
+        "malchijah-in-nehemiah-3-14"
+      ]
+    },
+    {
+      "nameKey": "manasseh",
+      "records": [
+        "manasseh-king-of-judah",
+        "manasseh-son-of-joseph"
+      ]
+    },
+    {
+      "nameKey": "mark",
+      "records": [
+        "john-mark",
+        "mark-in-colossians"
+      ]
+    },
+    {
+      "nameKey": "mary",
+      "records": [
+        "mary-in-romans",
+        "mary-magdalene",
+        "mary-mother-of-james-and-joses",
+        "mary-mother-of-jesus",
+        "mary-mother-of-john-mark",
+        "mary-sister-of-martha",
+        "mary-wife-of-clopas"
+      ]
+    },
+    {
+      "nameKey": "mattaniah",
+      "records": [
+        "mattaniah",
+        "mattaniah-in-2-chronicles-20-14",
+        "mattaniah-in-nehemiah-11-17"
+      ]
+    },
+    {
+      "nameKey": "mattathias",
+      "records": [
+        "mattathias-luke-3-25",
+        "mattathias-luke-3-26"
+      ]
+    },
+    {
+      "nameKey": "matthat",
+      "records": [
+        "matthat-luke-3-24",
+        "matthat-luke-3-29"
+      ]
+    },
+    {
+      "nameKey": "melchi",
+      "records": [
+        "melchi-luke-3-24",
+        "melchi-luke-3-28"
+      ]
+    },
+    {
+      "nameKey": "meshezabel",
+      "records": [
+        "meshezabel",
+        "meshezabel-in-nehemiah-11-24"
+      ]
+    },
+    {
+      "nameKey": "meshullam",
+      "records": [
+        "meshullam-ancestor-of-sallu",
+        "meshullam-ancestor-of-shaphan",
+        "meshullam-in-1-chronicles-9-12",
+        "meshullam-son-of-besodeiah"
+      ]
+    },
+    {
+      "nameKey": "micah",
+      "records": [
+        "micah-father-of-pithon",
+        "micah-father-of-shamir",
+        "micah-of-morasheth"
+      ]
+    },
+    {
+      "nameKey": "micaiah",
+      "records": [
+        "micaiah-son-of-gemariah",
+        "micaiah-son-of-imlah"
+      ]
+    },
+    {
+      "nameKey": "michael",
+      "records": [
+        "michael-father-of-sethur",
+        "michael-in-1-chronicles-5-14",
+        "michael-in-1-chronicles-6-40",
+        "michael-in-1-chronicles-7-3",
+        "michael-in-1-chronicles-8-16",
+        "michael-in-ezra-8-8"
+      ]
+    },
+    {
+      "nameKey": "milcah",
+      "records": [
+        "milcah-daughter-of-zelophehad",
+        "milcah-wife-of-nahor"
+      ]
+    },
+    {
+      "nameKey": "mishael",
+      "records": [
+        "mishael-meshach",
+        "mishael-son-of-uzziel"
+      ]
+    },
+    {
+      "nameKey": "naaman",
+      "records": [
+        "naaman-son-of-bela",
+        "naaman-son-of-benjamin"
+      ]
+    },
+    {
+      "nameKey": "nadab",
+      "records": [
+        "nadab-son-of-aaron",
+        "nadab-son-of-shammai"
+      ]
+    },
+    {
+      "nameKey": "nahor",
+      "records": [
+        "nahor-father-of-terah",
+        "nahor-son-of-terah"
+      ]
+    },
+    {
+      "nameKey": "nahum",
+      "records": [
+        "nahum",
+        "nahum-luke-3-25"
+      ]
+    },
+    {
+      "nameKey": "nathan",
+      "records": [
+        "nathan-father-of-azariah-and-zabud",
+        "nathan-in-2-samuel-23-36",
+        "nathan-son-of-david"
+      ]
+    },
+    {
+      "nameKey": "neariah",
+      "records": [
+        "neariah-in-1-chronicles-4-42",
+        "neariah-son-of-shemaiah"
+      ]
+    },
+    {
+      "nameKey": "nehemiah",
+      "records": [
+        "nehemiah-son-of-azbuk",
+        "nehemiah-son-of-hacaliah"
+      ]
+    },
+    {
+      "nameKey": "nemuel",
+      "records": [
+        "nemuel-son-of-eliab",
+        "nemuel-son-of-simeon"
+      ]
+    },
+    {
+      "nameKey": "nepheg",
+      "records": [
+        "nepheg-son-of-david",
+        "nepheg-son-of-izhar"
+      ]
+    },
+    {
+      "nameKey": "nethanel",
+      "records": [
+        "nethanel",
+        "nethanel-son-of-jesse"
+      ]
+    },
+    {
+      "nameKey": "nethaniah",
+      "records": [
+        "nethaniah-father-of-ishmael",
+        "nethaniah-father-of-jehudi",
+        "nethaniah-in-jeremiah-40-8"
+      ]
+    },
+    {
+      "nameKey": "noah",
+      "records": [
+        "noah",
+        "noah-daughter-of-zelophehad"
+      ]
+    },
+    {
+      "nameKey": "obadiah",
+      "records": [
+        "obadiah-in-1-chronicles-7-3",
+        "obadiah-in-ezra-8-9",
+        "obadiah-prophet",
+        "obadiah-son-of-azel"
+      ]
+    },
+    {
+      "nameKey": "obed",
+      "records": [
+        "obed-in-1-chronicles-2-37",
+        "obed-son-of-boaz",
+        "obed-son-of-shemaiah"
+      ]
+    },
+    {
+      "nameKey": "omri",
+      "records": [
+        "omri-in-1-chronicles-9-4",
+        "omri-king-of-israel",
+        "omri-son-of-becher"
+      ]
+    },
+    {
+      "nameKey": "onam",
+      "records": [
+        "onam-son-of-jerahmeel",
+        "onam-son-of-shobal"
+      ]
+    },
+    {
+      "nameKey": "palti",
+      "records": [
+        "palti",
+        "palti-son-of-laish"
+      ]
+    },
+    {
+      "nameKey": "pashhur",
+      "records": [
+        "pashhur-father-of-gedaliah",
+        "pashhur-son-of-immer",
+        "pashhur-son-of-malchijah"
+      ]
+    },
+    {
+      "nameKey": "pedaiah",
+      "records": [
+        "pedaiah-father-of-zebidah",
+        "pedaiah-in-1-chronicles-27-20",
+        "pedaiah-in-nehemiah-11-7"
+      ]
+    },
+    {
+      "nameKey": "pelaiah",
+      "records": [
+        "pelaiah",
+        "pelaiah-son-of-elioenai"
+      ]
+    },
+    {
+      "nameKey": "pelatiah",
+      "records": [
+        "pelatiah-in-1-chronicles-4-42",
+        "pelatiah-son-of-benaiah"
+      ]
+    },
+    {
+      "nameKey": "peleth",
+      "records": [
+        "peleth",
+        "peleth-son-of-jonathan"
+      ]
+    },
+    {
+      "nameKey": "pethahiah",
+      "records": [
+        "pethahiah",
+        "pethahiah-in-nehemiah-11-24"
+      ]
+    },
+    {
+      "nameKey": "philip",
+      "records": [
+        "philip-apostle",
+        "philip-husband-of-herodias",
+        "philip-tetrarch",
+        "philip-the-evangelist"
+      ]
+    },
+    {
+      "nameKey": "phinehas",
+      "records": [
+        "phinehas-son-of-eleazar",
+        "phinehas-son-of-eli"
+      ]
+    },
+    {
+      "nameKey": "puah",
+      "records": [
+        "puah",
+        "puah-in-judges-10-1"
+      ]
+    },
+    {
+      "nameKey": "rahab",
+      "records": [
+        "rahab",
+        "rahab-in-matthew"
+      ]
+    },
+    {
+      "nameKey": "ram",
+      "records": [
+        "ram-son-of-hezron",
+        "ram-son-of-jerahmeel"
+      ]
+    },
+    {
+      "nameKey": "rechab",
+      "records": [
+        "rechab-in-nehemiah-3-14",
+        "rechab-son-of-rimmon"
+      ]
+    },
+    {
+      "nameKey": "rephaiah",
+      "records": [
+        "rephaiah-in-1-chronicles-4-42",
+        "rephaiah-in-nehemiah-3-9"
+      ]
+    },
+    {
+      "nameKey": "reuel",
+      "records": [
+        "reuel-father-of-eliasaph",
+        "reuel-in-1-chronicles-9-8",
+        "reuel-priest-of-midian",
+        "reuel-son-of-esau"
+      ]
+    },
+    {
+      "nameKey": "rufus",
+      "records": [
+        "rufus-in-romans",
+        "rufus-son-of-simon"
+      ]
+    },
+    {
+      "nameKey": "saul",
+      "records": [
+        "paul",
+        "saul"
+      ]
+    },
+    {
+      "nameKey": "seraiah",
+      "records": [
+        "seraiah-ancestor-of-ezra",
+        "seraiah-in-1-chronicles-4-35",
+        "seraiah-son-of-azriel",
+        "seraiah-son-of-neriah",
+        "seraiah-son-of-tanhumeth"
+      ]
+    },
+    {
+      "nameKey": "shallum",
+      "records": [
+        "shallum-ancestor-of-ezra",
+        "shallum-father-of-maaseiah",
+        "shallum-husband-of-huldah",
+        "shallum-in-1-chronicles-2-40",
+        "shallum-in-2-chronicles-28-12",
+        "shallum-in-nehemiah-3-12",
+        "shallum-son-of-jabesh",
+        "shallum-son-of-josiah",
+        "shallum-uncle-of-jeremiah"
+      ]
+    },
+    {
+      "nameKey": "shammah",
+      "records": [
+        "shammah-son-of-agee",
+        "shammah-son-of-reuel"
+      ]
+    },
+    {
+      "nameKey": "shammua",
+      "records": [
+        "shammua",
+        "shammua-son-of-david"
+      ]
+    },
+    {
+      "nameKey": "shaphan",
+      "records": [
+        "shaphan-father-of-elasah",
+        "shaphan-father-of-jaazaniah",
+        "shaphan-the-scribe"
+      ]
+    },
+    {
+      "nameKey": "shaphat",
+      "records": [
+        "shaphat",
+        "shaphat-father-of-elisha",
+        "shaphat-son-of-adlai",
+        "shaphat-son-of-shemaiah"
+      ]
+    },
+    {
+      "nameKey": "shaul",
+      "records": [
+        "shaul-king-of-edom",
+        "shaul-son-of-simeon"
+      ]
+    },
+    {
+      "nameKey": "shealtiel",
+      "records": [
+        "shealtiel-father-of-zerubbabel",
+        "shealtiel-in-luke",
+        "shealtiel-in-matthew"
+      ]
+    },
+    {
+      "nameKey": "sheba",
+      "records": [
+        "sheba-son-of-bichri",
+        "sheba-son-of-jokshan",
+        "sheba-son-of-joktan",
+        "sheba-son-of-raamah"
+      ]
+    },
+    {
+      "nameKey": "shecaniah",
+      "records": [
+        "shecaniah",
+        "shecaniah-father-of-shemaiah"
+      ]
+    },
+    {
+      "nameKey": "shechem",
+      "records": [
+        "shechem-son-of-gilead",
+        "shechem-son-of-hamor",
+        "shechem-son-of-shemida"
+      ]
+    },
+    {
+      "nameKey": "shelah",
+      "records": [
+        "shelah-son-of-arpachshad",
+        "shelah-son-of-judah"
+      ]
+    },
+    {
+      "nameKey": "shelemiah",
+      "records": [
+        "shelemiah-ancestor-of-jehudi",
+        "shelemiah-father-of-irijah",
+        "shelemiah-father-of-jehucal",
+        "shelemiah-father-of-jucal",
+        "shelemiah-in-nehemiah-3-30",
+        "shelemiah-son-of-abdeel"
+      ]
+    },
+    {
+      "nameKey": "shemaiah",
+      "records": [
+        "shemaiah-father-of-delaiah",
+        "shemaiah-father-of-othni",
+        "shemaiah-father-of-uriah",
+        "shemaiah-in-1-chronicles-4-37",
+        "shemaiah-in-nehemiah-11-15",
+        "shemaiah-nehelamite",
+        "shemaiah-son-of-shecaniah"
+      ]
+    },
+    {
+      "nameKey": "shemer",
+      "records": [
+        "shemer-father-of-rohgah",
+        "shemer-in-1-chronicles-6-46"
+      ]
+    },
+    {
+      "nameKey": "shephatiah",
+      "records": [
+        "shephatiah-in-1-chronicles-27-16",
+        "shephatiah-son-of-david",
+        "shephatiah-son-of-mattan"
+      ]
+    },
+    {
+      "nameKey": "shimei",
+      "records": [
+        "shimei-ancestor-of-mordecai",
+        "shimei-in-1-chronicles-8-21",
+        "shimei-son-of-gershon"
+      ]
+    },
+    {
+      "nameKey": "simeon",
+      "records": [
+        "simeon-called-niger",
+        "simeon-in-luke-genealogy",
+        "simeon-in-temple",
+        "simeon-son-of-jacob"
+      ]
+    },
+    {
+      "nameKey": "simon",
+      "records": [
+        "peter",
+        "simon-brother-of-jesus",
+        "simon-father-of-judas-iscariot",
+        "simon-of-cyrene",
+        "simon-of-samaria",
+        "simon-pharisee",
+        "simon-the-leper",
+        "simon-the-zealot"
+      ]
+    },
+    {
+      "nameKey": "sosthenes",
+      "records": [
+        "sosthenes-in-corinthians",
+        "sosthenes-synagogue-ruler"
+      ]
+    },
+    {
+      "nameKey": "tabeel",
+      "records": [
+        "tabeel",
+        "tabeel-of-isaiah"
+      ]
+    },
+    {
+      "nameKey": "talmai",
+      "records": [
+        "talmai-king-of-geshur",
+        "talmai-of-anak"
+      ]
+    },
+    {
+      "nameKey": "tarshish",
+      "records": [
+        "tarshish-prince-of-persia",
+        "tarshish-son-of-bilhan",
+        "tarshish-son-of-javan"
+      ]
+    },
+    {
+      "nameKey": "tikvah",
+      "records": [
+        "tikvah-father-of-shallum",
+        "tikvah-in-ezra-10-15"
+      ]
+    },
+    {
+      "nameKey": "timna",
+      "records": [
+        "timna-concubine-of-eliphaz",
+        "timna-sister-of-lotan"
+      ]
+    },
+    {
+      "nameKey": "tola",
+      "records": [
+        "tola-in-judges-10-1",
+        "tola-son-of-issachar"
+      ]
+    },
+    {
+      "nameKey": "uri",
+      "records": [
+        "uri-father-of-bezalel",
+        "uri-father-of-geber"
+      ]
+    },
+    {
+      "nameKey": "uriah",
+      "records": [
+        "uriah-in-nehemiah-3-4",
+        "uriah-priest-isaiah",
+        "uriah-son-of-shemaiah",
+        "uriah-the-hittite"
+      ]
+    },
+    {
+      "nameKey": "uz",
+      "records": [
+        "uz-son-of-aram",
+        "uz-son-of-dishan",
+        "uz-son-of-nahor"
+      ]
+    },
+    {
+      "nameKey": "uzzi",
+      "records": [
+        "uzzi-ancestor-of-ezra",
+        "uzzi-in-1-chronicles-7-3",
+        "uzzi-in-1-chronicles-9-8"
+      ]
+    },
+    {
+      "nameKey": "uzziah",
+      "records": [
+        "azariah-king-of-judah",
+        "uzziah-in-1-chronicles-27-25",
+        "uzziah-in-matthew",
+        "uzziah-in-nehemiah-11-4"
+      ]
+    },
+    {
+      "nameKey": "uzziel",
+      "records": [
+        "uzziel-in-1-chronicles-4-42",
+        "uzziel-in-nehemiah-3-8",
+        "uzziel-son-of-kohath"
+      ]
+    },
+    {
+      "nameKey": "zabad",
+      "records": [
+        "zabad",
+        "zabad-in-1-chronicles-2-37"
+      ]
+    },
+    {
+      "nameKey": "zaccur",
+      "records": [
+        "zaccur",
+        "zaccur-in-nehemiah-3-2"
+      ]
+    },
+    {
+      "nameKey": "zadok",
+      "records": [
+        "zadok-ancestor-of-ezra",
+        "zadok-in-2-kings-15-33",
+        "zadok-in-matthew",
+        "zadok-in-nehemiah-3-4"
+      ]
+    },
+    {
+      "nameKey": "zebadiah",
+      "records": [
+        "zebadiah-in-1-chronicles-12-7",
+        "zebadiah-in-2-chronicles-19-11",
+        "zebadiah-in-ezra-8-8",
+        "zebadiah-son-of-meshelemiah"
+      ]
+    },
+    {
+      "nameKey": "zechariah",
+      "records": [
+        "zechariah-father-of-abi",
+        "zechariah-in-2-chronicles-20-14",
+        "zechariah-prophet",
+        "zechariah-son-of-jeberechiah",
+        "zechariah-son-of-meshelemiah"
+      ]
+    },
+    {
+      "nameKey": "zedekiah",
+      "records": [
+        "zedekiah-son-of-hananiah",
+        "zedekiah-son-of-jehoiakim",
+        "zedekiah-son-of-josiah",
+        "zedekiah-son-of-maaseiah"
+      ]
+    },
+    {
+      "nameKey": "zephaniah",
+      "records": [
+        "zephaniah-father-of-hen",
+        "zephaniah-father-of-josiah",
+        "zephaniah-prophet",
+        "zephaniah-son-of-maaseiah"
+      ]
+    },
+    {
+      "nameKey": "zerah",
+      "records": [
+        "zerah-ancestor-of-achan",
+        "zerah-of-bozrah",
+        "zerah-son-of-judah",
+        "zerah-son-of-reuel",
+        "zerah-son-of-simeon"
+      ]
+    },
+    {
+      "nameKey": "zerahiah",
+      "records": [
+        "zerahiah-ancestor-of-ezra",
+        "zerahiah-in-ezra-8-4"
+      ]
+    },
+    {
+      "nameKey": "zerubbabel",
+      "records": [
+        "zerubbabel-in-luke",
+        "zerubbabel-in-matthew",
+        "zerubbabel-son-of-shealtiel"
+      ]
+    },
+    {
+      "nameKey": "zichri",
+      "records": [
+        "zichri-father-of-amasiah",
+        "zichri-in-1-chronicles-27-16",
+        "zichri-in-2-chronicles-23-1",
+        "zichri-in-nehemiah-11-9",
+        "zichri-son-of-izhar"
+      ]
+    },
+    {
+      "nameKey": "zohar",
+      "records": [
+        "zohar-father-of-ephron",
+        "zohar-son-of-simeon"
+      ]
+    },
+    {
+      "nameKey": "zur",
+      "records": [
+        "zur-father-of-cozbi",
+        "zur-king-of-midian"
+      ]
+    }
+  ],
+  "parentageReviewCandidates": [
+    {
+      "child": "alemeth",
+      "parentRecords": [
+        {
+          "id": "becher-father-of-zemirah",
+          "type": "parent-unspecified",
+          "refs": [
+            "1 Chronicles 7:8"
+          ]
+        },
+        {
+          "id": "becher-son-of-benjamin",
+          "type": "parent-unspecified",
+          "refs": [
+            "1 Chronicles 7:8"
+          ]
+        }
+      ]
+    },
+    {
+      "child": "zemirah",
+      "parentRecords": [
+        {
+          "id": "becher-father-of-zemirah",
+          "type": "parent-unspecified",
+          "refs": [
+            "1 Chronicles 7:8"
+          ]
+        },
+        {
+          "id": "becher-son-of-benjamin",
+          "type": "parent-unspecified",
+          "refs": [
+            "1 Chronicles 7:8"
+          ]
+        }
+      ]
+    },
+    {
+      "child": "eliasaph-son-of-deuel",
+      "parentRecords": [
+        {
+          "id": "deuel",
+          "type": "parent-unspecified",
+          "refs": [
+            "Numbers 1:14"
+          ]
+        },
+        {
+          "id": "reuel-father-of-eliasaph",
+          "type": "parent-unspecified",
+          "refs": [
+            "Numbers 2:14"
+          ]
+        }
+      ]
+    }
+  ],
+  "collectiveEntries": [
+    {
+      "id": "kittim",
+      "name": "Kittim",
+      "aliases": [],
+      "parentPersonId": "javan",
+      "scriptureReferences": [
+        "Genesis 10:4",
+        "1 Chronicles 1:7"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "dodanim",
+      "name": "Dodanim",
+      "aliases": [
+        "Rodanim"
+      ],
+      "parentPersonId": "javan",
+      "scriptureReferences": [
+        "Genesis 10:4",
+        "1 Chronicles 1:7"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "ludim",
+      "name": "Ludim",
+      "aliases": [],
+      "parentPersonId": "mizraim",
+      "scriptureReferences": [
+        "Genesis 10:13-14",
+        "1 Chronicles 1:11-12"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "anamim",
+      "name": "Anamim",
+      "aliases": [],
+      "parentPersonId": "mizraim",
+      "scriptureReferences": [
+        "Genesis 10:13-14",
+        "1 Chronicles 1:11-12"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "lehabim",
+      "name": "Lehabim",
+      "aliases": [],
+      "parentPersonId": "mizraim",
+      "scriptureReferences": [
+        "Genesis 10:13-14",
+        "1 Chronicles 1:11-12"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "naphtuhim",
+      "name": "Naphtuhim",
+      "aliases": [],
+      "parentPersonId": "mizraim",
+      "scriptureReferences": [
+        "Genesis 10:13-14",
+        "1 Chronicles 1:11-12"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "pathrusim",
+      "name": "Pathrusim",
+      "aliases": [],
+      "parentPersonId": "mizraim",
+      "scriptureReferences": [
+        "Genesis 10:13-14",
+        "1 Chronicles 1:11-12"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "casluhim",
+      "name": "Casluhim",
+      "aliases": [],
+      "parentPersonId": "mizraim",
+      "scriptureReferences": [
+        "Genesis 10:13-14",
+        "1 Chronicles 1:11-12"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "caphtorim",
+      "name": "Caphtorim",
+      "aliases": [],
+      "parentPersonId": "mizraim",
+      "scriptureReferences": [
+        "Genesis 10:13-14",
+        "1 Chronicles 1:11-12"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "jebusites",
+      "name": "Jebusites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "amorites",
+      "name": "Amorites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "girgashites",
+      "name": "Girgashites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "hivites",
+      "name": "Hivites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "arkites",
+      "name": "Arkites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "sinites",
+      "name": "Sinites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "arvadites",
+      "name": "Arvadites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "zemarites",
+      "name": "Zemarites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    },
+    {
+      "id": "hamathites",
+      "name": "Hamathites",
+      "aliases": [],
+      "parentPersonId": "canaan",
+      "scriptureReferences": [
+        "Genesis 10:15-18",
+        "1 Chronicles 1:13-16"
+      ],
+      "identityStatus": "collective-or-ancestral-name; individual identity unresolved",
+      "relationship": "Named genealogical entry; immediate individual parentage not asserted"
+    }
+  ]
+}

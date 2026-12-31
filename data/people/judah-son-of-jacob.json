@@ -1,17 +1,18 @@
 {
-  "id": "judah-son-of-jacob",
-  "name": "Judah",
-  "sex": "male",
   "description": "Child of Jacob and Leah.",
+  "id": "judah-son-of-jacob",
+  "identityCertainty": "explicit",
+  "name": "Judah",
+  "reviewStatus": "in-review",
   "scriptureReferences": [
     "Genesis 29:35",
     "Matthew 1:2",
     "Matthew 1:3",
     "Luke 3:33"
   ],
+  "sex": "male",
   "sourceIds": [
     "web"
   ],
-  "identityCertainty": "explicit",
-  "reviewStatus": "in-review"
+  "disambiguation": "Son of Jacob and Leah."
 }

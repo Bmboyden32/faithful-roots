@@ -1,6 +1,6 @@
 {
   "title": "Faithful Roots — six-translation classification review worklist",
-  "baseline": "Development 4 overlay; Development 5 contextual parentage and classification review. No live checkout comparison.",
+  "baseline": "Development 9; reconciled IDs and current classifications; historical comparison evidence retained; full review pending",
   "purpose": "All person records included, with local WEB reference-location screening and explicit six-translation passage comparisons where actually performed. Translation agreement is not full identity or coverage verification.",
   "translations": [
     "KJV",
@@ -12,23 +12,21 @@
   ],
   "selectionSource": "https://readgoodbooks.com/bestseller/bible-translations/2026/12/",
   "summary": {
-    "personRecords": 2004,
+    "personRecords": 2003,
     "currentSexCounts": {
-      "male": 1034,
-      "unknown": 847,
-      "female": 123
+      "male": 1072,
+      "unknown": 807,
+      "female": 124
     },
-    "changedClassificationsThisBatch": 1,
+    "changedClassificationsThisBatch": 0,
     "sixTranslationPassageComparisonRecords": 83,
-    "translationCheckSlots": 12024,
+    "translationCheckSlots": 12018,
     "translationCheckSlotsWithInitialPassageReviewed": 498,
-    "pendingSlots": 11526,
+    "pendingSlots": 11520,
     "fullyVerifiedPersonRecords": 0,
-    "localWEBReferenceLocationsPresent": 2929,
-    "localWEBReferenceLocationsScreened": 2930,
-    "changedPersonIds": [
-      "iscah"
-    ]
+    "localWEBReferenceLocationsPresent": 2931,
+    "localWEBReferenceLocationsScreened": 2932,
+    "changedPersonIds": []
   },
   "records": [
     {
@@ -1369,7 +1367,7 @@
     {
       "personId": "ahasuerus-father-of-darius",
       "name": "Ahasuerus",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -5038,7 +5036,7 @@
     {
       "personId": "ashhur",
       "name": "Ashhur",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -6458,7 +6456,7 @@
     {
       "personId": "bariah",
       "name": "Bariah",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -7203,7 +7201,7 @@
     {
       "personId": "berodach-baladan",
       "name": "Berodach Baladan",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -9535,7 +9533,7 @@
     {
       "personId": "david",
       "name": "David",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -9575,7 +9573,8 @@
         "Revelation 3:7",
         "Romans 1:3",
         "Song of Solomon 4:4",
-        "Zechariah 12:7"
+        "Zechariah 12:7",
+        "1 Samuel 17:12"
       ],
       "previousScreenDecision": "pending-context-review",
       "translationChecks": {
@@ -10912,7 +10911,7 @@
     {
       "personId": "eliashib-son-of-joiakim",
       "name": "Eliashib",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -12123,7 +12122,7 @@
     {
       "personId": "ephlal",
       "name": "Ephlal",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -13392,7 +13391,7 @@
     {
       "personId": "gilead-in-judges-11-1",
       "name": "Gilead",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -14055,7 +14054,7 @@
     {
       "personId": "hakkoz",
       "name": "Hakkoz",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -15282,7 +15281,7 @@
     {
       "personId": "hattush-son-of-shemaiah",
       "name": "Hattush",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -17801,7 +17800,7 @@
     {
       "personId": "igal-son-of-shemaiah",
       "name": "Igal",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -17989,7 +17988,7 @@
     {
       "personId": "immer-father-of-pashhur",
       "name": "Immer",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -19458,7 +19457,7 @@
     {
       "personId": "jahath-son-of-reaiah",
       "name": "Jahath",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -20351,11 +20350,12 @@
     {
       "personId": "jeconiah-son-of-jehoiakim",
       "name": "Jeconiah",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
-        "1 Chronicles 3:16"
+        "1 Chronicles 3:16",
+        "1 Chronicles 3:15"
       ],
       "previousScreenDecision": "pending-context-review",
       "translationChecks": {
@@ -21019,7 +21019,7 @@
     {
       "personId": "jehoiakim",
       "name": "Jehoiakim",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -22065,7 +22065,7 @@
     {
       "personId": "jeshua-father-of-joiakim",
       "name": "Jeshua",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -22612,7 +22612,7 @@
     {
       "personId": "joah",
       "name": "Joah",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -23462,7 +23462,7 @@
     {
       "personId": "joiakim",
       "name": "Joiakim",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -24852,7 +24852,7 @@
     {
       "personId": "kenaz-father-of-othniel",
       "name": "Kenaz",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -25181,7 +25181,7 @@
     {
       "personId": "lahmi",
       "name": "Lahmi",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -25703,7 +25703,7 @@
     {
       "personId": "maacah-in-1-chronicles-7-16",
       "name": "Maacah",
-      "currentSex": "unknown",
+      "currentSex": "female",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -27480,7 +27480,7 @@
     {
       "personId": "meonothai",
       "name": "Meonothai",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -28138,7 +28138,7 @@
     {
       "personId": "micah-father-of-shamir",
       "name": "Micah",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -28759,7 +28759,7 @@
     {
       "personId": "moza-in-1-chronicles-8-37",
       "name": "Moza",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -29281,7 +29281,7 @@
     {
       "personId": "neariah-son-of-shemaiah",
       "name": "Neariah",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -31353,7 +31353,7 @@
     {
       "personId": "pashhur-son-of-malchijah",
       "name": "Pashhur",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -32867,7 +32867,7 @@
     {
       "personId": "raham",
       "name": "Raham",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -32914,7 +32914,7 @@
     {
       "personId": "ram-son-of-hezron",
       "name": "Ram",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -34662,7 +34662,7 @@
     {
       "personId": "seraiah-son-of-neriah",
       "name": "Seraiah",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -35179,7 +35179,7 @@
     {
       "personId": "shamir",
       "name": "Shamir",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -35555,7 +35555,7 @@
     {
       "personId": "shaphat-son-of-shemaiah",
       "name": "Shaphat",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -36119,7 +36119,7 @@
     {
       "personId": "shecaniah-father-of-shemaiah",
       "name": "Shecaniah",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -36413,7 +36413,7 @@
     {
       "personId": "shema-father-of-raham",
       "name": "Shema",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -36742,7 +36742,7 @@
     {
       "personId": "shemaiah-son-of-shecaniah",
       "name": "Shemaiah",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -36922,53 +36922,6 @@
       "webReferenceScreen": [
         {
           "reference": "1 Chronicles 6:46",
-          "status": "local-WEB-reference-present"
-        }
-      ],
-      "reviewPriority": "unknown-classification"
-    },
-    {
-      "personId": "shemida-father-of-likhi",
-      "name": "Shemida",
-      "currentSex": "unknown",
-      "identityCertainty": "unknown",
-      "currentReviewStatus": "in-review",
-      "scriptureReferences": [
-        "1 Chronicles 7:19"
-      ],
-      "previousScreenDecision": "pending-context-review",
-      "translationChecks": {
-        "KJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=KJV"
-        },
-        "NKJV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=NKJV"
-        },
-        "ESV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=ESV"
-        },
-        "NIV": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=NIV"
-        },
-        "NLT": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=NLT"
-        },
-        "CSB": {
-          "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=1%20Chronicles%207%3A19&version=CSB"
-        }
-      },
-      "identityReview": "pending",
-      "sexReview": "pending",
-      "currentIdentityCertainty": "unknown",
-      "webReferenceScreen": [
-        {
-          "reference": "1 Chronicles 7:19",
           "status": "local-WEB-reference-present"
         }
       ],
@@ -38068,7 +38021,7 @@
     {
       "personId": "sismai",
       "name": "Sismai",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -39030,7 +38983,7 @@
     {
       "personId": "tehinnah-in-1-chronicles-4-12",
       "name": "Tehinnah",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -40784,7 +40737,7 @@
     {
       "personId": "zabad-in-1-chronicles-2-37",
       "name": "Zabad",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -40977,7 +40930,7 @@
     {
       "personId": "zachariah-son-of-barachiah",
       "name": "Zachariah",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
@@ -41635,11 +41588,12 @@
     {
       "personId": "zedekiah-son-of-jehoiakim",
       "name": "Zedekiah",
-      "currentSex": "unknown",
+      "currentSex": "male",
       "identityCertainty": "unknown",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
-        "1 Chronicles 3:16"
+        "1 Chronicles 3:16",
+        "1 Chronicles 3:15"
       ],
       "previousScreenDecision": "pending-context-review",
       "translationChecks": {
@@ -91607,41 +91561,56 @@
       "identityCertainty": "explicit",
       "currentReviewStatus": "in-review",
       "scriptureReferences": [
-        "Numbers 26:32"
+        "Numbers 26:32",
+        "1 Chronicles 7:19",
+        "Numbers 26:29-32",
+        "1 Chronicles 7:14-19"
       ],
       "previousScreenDecision": "existing-classification-not-certified",
       "translationChecks": {
         "KJV": {
           "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Numbers%2026%3A32&version=KJV"
+          "reviewUrl": "https://www.biblegateway.com/passage/?search=Numbers%2026%3A29-32%3B%201%20Chronicles%207%3A14-19&version=KJV"
         },
         "NKJV": {
           "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Numbers%2026%3A32&version=NKJV"
+          "reviewUrl": "https://www.biblegateway.com/passage/?search=Numbers%2026%3A29-32%3B%201%20Chronicles%207%3A14-19&version=NKJV"
         },
         "ESV": {
           "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Numbers%2026%3A32&version=ESV"
+          "reviewUrl": "https://www.biblegateway.com/passage/?search=Numbers%2026%3A29-32%3B%201%20Chronicles%207%3A14-19&version=ESV"
         },
         "NIV": {
           "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Numbers%2026%3A32&version=NIV"
+          "reviewUrl": "https://www.biblegateway.com/passage/?search=Numbers%2026%3A29-32%3B%201%20Chronicles%207%3A14-19&version=NIV"
         },
         "NLT": {
           "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Numbers%2026%3A32&version=NLT"
+          "reviewUrl": "https://www.biblegateway.com/passage/?search=Numbers%2026%3A29-32%3B%201%20Chronicles%207%3A14-19&version=NLT"
         },
         "CSB": {
           "status": "pending",
-          "reviewUrl": "https://www.biblegateway.com/passage/?search=Numbers%2026%3A32&version=CSB"
+          "reviewUrl": "https://www.biblegateway.com/passage/?search=Numbers%2026%3A29-32%3B%201%20Chronicles%207%3A14-19&version=CSB"
         }
       },
       "identityReview": "pending",
       "sexReview": "pending",
-      "currentIdentityCertainty": "explicit",
+      "currentIdentityCertainty": "inferred",
       "webReferenceScreen": [
         {
           "reference": "Numbers 26:32",
+          "status": "local-WEB-reference-present"
+        },
+        {
+          "reference": "1 Chronicles 7:19",
+          "status": "local-WEB-reference-present"
+        },
+        {
+          "reference": "Numbers 26:29-32",
+          "status": "local-WEB-reference-present"
+        },
+        {
+          "reference": "1 Chronicles 7:14-19",
           "status": "local-WEB-reference-present"
         }
       ],
