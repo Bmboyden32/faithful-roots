@@ -1,0 +1,69 @@
+/* VX.1.5 A01: approved panorama and centered branding ONLY.
+   Keep previous materials, footer, layout engine and appearance controls intact. */
+.vx15-brand-tagline { display: none; }
+html[data-theme="milk-and-honey"] {
+  --a01-header-min: clamp(144px, 9vw, 168px);
+}
+html[data-theme="milk-and-honey"] .site-header {
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  gap: .35rem; min-height: var(--a01-header-min); padding: .35rem .8rem .5rem;
+  background-color: #FFF5DC;
+  background-image: url('../assets/visuals/vx15/milk-and-honey/milk-and-honey-header.webp');
+  background-size: cover; background-position: center 54%; background-repeat: no-repeat;
+  border-bottom: 2px solid #B77925; color: #50351E;
+}
+html[data-theme="milk-and-honey"] .site-header .brand {
+  gap: .6rem; justify-content: center; text-align: center; max-width: 100%;
+  padding: .05rem .4rem; color: #50351E;
+}
+/* Keep the original logo's image and rendering rules. Only its display size changes. */
+html[data-theme="milk-and-honey"] .site-header .brand .logo { width: 3.6rem; height: 4.25rem; }
+html[data-theme="milk-and-honey"] .site-header .brand strong {
+  font-size: clamp(1.65rem, 2.5vw, 2.65rem); line-height: 1.08; letter-spacing: 0;
+}
+html[data-theme="milk-and-honey"][data-font="heritage"] .site-header .brand strong {
+  font-family: "Berkshire Swash", Georgia, serif; font-weight: 400; font-synthesis: none;
+  text-shadow: 0 1px #fff7dc, 0 2px 2px #744c2e30;
+}
+html[data-theme="milk-and-honey"] .site-header .brand small {
+  font-size: .95rem; line-height: 1.2; letter-spacing: .015em;
+}
+html[data-theme="milk-and-honey"] .site-header .vx15-brand-tagline {
+  display: block; font-size: .82rem; font-weight: 600; line-height: 1.35; margin-top: .12rem;
+}
+html[data-theme="milk-and-honey"] .site-header nav {
+  justify-content: center; gap: .38rem; max-width: 100%;
+}
+/* Interim header-only controls: no new ceramic artwork or navigation items. */
+html[data-theme="milk-and-honey"] .site-header nav :is(a,button) {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.25rem; padding: .28rem .8rem; border: 1px solid #B77925;
+  border-radius: .45rem; background: #FFF5DC; color: #50351E;
+  font-size: .92rem; font-weight: 650; line-height: 1.2;
+  box-shadow: 0 1px 2px #50351e30; white-space: nowrap;
+}
+html[data-theme="milk-and-honey"] .site-header nav a[aria-current] {
+  background: #E9BD66; color: #50351E; border-color: #92601e;
+  box-shadow: inset 0 -2px #B77925, 0 1px 2px #50351e30;
+}
+/* Account for the taller sticky header without changing the tree engine.
+   Exclude both fullscreen implementations and keep the legend accessible by scrolling. */
+@media (min-width: 851px) {
+  html[data-theme="milk-and-honey"] #tree-panel #tree-viewport {
+    height: clamp(300px, calc(100dvh - 24.5rem - max(0px, var(--a01-header-min) - 4.9rem)), 1500px);
+  }
+  html[data-theme="milk-and-honey"] #tree-panel:fullscreen #tree-viewport,
+  html[data-theme="milk-and-honey"] .ft-full #tree-viewport {
+    height: calc(100dvh - 10rem);
+  }
+  html[data-theme="milk-and-honey"] .directory {
+    top: calc(var(--a01-header-min) + .75rem);
+    max-height: calc(100dvh - var(--a01-header-min) - 1.5rem);
+  }
+  html[data-theme="milk-and-honey"] { scroll-padding-top: calc(var(--a01-header-min) + .5rem); }
+}
+@media (max-width: 850px) {
+  html[data-theme="milk-and-honey"] .site-header { position: relative; min-height: 120px; }
+  html[data-theme="milk-and-honey"] .site-header nav { gap: .25rem; }
+  html[data-theme="milk-and-honey"] .site-header nav :is(a,button) { padding-inline: .5rem; }
+}
