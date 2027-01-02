@@ -1,0 +1,103 @@
+/* VX.1.2 — scripturally inspired materials, permanent artwork and cross-page readability.
+   Visual presentation only. All tree/route coordinates remain owned by existing engines. */
+[data-theme="milk-and-honey"]{
+  --color-background:#E6D5A8;--color-surface:#FFF6DE;--color-panel:#FFF6DE;--color-text:#40331E;--color-accent:#78551E;--color-on-accent:#FFF9E9;
+  --expl-bg:#E6D5A8;--expl-surface:#FFF6DE;--expl-text:#40331E;--expl-accent:#78551E;--expl-on:#FFF9E9;--expl-line:#A68B53;
+  --vx-header:#F4E5BF;--vx-control:#FFF6DE;--vx-canvas:#DCC99A;--vx-canvas-ink:#40331E;--vx-card:#F8EFCF;--vx-card-ink:#40331E;--vx-card-border:#9B783A;--vx-selected:#79551F;--vx-selected-ink:#FFF8E6;--vx-gold:#BA8B36;--vx-gold-inner:#E9CE8C;
+  --vx-title-font:"EB Garamond",Georgia,serif;--vx-ui-font:"Source Serif 4",Georgia,serif;--vx-letter-shadow:none;--vx-material-radius:12px 5px 10px 5px;color-scheme:light;
+}
+/* Garden moves from light botanical paper to a forest setting; cards remain ivory. */
+[data-theme="garden-of-eden"]{--color-background:#193C2C;--expl-bg:#193C2C;--vx-canvas:#1F412E;--vx-canvas-ink:#F3EDD9;--vx-card:#EFE9CC;--vx-card-ink:#28442D;--vx-header:#DCE3BD}
+:root[data-theme="garden-of-eden"]{--ft5-spouse:#d0a8f1;--ft5-sibling:#88c5f0;--ft5-extended:#efbc76;--ft5-affinity:#8bd8c4;--ft5-care:#f1a9ce;--ft5-genealogy:#bfb0ff;--ft-red:#ff9990}
+:root[data-theme="garden-of-eden"] :is(.ft4-scene,.route-canvas){--expl-text:#E6D7BE;--expl-line:#C3B39A;--ft-red:#FF9990}
+:root[data-theme="garden-of-eden"] .ft4-person:not(.ft-selected) .ft5-role-part{color:#28442D}
+:root[data-theme="garden-of-eden"] .ft4-person:not(.ft-selected) .ft5-role-part[data-kind="spouse"]{color:#663E72}
+:root[data-theme="garden-of-eden"] .ft4-person:not(.ft-selected) .ft5-role-part[data-kind="genealogy"]{color:#51418E}
+/* Explicit light-canvas semantic line colors for the new theme. */
+:root[data-theme="milk-and-honey"]{--ft-red:#a32121;--ft5-spouse:#76509f;--ft5-sibling:#386f98;--ft5-extended:#805317;--ft5-affinity:#28765d;--ft5-care:#963c72;--ft5-genealogy:#6350a1}
+:root[data-theme="milk-and-honey"] :is(.ft4-scene,.route-canvas){--expl-text:#493920;--expl-line:#806639;--ft-red:#a32121}
+/* Theme assets use no new network dependencies. SVG ornament is transparent; texture is a separate raster layer. */
+[data-theme="milk-and-honey"]{--vx-surface-art:url('../assets/visuals/vx12/milk-card.webp');--vx-world-art:url('../assets/visuals/vx12/milk-canvas.webp');--vx-ornament:url('../assets/visuals/vx12/milk-ornament.svg');--vx-world-ornament:url('../assets/visuals/vx12/milk-world-ornament.svg')}
+[data-theme="garden-of-eden"]{--vx-surface-art:url('../assets/visuals/vx12/garden-card.webp');--vx-world-art:url('../assets/visuals/vx12/garden-canvas.webp');--vx-ornament:url('../assets/visuals/vx12/garden-ornament.svg');--vx-world-ornament:url('../assets/visuals/vx12/garden-world-ornament.svg')}
+[data-theme="kingdom-of-judah"]{--vx-surface-art:url('../assets/visuals/vx12/royal-card.webp');--vx-world-art:url('../assets/visuals/vx12/royal-canvas.webp');--vx-ornament:url('../assets/visuals/vx12/royal-ornament.svg');--vx-world-ornament:url('../assets/visuals/vx12/royal-world-ornament.svg')}
+[data-theme="olive-and-cedar"]{--vx-surface-art:url('../assets/visuals/vx12/cedar-card.webp');--vx-world-art:url('../assets/visuals/vx12/cedar-canvas.webp');--vx-ornament:url('../assets/visuals/vx12/cedar-ornament.svg');--vx-world-ornament:url('../assets/visuals/vx12/cedar-world-ornament.svg')}
+[data-theme="dust-to-glory"]{--vx-surface-art:url('../assets/visuals/vx12/clay-card.webp');--vx-world-art:url('../assets/visuals/vx12/clay-canvas.webp');--vx-ornament:url('../assets/visuals/vx12/clay-ornament.svg');--vx-world-ornament:url('../assets/visuals/vx12/clay-world-ornament.svg')}
+[data-theme="tabernacle"]{--vx-surface-art:url('../assets/visuals/vx12/linen-card.webp');--vx-world-art:url('../assets/visuals/vx12/linen-canvas.webp');--vx-ornament:url('../assets/visuals/vx12/linen-ornament.svg');--vx-world-ornament:url('../assets/visuals/vx12/linen-world-ornament.svg')}
+[data-theme="illuminated-manuscript"]{--vx-surface-art:url('../assets/visuals/vx12/manuscript-card.webp');--vx-world-art:url('../assets/visuals/vx12/manuscript-canvas.webp');--vx-ornament:url('../assets/visuals/vx12/manuscript-ornament.svg');--vx-world-ornament:url('../assets/visuals/vx12/manuscript-world-ornament.svg')}
+[data-theme="stars-of-abraham"]{--vx-surface-art:url('../assets/visuals/stars-of-abraham.svg');--vx-world-art:url('../assets/visuals/stars-of-abraham.svg');--vx-ornament:url('../assets/visuals/vx12/stars-ornament.svg');--vx-world-ornament:url('../assets/visuals/vx12/stars-world-ornament.svg')}
+[data-theme]{--vx-card-material:var(--vx-surface-art);--vx-art:var(--vx-world-art);--vx-panel-material:linear-gradient(0deg,color-mix(in srgb,var(--expl-surface) 92%,transparent),color-mix(in srgb,var(--expl-surface) 92%,transparent)),var(--vx-surface-art);--vx-header-art:linear-gradient(0deg,color-mix(in srgb,var(--vx-header) 82%,transparent),color-mix(in srgb,var(--vx-header) 82%,transparent)),var(--vx-surface-art)}
+/* Permanent artwork: transparent exterior, no extra backing or color filters. */
+.logo,.home-hero .hero-logo{background-image:url('../assets/visuals/vx12/faithful-roots-header.png');background-color:transparent;background-repeat:no-repeat;background-size:contain;background-position:center;border-radius:0;filter:none;box-shadow:none}
+.home-hero .hero-logo{background-image:url('../assets/visuals/vx12/faithful-roots-full-colour.webp');width:12rem;height:15rem}
+/* More desktop workspace without stretching long prose across the whole screen. */
+@media(min-width:1000px){
+ #explorer-main:not(:has(#tree:not([hidden]))){max-width:160rem;padding-inline:clamp(1rem,3vw,4rem)}
+ #paths>.panel,#genealogies>.panel{max-width:none}
+ .home-main{max-width:95rem}
+ .profile p,.home-hero>p,.home-main #about p{max-width:78ch;margin-inline:auto}
+ .home-grid{grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+}
+/* Natural surfaces around the graph, with subdued corner motif and texture. */
+body,#tree-viewport,.route-scroll{background-color:var(--vx-canvas);background-image:var(--vx-world-art);background-size:cover;background-position:center;background-repeat:no-repeat}
+#tree-viewport,.route-scroll{background-image:linear-gradient(0deg,#00000008,#00000008),var(--vx-world-art);border:1px solid var(--vx-card-border);box-shadow:inset 0 0 45px #0002}
+/* Canvas motifs remain fixed to the viewport, behind the scene. No new nodes or connectors. */
+#tree-viewport,.route-scroll{background-image:var(--vx-world-ornament),var(--vx-world-art);background-size:100% 100%,cover;background-repeat:no-repeat;background-attachment:scroll,scroll}
+body{background-attachment:fixed}
+.site-header,footer,.panel,dialog,.home-main .panel{background-size:cover;background-position:center}
+.panel,dialog,.home-main .panel{box-shadow:var(--vx-panel-shadow),inset 0 0 0 2px color-mix(in srgb,var(--vx-gold) 14%,transparent)}
+/* Ornament uses the outer margins only. No scaling or layout change on hover/selection. */
+#tree-canvas .ft4-person:not(.ft-selected),#tree-canvas .ft4-person.ft4-muted:not(.ft-selected),.route-person:not([aria-pressed="true"]),.vx-preview-node:not(.vx-preview-selected){
+ background-color:var(--vx-card);background-image:var(--vx-ornament),var(--vx-surface-art);background-size:100% 100%,cover;background-position:center;background-repeat:no-repeat;color:var(--vx-card-ink);box-shadow:inset 0 0 0 1px #fff4,inset 0 -2px 4px #0003,var(--vx-shadow)
+}
+#tree-canvas .ft4-person.ft-selected,.route-person[aria-pressed="true"],.vx-preview-node.vx-preview-selected{
+ background:linear-gradient(0deg,color-mix(in srgb,var(--vx-selected) 89%,transparent),color-mix(in srgb,var(--vx-selected) 89%,transparent)),var(--vx-surface-art) center/cover!important;
+ color:var(--vx-selected-ink)!important;
+}
+#tree-canvas .ft4-person.ft-selected small,.route-person[aria-pressed="true"] small,.ft-selected .ft5-role-part{color:inherit}
+/* Keep labels within established card geometry. */
+#tree-canvas .ft4-person strong,.route-person strong{max-width:100%;overflow-wrap:anywhere}
+#tree-canvas .ft4-person,.route-person{overflow:hidden}
+#tree-canvas .ft4-person:hover,.route-person:hover{transform:none}
+/* Consistent crafted records outside the graph. No duplicate data is deleted. */
+.genealogy-list.visual li,.genealogy-list.compact li,.path-list li,.relative-card,.results .person-link,.genealogy-extras>div{
+ background-color:var(--vx-card);background-image:var(--vx-ornament),var(--vx-surface-art);background-size:100% 100%,cover;background-position:center;color:var(--vx-card-ink);border:1px solid var(--vx-card-border);border-radius:var(--vx-material-radius);box-shadow:inset 0 0 0 1px #fff3,0 2px 5px #0002;padding:.85rem 1rem;min-width:0
+}
+.genealogy-list.visual,.genealogy-list.compact{gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr))}
+.genealogy-list .person-link,.path-list .person-link,.relative-card .person-link,.genealogy-extras .person-link{display:block;width:100%;border-color:transparent;background:transparent;color:inherit;padding:.2rem 0;min-height:2.4rem;font-family:var(--vx-title-font);font-size:1.12rem;line-height:1.3;text-shadow:var(--vx-letter-shadow)}
+.genealogy-list .person-link small,.path-list .person-link small,.relative-card .person-link small{font-family:var(--vx-ui-font);font-size:.88rem;text-shadow:none;line-height:1.4}
+.genealogy-list .scripture-link,.path-list .scripture-link,.relative-card .scripture-link{font-size:.95rem;font-weight:600;color:inherit}
+.person-link:hover,.genealogy-list.visual .person-link:hover,.results .person-link:hover{color:inherit;background-color:color-mix(in srgb,var(--vx-card) 80%,transparent);box-shadow:inset 0 0 0 1px var(--vx-card-border)}
+.results .person-link[aria-current="true"]{color:var(--vx-selected-ink);background:var(--vx-selected);border:2px solid var(--vx-gold)}
+/* The legend is interface text, not part of the zoomable graph. */
+.ft-legend{display:flex;flex-wrap:wrap;align-items:center;font-size:1.08rem;line-height:1.45;gap:.65rem 1.25rem;padding:.9rem 1rem;margin-top:.8rem;border:1px solid var(--vx-card-border);background:var(--vx-canvas);color:var(--vx-canvas-ink)}
+.ft-legend>span{gap:.55rem;min-height:1.5rem}
+.ft-legend .ft-key{width:2.7rem;flex:0 0 2.7rem;min-height:0}
+.ft-legend .ft-key.active{border-top-width:4px}
+/* Explicitly contrast the selected verse against its own surface, not the canvas. */
+#scripture-dialog{width:min(94vw,55rem);max-width:55rem;padding:clamp(1.25rem,3vw,2.6rem);border:2px solid var(--vx-card-border);background-image:var(--vx-world-ornament),linear-gradient(0deg,color-mix(in srgb,var(--expl-surface) 90%,transparent),color-mix(in srgb,var(--expl-surface) 90%,transparent)),var(--vx-surface-art);background-size:100% 100%,cover,cover;color:var(--expl-text)}
+#scripture-title{font-size:clamp(1.5rem,2vw,2rem);padding-bottom:.7rem;border-bottom:1px solid var(--vx-card-border)}
+#scripture-source{font-size:.95rem}
+#scripture-content{font-size:1.16rem;line-height:1.85;max-height:58vh;padding:.25rem .25rem .25rem 0;color:var(--expl-text)}
+#scripture-content p{padding:.6rem .85rem;margin:.35rem 0}
+#scripture-content .cited-verse{background:var(--vx-selected);color:var(--vx-selected-ink);border-left:4px solid var(--vx-gold);border-radius:3px;text-shadow:none}
+#scripture-content .cited-verse strong{color:inherit}
+#scripture-versions{gap:.6rem;flex-wrap:wrap;padding-top:.75rem;border-top:1px solid var(--vx-card-border)}
+#scripture-versions a{display:inline-flex;align-items:center;min-height:2.5rem;padding:.3rem .75rem;border:1px solid var(--vx-card-border);border-radius:4px;background:var(--vx-control);color:var(--expl-text);font-weight:650}
+#scripture-close{min-width:6rem}
+/* Scripture inspiration is visible throughout the site and in the appearance gallery. */
+.vx-theme-inspiration{font-family:var(--vx-title-font);font-size:1.05rem;font-weight:650;margin:0 0 .4rem;letter-spacing:.025em}
+.vx-theme-reference{display:block;font-weight:650;color:inherit;opacity:1;margin-top:.25rem}
+.vx-preview-reference{font-size:.95rem;font-weight:650}
+.vx-swatch,.expl-preview{background-image:var(--vx-world-art);background-size:cover}
+.vx-swatch-node:not(:first-child){background-image:var(--vx-ornament),var(--vx-surface-art);background-size:100% 100%,cover}
+/* Buttons and panels share the material vocabulary without reducing legibility. */
+.site-header nav a[aria-current],button:not(.primary):not(.ft4-person):not(.route-person):not(.person-link):not(.vx-theme-tile):not(.scripture-link),input,select{border-color:var(--vx-card-border)}
+.site-header nav a[aria-current]{box-shadow:inset 0 -2px var(--vx-gold)}
+.panel>h2,.profile-head,.route-section>h3{border-bottom:1px solid color-mix(in srgb,var(--vx-card-border) 60%,transparent);padding-bottom:.45rem}
+#tree-viewport,.route-scroll,dialog{scrollbar-color:var(--vx-card-border) var(--vx-canvas)}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* Text-first record surfaces, with a quieter corner layer and clear central margins. */
+.genealogy-list.visual li,.genealogy-list.compact li,.path-list li,.relative-card,.results .person-link,.genealogy-extras>div{background-image:var(--vx-world-ornament),var(--vx-surface-art);padding:1rem 1.15rem}
+/* Make source inspiration visible near the title as well as the footer. */
+.vx-theme-reference{font-family:var(--vx-ui-font)}
