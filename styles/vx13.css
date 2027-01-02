@@ -1,0 +1,116 @@
+/* VX.1.3 — original illustrative material surfaces and compact workspace; no graph geometry changes. */
+[data-theme="milk-and-honey"]{--vx-frame:#805522;--vx-frame-ink:#fff7df;--vx-panel-edge:#b68a46;--vx-bio:#ac1f16;--vx-selected:#78451c;--vx-selected-ink:#fff7df;--vx-ornament:url("../assets/visuals/vx13/milk-ornament.svg");--vx-selected-art:url("../assets/visuals/vx13/milk-selected.svg");--vx-corner:url("../assets/visuals/vx13/milk-corner.svg");--vx-gold-corner:url("../assets/visuals/vx13/milk-gold-corner.svg");--vx-surface-art:url("../assets/visuals/vx13/milk-card.webp");--vx-world-art:url("../assets/visuals/vx13/milk-world.webp");}
+[data-theme="garden-of-eden"]{--vx-frame:#25472f;--vx-frame-ink:#f7f3df;--vx-panel-edge:#8ca16a;--vx-bio:#ff5050;--vx-selected:#315540;--vx-selected-ink:#f7f3df;--vx-ornament:url("../assets/visuals/vx13/garden-ornament.svg");--vx-selected-art:url("../assets/visuals/vx13/garden-selected.svg");--vx-corner:url("../assets/visuals/vx13/garden-corner.svg");--vx-gold-corner:url("../assets/visuals/vx13/garden-gold-corner.svg");--vx-surface-art:url("../assets/visuals/vx13/garden-card.webp");--vx-world-art:url("../assets/visuals/vx13/garden-world.webp");}
+[data-theme="kingdom-of-judah"]{--vx-frame:#55243b;--vx-frame-ink:#fff1d6;--vx-panel-edge:#d0a76b;--vx-bio:#ff5b51;--vx-selected:#6a203d;--vx-selected-ink:#fff1d6;--vx-ornament:url("../assets/visuals/vx13/royal-ornament.svg");--vx-selected-art:url("../assets/visuals/vx13/royal-selected.svg");--vx-corner:url("../assets/visuals/vx13/royal-corner.svg");--vx-gold-corner:url("../assets/visuals/vx13/royal-gold-corner.svg");--vx-surface-art:url("../assets/visuals/vx13/royal-card.webp");--vx-world-art:url("../assets/visuals/vx13/royal-world.webp");}
+[data-theme="olive-and-cedar"]{--vx-frame:#59402d;--vx-frame-ink:#fff2d7;--vx-panel-edge:#b99965;--vx-bio:#ff4545;--vx-selected:#60432b;--vx-selected-ink:#fff2d7;--vx-ornament:url("../assets/visuals/vx13/cedar-ornament.svg");--vx-selected-art:url("../assets/visuals/vx13/cedar-selected.svg");--vx-corner:url("../assets/visuals/vx13/cedar-corner.svg");--vx-gold-corner:url("../assets/visuals/vx13/cedar-gold-corner.svg");--vx-surface-art:url("../assets/visuals/vx13/cedar-card.webp");--vx-world-art:url("../assets/visuals/vx13/cedar-world.webp");}
+[data-theme="dust-to-glory"]{--vx-frame:#73432e;--vx-frame-ink:#fff0d7;--vx-panel-edge:#c99458;--vx-bio:#ff594b;--vx-selected:#693a25;--vx-selected-ink:#fff0d7;--vx-ornament:url("../assets/visuals/vx13/clay-ornament.svg");--vx-selected-art:url("../assets/visuals/vx13/clay-selected.svg");--vx-corner:url("../assets/visuals/vx13/clay-corner.svg");--vx-gold-corner:url("../assets/visuals/vx13/clay-gold-corner.svg");--vx-surface-art:url("../assets/visuals/vx13/clay-card.webp");--vx-world-art:url("../assets/visuals/vx13/clay-world.webp");}
+[data-theme="tabernacle"]{--vx-frame:#392f59;--vx-frame-ink:#fff0d9;--vx-panel-edge:#d4b36a;--vx-bio:#ff5050;--vx-selected:#573663;--vx-selected-ink:#fff0d9;--vx-ornament:url("../assets/visuals/vx13/linen-ornament.svg");--vx-selected-art:url("../assets/visuals/vx13/linen-selected.svg");--vx-corner:url("../assets/visuals/vx13/linen-corner.svg");--vx-gold-corner:url("../assets/visuals/vx13/linen-gold-corner.svg");--vx-surface-art:url("../assets/visuals/vx13/linen-card.webp");--vx-world-art:url("../assets/visuals/vx13/linen-world.webp");}
+[data-theme="illuminated-manuscript"]{--vx-frame:#243c6b;--vx-frame-ink:#fff1d2;--vx-panel-edge:#c9a34e;--vx-bio:#ff5050;--vx-selected:#8c293c;--vx-selected-ink:#fff1d2;--vx-ornament:url("../assets/visuals/vx13/manuscript-ornament.svg");--vx-selected-art:url("../assets/visuals/vx13/manuscript-selected.svg");--vx-corner:url("../assets/visuals/vx13/manuscript-corner.svg");--vx-gold-corner:url("../assets/visuals/vx13/manuscript-gold-corner.svg");--vx-surface-art:url("../assets/visuals/vx13/manuscript-card.webp");--vx-world-art:url("../assets/visuals/vx13/manuscript-world.webp");}
+[data-theme="stars-of-abraham"]{--vx-frame:#182b46;--vx-frame-ink:#edf2fa;--vx-panel-edge:#8196b8;--vx-bio:#ff5050;--vx-selected:#30486b;--vx-selected-ink:#edf2fa;--vx-ornament:url("../assets/visuals/vx13/stars-ornament.svg");--vx-selected-art:url("../assets/visuals/vx13/stars-selected.svg");--vx-corner:url("../assets/visuals/vx13/stars-corner.svg");--vx-gold-corner:url("../assets/visuals/vx13/stars-gold-corner.svg");}
+[data-theme="milk-and-honey"]{--vx-title-font:"Fraunces",Georgia,serif;--vx-canvas:#e8d6a0;--vx-card:#faf4e0;--vx-card-border:#9c6c28;--vx-gold:#d8a64d;--vx-header:#fff3d9;--vx-world-detail:url('../assets/visuals/vx13/milk-landscape.svg');--vx-detail-size:100% 29%;--vx-detail-position:center bottom}
+[data-theme="garden-of-eden"]{--vx-world-detail:url('../assets/visuals/vx13/garden-foliage.svg');--vx-detail-size:100% 100%;--vx-detail-position:center}
+[data-theme="stars-of-abraham"]{--vx-card:#22334e;--vx-card-ink:#f3f5ff;--vx-card-border:#8297bb}
+:root[data-theme],:root[data-theme] :is(.ft4-scene,.route-canvas){--ft-red:var(--vx-bio,#ac1f16)}
+:root[data-theme] .ft4-scene .ft-edge.ft-highlight{stroke:var(--ft-red);opacity:1}
+:root[data-theme] .ft-legend .ft-key.active{border-color:var(--ft-red)}
+.expl-preview[data-theme] .vx-preview-line{background:var(--vx-bio)}
+/* Opaque fallback beneath all decorative layers. */
+:root[data-theme] :is(.panel,dialog,.notice){background-color:var(--expl-surface);background-image:linear-gradient(color-mix(in srgb,var(--expl-surface) 91%,transparent),color-mix(in srgb,var(--expl-surface) 91%,transparent)),var(--vx-surface-art);background-size:auto,cover;background-repeat:no-repeat;color:var(--expl-text)}
+:root[data-theme] #scripture-dialog{background-color:var(--expl-surface);background-image:var(--vx-corner),linear-gradient(color-mix(in srgb,var(--expl-surface) 93%,transparent),color-mix(in srgb,var(--expl-surface) 93%,transparent)),var(--vx-surface-art);background-position:top right,center,center;background-size:3.2rem 3.2rem,cover,cover;background-repeat:no-repeat}
+:root:is([data-theme="kingdom-of-judah"],[data-theme="tabernacle"],[data-theme="illuminated-manuscript"]) :is(.site-header,footer){color:var(--vx-frame-ink);background-color:var(--vx-frame);background-image:linear-gradient(90deg,#0003,transparent,#0002),var(--vx-world-art);border-color:var(--vx-panel-edge)}
+.site-header .brand strong{text-shadow:none}.site-header nav a[aria-current]{border:1px solid var(--vx-panel-edge);outline:0}.site-header nav button{border:1px solid var(--vx-panel-edge)}
+/* Fixed corner size across zoom and viewport sizes. */
+#tree-viewport,.route-scroll{background-color:var(--vx-canvas);background-image:var(--vx-gold-corner),var(--vx-world-detail,none),var(--vx-world-art);background-size:4.5rem 4.5rem,var(--vx-detail-size,100% 100%),cover;background-position:.65rem .65rem,var(--vx-detail-position,center),center;background-repeat:no-repeat;box-shadow:inset 0 0 0 1px var(--vx-panel-edge),inset 0 0 35px #0002;border:1px solid var(--vx-panel-edge)}
+[data-theme="milk-and-honey"] #tree-viewport,[data-theme="milk-and-honey"] .route-scroll{background-image:var(--vx-corner),var(--vx-world-detail),var(--vx-world-art)}
+#tree-panel{position:relative}
+#tree-canvas .ft4-person:not(.ft-selected),#tree-canvas .ft4-person.ft4-muted:not(.ft-selected),.route-person:not([aria-pressed="true"]),.vx-preview-node:not(.vx-preview-selected){background-color:var(--vx-card);background-image:var(--vx-ornament),var(--vx-surface-art);background-size:100% 100%,cover;box-shadow:inset 0 0 0 1px #fff5,inset 0 0 0 3px color-mix(in srgb,var(--vx-panel-edge) 55%,transparent),inset 0 -3px 5px #0003,0 3px 5px #0003}
+#tree-canvas .ft4-person.ft-selected,.route-person[aria-pressed="true"],.vx-preview-node.vx-preview-selected{background-color:var(--vx-selected)!important;background-image:var(--vx-selected-art),linear-gradient(125deg,color-mix(in srgb,var(--vx-selected) 75%,transparent),color-mix(in srgb,var(--vx-selected) 92%,transparent)),var(--vx-surface-art)!important;background-size:100% 100%,cover,cover!important;background-position:center!important;background-repeat:no-repeat!important;box-shadow:inset 0 0 0 1px #ffe5ad85,inset 0 0 0 3px #ddbc7055,inset 0 -3px 6px #0004,0 2px 8px #0005!important;color:var(--vx-selected-ink)!important}
+[data-theme="olive-and-cedar"] #tree-canvas .ft4-person strong,[data-theme="dust-to-glory"] #tree-canvas .ft4-person strong,[data-theme="kingdom-of-judah"] #tree-canvas .ft4-person strong{text-shadow:0 1px #fff9,0 -1px #53341e55}
+#tree-canvas .ft4-person.ft-selected strong,.route-person[aria-pressed="true"] strong,.vx-preview-selected{text-shadow:0 1px 2px #0008}
+[data-theme="tabernacle"] #tree-canvas .ft4-person:not(.ft-selected),[data-theme="tabernacle"] .route-person:not([aria-pressed="true"]){box-shadow:inset 0 0 0 2px #be9b51,inset 0 0 0 4px #70558a80,inset 0 0 0 5px #983f4850,0 3px 5px #0003}
+[data-theme="stars-of-abraham"] #tree-canvas .ft4-person:not(.ft-selected),[data-theme="stars-of-abraham"] .route-person:not([aria-pressed="true"]),.expl-preview[data-theme="stars-of-abraham"] .vx-preview-node:not(.vx-preview-selected){background-image:var(--vx-ornament),linear-gradient(120deg,#324967bb,#192b46dc),var(--vx-surface-art);background-size:100% 100%,cover,cover;box-shadow:inset 0 0 0 1px #a8b8d15c,0 0 7px #86a4d82a;color:#f3f5ff}
+[data-theme="stars-of-abraham"] .ft4-person:not(.ft-selected) .ft5-role-part{color:#e5eaff}
+[data-theme="stars-of-abraham"] .ft4-person:not(.ft-selected) .ft5-role-part[data-kind="spouse"]{color:#e3c1f4}
+[data-theme="stars-of-abraham"] .ft4-person:not(.ft-selected) .ft5-role-part[data-kind="genealogy"]{color:#cec3ff}
+/* Card artwork is not stretched across directory rows or reading surfaces. */
+.results .person-link,.genealogy-list.visual li,.genealogy-list.compact li,.path-list li,.relative-card,.genealogy-extras>div{background-image:var(--vx-corner),linear-gradient(color-mix(in srgb,var(--vx-card) 80%,transparent),color-mix(in srgb,var(--vx-card) 80%,transparent)),var(--vx-surface-art);background-repeat:no-repeat;background-size:2rem 2rem,cover,cover;background-position:top right,center,center;padding-right:2.2rem}
+.results .person-link{padding-block:.65rem;min-height:3.2rem}.results .person-link[aria-current="true"]{background-color:var(--vx-selected);background-image:var(--vx-gold-corner);color:var(--vx-selected-ink)}
+/* Compact workspace. All original control IDs and handlers retained. */
+#explorer-main:has(#tree:not([hidden])){padding-block:.65rem}
+#explorer-main:has(#tree:not([hidden]))>.intro{align-items:center;gap:.65rem;margin-bottom:.55rem}
+#explorer-main:has(#tree:not([hidden]))>.intro .eyebrow{display:none}
+#explorer-main:has(#tree:not([hidden])) #view-title{font-size:clamp(1.4rem,2vw,2rem);margin:0}
+#explorer-main:has(#tree:not([hidden])) #load-status{margin:.15rem 0;font-size:.85rem}
+#tree-panel.panel{min-height:0;padding:.5rem;background-color:var(--vx-frame);background-image:linear-gradient(color-mix(in srgb,var(--vx-frame) 85%,transparent),color-mix(in srgb,var(--vx-frame) 85%,transparent)),var(--vx-surface-art);color:var(--vx-frame-ink);border:1px solid var(--vx-panel-edge);border-radius:.55rem;box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--vx-panel-edge) 40%,transparent),0 3px 12px #0004}
+.vx-tree-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1rem;padding:.15rem .3rem .2rem}
+.vx-tree-search{flex:1 1 16rem;max-width:26rem;min-width:min(100%,15rem);position:relative}.vx-tree-search>label{font-size:.84rem;margin:0 0 .15rem;font-weight:650}.vx-tree-search input{background-color:var(--vx-control);color:var(--expl-text)}.vx-tree-search .muted{color:var(--vx-frame-ink);font-size:.78rem;margin:.15rem 0 0}
+.vx-tree-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;flex:1 1 auto}#tree-panel .tree-tools{margin:0;gap:.3rem}
+.vx-tree-actions button,.vx-tree-actions summary{min-height:2.45rem;padding:.36rem .65rem;border:1px solid var(--vx-panel-edge);border-radius:.28rem;background:var(--vx-control);color:var(--expl-text);font-size:.88rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+.vx-tree-actions summary::after{content:' ▾';margin-left:.4rem}.vx-tree-actions details[open]>summary::after{content:' ▴'}
+#zoom-readout{font-variant-numeric:tabular-nums;color:var(--vx-frame-ink);font-size:.85rem;min-width:3rem;text-align:center}
+.vx-view-options,.vx-tree-help{position:relative;z-index:4}.vx-options-grid,.vx-tree-help>p{position:absolute;right:0;top:100%;margin:.35rem 0 0;z-index:30;background:var(--expl-surface);color:var(--expl-text);border:1px solid var(--vx-panel-edge);border-radius:.4rem;box-shadow:0 6px 25px #0006;padding:1rem;min-width:min(22rem,80vw)}
+.vx-options-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);align-items:center;gap:.5rem .75rem}.vx-options-grid label{margin:0}.vx-options-grid select{min-width:0}
+#tree-panel #tree-status{font-size:.82rem;margin:.2rem .3rem .4rem;color:var(--vx-frame-ink)}
+#tree-panel #tree-viewport{height:clamp(330px,calc(100dvh - 14.8rem),1500px);border-radius:.3rem}
+#tree-panel:fullscreen #tree-viewport,.ft-full #tree-viewport{height:calc(100dvh - 8.5rem)}
+#tree-panel .ft-legend{margin:.45rem 0 0;padding:.6rem .75rem;gap:.35rem 1rem;font-size:1rem;background-color:var(--vx-canvas);color:var(--vx-canvas-ink)}
+#tree-list,#tree-collectives{color:var(--vx-frame-ink)}#tree-list summary,#tree-collectives summary{padding:.4rem .25rem}#tree-panel .person-suggestions{color:var(--expl-text);background:var(--expl-surface)}
+/* Desktop appearance: eight coherent previews and separate controls. */
+#explorer-appearance{width:min(96vw,82rem);max-width:82rem;max-height:92dvh;padding:clamp(1rem,2vw,1.8rem);background-color:var(--expl-surface);color:var(--expl-text);border:2px solid var(--vx-panel-edge);box-shadow:0 12px 70px #0007}
+#explorer-appearance form>h2{font-size:1.7rem;margin:0 0 .25rem}#explorer-appearance form>p{margin:0 0 .8rem}
+.vx-appearance-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.35rem;align-items:start}.vx-catalog,.vx-detail{min-width:0}
+.vx-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:.65rem 0 0}
+.vx-theme-tile{padding:.45rem .55rem;min-height:0;text-align:left;background-color:var(--vx-control);color:var(--expl-text);border:1px solid var(--vx-panel-edge);border-radius:.35rem}
+.vx-theme-tile[aria-pressed="true"]{outline:2px solid var(--expl-accent);outline-offset:2px;box-shadow:inset 0 0 0 1px var(--expl-accent)}
+.vx-theme-tile strong{font-size:1rem;display:block;margin:.3rem 0 .15rem}.vx-theme-tile small{font-size:.8rem;line-height:1.25;display:block}.vx-theme-tile .vx-theme-reference{font-size:.8rem;font-weight:700;margin:.2rem 0 0}
+.vx-swatch{height:4rem;background-color:var(--vx-canvas);background-image:var(--vx-world-art);background-size:cover}.vx-swatch-tree{height:3.2rem}.vx-swatch-node{height:.95rem}.vx-swatch-node:not(:first-child){background-color:var(--vx-card);background-image:var(--vx-ornament),var(--vx-surface-art);background-size:100% 100%,cover}
+#expl-preview{margin:.1rem 0 .7rem;min-height:16rem;padding:1rem;background-color:var(--vx-canvas);background-image:var(--vx-world-art);color:var(--vx-canvas-ink);font-family:var(--vx-ui-font);border:1px solid var(--vx-panel-edge);text-shadow:none}#expl-preview .vx-preview-heading{font-size:1.6rem;color:var(--vx-canvas-ink);text-shadow:none}#expl-preview .vx-preview-tree{margin:.6rem 0}#expl-preview .vx-preview-node{min-height:3.4rem;width:10rem}#expl-preview .vx-preview-reference{margin:.25rem 0 0}
+.vx-setting-fields{display:grid;grid-template-columns:1fr 1.5fr;gap:.45rem;align-items:center}.vx-setting-fields label{margin:0}.vx-setting-note{grid-column:1/-1;margin:.25rem 0}#expl-appearance-status{font-size:.88rem;margin:.5rem 0}
+.vx-appearance-actions{position:sticky;bottom:-1.8rem;background:var(--expl-surface);color:var(--expl-text);border-top:1px solid var(--vx-panel-edge);padding:.7rem 0 .15rem;margin-top:.6rem;z-index:5;justify-content:flex-end!important}#expl-reset{margin-right:auto}
+@media(max-width:850px){.vx-appearance-layout{grid-template-columns:1fr}.vx-tree-actions{flex-basis:100%}.vx-tree-search{max-width:none}.vx-options-grid,.vx-tree-help>p{right:auto;left:0}#tree-panel #tree-viewport{height:60dvh}}
+@media(max-width:480px){.vx-tree-toolbar{gap:.4rem}.vx-tree-actions button,.vx-tree-actions summary{font-size:.8rem;padding:.35rem .45rem}.vx-setting-fields{grid-template-columns:1fr}.vx-gallery{gap:.45rem}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+[data-theme="milk-and-honey"]{--vx-world-corner:url("../assets/visuals/vx13/milk-corner.svg");--vx-world-opposite:url("../assets/visuals/vx13/milk-corner-opposite.svg");}
+[data-theme="garden-of-eden"]{--vx-world-corner:url("../assets/visuals/vx13/garden-gold-corner.svg");--vx-world-opposite:url("../assets/visuals/vx13/garden-gold-corner-opposite.svg");}
+[data-theme="kingdom-of-judah"]{--vx-world-corner:url("../assets/visuals/vx13/royal-gold-corner.svg");--vx-world-opposite:url("../assets/visuals/vx13/royal-gold-corner-opposite.svg");}
+[data-theme="olive-and-cedar"]{--vx-world-corner:url("../assets/visuals/vx13/cedar-gold-corner.svg");--vx-world-opposite:url("../assets/visuals/vx13/cedar-gold-corner-opposite.svg");}
+[data-theme="dust-to-glory"]{--vx-world-corner:url("../assets/visuals/vx13/clay-gold-corner.svg");--vx-world-opposite:url("../assets/visuals/vx13/clay-gold-corner-opposite.svg");}
+[data-theme="tabernacle"]{--vx-world-corner:url("../assets/visuals/vx13/linen-gold-corner.svg");--vx-world-opposite:url("../assets/visuals/vx13/linen-gold-corner-opposite.svg");}
+[data-theme="illuminated-manuscript"]{--vx-world-corner:url("../assets/visuals/vx13/manuscript-gold-corner.svg");--vx-world-opposite:url("../assets/visuals/vx13/manuscript-gold-corner-opposite.svg");}
+[data-theme="stars-of-abraham"]{--vx-world-corner:url("../assets/visuals/vx13/stars-gold-corner.svg");--vx-world-opposite:url("../assets/visuals/vx13/stars-gold-corner-opposite.svg");}/* Avoid bleeding the outer theme into the nested sample. */
+[data-theme]{--vx-world-detail:none;--vx-detail-size:100% 100%;--vx-detail-position:center}
+[data-theme="milk-and-honey"]{--vx-world-detail:url('../assets/visuals/vx13/milk-landscape.svg');--vx-detail-size:100% 29%;--vx-detail-position:center bottom}
+[data-theme="garden-of-eden"]{--vx-world-detail:url('../assets/visuals/vx13/garden-foliage.svg');--vx-detail-size:100% 100%;--vx-detail-position:center}
+[data-theme="kingdom-of-judah"]{--vx-header:#55243b}
+[data-theme="tabernacle"]{--vx-header:#392f59}
+[data-theme="illuminated-manuscript"]{--vx-header:#243c6b}
+#tree-viewport,.route-scroll,[data-theme="milk-and-honey"] #tree-viewport,[data-theme="milk-and-honey"] .route-scroll{background-image:var(--vx-world-corner),var(--vx-world-opposite),var(--vx-world-detail),var(--vx-world-art);background-size:4.5rem 4.5rem,4.5rem 4.5rem,var(--vx-detail-size),cover;background-position:left .65rem top .65rem,right .65rem bottom .65rem,var(--vx-detail-position),center;background-repeat:no-repeat}
+/* Make the control surface less like a painted rectangle; let the material show. */
+#tree-panel.panel{background-image:linear-gradient(color-mix(in srgb,var(--vx-frame) 78%,transparent),color-mix(in srgb,var(--vx-frame) 92%,transparent)),var(--vx-surface-art)}
+/* Compact chrome and keep the legend within the initial desktop viewport. */
+@media(min-width:851px){
+ #explorer-main:has(#tree:not([hidden]))>.intro{margin-bottom:.3rem}
+ #tree-panel #tree-viewport{height:clamp(300px,calc(100dvh - 24.5rem),1500px)}
+ #tree-panel:fullscreen #tree-viewport,.ft-full #tree-viewport{height:calc(100dvh - 10rem)}
+ .vx-tree-toolbar{padding-top:0;padding-bottom:0}
+ #tree-panel #tree-status{margin:.15rem .3rem .3rem}
+}
+/* The whole form is bounded; only the gallery/settings body can scroll. */
+#explorer-appearance{overflow:hidden;padding:1.25rem}
+#explorer-appearance form{display:flex;flex-direction:column;max-height:calc(92dvh - 2.7rem);min-height:0}
+.vx-appearance-layout{overflow:auto;min-height:0;padding:3px 4px 6px;scrollbar-gutter:stable}
+.vx-appearance-actions{position:static;flex:none;margin-top:.45rem;padding:.6rem 0 0}
+.vx-swatch{height:3.4rem}.vx-swatch-tree{height:2.65rem}.vx-theme-tile{padding:.35rem .5rem}.vx-theme-tile strong{margin:.2rem 0 .1rem}
+/* Scope the entire preview to its own token set, including foreground and card surfaces. */
+#expl-preview[data-theme] .vx-preview-node:not(.vx-preview-selected){background-color:var(--vx-card);background-image:var(--vx-ornament),var(--vx-surface-art);background-size:100% 100%,cover;color:var(--vx-card-ink);text-shadow:none}
+#expl-preview[data-theme="stars-of-abraham"] .vx-preview-node:not(.vx-preview-selected){background-image:var(--vx-ornament),linear-gradient(120deg,#324967bb,#192b46dc),var(--vx-surface-art);background-size:100% 100%,cover,cover;color:#f3f5ff}
+#expl-preview[data-theme] .vx-preview-node.vx-preview-selected{color:var(--vx-selected-ink)!important}
+#expl-preview[data-theme] .vx-preview-line{background:var(--vx-bio)}
+#expl-preview[data-theme] .vx-preview-heading{font-family:var(--vx-title-font)}
+[data-theme="kingdom-of-judah"]{--vx-world-detail:url('../assets/visuals/vx13/royal-margin.svg')}
+[data-theme="tabernacle"]{--vx-world-detail:url('../assets/visuals/vx13/linen-margin.svg')}
+[data-theme="dust-to-glory"]{--vx-world-detail:url('../assets/visuals/vx13/clay-margin.svg')}
+[data-theme="illuminated-manuscript"]{--vx-world-detail:url('../assets/visuals/vx13/manuscript-margin.svg')}
+.vx-intro-meta{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem .8rem}
+#vx-view-inspiration{font-family:var(--vx-title-font);font-size:.86rem;color:var(--vx-canvas-ink);border-left:1px solid var(--vx-panel-edge);padding-left:.8rem}

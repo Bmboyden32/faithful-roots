@@ -1,7 +1,7 @@
 import {createKinship} from './kinship.js';
 import {createFamilyTree} from './family-tree.js';
 import {attachCanvasGestures} from './canvas-gestures.js';
-import {initSettings} from './explorer-settings.js';
+import {initSettings} from './explorer-settings.js?v=1.3';
 import {scriptureLink,initScripture} from './scripture-preview.js';
 const $=id=>document.getElementById(id), el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 const norm=s=>String(s??'').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
