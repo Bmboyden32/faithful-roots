@@ -1,0 +1,62 @@
+/* VX.1.4 — independently drawn ornament and material-preserving arches. Static layers only. */
+[data-theme="milk-and-honey"]{--vx-ornament:url('../assets/visuals/vx14/milk-card.svg');--vx-selected-art:url('../assets/visuals/vx14/milk-arch.svg');--vx-corner:url('../assets/visuals/vx14/milk-corner.svg');--vx-gold-corner:var(--vx-corner);--vx14-margin:url('../assets/visuals/vx14/milk-margin.svg');--vx14-margin-right:url('../assets/visuals/vx14/milk-margin-right.svg');--vx14-arch-face:#FFF5DC;--vx14-arch-ink:#50351E;--vx14-edge:#a36b28;--vx-frame:#f3dfb5;--vx-frame-ink:#50351E;--vx-selected:#FFF5DC;--vx-selected-ink:#50351E;--vx14-reading:#FFF5DC;}
+[data-theme="garden-of-eden"]{--vx-ornament:url('../assets/visuals/vx14/garden-card.svg');--vx-selected-art:url('../assets/visuals/vx14/garden-arch.svg');--vx-corner:url('../assets/visuals/vx14/garden-corner.svg');--vx-gold-corner:var(--vx-corner);--vx14-margin:url('../assets/visuals/vx14/garden-margin.svg');--vx14-margin-right:url('../assets/visuals/vx14/garden-margin-right.svg');--vx14-arch-face:#F1EBD5;--vx14-arch-ink:#263F2D;--vx14-edge:#66814e;--vx-frame:#25472f;--vx-frame-ink:#f7f3df;--vx-selected:#F1EBD5;--vx-selected-ink:#263F2D;--vx14-reading:#F1EBD5;}
+[data-theme="kingdom-of-judah"]{--vx-ornament:url('../assets/visuals/vx14/royal-card.svg');--vx-selected-art:url('../assets/visuals/vx14/royal-arch.svg');--vx-corner:url('../assets/visuals/vx14/royal-corner.svg');--vx-gold-corner:var(--vx-corner);--vx14-margin:url('../assets/visuals/vx14/royal-margin.svg');--vx14-margin-right:url('../assets/visuals/vx14/royal-margin-right.svg');--vx14-arch-face:#E9DDC2;--vx14-arch-ink:#38262B;--vx14-edge:#a47a42;--vx-frame:#421a2b;--vx-frame-ink:#fff1d6;--vx-selected:#E9DDC2;--vx-selected-ink:#38262B;--vx14-reading:#E9DDC2;}
+[data-theme="olive-and-cedar"]{--vx-ornament:url('../assets/visuals/vx14/cedar-card.svg');--vx-selected-art:url('../assets/visuals/vx14/cedar-arch.svg');--vx-corner:url('../assets/visuals/vx14/cedar-corner.svg');--vx-gold-corner:var(--vx-corner);--vx14-margin:url('../assets/visuals/vx14/cedar-margin.svg');--vx14-margin-right:url('../assets/visuals/vx14/cedar-margin-right.svg');--vx14-arch-face:#DDB98A;--vx14-arch-ink:#49311F;--vx14-edge:#916338;--vx-frame:#59402d;--vx-frame-ink:#fff2d7;--vx-selected:#DDB98A;--vx-selected-ink:#49311F;--vx14-reading:#DDB98A;}
+[data-theme="dust-to-glory"]{--vx-ornament:url('../assets/visuals/vx14/clay-card.svg');--vx-selected-art:url('../assets/visuals/vx14/clay-arch.svg');--vx-corner:url('../assets/visuals/vx14/clay-corner.svg');--vx-gold-corner:var(--vx-corner);--vx14-margin:url('../assets/visuals/vx14/clay-margin.svg');--vx14-margin-right:url('../assets/visuals/vx14/clay-margin-right.svg');--vx14-arch-face:#D9A07E;--vx14-arch-ink:#493025;--vx14-edge:#a46239;--vx-frame:#D9BD92;--vx-frame-ink:#493025;--vx-selected:#D9A07E;--vx-selected-ink:#493025;--vx14-reading:#D9A07E;}
+[data-theme="tabernacle"]{--vx-ornament:url('../assets/visuals/vx14/linen-card.svg');--vx-selected-art:url('../assets/visuals/vx14/linen-arch.svg');--vx-corner:url('../assets/visuals/vx14/linen-corner.svg');--vx-gold-corner:var(--vx-corner);--vx14-margin:url('../assets/visuals/vx14/linen-margin.svg');--vx14-margin-right:url('../assets/visuals/vx14/linen-margin-right.svg');--vx14-arch-face:#F1E8D1;--vx14-arch-ink:#35213f;--vx14-edge:#a88345;--vx-frame:#392f59;--vx-frame-ink:#fff0d9;--vx-selected:#F1E8D1;--vx-selected-ink:#35213f;--vx14-reading:#F1E8D1;}
+[data-theme="illuminated-manuscript"]{--vx-ornament:url('../assets/visuals/vx14/manuscript-card.svg');--vx-selected-art:url('../assets/visuals/vx14/manuscript-arch.svg');--vx-corner:url('../assets/visuals/vx14/manuscript-corner.svg');--vx-gold-corner:var(--vx-corner);--vx14-margin:url('../assets/visuals/vx14/manuscript-margin.svg');--vx14-margin-right:url('../assets/visuals/vx14/manuscript-margin-right.svg');--vx14-arch-face:#F5E9CA;--vx14-arch-ink:#342719;--vx14-edge:#ae8332;--vx-frame:#243c6b;--vx-frame-ink:#fff1d2;--vx-selected:#F5E9CA;--vx-selected-ink:#342719;--vx14-reading:#F5E9CA;}
+[data-theme="stars-of-abraham"]{--vx-ornament:url('../assets/visuals/vx14/stars-card.svg');--vx-selected-art:url('../assets/visuals/vx14/stars-arch.svg');--vx-corner:url('../assets/visuals/vx14/stars-corner.svg');--vx-gold-corner:var(--vx-corner);--vx14-margin:url('../assets/visuals/vx14/stars-margin.svg');--vx14-margin-right:url('../assets/visuals/vx14/stars-margin-right.svg');--vx14-arch-face:#172D50;--vx14-arch-ink:#EDF2FA;--vx14-edge:#9bafcc;--vx-frame:#182b46;--vx-frame-ink:#edf2fa;--vx-selected:#172D50;--vx-selected-ink:#EDF2FA;--vx14-reading:#172D50;}
+[data-theme]{--vx14-horizon:none;--vx14-side-size:auto 96%;--vx14-side-y:center;--vx14-surface-wash:18%;--vx14-arch-wash:38%}
+[data-theme="milk-and-honey"]{--vx14-horizon:url('../assets/visuals/vx14/milk-horizon.svg');--vx14-side-size:clamp(55px,8vw,125px) auto;--vx14-side-y:bottom;--vx14-arch-wash:48%}
+[data-theme="olive-and-cedar"]{--vx14-arch-wash:9%;--vx14-surface-wash:8%}
+[data-theme="dust-to-glory"]{--vx14-arch-wash:14%;--vx14-surface-wash:8%}
+[data-theme="stars-of-abraham"]{--vx14-arch-wash:87%;--vx14-surface-wash:88%}
+/* All world art is static and does not participate in layout or hit-testing. Existing star field is retained. */
+#tree-viewport,.route-scroll,[data-theme="milk-and-honey"] #tree-viewport,[data-theme="milk-and-honey"] .route-scroll{
+ background-image:var(--vx14-margin),var(--vx14-margin-right),var(--vx14-horizon),var(--vx-world-art);
+ background-size:var(--vx14-side-size),var(--vx14-side-size),100% auto,cover;
+ background-position:left .5rem var(--vx14-side-y),right .5rem var(--vx14-side-y),center bottom,center;
+ background-repeat:no-repeat; background-attachment:scroll;
+}
+/* Materials carry through selected state; no change to the established silhouette, footprint or anchors. */
+#tree-canvas .ft4-person.ft-selected,.route-person[aria-pressed="true"],.vx-preview-node.vx-preview-selected{
+ background-color:var(--vx14-arch-face)!important;
+ background-image:var(--vx-selected-art),linear-gradient(135deg,color-mix(in srgb,var(--vx14-arch-face) var(--vx14-arch-wash),transparent),color-mix(in srgb,var(--vx14-arch-face) var(--vx14-arch-wash),transparent)),var(--vx-surface-art)!important;
+ background-size:100% 100%,cover,cover!important;
+ color:var(--vx14-arch-ink)!important;
+ box-shadow:inset 0 0 0 1px #ffedb990,inset 0 -3px 6px #0003,0 3px 9px #0005!important;
+}
+#tree-canvas .ft4-person.ft-selected strong,.route-person[aria-pressed="true"] strong,.vx-preview-selected{text-shadow:0 1px #fff5;color:inherit}
+[data-theme="stars-of-abraham"] :is(#tree-canvas .ft4-person.ft-selected,.route-person[aria-pressed="true"],.vx-preview-selected){text-shadow:0 1px 3px #020711}
+#tree-canvas .ft4-person.ft-selected small,.route-person[aria-pressed="true"] small,.ft-selected .ft5-role-part{color:inherit}
+/* Detail that follows material, not a separate decoration system for controls. */
+#tree-panel.panel{background-color:var(--vx-frame);background-image:linear-gradient(color-mix(in srgb,var(--vx-frame) 70%,transparent),color-mix(in srgb,var(--vx-frame) 80%,transparent)),var(--vx-surface-art);border-color:var(--vx14-edge)}
+#tree-panel .vx-tree-toolbar{border-bottom:1px solid color-mix(in srgb,var(--vx14-edge) 65%,transparent);padding-bottom:.28rem}
+#tree-panel .vx-tree-actions :is(button,summary){box-shadow:inset 0 1px #fff5,inset 0 -2px #0002; border-color:var(--vx14-edge)}
+#tree-panel .vx-tree-search input{box-shadow:inset 0 1px 3px #0002}
+#tree-panel #tree-status{color:var(--vx-frame-ink)}
+/* Focal surfaces carry the same artwork on other pages; dense reading surfaces stay quiet. */
+.home-main .home-hero.panel{background-color:var(--expl-surface);background-image:var(--vx14-margin),var(--vx14-margin-right),linear-gradient(color-mix(in srgb,var(--expl-surface) 91%,transparent),color-mix(in srgb,var(--expl-surface) 96%,transparent)),var(--vx-surface-art);background-position:left .75rem center,right .75rem center,center,center;background-size:auto 93%,auto 93%,cover,cover;background-repeat:no-repeat}
+.home-main .home-hero:before,.home-main .home-hero:after{content:none}
+.home-main .home-grid .panel{background-image:var(--vx-corner),linear-gradient(color-mix(in srgb,var(--expl-surface) 88%,transparent),color-mix(in srgb,var(--expl-surface) 88%,transparent)),var(--vx-surface-art);background-position:right .45rem top .45rem,center,center;background-size:2.4rem 2.4rem,cover,cover;background-repeat:no-repeat;padding-right:2.8rem}
+.site-header{border-bottom:1px solid var(--vx14-edge)}
+.site-header nav a[aria-current],.home-action{border-color:var(--vx14-edge);box-shadow:inset 0 1px #fff4,inset 0 -2px #0002}
+#scripture-dialog{background-image:var(--vx-corner),linear-gradient(color-mix(in srgb,var(--expl-surface) 96%,transparent),color-mix(in srgb,var(--expl-surface) 96%,transparent)),var(--vx-surface-art);background-position:right .65rem top .65rem,center,center;background-size:3.6rem 3.6rem,cover,cover}
+#scripture-title{padding-right:2.8rem}
+.results .person-link[aria-current="true"]{background-color:var(--vx14-arch-face);color:var(--vx14-arch-ink);background-image:var(--vx-corner),linear-gradient(color-mix(in srgb,var(--vx14-arch-face) 80%,transparent),color-mix(in srgb,var(--vx14-arch-face) 80%,transparent)),var(--vx-surface-art);border-color:var(--vx14-edge)}
+footer{border-top:1px solid var(--vx14-edge)}
+/* Honest previews: same card artwork and environmental margins as live workspace. */
+#expl-preview[data-theme]{background-image:var(--vx14-margin),var(--vx14-margin-right),var(--vx14-horizon),var(--vx-world-art);background-position:left center,right center,bottom center,center;background-size:auto 96%,auto 96%,100% auto,cover;background-repeat:no-repeat;padding-inline:clamp(1rem,3vw,3rem)}
+.vx-swatch[data-theme]{background-image:var(--vx14-margin),var(--vx14-margin-right),var(--vx-world-art);background-size:auto 95%,auto 95%,cover;background-position:left center,right center,center;background-repeat:no-repeat}
+.vx-swatch[data-theme] .vx-swatch-node:first-child{background-color:var(--vx14-arch-face);background-image:var(--vx-selected-art),var(--vx-surface-art);background-size:100% 100%,cover}
+#expl-preview[data-theme] .vx-preview-node.vx-preview-selected{color:var(--vx14-arch-ink)!important}
+@media(max-width:850px){#tree-viewport,.route-scroll,[data-theme="milk-and-honey"] #tree-viewport,[data-theme="milk-and-honey"] .route-scroll{background-size:clamp(26px,6vw,65px) auto,clamp(26px,6vw,65px) auto,100% auto,cover}.home-main .home-hero.panel{background-size:2.5rem auto,2.5rem auto,cover,cover}}
+/* Material highlights add static relief without masking surface grain or semantic lines. */
+[data-theme="dust-to-glory"]{--vx14-horizon:radial-gradient(ellipse at 50% 0%,#e6b86e35 0%,#bd8a4c0d 39%,transparent 72%)}
+[data-theme="dust-to-glory"] #tree-viewport,[data-theme="dust-to-glory"] .route-scroll{background-size:var(--vx14-side-size),var(--vx14-side-size),100% 100%,cover}
+[data-theme="milk-and-honey"] :is(#tree-canvas .ft4-person:not(.ft-selected),.route-person:not([aria-pressed="true"]),.vx-preview-node:not(.vx-preview-selected)){box-shadow:inset 0 1px 2px #fff9,inset 0 -3px 4px #9a6b3a42,0 3px 5px #73531a35}
+[data-theme="olive-and-cedar"] :is(#tree-canvas .ft4-person strong,.route-person strong){text-shadow:0 1px #f3d6aa,0 -1px #6e4b3060}
+[data-theme="illuminated-manuscript"] :is(#tree-canvas .ft4-person:not(.ft-selected),.route-person:not([aria-pressed="true"]),.vx-preview-node:not(.vx-preview-selected)){box-shadow:inset 0 0 0 1px #f6e6aa,inset 0 0 0 3px #af7d31,inset 0 0 0 4px #f4d27b,0 3px 7px #0006}
+/* Text keeps a quiet center; ornament occupies only a narrow perimeter. */
+#expl-preview[data-theme] .vx-preview-node{background-repeat:no-repeat}

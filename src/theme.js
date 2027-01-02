@@ -57,7 +57,7 @@
     p=normalize(p); localStorage.setItem(KEY,JSON.stringify(p));paint(p);
     window.dispatchEvent(new CustomEvent('faithful-roots:appearance-changed',{detail:p}));
   }
-  window.FaithfulAppearance={build:'1.3',themes,sizes,effects,fonts,defaults,get,resolve,paint,apply,normalize,media};
+  window.FaithfulAppearance={build:'1.4',themes,sizes,effects,fonts,defaults,get,resolve,paint,apply,normalize,media};
   paint(get());
   media.addEventListener('change',()=>{if(get().theme==='system')paint(get());});
   window.addEventListener('storage',e=>{if(e.key===KEY){paint(get());window.dispatchEvent(new CustomEvent('faithful-roots:appearance-changed',{detail:get()}));}});

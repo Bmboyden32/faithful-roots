@@ -22,7 +22,7 @@ export function initSettings(){
   function field(id,title,options){const l=el('label','',title);l.htmlFor=id;const s=el('select');s.id=id;for(const [v,n] of options)s.add(new Option(n,v));preview.before(l,s);return s;}
   const font=field('vx-font','Typography',[['heritage','Theme signature (recommended)'],['system','System fonts'],['accessible','Readable sans-serif']]);
   const effects=field('vx-effects','Interactive effects',[['off','Off — instant changes'],['subtle','Subtle'],['balanced','Balanced (recommended)'],['immersive','Immersive']]);
-  effects.after(el('p','muted vx-setting-note','VX.1.3 · Scriptural craftsmanship and compact workspace. Traveling lineage and radiant exploration effects are planned for VX.2. Device reduced-motion preferences always take priority.'));
+  effects.after(el('p','muted vx-setting-note','VX.1.4 · Independent ornament and material-preserving arches. Traveling lineage and radiant exploration effects are planned for VX.2. Device reduced-motion preferences always take priority.'));
   preview.replaceChildren(el('strong','vx-preview-heading','Faithful Roots'),el('p','','Every name. Every generation. One story.'));
   const graph=el('div','vx-preview-tree');const sample1=el('span','vx-preview-node vx-preview-selected','Noah');sample1.append(el('small','','Selected person'));const sample2=el('span','vx-preview-node','Shem');sample2.append(el('small','','Son'));graph.append(sample1,el('span','vx-preview-line'),sample2);preview.append(graph,el('span','preview-accent','Sample action'));const specimen=el('p','vx-font-specimen');preview.append(specimen);const inspiration=el('p','vx-preview-reference');preview.append(inspiration);
   // Separate the catalog, preview and settings while retaining form controls.
